@@ -1,0 +1,82 @@
+{
+  "source_id": "2125896387909050560",
+  "source_url": "https://x.com/tuturetom/status/2125896387909050560",
+  "author": "Tom Huang (@tuturetom)",
+  "published_at": "2026-11-26T10:16:10+00:00",
+  "checked_at_utc": "2026-11-28T17:01:58.421422+00:00",
+  "method": "official_ssr_and_remote_video_frame_decode_no_raw_video_file",
+  "inspected_sample_frames": 6,
+  "retained_frames": [
+    {
+      "file": "01-design.png",
+      "time_seconds": 0.19,
+      "crop_pixels": [
+        214,
+        46,
+        1125,
+        720
+      ],
+      "sha256": "b1d023acd41f917c2dec5828471a985db8b36e017c09b0839ac2550a7a2d4272"
+    },
+    {
+      "file": "02-design.png",
+      "time_seconds": 3.8,
+      "crop_pixels": [
+        214,
+        46,
+        1125,
+        720
+      ],
+      "sha256": "b0fc322c5b243c0b695b35791d2c0a291b44a34837955acb513cfe6af78cc63b"
+    },
+    {
+      "file": "03-design.png",
+      "time_seconds": 9.12,
+      "crop_pixels": [
+        214,
+        46,
+        1125,
+        720
+      ],
+      "sha256": "162c2d275c2a47fcd1805cbe4d31a8ba9d56731c1ba03800e84b3bd9b44bc9b1"
+    }
+  ],
+  "privacy": "Cropped design only; visible public template creator handles in frame02 covered with opaque rectangles; no private identity or full prompts retained",
+  "limitations": [
+    "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
+  ],
+  "redactions": {
+    "02-design.png": [
+      [
+        210,
+        146,
+        311,
+        176
+      ],
+      [
+        527,
+        146,
+        606,
+        176
+      ],
+      [
+        235,
+        315,
+        311,
+        342
+      ],
+      [
+        540,
+        315,
+        607,
+        342
+      ],
+      [
+        215,
+        486,
+        312,
+        504
+      ]
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "source": "https://x.com/GoGoFly23/status/2087026218696942013",
+  "canonical_status_id": "2087026218696942013",
+  "author": "GoGoFly23",
+  "published_at": "2026-08-11T04:00:00+00:00",
+  "verification": "official_ssr_NoteTweet_and_sampled_official_video",
+  "duration_seconds": 332.533,
+  "scope": "全片每25秒概覽抽樣；85、140、155秒保留裁切，非逐段操作驗證。",
+  "frames": [
+    {
+      "file": "01-method-groups.png",
+      "timestamp_seconds": 85,
+      "crop_xyxy": [
+        185,
+        90,
+        1125,
+        500
+      ],
+      "sha256": "8d8264031628e2a2c677e1fff73958b78408af0154fe740e5506cdea2f1af7d3"
+    },
+    {
+      "file": "02-pending-test.png",
+      "timestamp_seconds": 140,
+      "crop_xyxy": [
+        208,
+        510,
+        1125,
+        630
+      ],
+      "sha256": "72a340edbb7d116efcf7114ecd718da016338d489033c08e66cc812306fcf9fa"
+    },
+    {
+      "file": "03-connected.png",
+      "timestamp_seconds": 155,
+      "crop_xyxy": [
+        208,
+        510,
+        1125,
+        630
+      ],
+      "sha256": "3b45e0ad68446603b0c00962fde5c29efba57a87f1101d68c37cc4e69d368395"
+    }
+  ]
+}

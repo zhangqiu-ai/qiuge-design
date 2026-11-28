@@ -1,12 +1,20 @@
 # X 點讚與收藏：產品設計收錄
 
-已初篩 118 份歷史彙總、941 個不同 status ID；台帳識別 285 則設計候選，共用來源以 status ID 查重。
+已初篩 119 份歷史彙總、949 個不同 status ID；台帳識別 293 則設計候選，共用來源以 status ID 查重。
 
-候選處理：178 則對應 152 張卡片，95 則不收錄，12 則待核對。卡片亦可能保留缺漏，見下表。
+候選處理：183 則對應 156 張卡片，97 則不收錄，13 則待核對。卡片亦可能保留缺漏，見下表。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
 每日與枯白來源一同檢查：09:00（UTC+8）。機器追蹤與檔案 SHA-256 見 [x-saved-posts.json](x-saved-posts.json)。
+
+## 2026-11-28：增量與一次性歷史補查
+
+- 全部 119 份來源 SHA 已比對，只有 `X-2026-11-28.md` 新增（8 URL）；Nov27 的 15 則增量未變。上游今日正常、跨過舊邊界且無 cap，不代表完整 X 歷史。
+- 今日新增：[rikyu-logo-construction-result-preview](../cases/rikyu-logo-construction-result-preview/case.md)、[opengame-template-gallery-persistent-composer](../cases/opengame-template-gallery-persistent-composer/case.md)、[animation-recreation-frame-comparison-method](../cases/animation-recreation-frame-comparison-method/case.md)。shadcn 原帖合併既有 UI SDK canonical 來源，保留當日「点赞、收藏」原始標記。
+- 主線歷史補查：Codexsplit（Aug12 點讚）已建卡；Ailu（Aug17 點讚、收藏）文章僅預覽，保留 pending。
+- 歷史 12 pending 全部有界重試：6 刪帖、1 停權、2 文章全文缺漏、Cumora 歷史版本缺漏、Alma 取樣已核對、待去識別化素材與同流程卡整合、Lumimax 跨文件引用影片未核對。後兩者部分素材已恢復，不能沿用舊 403 結論。加上 Ailu 共 13 pending。
+- Codexsplit 已補入[等待與進度回饋模式](../patterns/waiting-feedback.md)，更新支持卡片數與驗證邊界。四張新卡的 12 張圖片完成獨立視覺複核，修正帳號遮蔽與圖說方位；來源知識庫、記憶與排程未修改。
 
 ## 設計卡片
 
@@ -14,6 +22,10 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [Codexsplit 配置示範：依接入方式分組，區分已儲存、待測試與已連線](../cases/codexsplit-provider-setup-method-groups/case.md) | forms, feedback, permissions |
+| [動畫還原示範：把位移、文案與進場順序分開檢視](../cases/animation-recreation-frame-comparison-method/case.md) | visual, content-editing |
+| [OpenGame 示範：瀏覽遊戲模板時保留生成輸入區](../cases/opengame-template-gallery-persistent-composer/case.md) | search, ai-chat, content-editing |
+| [Rikyū：在同一畫布對照 Logo 構造與成品](../cases/rikyu-logo-construction-result-preview/case.md) | visual, content-editing |
 | [郵件原文與翻譯切換：保留閱讀區與頂部操作脈絡](../cases/mail-original-translation-switch/case.md) | content-editing, feedback, visual |
 | [Alma 手機 Agent：在原生對話與遠端終端之間切換](../cases/alma-mobile-agent-native-remote-views/case.md) | navigation, ai-chat, content-editing |
 | [元件工作台：把風格、畫幅與動效播放放在同一預覽](../cases/guizang-component-motion-workbench/case.md) | content-editing, visual, feedback |

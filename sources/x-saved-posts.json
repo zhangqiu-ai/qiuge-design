@@ -6,17 +6,17 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-11-27T17:08:00.742748+00:00",
+  "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
   "coverage": {
-    "archive_files": 118,
-    "distinct_archive_status_ids": 941,
-    "design_candidates": 285,
+    "archive_files": 119,
+    "distinct_archive_status_ids": 949,
+    "design_candidates": 293,
     "decision_counts": {
-      "collected_or_merged": 178,
-      "not_selected": 95,
-      "pending_verification": 12
+      "collected_or_merged": 183,
+      "not_selected": 97,
+      "pending_verification": 13
     },
-    "cards_referenced": 152,
+    "cards_referenced": 156,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
@@ -24,10 +24,10 @@
     "upstream_additions_known": true,
     "upstream_gap": null,
     "upstream_recovery": {
-      "date": "2026-11-27",
-      "status": "recovered_to_previous_success_boundary",
-      "evidence": "主線讀取上游 thread Nov27 final 回報：Chrome／X 正常、無 cap；補掃至上次成功邊界並追加 15 則，與目前 X-2026-11-27.md 的 15 個唯一 ID 一致。",
-      "evidence_kind": "main_thread_report_plus_current_readonly_archive",
+      "date": "2026-11-28",
+      "status": "incremental_scan_crossed_previous_success_boundary",
+      "evidence": "本 worker 唯讀 read_thread 最新 Nov28 final：8 URL、正常 Chrome/X、跨過舊邊界、無 cap；與當日來源檔八個唯一 ID 一致。Nov27 為 15 則增量，兩日均不是完整歷史匯出。",
+      "evidence_kind": "live_upstream_thread_report_plus_current_readonly_archive",
       "full_x_history_complete": false
     }
   },
@@ -503,6 +503,10 @@
     {
       "filename": "X-2026-11-27.md",
       "sha256": "8607af9b26ab5b0bf5b26f8acfe9a0eba154226cca4265fcb414daef3e69dcff"
+    },
+    {
+      "filename": "X-2026-11-28.md",
+      "sha256": "73297f081fc8d10ffbd4c06e42db1732ea7e196f359ab0393199708355175d6e"
     }
   ],
   "processed_posts": {
@@ -1336,23 +1340,59 @@
       "cards": [],
       "verification": "archive_discovery_only",
       "missing": [
-        "primary_text",
-        "primary_media"
+        "primary_text: This post was deleted by the post author. Learn more",
+        "primary_media: 原帖不可公開取得"
       ],
-      "note": [
-        "primary_text",
-        "primary_media"
-      ],
+      "note": "本次官方 SSR 不可讀；一次 syndication 複核明示 tombstone，維持 pending，不以刪帖／停權當作設計排除。",
       "latest_retry": {
+        "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
         "attempts": 1,
-        "method": "official_syndication",
-        "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2067039941960327204&lang=en&token=0",
-        "checked_at_utc": "2026-11-23T17:06:14.119819+00:00",
-        "text_complete": false,
+        "method": "official_ssr_via_fetch_py_with_one_bounded_followup",
+        "source_url": "https://x.com/dotey/status/2067039941960327204",
         "result_type": "TweetTombstone",
-        "notice": "This Post was deleted by the Post author. Learn more"
+        "text_complete": false,
+        "media_inspected": false,
+        "notice": "This post was deleted by the post author. Learn more",
+        "followup_url": "https://cdn.syndication.twimg.com/tweet-result?id=2067039941960327204&lang=en&token=0"
       },
-      "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "verification_history": [
+        {
+          "previous_record": {
+            "url": "https://x.com/dotey/status/2067039941960327204",
+            "archive_files": [
+              "X-2026-07-30.md",
+              "X-2026-08-04.md"
+            ],
+            "saved_via": [
+              "收藏",
+              "點讚"
+            ],
+            "decision": "pending_verification",
+            "cards": [],
+            "verification": "archive_discovery_only",
+            "missing": [
+              "primary_text",
+              "primary_media"
+            ],
+            "note": [
+              "primary_text",
+              "primary_media"
+            ],
+            "latest_retry": {
+              "attempts": 1,
+              "method": "official_syndication",
+              "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2067039941960327204&lang=en&token=0",
+              "checked_at_utc": "2026-11-23T17:06:14.119819+00:00",
+              "text_complete": false,
+              "result_type": "TweetTombstone",
+              "notice": "This Post was deleted by the Post author. Learn more"
+            },
+            "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+          },
+          "recorded_at_utc": "2026-11-28T17:05:29.408107+00:00"
+        }
+      ]
     },
     "2067876611873964284": {
       "url": "https://x.com/dotey/status/2067876611873964284",
@@ -1978,21 +2018,56 @@
       "cards": [],
       "verification": "archive_discovery_only",
       "missing": [
-        "官方 syndication TweetTombstone：This Post is from a suspended account."
+        "primary_text: This post is from a suspended account. Learn more",
+        "primary_media: 原帖不可公開取得"
       ],
-      "note": [
-        "官方 syndication TweetTombstone：This Post is from a suspended account."
-      ],
+      "note": "本次官方 SSR 不可讀；一次 syndication 複核明示 tombstone，維持 pending，不以刪帖／停權當作設計排除。",
       "latest_retry": {
+        "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
         "attempts": 1,
-        "method": "official_syndication",
-        "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2088093704376762378&lang=en&token=0",
-        "checked_at_utc": "2026-11-23T17:06:14.121475+00:00",
-        "text_complete": false,
+        "method": "official_ssr_via_fetch_py_with_one_bounded_followup",
+        "source_url": "https://x.com/IndieDevHailey/status/2088093704376762378",
         "result_type": "TweetTombstone",
-        "notice": "This Post is from a suspended account. Learn more"
+        "text_complete": false,
+        "media_inspected": false,
+        "notice": "This post is from a suspended account. Learn more",
+        "followup_url": "https://cdn.syndication.twimg.com/tweet-result?id=2088093704376762378&lang=en&token=0"
       },
-      "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "verification_history": [
+        {
+          "previous_record": {
+            "url": "https://x.com/IndieDevHailey/status/2088093704376762378",
+            "archive_files": [
+              "X-2026-08-17.md"
+            ],
+            "saved_via": [
+              "收藏",
+              "點讚"
+            ],
+            "decision": "pending_verification",
+            "cards": [],
+            "verification": "archive_discovery_only",
+            "missing": [
+              "官方 syndication TweetTombstone：This Post is from a suspended account."
+            ],
+            "note": [
+              "官方 syndication TweetTombstone：This Post is from a suspended account."
+            ],
+            "latest_retry": {
+              "attempts": 1,
+              "method": "official_syndication",
+              "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2088093704376762378&lang=en&token=0",
+              "checked_at_utc": "2026-11-23T17:06:14.121475+00:00",
+              "text_complete": false,
+              "result_type": "TweetTombstone",
+              "notice": "This Post is from a suspended account. Learn more"
+            },
+            "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+          },
+          "recorded_at_utc": "2026-11-28T17:05:29.408107+00:00"
+        }
+      ]
     },
     "2071872763405717812": {
       "url": "https://x.com/Jackywine/status/2071872763405717812",
@@ -2206,23 +2281,57 @@
       "cards": [],
       "verification": "archive_discovery_only",
       "missing": [
-        "primary_text",
-        "primary_media"
+        "primary_text: This post was deleted by the post author. Learn more",
+        "primary_media: 原帖不可公開取得"
       ],
-      "note": [
-        "primary_text",
-        "primary_media"
-      ],
+      "note": "本次官方 SSR 不可讀；一次 syndication 複核明示 tombstone，維持 pending，不以刪帖／停權當作設計排除。",
       "latest_retry": {
+        "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
         "attempts": 1,
-        "method": "official_syndication",
-        "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2103327328420217240&lang=en&token=0",
-        "checked_at_utc": "2026-11-23T17:06:14.121668+00:00",
-        "text_complete": false,
+        "method": "official_ssr_via_fetch_py_with_one_bounded_followup",
+        "source_url": "https://x.com/Lakr233/status/2103327328420217240",
         "result_type": "TweetTombstone",
-        "notice": "This Post was deleted by the Post author. Learn more"
+        "text_complete": false,
+        "media_inspected": false,
+        "notice": "This post was deleted by the post author. Learn more",
+        "followup_url": "https://cdn.syndication.twimg.com/tweet-result?id=2103327328420217240&lang=en&token=0"
       },
-      "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "verification_history": [
+        {
+          "previous_record": {
+            "url": "https://x.com/Lakr233/status/2103327328420217240",
+            "archive_files": [
+              "X-2026-09-30.md"
+            ],
+            "saved_via": [
+              "點讚"
+            ],
+            "decision": "pending_verification",
+            "cards": [],
+            "verification": "archive_discovery_only",
+            "missing": [
+              "primary_text",
+              "primary_media"
+            ],
+            "note": [
+              "primary_text",
+              "primary_media"
+            ],
+            "latest_retry": {
+              "attempts": 1,
+              "method": "official_syndication",
+              "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2103327328420217240&lang=en&token=0",
+              "checked_at_utc": "2026-11-23T17:06:14.121668+00:00",
+              "text_complete": false,
+              "result_type": "TweetTombstone",
+              "notice": "This Post was deleted by the Post author. Learn more"
+            },
+            "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+          },
+          "recorded_at_utc": "2026-11-28T17:05:29.408107+00:00"
+        }
+      ]
     },
     "2087034720563695836": {
       "url": "https://x.com/latencius/status/2087034720563695836",
@@ -2550,20 +2659,22 @@
       "published_at": "2026-05-17T11:57:05+00:00",
       "verification": "official_public_post",
       "missing": [
-        "primary_article_text: 官方 ArticleEntity 仍只有標題與 preview；直接文章頁是 X 通用殼，未取得全文"
+        "primary_article_text: 官方 ArticleEntity 只有 title／preview，直接文章為通用殼",
+        "primary_media: 文章內素材未取得"
       ],
-      "note": "原帖可讀，文章預覽涉及 Skill 教程；官方直接文章頁 HTTP 200 但未提供可讀正文，維持 pending。",
+      "note": "官方原帖可讀，ArticleEntity 只有 title／preview；直接文章 HTTP 200 通用殼，無可讀全文。",
       "latest_retry": {
-        "checked_at_utc": "2026-11-27T17:06:10.244462+00:00",
+        "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
         "attempts": 1,
-        "method": "official_ssr_via_fetch_py_with_bounded_primary_followup",
+        "method": "official_ssr_via_fetch_py_with_one_bounded_followup",
         "source_url": "https://x.com/MinLiBuilds/status/2055980925452968351",
         "result_type": "Tweet",
         "text_complete": true,
         "media_inspected": false,
-        "notice": "原帖可讀，文章預覽涉及 Skill 教程；官方直接文章頁 HTTP 200 但未提供可讀正文，維持 pending。"
+        "article_full_text": false,
+        "notice": "官方原帖可讀，ArticleEntity 只有 title／preview；直接文章 HTTP 200 通用殼，無可讀全文。"
       },
-      "checked_at_utc": "2026-11-27T17:06:10.244462+00:00",
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
       "verification_history": [
         {
           "previous_record": {
@@ -2596,6 +2707,72 @@
             "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
           },
           "recorded_at_utc": "2026-11-27T17:06:10.244462+00:00"
+        },
+        {
+          "previous_record": {
+            "url": "https://x.com/MinLiBuilds/status/2055980925452968351",
+            "archive_files": [
+              "X-2026-07-05.md"
+            ],
+            "saved_via": [
+              "收藏"
+            ],
+            "decision": "pending_verification",
+            "cards": [],
+            "published_at": "2026-05-17T11:57:05+00:00",
+            "verification": "official_public_post",
+            "missing": [
+              "primary_article_text: 官方 ArticleEntity 仍只有標題與 preview；直接文章頁是 X 通用殼，未取得全文"
+            ],
+            "note": "原帖可讀，文章預覽涉及 Skill 教程；官方直接文章頁 HTTP 200 但未提供可讀正文，維持 pending。",
+            "latest_retry": {
+              "checked_at_utc": "2026-11-27T17:06:10.244462+00:00",
+              "attempts": 1,
+              "method": "official_ssr_via_fetch_py_with_bounded_primary_followup",
+              "source_url": "https://x.com/MinLiBuilds/status/2055980925452968351",
+              "result_type": "Tweet",
+              "text_complete": true,
+              "media_inspected": false,
+              "notice": "原帖可讀，文章預覽涉及 Skill 教程；官方直接文章頁 HTTP 200 但未提供可讀正文，維持 pending。"
+            },
+            "checked_at_utc": "2026-11-27T17:06:10.244462+00:00",
+            "verification_history": [
+              {
+                "previous_record": {
+                  "url": "https://x.com/MinLiBuilds/status/2055980925452968351",
+                  "archive_files": [
+                    "X-2026-07-05.md"
+                  ],
+                  "saved_via": [
+                    "收藏"
+                  ],
+                  "decision": "pending_verification",
+                  "cards": [],
+                  "published_at": "2026-05-17T11:57:05+00:00",
+                  "verification": "official_public_post",
+                  "missing": [
+                    "primary_article_text: 官方回傳仍只有文章預覽，未取得全文"
+                  ],
+                  "note": [
+                    "primary_article_text"
+                  ],
+                  "latest_retry": {
+                    "attempts": 1,
+                    "method": "official_syndication",
+                    "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2055980925452968351&lang=en&token=0",
+                    "checked_at_utc": "2026-11-23T17:06:16.429297+00:00",
+                    "text_complete": false,
+                    "result_type": "Tweet",
+                    "notice": "公開 syndication 已可讀；缺漏重新記錄，未沿用限制可見的舊結論。"
+                  },
+                  "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+                },
+                "recorded_at_utc": "2026-11-27T17:06:10.244462+00:00"
+              }
+            ],
+            "author": "实践哥 Li (@MinLiBuilds)"
+          },
+          "recorded_at_utc": "2026-11-28T17:05:29.408107+00:00"
         }
       ],
       "author": "实践哥 Li (@MinLiBuilds)"
@@ -3104,23 +3281,58 @@
       "cards": [],
       "verification": "archive_discovery_only",
       "missing": [
-        "primary_text",
-        "primary_media"
+        "primary_text: This post was deleted by the post author. Learn more",
+        "primary_media: 原帖不可公開取得"
       ],
-      "note": [
-        "primary_text",
-        "primary_media"
-      ],
+      "note": "本次官方 SSR 不可讀；一次 syndication 複核明示 tombstone，維持 pending，不以刪帖／停權當作設計排除。",
       "latest_retry": {
+        "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
         "attempts": 1,
-        "method": "official_syndication",
-        "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2088566304777048130&lang=en&token=0",
-        "checked_at_utc": "2026-11-23T17:06:16.445572+00:00",
-        "text_complete": false,
+        "method": "official_ssr_via_fetch_py_with_one_bounded_followup",
+        "source_url": "https://x.com/SevenXL77/status/2088566304777048130",
         "result_type": "TweetTombstone",
-        "notice": "This Post was deleted by the Post author. Learn more"
+        "text_complete": false,
+        "media_inspected": false,
+        "notice": "This post was deleted by the post author. Learn more",
+        "followup_url": "https://cdn.syndication.twimg.com/tweet-result?id=2088566304777048130&lang=en&token=0"
       },
-      "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "verification_history": [
+        {
+          "previous_record": {
+            "url": "https://x.com/SevenXL77/status/2088566304777048130",
+            "archive_files": [
+              "X-2026-08-17.md"
+            ],
+            "saved_via": [
+              "收藏",
+              "點讚"
+            ],
+            "decision": "pending_verification",
+            "cards": [],
+            "verification": "archive_discovery_only",
+            "missing": [
+              "primary_text",
+              "primary_media"
+            ],
+            "note": [
+              "primary_text",
+              "primary_media"
+            ],
+            "latest_retry": {
+              "attempts": 1,
+              "method": "official_syndication",
+              "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2088566304777048130&lang=en&token=0",
+              "checked_at_utc": "2026-11-23T17:06:16.445572+00:00",
+              "text_complete": false,
+              "result_type": "TweetTombstone",
+              "notice": "This Post was deleted by the Post author. Learn more"
+            },
+            "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+          },
+          "recorded_at_utc": "2026-11-28T17:05:29.408107+00:00"
+        }
+      ]
     },
     "2088566363107242092": {
       "url": "https://x.com/SevenXL77/status/2088566363107242092",
@@ -3134,21 +3346,55 @@
       "cards": [],
       "verification": "archive_discovery_only",
       "missing": [
-        "verification: X 原頁 404；官方 syndication 回傳 TweetTombstone，明示原作者刪帖，無法確認原文方法"
+        "primary_text: This post was deleted by the post author. Learn more",
+        "primary_media: 原帖不可公開取得"
       ],
-      "note": [
-        "verification: X 原頁 404；官方 syndication 回傳 TweetTombstone，明示原作者刪帖，無法確認原文方法"
-      ],
+      "note": "本次官方 SSR 不可讀；一次 syndication 複核明示 tombstone，維持 pending，不以刪帖／停權當作設計排除。",
       "latest_retry": {
+        "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
         "attempts": 1,
-        "method": "official_syndication",
-        "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2088566363107242092&lang=en&token=0",
-        "checked_at_utc": "2026-11-23T17:06:18.829597+00:00",
-        "text_complete": false,
+        "method": "official_ssr_via_fetch_py_with_one_bounded_followup",
+        "source_url": "https://x.com/SevenXL77/status/2088566363107242092",
         "result_type": "TweetTombstone",
-        "notice": "This Post was deleted by the Post author. Learn more"
+        "text_complete": false,
+        "media_inspected": false,
+        "notice": "This post was deleted by the post author. Learn more",
+        "followup_url": "https://cdn.syndication.twimg.com/tweet-result?id=2088566363107242092&lang=en&token=0"
       },
-      "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "verification_history": [
+        {
+          "previous_record": {
+            "url": "https://x.com/SevenXL77/status/2088566363107242092",
+            "archive_files": [
+              "X-2026-08-17.md"
+            ],
+            "saved_via": [
+              "點讚"
+            ],
+            "decision": "pending_verification",
+            "cards": [],
+            "verification": "archive_discovery_only",
+            "missing": [
+              "verification: X 原頁 404；官方 syndication 回傳 TweetTombstone，明示原作者刪帖，無法確認原文方法"
+            ],
+            "note": [
+              "verification: X 原頁 404；官方 syndication 回傳 TweetTombstone，明示原作者刪帖，無法確認原文方法"
+            ],
+            "latest_retry": {
+              "attempts": 1,
+              "method": "official_syndication",
+              "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2088566363107242092&lang=en&token=0",
+              "checked_at_utc": "2026-11-23T17:06:18.829597+00:00",
+              "text_complete": false,
+              "result_type": "TweetTombstone",
+              "notice": "This Post was deleted by the Post author. Learn more"
+            },
+            "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+          },
+          "recorded_at_utc": "2026-11-28T17:05:29.408107+00:00"
+        }
+      ]
     },
     "2075764484027932963": {
       "url": "https://x.com/shao__meng/status/2075764484027932963",
@@ -3806,18 +4052,18 @@
       "missing": [
         "historical_primary_media: 當前官方 README 與桌面圖已讀；尚未核對收藏時期對應版本與具體互動過程"
       ],
-      "note": "本次恢復取得 Cumora 官方 main README 與 product-screenshot.png；當前產品說明與靜態多欄聊天圖已檢視，含人名／訊息，不複製到卡片，也不把當前 main 當歷史版本驗證。",
+      "note": "官方原帖仍只連向 Cumora 開源倉庫；未取得收藏時期的特定版本與互動素材，不能用現行 main 代替歷史證據。",
       "latest_retry": {
-        "checked_at_utc": "2026-11-27T17:06:10.244462+00:00",
+        "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
         "attempts": 1,
-        "method": "official_ssr_via_fetch_py_with_bounded_primary_followup",
+        "method": "official_ssr_via_fetch_py_with_one_bounded_followup",
         "source_url": "https://x.com/yetone/status/2089329138406760639",
         "result_type": "Tweet",
         "text_complete": true,
-        "media_inspected": true,
-        "notice": "本次恢復取得 Cumora 官方 main README 與 product-screenshot.png；當前產品說明與靜態多欄聊天圖已檢視，含人名／訊息，不複製到卡片，也不把當前 main 當歷史版本驗證。"
+        "media_inspected": false,
+        "notice": "官方原帖仍只連向 Cumora 開源倉庫；未取得收藏時期的特定版本與互動素材，不能用現行 main 代替歷史證據。"
       },
-      "checked_at_utc": "2026-11-27T17:06:10.244462+00:00",
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
       "verification_history": [
         {
           "previous_record": {
@@ -3849,6 +4095,71 @@
             "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
           },
           "recorded_at_utc": "2026-11-27T17:06:10.244462+00:00"
+        },
+        {
+          "previous_record": {
+            "url": "https://x.com/yetone/status/2089329138406760639",
+            "archive_files": [
+              "X-2026-08-18.md"
+            ],
+            "saved_via": [
+              "點讚"
+            ],
+            "decision": "pending_verification",
+            "cards": [],
+            "verification": "archive_discovery_only",
+            "missing": [
+              "historical_primary_media: 當前官方 README 與桌面圖已讀；尚未核對收藏時期對應版本與具體互動過程"
+            ],
+            "note": "本次恢復取得 Cumora 官方 main README 與 product-screenshot.png；當前產品說明與靜態多欄聊天圖已檢視，含人名／訊息，不複製到卡片，也不把當前 main 當歷史版本驗證。",
+            "latest_retry": {
+              "checked_at_utc": "2026-11-27T17:06:10.244462+00:00",
+              "attempts": 1,
+              "method": "official_ssr_via_fetch_py_with_bounded_primary_followup",
+              "source_url": "https://x.com/yetone/status/2089329138406760639",
+              "result_type": "Tweet",
+              "text_complete": true,
+              "media_inspected": true,
+              "notice": "本次恢復取得 Cumora 官方 main README 與 product-screenshot.png；當前產品說明與靜態多欄聊天圖已檢視，含人名／訊息，不複製到卡片，也不把當前 main 當歷史版本驗證。"
+            },
+            "checked_at_utc": "2026-11-27T17:06:10.244462+00:00",
+            "verification_history": [
+              {
+                "previous_record": {
+                  "url": "https://x.com/yetone/status/2089329138406760639",
+                  "archive_files": [
+                    "X-2026-08-18.md"
+                  ],
+                  "saved_via": [
+                    "點讚"
+                  ],
+                  "decision": "pending_verification",
+                  "cards": [],
+                  "verification": "archive_discovery_only",
+                  "missing": [
+                    "primary_source: 已恢復公開短文，但 Cumora 連結內的介面與素材尚未核對"
+                  ],
+                  "note": [
+                    "官方 syndication TweetTombstone：account owner limits who can view their Posts."
+                  ],
+                  "latest_retry": {
+                    "attempts": 1,
+                    "method": "official_syndication",
+                    "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2089329138406760639&lang=en&token=0",
+                    "checked_at_utc": "2026-11-23T17:06:19.263852+00:00",
+                    "text_complete": true,
+                    "result_type": "Tweet",
+                    "notice": "公開 syndication 已可讀；缺漏重新記錄，未沿用限制可見的舊結論。"
+                  },
+                  "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+                },
+                "recorded_at_utc": "2026-11-27T17:06:10.244462+00:00"
+              }
+            ],
+            "author": "yetone (@yetone)",
+            "published_at": "2026-08-17T12:30:59+00:00"
+          },
+          "recorded_at_utc": "2026-11-28T17:05:29.408107+00:00"
         }
       ],
       "author": "yetone (@yetone)",
@@ -4066,24 +4377,59 @@
       "cards": [],
       "verification": "archive_discovery_only",
       "missing": [
-        "primary_media: 完整公開原文確認為 Alma 手機遠端控制桌面端示範；官方 720x1562 影片 HTTP 403，互動未核對"
+        "historical_primary_media: 五張取樣已檢視，尚未完成去識別化影格留存及既有同流程卡整合",
+        "互動驗證：未操作歷史版本 App 或驗證遠端控制"
       ],
-      "note": [
-        "original: 官方 syndication 明確回覆作者限制可見對象；停止存取，不繞過。",
-        "images: 官方公開來源無法取得原帖素材"
-      ],
+      "note": "官方影片恢復可解碼；已實際檢視 2／5／10／16／22 秒五張取樣，確認原生對話轉至 Files／Changes／Browser／Terminal／Screen 分頁與桌面 Screen 視圖、底部特殊鍵。含私人對話／桌面內容，尚未留存去識別化影格或補入既有同流程卡；交主線審核整合，維持 pending。",
       "latest_retry": {
-        "checked_at_utc": "2026-11-24T17:01:18.671930+00:00",
+        "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
         "attempts": 1,
-        "method": "official_ssr_via_fetch_py",
+        "method": "official_ssr_via_fetch_py_with_one_bounded_followup",
         "source_url": "https://x.com/yetone/status/2106255245861167371",
         "result_type": "Tweet",
         "text_complete": true,
-        "media_inspected": false,
-        "media_result": "HTTP 403",
-        "notice": "完整公開原文可讀，但關鍵素材仍不可取得；維持 pending。"
+        "media_inspected": true,
+        "notice": "官方影片恢復可解碼；已實際檢視 2／5／10／16／22 秒五張取樣，確認原生對話轉至 Files／Changes／Browser／Terminal／Screen 分頁與桌面 Screen 視圖、底部特殊鍵。含私人對話／桌面內容，尚未留存去識別化影格或補入既有同流程卡；交主線審核整合，維持 pending。"
       },
-      "checked_at_utc": "2026-11-24T17:01:18.671930+00:00"
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "verification_history": [
+        {
+          "previous_record": {
+            "url": "https://x.com/yetone/status/2106255245861167371",
+            "archive_files": [
+              "X-2026-10-04.md"
+            ],
+            "saved_via": [
+              "點讚"
+            ],
+            "decision": "pending_verification",
+            "cards": [],
+            "verification": "archive_discovery_only",
+            "missing": [
+              "primary_media: 完整公開原文確認為 Alma 手機遠端控制桌面端示範；官方 720x1562 影片 HTTP 403，互動未核對"
+            ],
+            "note": [
+              "original: 官方 syndication 明確回覆作者限制可見對象；停止存取，不繞過。",
+              "images: 官方公開來源無法取得原帖素材"
+            ],
+            "latest_retry": {
+              "checked_at_utc": "2026-11-24T17:01:18.671930+00:00",
+              "attempts": 1,
+              "method": "official_ssr_via_fetch_py",
+              "source_url": "https://x.com/yetone/status/2106255245861167371",
+              "result_type": "Tweet",
+              "text_complete": true,
+              "media_inspected": false,
+              "media_result": "HTTP 403",
+              "notice": "完整公開原文可讀，但關鍵素材仍不可取得；維持 pending。"
+            },
+            "checked_at_utc": "2026-11-24T17:01:18.671930+00:00"
+          },
+          "recorded_at_utc": "2026-11-28T17:05:29.408107+00:00"
+        }
+      ],
+      "author": "yetone (@yetone)",
+      "published_at": "2026-10-03T05:29:17+00:00"
     },
     "2116198373040759107": {
       "url": "https://x.com/Kubai087/status/2116198373040759107",
@@ -4294,23 +4640,57 @@
       "cards": [],
       "verification": "archive_discovery_only",
       "missing": [
-        "original: 官方 syndication 明確回覆原作者已刪除。",
-        "images: 官方公開來源無法取得原帖素材"
+        "primary_text: This post was deleted by the post author. Learn more",
+        "primary_media: 原帖不可公開取得"
       ],
-      "note": [
-        "original: 官方 syndication 明確回覆原作者已刪除。",
-        "images: 官方公開來源無法取得原帖素材"
-      ],
+      "note": "本次官方 SSR 不可讀；一次 syndication 複核明示 tombstone，維持 pending，不以刪帖／停權當作設計排除。",
       "latest_retry": {
+        "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
         "attempts": 1,
-        "method": "official_syndication",
-        "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2115667965328977920&lang=en&token=0",
-        "checked_at_utc": "2026-11-23T17:06:24.178095+00:00",
-        "text_complete": false,
+        "method": "official_ssr_via_fetch_py_with_one_bounded_followup",
+        "source_url": "https://x.com/dotey/status/2115667965328977920",
         "result_type": "TweetTombstone",
-        "notice": "This Post was deleted by the Post author. Learn more"
+        "text_complete": false,
+        "media_inspected": false,
+        "notice": "This post was deleted by the post author. Learn more",
+        "followup_url": "https://cdn.syndication.twimg.com/tweet-result?id=2115667965328977920&lang=en&token=0"
       },
-      "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "verification_history": [
+        {
+          "previous_record": {
+            "url": "https://x.com/dotey/status/2115667965328977920",
+            "archive_files": [
+              "X-2026-11-01.md"
+            ],
+            "saved_via": [
+              "點讚"
+            ],
+            "decision": "pending_verification",
+            "cards": [],
+            "verification": "archive_discovery_only",
+            "missing": [
+              "original: 官方 syndication 明確回覆原作者已刪除。",
+              "images: 官方公開來源無法取得原帖素材"
+            ],
+            "note": [
+              "original: 官方 syndication 明確回覆原作者已刪除。",
+              "images: 官方公開來源無法取得原帖素材"
+            ],
+            "latest_retry": {
+              "attempts": 1,
+              "method": "official_syndication",
+              "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2115667965328977920&lang=en&token=0",
+              "checked_at_utc": "2026-11-23T17:06:24.178095+00:00",
+              "text_complete": false,
+              "result_type": "TweetTombstone",
+              "notice": "This Post was deleted by the Post author. Learn more"
+            },
+            "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+          },
+          "recorded_at_utc": "2026-11-28T17:05:29.408107+00:00"
+        }
+      ]
     },
     "2115469767650021796": {
       "url": "https://x.com/Kubai087/status/2115469767650021796",
@@ -4526,23 +4906,57 @@
       "cards": [],
       "verification": "archive_discovery_only",
       "missing": [
-        "original: 官方 syndication 明確回覆原作者已刪除。",
-        "images: 官方公開來源無法取得原帖素材"
+        "primary_text: This post was deleted by the post author. Learn more",
+        "primary_media: 原帖不可公開取得"
       ],
-      "note": [
-        "original: 官方 syndication 明確回覆原作者已刪除。",
-        "images: 官方公開來源無法取得原帖素材"
-      ],
+      "note": "本次官方 SSR 不可讀；一次 syndication 複核明示 tombstone，維持 pending，不以刪帖／停權當作設計排除。",
       "latest_retry": {
+        "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
         "attempts": 1,
-        "method": "official_syndication",
-        "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2117442507306901741&lang=en&token=0",
-        "checked_at_utc": "2026-11-23T17:06:27.078051+00:00",
-        "text_complete": false,
+        "method": "official_ssr_via_fetch_py_with_one_bounded_followup",
+        "source_url": "https://x.com/dotey/status/2117442507306901741",
         "result_type": "TweetTombstone",
-        "notice": "This Post was deleted by the Post author. Learn more"
+        "text_complete": false,
+        "media_inspected": false,
+        "notice": "This post was deleted by the post author. Learn more",
+        "followup_url": "https://cdn.syndication.twimg.com/tweet-result?id=2117442507306901741&lang=en&token=0"
       },
-      "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "verification_history": [
+        {
+          "previous_record": {
+            "url": "https://x.com/dotey/status/2117442507306901741",
+            "archive_files": [
+              "X-2026-11-03.md"
+            ],
+            "saved_via": [
+              "點讚"
+            ],
+            "decision": "pending_verification",
+            "cards": [],
+            "verification": "archive_discovery_only",
+            "missing": [
+              "original: 官方 syndication 明確回覆原作者已刪除。",
+              "images: 官方公開來源無法取得原帖素材"
+            ],
+            "note": [
+              "original: 官方 syndication 明確回覆原作者已刪除。",
+              "images: 官方公開來源無法取得原帖素材"
+            ],
+            "latest_retry": {
+              "attempts": 1,
+              "method": "official_syndication",
+              "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2117442507306901741&lang=en&token=0",
+              "checked_at_utc": "2026-11-23T17:06:27.078051+00:00",
+              "text_complete": false,
+              "result_type": "TweetTombstone",
+              "notice": "This Post was deleted by the Post author. Learn more"
+            },
+            "checked_at_utc": "2026-11-23T17:09:07.389439+00:00"
+          },
+          "recorded_at_utc": "2026-11-28T17:05:29.408107+00:00"
+        }
+      ]
     },
     "2117314098165862612": {
       "url": "https://x.com/Kubai087/status/2117314098165862612",
@@ -5316,23 +5730,58 @@
       ],
       "cards": [],
       "published_at": "2026-11-20T05:10:48+00:00",
-      "checked_at_utc": "2026-11-23T17:09:07.389439+00:00",
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
       "verification": "official_ssr_full_text",
       "decision": "pending_verification",
-      "note": "完整 NoteTweet 與同串回覆已讀；主圖是知識圖譜，另五張圖已檢視。回答缺漏及衝突提示兩張關鍵圖片 HTTP 403，引用示範影片未核對；保留 pending，不能因摘要或素材不足作最終排除。",
+      "note": "兩張先前 403 關鍵圖已恢復 HTTP 200 並實際檢視，分別為資料不足回答與衝突清單／證據詳情；跨文件引用示範影片未核對。",
       "missing": [
-        "media: 官方圖片 HXiyk-8bEAADkP-.jpg、HXiyo6xbQAAAfTs.jpg 回應 403",
-        "media: 跨文件引用示範影片未核對"
+        "primary_media: 跨文件引用示範影片與完整流程尚未核對"
       ],
       "latest_retry": {
+        "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
         "attempts": 1,
-        "method": "official_syndication",
-        "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2123645210697884105&lang=en&token=0",
-        "checked_at_utc": "2026-11-23T17:06:27.725363+00:00",
-        "text_complete": true,
+        "method": "official_ssr_via_fetch_py_with_one_bounded_followup",
+        "source_url": "https://x.com/xiaohu/status/2123645210697884105",
         "result_type": "Tweet",
-        "notice": "公開 syndication 已可讀；缺漏重新記錄，未沿用限制可見的舊結論。"
-      }
+        "text_complete": true,
+        "media_inspected": true,
+        "notice": "兩張先前 403 關鍵圖已恢復 HTTP 200 並實際檢視，分別為資料不足回答與衝突清單／證據詳情；跨文件引用示範影片未核對。"
+      },
+      "verification_history": [
+        {
+          "previous_record": {
+            "url": "https://x.com/xiaohu/status/2123645210697884105",
+            "archive_files": [
+              "X-2026-11-22.md"
+            ],
+            "saved_via": [
+              "點讚",
+              "收藏"
+            ],
+            "cards": [],
+            "published_at": "2026-11-20T05:10:48+00:00",
+            "checked_at_utc": "2026-11-23T17:09:07.389439+00:00",
+            "verification": "official_ssr_full_text",
+            "decision": "pending_verification",
+            "note": "完整 NoteTweet 與同串回覆已讀；主圖是知識圖譜，另五張圖已檢視。回答缺漏及衝突提示兩張關鍵圖片 HTTP 403，引用示範影片未核對；保留 pending，不能因摘要或素材不足作最終排除。",
+            "missing": [
+              "media: 官方圖片 HXiyk-8bEAADkP-.jpg、HXiyo6xbQAAAfTs.jpg 回應 403",
+              "media: 跨文件引用示範影片未核對"
+            ],
+            "latest_retry": {
+              "attempts": 1,
+              "method": "official_syndication",
+              "source_url": "https://cdn.syndication.twimg.com/tweet-result?id=2123645210697884105&lang=en&token=0",
+              "checked_at_utc": "2026-11-23T17:06:27.725363+00:00",
+              "text_complete": true,
+              "result_type": "Tweet",
+              "notice": "公開 syndication 已可讀；缺漏重新記錄，未沿用限制可見的舊結論。"
+            }
+          },
+          "recorded_at_utc": "2026-11-28T17:05:29.408107+00:00"
+        }
+      ],
+      "author": "小互 (@xiaohu)"
     },
     "2123642745420169556": {
       "url": "https://x.com/dingyi/status/2123642745420169556",
@@ -5839,15 +6288,15 @@
         }
       ],
       "published_at": "2026-11-21T10:26:57+00:00",
-      "checked_at_utc": "2026-11-26T16:58:25.939254+00:00",
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
       "verification": "official_ssr_full_text",
       "cards": [],
       "decision": "pending_verification",
       "missing": [
-        "primary_article_text: 官方原帖可讀，ArticleEntity 僅含標題與預覽；直接文章頁未提供可讀全文",
-        "primary_media: 未取得文章內完整素材，無法判斷是否有具體產品介面流程"
+        "primary_article_text: 官方 ArticleEntity 只有 title／preview，直接文章為通用殼",
+        "primary_media: 文章內素材未取得"
       ],
-      "note": "官方原帖與 ArticleEntity 仍只有標題、預覽；直接文章頁 HTTP 200 但無可讀全文，不能將成功 HTTP 回應視為文章驗證完成。",
+      "note": "官方原帖可讀，ArticleEntity 只有 title／preview；直接文章 HTTP 200 通用殼，無可讀全文。",
       "verification_history": [
         {
           "previous_record": {
@@ -5878,19 +6327,92 @@
             "verification_history": null
           },
           "recorded_at_utc": "2026-11-26T16:58:25.939254+00:00"
+        },
+        {
+          "previous_record": {
+            "url": "https://x.com/dashiAIxz/status/2124087160907403401",
+            "archive_files": [
+              "X-2026-11-25.md"
+            ],
+            "saved_via": [
+              "点赞",
+              "收藏"
+            ],
+            "saved_via_raw": [
+              {
+                "archive_file": "X-2026-11-25.md",
+                "value": "点赞、收藏"
+              }
+            ],
+            "published_at": "2026-11-21T10:26:57+00:00",
+            "checked_at_utc": "2026-11-26T16:58:25.939254+00:00",
+            "verification": "official_ssr_full_text",
+            "cards": [],
+            "decision": "pending_verification",
+            "missing": [
+              "primary_article_text: 官方原帖可讀，ArticleEntity 僅含標題與預覽；直接文章頁未提供可讀全文",
+              "primary_media: 未取得文章內完整素材，無法判斷是否有具體產品介面流程"
+            ],
+            "note": "官方原帖與 ArticleEntity 仍只有標題、預覽；直接文章頁 HTTP 200 但無可讀全文，不能將成功 HTTP 回應視為文章驗證完成。",
+            "verification_history": [
+              {
+                "previous_record": {
+                  "url": "https://x.com/dashiAIxz/status/2124087160907403401",
+                  "archive_files": [
+                    "X-2026-11-25.md"
+                  ],
+                  "saved_via": [
+                    "点赞",
+                    "收藏"
+                  ],
+                  "saved_via_raw": [
+                    {
+                      "archive_file": "X-2026-11-25.md",
+                      "value": "点赞、收藏"
+                    }
+                  ],
+                  "published_at": "2026-11-21T10:26:57+00:00",
+                  "checked_at_utc": "2026-11-25T17:08:17.130285+00:00",
+                  "verification": "official_ssr_full_text",
+                  "cards": [],
+                  "decision": "pending_verification",
+                  "missing": [
+                    "primary_article_text: 官方原帖可讀，ArticleEntity 僅含標題與預覽；直接文章頁未提供可讀全文",
+                    "primary_media: 未取得文章內完整素材，無法判斷是否有具體產品介面流程"
+                  ],
+                  "note": "影片剪輯教程文章線索，未把社群回覆或文章預覽當全文，也未因缺漏作最終排除。",
+                  "verification_history": null
+                },
+                "recorded_at_utc": "2026-11-26T16:58:25.939254+00:00"
+              }
+            ],
+            "latest_retry": {
+              "checked_at_utc": "2026-11-26T16:58:25.939254+00:00",
+              "attempts": 1,
+              "method": "official_ssr_via_fetch_py",
+              "source_url": "https://x.com/dashiAIxz/status/2124087160907403401",
+              "result_type": "Tweet",
+              "text_complete": true,
+              "media_inspected": false,
+              "notice": "官方原帖與 ArticleEntity 仍只有標題、預覽；直接文章頁 HTTP 200 但無可讀全文，不能將成功 HTTP 回應視為文章驗證完成。",
+              "article_full_text": false
+            }
+          },
+          "recorded_at_utc": "2026-11-28T17:05:29.408107+00:00"
         }
       ],
       "latest_retry": {
-        "checked_at_utc": "2026-11-26T16:58:25.939254+00:00",
+        "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
         "attempts": 1,
-        "method": "official_ssr_via_fetch_py",
+        "method": "official_ssr_via_fetch_py_with_one_bounded_followup",
         "source_url": "https://x.com/dashiAIxz/status/2124087160907403401",
         "result_type": "Tweet",
         "text_complete": true,
         "media_inspected": false,
-        "notice": "官方原帖與 ArticleEntity 仍只有標題、預覽；直接文章頁 HTTP 200 但無可讀全文，不能將成功 HTTP 回應視為文章驗證完成。",
-        "article_full_text": false
-      }
+        "article_full_text": false,
+        "notice": "官方原帖可讀，ArticleEntity 只有 title／preview；直接文章 HTTP 200 通用殼，無可讀全文。"
+      },
+      "author": "大师的AI小灶 (@dashiAIxz)"
     },
     "2126157234144989236": {
       "url": "https://x.com/dotey/status/2126157234144989236",
@@ -6142,6 +6664,220 @@
         "release: 作者當時表示此小動效尚未發布；產品名稱未確認，未測實際翻譯、錯誤或設定保存",
         "mapping: 問答頁提供原作者影片與直接答覆，但未回傳Kubai問題至影片的直接reply_to欄位"
       ]
+    },
+    "2126196864781635987": {
+      "url": "https://x.com/Jackywine/status/2126196864781635987",
+      "author": "Jackywine (@Jackywine)",
+      "published_at": "2026-11-27T06:10:10+00:00",
+      "archive_files": [
+        "X-2026-11-28.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-11-28.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "decision": "collected_or_merged",
+      "verification": "official_ssr_full_text_and_sampled_video",
+      "cards": [
+        "rikyu-logo-construction-result-preview"
+      ],
+      "note": "核對官方原文與六張影片取樣，保存三張設計區影格；未驗證實際產品功能。",
+      "missing": [
+        "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
+      ]
+    },
+    "2125896387909050560": {
+      "url": "https://x.com/tuturetom/status/2125896387909050560",
+      "author": "Tom Huang (@tuturetom)",
+      "published_at": "2026-11-26T10:16:10+00:00",
+      "archive_files": [
+        "X-2026-11-28.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-11-28.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "decision": "collected_or_merged",
+      "verification": "official_ssr_full_text_and_sampled_video",
+      "cards": [
+        "opengame-template-gallery-persistent-composer"
+      ],
+      "note": "核對官方原文與六張影片取樣，保存三張設計區影格；未驗證實際產品功能。",
+      "missing": [
+        "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
+      ]
+    },
+    "2126145596306452562": {
+      "url": "https://x.com/VaneAILab/status/2126145596306452562",
+      "author": "不叫韦恩 (@VaneAILab)",
+      "published_at": "2026-11-27T02:46:26+00:00",
+      "archive_files": [
+        "X-2026-11-28.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-11-28.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "decision": "collected_or_merged",
+      "verification": "official_ssr_full_text_and_sampled_video",
+      "cards": [
+        "animation-recreation-frame-comparison-method"
+      ],
+      "note": "核對官方原文與六張影片取樣，保存三張設計區影格；未驗證實際產品功能。",
+      "missing": [
+        "原片對照：未提供參考原片及誤差資料，無法核驗還原精度",
+        "互動驗證：未執行作者方法或驗證實際時長／曲線"
+      ]
+    },
+    "2126322823522357315": {
+      "url": "https://x.com/CommunismHaruh1/status/2126322823522357315",
+      "author": "HaruhI凉宫 (@CommunismHaruh1)",
+      "published_at": "2026-11-27T14:30:40+00:00",
+      "archive_files": [
+        "X-2026-11-28.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-11-28.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "decision": "not_selected",
+      "verification": "official_ssr_full_text_and_three_images",
+      "cards": [],
+      "note": "原文為工程自動化發布；三張可讀圖片為倉庫概覽／能力海報，未見具體產品 UI 互動流程。第四張圖片 HTTP 403；不據能力宣稱新增 UI 卡。",
+      "missing": [
+        "media: 第三張原始圖片 HTTP 403；其餘三張已實際檢視"
+      ]
+    },
+    "2126208864702140859": {
+      "url": "https://x.com/op7418/status/2126208864702140859",
+      "author": "歸藏(guizang.ai) (@op7418)",
+      "published_at": "2026-11-27T06:57:51+00:00",
+      "archive_files": [
+        "X-2026-11-28.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-11-28.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "decision": "not_selected",
+      "verification": "official_ssr_full_text",
+      "cards": [],
+      "note": "原文為 MV 製作的模型分工與剪輯建議，未提供可獨立收錄的軟體介面設計流程。未將引用影片的宣傳效果當成產品驗證。"
+    },
+    "2126032449582813307": {
+      "url": "https://x.com/shadcn/status/2126032449582813307",
+      "author": "shadcn (@shadcn)",
+      "published_at": "2026-11-26T19:16:50+00:00",
+      "archive_files": [
+        "X-2026-11-28.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-11-28.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "decision": "collected_or_merged",
+      "verification": "official_ssr_full_text_and_sampled_video",
+      "cards": [
+        "vercel-ui-sdk-composable-interaction-behaviors"
+      ],
+      "note": "canonical 原帖已由 2126070816534151538 引用並在 Nov27 補入同卡；本次只補直接 saved provenance，不重建卡或重複媒體。官方原片另取樣六張已檢視。",
+      "canonical_already_referenced_by": [
+        "2126070816534151538"
+      ]
+    },
+    "2087026218696942013": {
+      "url": "https://x.com/GoGoFly23/status/2087026218696942013",
+      "author": "GoFly (@GoGoFly23)",
+      "published_at": "2026-08-11T04:00:00+00:00",
+      "archive_files": [
+        "X-2026-08-12.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-08-12.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "decision": "collected_or_merged",
+      "verification": "official_ssr_full_text_and_sampled_video",
+      "cards": [
+        "codexsplit-provider-setup-method-groups"
+      ],
+      "note": "主線核對官方 SSR 全文與 332.533 秒原片抽樣，建立同產品配置流程卡；主線保留 85／140／155 秒三張設計圖。",
+      "missing": [
+        "verification: 僅核對原帖與影片抽樣，未安裝或實測配置、連線與重啟行為；未核對全片逐段操作"
+      ],
+      "verification_owner": "main_thread_original_and_media_review"
+    },
+    "2088831092379775198": {
+      "url": "https://x.com/gengdaJ/status/2088831092379775198",
+      "author": "逸尘 (@gengdaJ)",
+      "published_at": "2026-08-16T03:31:55+00:00",
+      "archive_files": [
+        "X-2026-08-17.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-08-17.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "decision": "pending_verification",
+      "verification": "official_ssr_article_preview_only",
+      "cards": [],
+      "note": "主線核對官方 ArticleEntity 標題與 preview；直接文章 HTTP 200、30642 bytes 為通用殼，沒有全文。未把 preview 或當前版本當歷史介面證據。",
+      "missing": [
+        "primary_article_text",
+        "historical_primary_media"
+      ],
+      "article_id": "2088806382665699328"
     }
   },
   "pending_source_ids": [
@@ -6156,7 +6892,8 @@
     "2115667965328977920",
     "2117442507306901741",
     "2123645210697884105",
-    "2124087160907403401"
+    "2124087160907403401",
+    "2088831092379775198"
   ],
   "open_card_gaps": {
     "21st-component-discovery-preview-prompt": [
@@ -6447,6 +7184,19 @@
     ],
     "x-contextual-rocket-like": [
       "images: 原帖未附素材，無法核對火箭動畫的觸發與結束影格"
+    ],
+    "rikyu-logo-construction-result-preview": [
+      "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
+    ],
+    "opengame-template-gallery-persistent-composer": [
+      "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
+    ],
+    "animation-recreation-frame-comparison-method": [
+      "原片對照：未提供參考原片及誤差資料，無法核驗還原精度",
+      "互動驗證：未執行作者方法或驗證實際時長／曲線"
+    ],
+    "codexsplit-provider-setup-method-groups": [
+      "verification: 僅核對原帖與影片抽樣，未安裝或實測配置、連線與重啟行為；未核對全片逐段操作"
     ]
   },
   "next_run": [
@@ -6456,20 +7206,33 @@
     "2026-11-27 已恢復補掃至上次成功邊界；後續繼續以唯讀 SHA 掃描，仍不宣稱完整 X 歷史。"
   ],
   "pending_retry_summary": {
-    "checked_at_utc": "2026-11-27T17:06:10.244462+00:00",
-    "requested": 3,
+    "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+    "requested": 12,
     "source_ids": [
+      "2067039941960327204",
+      "2088093704376762378",
+      "2103327328420217240",
+      "2055980925452968351",
+      "2088566304777048130",
+      "2088566363107242092",
       "2089329138406760639",
-      "2106394380299022620",
-      "2055980925452968351"
+      "2106255245861167371",
+      "2115667965328977920",
+      "2117442507306901741",
+      "2123645210697884105",
+      "2124087160907403401"
     ],
-    "max_attempts_per_id": 1,
+    "max_ssr_attempts_per_id": 1,
+    "max_bounded_followups_per_gap": 1,
     "result_types": {
-      "Tweet": 3
+      "TweetTombstone_deleted": 6,
+      "TweetTombstone_suspended": 1,
+      "Tweet_with_remaining_gap": 5
     },
-    "resolved": 1,
-    "remaining_pending": 12,
-    "note": "Alma widget 補齊原作者影片；Cumora 歷史版本／文章全文仍有缺漏，保留前次紀錄。"
+    "resolved": 0,
+    "remaining_historical_pending": 12,
+    "remaining_pending": 13,
+    "note": "全部12則有界重試；兩張Lumimax圖片與Alma影片取樣恢復，仍缺完整流程。另新增Ailu文章待核對。"
   },
   "incremental_screening": [
     {
@@ -6727,6 +7490,41 @@
       "kubai_completed_by_main": [
         "2125599807125561658"
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "checked_at_utc": "2026-11-28T17:05:29.408107+00:00",
+      "archive_files_hashed": 119,
+      "new_files": [
+        "X-2026-11-28.md"
+      ],
+      "changed_files": [],
+      "deleted_files": [],
+      "new_status_ids": [
+        "2126196864781635987",
+        "2126322823522357315",
+        "2125896387909050560",
+        "2126187718321521109",
+        "2126109298279514440",
+        "2126208864702140859",
+        "2126032449582813307",
+        "2126145596306452562"
+      ],
+      "posts_screened": 8,
+      "design_candidates": 6,
+      "cards_created": 4,
+      "cards_created_from_new_posts": 3,
+      "cards_created_from_historical_backfill": 1,
+      "cards_merged": 1,
+      "historical_backfill_ids": [
+        "2087026218696942013",
+        "2088831092379775198"
+      ],
+      "historical_untracked_audit_owner": "main",
+      "historical_pending_retried": 12,
+      "kubai_deferred_to_main": [],
+      "upstream_complete": false,
+      "basis": "119份來源逐檔SHA比對；僅今天新增。今日6則設計相關線索核對原文、3建卡、1canonical合併、2排除；另外2則帳戶／促銷摘要無介面線索不公開私人收藏。主線歷史回填Codexsplit建卡、Ailu pending。patterns由主線整合。"
     }
   ]
 }

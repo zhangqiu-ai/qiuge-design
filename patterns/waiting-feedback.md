@@ -1,7 +1,7 @@
 ---
 title: 等待與進度回饋：依任務長短與可預期性選擇等待呈現
 tags: [feedback, ai-chat, data-display, visual]
-cards: 11
+cards: 12
 date: 2026-11-28
 ---
 ## 問題
@@ -32,14 +32,17 @@ date: 2026-11-28
 | 結果可分段到達（儀表板、長文、圖形） | 先出框架或已完成部分，逐步填充 | [pi](../cases/pi-generative-ui-progressive-widget-render/case.md)、[浮望](../cases/fuwang-chat-growing-response-scroll/case.md)、[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) |
 | 多工具、多子任務的 Agent | 對話內動作行＋逐項完成回報 | [工具呼叫](../cases/agent-toolcall-inline-status-rendering/case.md) |
 | 持續進行、反覆查看的活動 | 固定槽位的小型狀態，只更新主值 | [Live Activity](../cases/live-activity-stable-micro-status/case.md) |
+| 外部服務配置後的連線檢查 | 待測試與已連線在同一模型列替換，保留重新測試；儲存與應用另列狀態 | [Codexsplit](../cases/codexsplit-provider-setup-method-groups/case.md) |
 
 ## 反例與邊界
 
-- **證據強度偏低**：11 張中只有 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 是 `kind: product`，且 `missing` 註明未執行擴充；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
+- **證據強度偏低**：12 張中只有 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 是 `kind: product`，且 `missing` 註明未執行擴充；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
 - **裝飾動態 vs. 真實進度**：[粒子過渡](../cases/kubai-ian-prompt-to-card-morph/case.md) 是固定約 5 秒的動畫，未接真實串流；其推論認為 3–5 秒短等待顯示百分比往往不準。[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 則提醒不要把長動畫當成必要等待，短等待與減少動態應簡化過渡。推論：兩者不衝突，裝飾動態只適合時長短且不可量化的等待，不能拉長實際等待。
 - **時長上限**：粒子過渡明列不適合超過 10 秒的長任務；Beam／Orbs 不適合用無限旋轉掩蓋卡住或斷線；小鎮下載不適合進度不確定或需頻繁取消重試的任務。
 - **不該出現中間態的情境**：pi 不適合需要原子提交的交易確認；017 不適合把扣款、不可逆刪除做成樂觀更新。
 - **部分結果的誤讀**：pi 要求未知值不可先顯示為零；工具呼叫卡要求不把「已呼叫」畫成「已完成」；浮望要求使用者往上讀時停止跟隨，並提供回到最新位置的入口（移植建議，非影片已驗證）。
+
+- **儲存不等於連線或已生效**：[Codexsplit](../cases/codexsplit-provider-setup-method-groups/case.md) 的抽樣畫面只支持待測試與已連線的結果狀態，未核對完整測試過程，也未實測後端或應用重啟。不能把結果標籤當作操作成功的獨立證據。
 
 ## 借鑑要點
 
@@ -66,3 +69,5 @@ date: 2026-11-28
 - [fuwang-chat-growing-response-scroll](../cases/fuwang-chat-growing-response-scroll/case.md)：長回答逐段成長時保留閱讀區與輸入區。`concept`，未驗證捲動跟隨
 - [agent-toolcall-inline-status-rendering](../cases/agent-toolcall-inline-status-rendering/case.md)：工具動作行與子任務逐項完成回報。`concept`
 - [live-activity-stable-micro-status](../cases/live-activity-stable-micro-status/case.md)：固定槽位的持續狀態小元件。`concept`，未確認系統實作
+
+- [codexsplit-provider-setup-method-groups](../cases/codexsplit-provider-setup-method-groups/case.md)：模型列區分待測試與已連線，保留重測入口；供應商儲存與應用採用分開。`concept`，僅影片抽樣、未實測

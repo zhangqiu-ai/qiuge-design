@@ -1,0 +1,45 @@
+{
+  "source_id": "2126196864781635987",
+  "source_url": "https://x.com/Jackywine/status/2126196864781635987",
+  "author": "Jackywine (@Jackywine)",
+  "published_at": "2026-11-27T06:10:10+00:00",
+  "checked_at_utc": "2026-11-28T17:01:58.421422+00:00",
+  "method": "official_ssr_and_remote_video_frame_decode_no_raw_video_file",
+  "inspected_sample_frames": 6,
+  "retained_frames": [
+    {
+      "file": "01-design.png",
+      "time_seconds": 0.23,
+      "crop_pixels": [
+        619,
+        64,
+        1264,
+        691
+      ]
+    },
+    {
+      "file": "02-design.png",
+      "time_seconds": 4.6,
+      "crop_pixels": [
+        619,
+        64,
+        1264,
+        691
+      ]
+    },
+    {
+      "file": "03-design.png",
+      "time_seconds": 11.04,
+      "crop_pixels": [
+        619,
+        64,
+        1264,
+        691
+      ]
+    }
+  ],
+  "privacy": "Cropped design only; no private identity or full prompts retained",
+  "limitations": [
+    "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
+  ]
+}

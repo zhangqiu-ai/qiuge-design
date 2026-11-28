@@ -1,0 +1,46 @@
+{
+  "source_id": "2126145596306452562",
+  "source_url": "https://x.com/VaneAILab/status/2126145596306452562",
+  "author": "不叫韦恩 (@VaneAILab)",
+  "published_at": "2026-11-27T02:46:26+00:00",
+  "checked_at_utc": "2026-11-28T17:01:58.421422+00:00",
+  "method": "official_ssr_and_remote_video_frame_decode_no_raw_video_file",
+  "inspected_sample_frames": 6,
+  "retained_frames": [
+    {
+      "file": "01-design.png",
+      "time_seconds": 0.08,
+      "crop_pixels": [
+        0,
+        0,
+        418,
+        223
+      ]
+    },
+    {
+      "file": "02-design.png",
+      "time_seconds": 1.6,
+      "crop_pixels": [
+        0,
+        0,
+        418,
+        223
+      ]
+    },
+    {
+      "file": "03-design.png",
+      "time_seconds": 3.84,
+      "crop_pixels": [
+        0,
+        0,
+        418,
+        223
+      ]
+    }
+  ],
+  "privacy": "Cropped design only; no private identity or full prompts retained",
+  "limitations": [
+    "原片對照：未提供參考原片及誤差資料，無法核驗還原精度",
+    "互動驗證：未執行作者方法或驗證實際時長／曲線"
+  ]
+}
