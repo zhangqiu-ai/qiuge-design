@@ -10,9 +10,10 @@ qiuge-design/
 │   └── <product>-<flow>/
 │       ├── case.md
 │       └── 01-xxx.png
-└── patterns/          # 3 張以上卡片出現同一做法時再歸納
+└── patterns/          # 跨卡片歸納的設計模式，查找時先看這裡
 ```
 
+- **設計模式**：先看 [patterns/](patterns/)，每份模式歸納多張卡片的共通做法、變體與邊界。
 - **查找**：`rg -n '^(title|tags):' cases` 列出全部卡片，或依標籤、關鍵字搜尋。詳見 [AGENTS.md](AGENTS.md)。
 - **收錄**：複製 [template.md](template.md) 到 `cases/<product>-<flow>/case.md`，截圖放同一目錄。
 - **追蹤來源**：[枯白設計分享的收錄清單與每日追蹤](sources/kubai087.md)，包含 999 小技巧系列、歷史覆蓋範圍與待補資料。
