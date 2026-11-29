@@ -1,0 +1,96 @@
+{
+  "source": "https://x.com/Kubai087/status/2127034023092605166",
+  "method": "official_ssr_full_NoteTweet_and_direct_author_prompt_reply_plus_sampled_video",
+  "duration_seconds": 65.7,
+  "frames": [
+    {
+      "file": "01-menu-clipped.png",
+      "timestamp_seconds": 2.5,
+      "crop_xyxy": [
+        350,
+        600,
+        695,
+        720
+      ],
+      "redacted_original_xyxy": [
+        [
+          505,
+          635,
+          565,
+          666
+        ]
+      ],
+      "sha256": "75b079fa3e20a8b7ec6ba844bbca0dd1c90dfb3fe5204e310e519a921cf4d141"
+    },
+    {
+      "file": "02-menu-flipped.png",
+      "timestamp_seconds": 8.5,
+      "crop_xyxy": [
+        250,
+        90,
+        595,
+        645
+      ],
+      "redacted_original_xyxy": [
+        [
+          504,
+          395,
+          566,
+          425
+        ]
+      ],
+      "sha256": "592e2b4428f72de80c70d0d63cc567f1e8080902f9b6759ea16912ffe26f281c"
+    },
+    {
+      "file": "03-dialog-scroll.png",
+      "timestamp_seconds": 22.5,
+      "crop_xyxy": [
+        200,
+        40,
+        520,
+        700
+      ],
+      "redacted_original_xyxy": [
+        [
+          378,
+          319,
+          438,
+          349
+        ]
+      ],
+      "sha256": "4dfa906b233cf952cba6163385b713d482cbbc630acabd8ca1edd1ac62257dac"
+    },
+    {
+      "file": "04-tooltip-flip.png",
+      "timestamp_seconds": 37.5,
+      "crop_xyxy": [
+        395,
+        100,
+        682,
+        350
+      ],
+      "redacted_original_xyxy": [
+        [
+          615,
+          226,
+          678,
+          257
+        ]
+      ],
+      "sha256": "a6078af3a7be35c0d948bd2c4c346b90e92226a083c958bf278c1220172714a2"
+    },
+    {
+      "file": "05-toast-above-player.png",
+      "timestamp_seconds": 57.5,
+      "crop_xyxy": [
+        210,
+        550,
+        560,
+        714
+      ],
+      "redacted_original_xyxy": [],
+      "sha256": "80faac75ccb84f01f48bf33479715034d019ece8d6f2e4c624c3b847d177b098"
+    }
+  ],
+  "published_at": "2026-11-29T13:36:44+00:00"
+}

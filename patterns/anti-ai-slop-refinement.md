@@ -1,8 +1,8 @@
 ---
 title: 減少 AI Slop 感：先收斂系統與結構，再做視覺減法
 tags: [visual, content-editing, data-display]
-cards: 15
-date: 2026-11-28
+cards: 16
+date: 2026-11-29
 ---
 
 ## 問題
@@ -37,6 +37,7 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 | 提示文字堆疊的入口頁 | 先刪提示，看不懂就改布局 | [layout-before-helper-copy](../cases/layout-before-helper-copy/case.md)、[agent-ui-copy-essential-information](../cases/agent-ui-copy-essential-information/case.md) |
 | AI 生成圖標 | 收斂光暈與體積感，陰影用鄰近色相，輸出可調圖層 | [kubai-ai-icon-refinement](../cases/kubai-ai-icon-refinement/case.md) |
 | 換膚回歸檢查 | 到複合面板檢查圖表與狀態是否跟著切換 | [component-theme-propagation-review](../cases/component-theme-propagation-review/case.md) |
+| 固定內容的元件教學對照 | 卡片按鈕底對齊、狀態標記與閱讀／編輯狀態分別比較；先看被選中的是哪一態 | [Ian 詞彙對照](../cases/ian-design-terminology-comparison/case.md) |
 
 ## 反例與邊界
 
@@ -46,7 +47,9 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - **系統的完整度**：kubai-layered-design-system 的作者說完整系統不是必要前提；kubai-anti-slop-product-directives 認為一次性原型先建 token 未必划算。
 - **減色不能減掉語義**：ember-dashboard-visual-subtraction 與 component-theme-propagation-review 都提醒，警示、成功與資料系列的顏色不應一律淡化或換成品牌色。
 - **不適合的情境**：品牌官網與敘事型頁面需要的文案量和表現力，與文案減法相反（kubai-anti-slop-product-directives）。不要拿這套流程硬套「高級風」（ui-visual-refinement-sequence）。
-- **證據強度**：15 張卡中只有 astryx-theme-component-contract 是 `kind: product`，而且沒有驗證各元件的可及性；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）。
+- **證據強度**：16 張卡中只有 astryx-theme-component-contract 是 `kind: product`，而且沒有驗證各元件的可及性；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）。
+
+- **比較頁不等於效果驗收**：[Ian 詞彙對照](../cases/ian-design-terminology-comparison/case.md) 的大彩色標籤、錯位按鈕可能是刻意保留的反例；不能因詞條建議減法就把示範目前狀態寫成改善結果。必要狀態仍需文字，密鑰遮罩也不代替存取控制；卡片為 concept、未操作儲存與複製。
 
 ## 借鑑要點
 
@@ -76,3 +79,5 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - [component-theme-propagation-review](../cases/component-theme-propagation-review/case.md)：在複合面板檢查主題傳播，並區分品牌色與語義色。`concept`
 - [kubai-999-004-nested-continuous-corners](../cases/kubai-999-004-nested-continuous-corners/case.md)：等距內縮圓角與連續曲率。`concept`，missing 不為空
 - [kubai-optical-alignment-blur](../cases/kubai-optical-alignment-blur/case.md)：模糊內容後比較視覺重量，做光學對齊。`concept`，missing 不為空
+
+- [ian-design-terminology-comparison](../cases/ian-design-terminology-comparison/case.md)：同一內容以兩態比較卡片按鈕對齊、狀態標記與閱讀／編輯呈現；concept，未逐項清點或驗證互動

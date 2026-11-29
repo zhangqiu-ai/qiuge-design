@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-11-27T17:05:45.998711+00:00",
+  "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 129,
-    "series_cards": 25,
-    "other_cards": 104,
+    "case_count": 132,
+    "series_cards": 26,
+    "other_cards": 106,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -63,9 +63,10 @@
       "022",
       "023",
       "024",
-      "025"
+      "025",
+      "026"
     ],
-    "latest_confirmed_number": "025",
+    "latest_confirmed_number": "026",
     "unconfirmed_numbers_within_001_015": [],
     "unnumbered_candidate": {
       "post_id": "2119359092334743735",
@@ -78,8 +79,8 @@
     },
     "note": "999 is the series name, not a claim that 999 posts have been published.",
     "last_check": {
-      "checked_at_utc": "2026-11-26T17:03:03.979782+00:00",
-      "official_mapping_url": "https://vibedesign.tips/_app/main-BGg7iE3c.js",
+      "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
+      "official_mapping_url": "https://vibedesign.tips/",
       "maximum_explicit_issue": "025",
       "mapping": [
         {
@@ -211,11 +212,13 @@
       "limitation": "11月27日首頁仍明列001–025；既有bundle映射保持其原核對時間，未推定026未發布或全歷史完成。",
       "landing_rechecked_at_utc": "2026-11-27T17:05:45.998711+00:00",
       "landing_url": "https://vibedesign.tips/",
-      "landing_maximum_explicit_issue": "025"
+      "landing_maximum_explicit_issue": "025",
+      "latest_official_x_issue": "026",
+      "note": "官網本次仍展示025；官方X原帖及作者回覆已明確確認026，兩個來源更新節奏不同。"
     }
   },
   "media": {
-    "images": 666,
+    "images": 684,
     "videos": 58,
     "retained": "Historical source videos plus sampled frames; episodes 017/018 and carousel variants retain selected frames only."
   },
@@ -3154,18 +3157,76 @@
       "checked_at_utc": "2026-11-27T17:05:45.998711+00:00",
       "reason": "Niji圖像作品，非軟體介面或互動流程。",
       "published_at": "2026-11-27T07:07:09+00:00"
+    },
+    "2127034023092605166": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary",
+      "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
+      "published_at": "2026-11-29T13:36:44+00:00",
+      "card": "kubai-999-026-overlay-collision-avoidance",
+      "original_author": "Kubai087",
+      "reason": "第026期：浮層翻向、限高內捲、固定操作列與避開固定列。"
+    },
+    "2126909999192641801": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary",
+      "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
+      "published_at": "2026-11-29T05:23:54+00:00",
+      "card": "kubai-reference-rating-feedback",
+      "original_author": "Kubai087",
+      "reason": "參考評1–5星並附喜歡原因；文字方法卡，未驗證客戶成效。"
+    },
+    "2126986207951471043": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary",
+      "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
+      "published_at": "2026-11-29T10:26:44+00:00",
+      "card": "kubai-icons-generation-workflow",
+      "original_author": "Kubai087",
+      "reason": "同圖標庫更新合併：作者公告0.18.0／Skill3.0.0與四張展示影格，未安裝驗證。"
+    },
+    "2127034293885321653": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary_text",
+      "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
+      "published_at": "2026-11-29T13:37:48+00:00",
+      "card": "kubai-999-026-overlay-collision-avoidance",
+      "reason": "直接作者Prompt規格摘要，未保留完整提示詞。",
+      "original_author": "Kubai087"
+    },
+    "2126768135512748128": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary_text",
+      "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
+      "published_at": "2026-11-28T20:00:11+00:00",
+      "card": "kubai-reference-rating-feedback",
+      "reason": "Kubai引用的品牌工作坊原作者文字；未檢視附片，未以影片作證據。",
+      "original_author": "Riyvir"
+    },
+    "2127023128274755749": {
+      "decision": "not_selected",
+      "verification": "official_public_primary",
+      "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
+      "published_at": "2026-11-29T12:53:26+00:00",
+      "reason": "Lumno開發感想與持續打磨UX的引用心得，未提供可操作的新介面細節；不將留言提及缺陷當作已核實案例。",
+      "quoted_original_id": "2126869158080204849"
+    },
+    "2126884429918503170": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary_text_and_sampled_video",
+      "card": "kubai-scheduled-payment-accordion-continuity",
+      "published_at": "2026-11-29T03:42:18+00:00",
+      "checked_at_utc": "2026-11-29T17:09:51.941730+00:00",
+      "original_author": "Kubai087（分析；原始設計者未確認）",
+      "reason": "預約付款卡的排程／日期／週期逐步展開，保留四張去除身份的局部影格；與泛連續性卡不同流程。"
     }
   },
   "public_profile_snapshot_ids": [
     "2117840330712334480",
-    "2126237506362622019",
-    "2126094700218294448",
-    "2126219768088957204",
-    "2126211206092648670",
-    "2126204254100848980",
-    "2086794677693690213",
-    "2126196644064768417",
-    "2124440619120759238"
+    "2127034023092605166",
+    "2127023128274755749",
+    "2126986207951471043",
+    "2126909999192641801"
   ],
   "repost_aliases": {
     "2120215002594587073": {
@@ -3454,6 +3515,9 @@
     ],
     "025": [
       "2125763356636442921"
+    ],
+    "026": [
+      "2127034293885321653"
     ]
   },
   "open_card_gaps": {
@@ -3490,7 +3554,8 @@
       "execution: 僅檢視作者公開錄影與宣傳圖片，未登入課程或操作配圖；未驗證動效的捲動觸發條件"
     ],
     "ian-design-terminology-comparison": [
-      "coverage: 未逐一驗證作者所稱首批 50 個示例；未操作複製功能、鍵盤操作與降低動效模式；未驗證與 denotes.dev 的部署關係"
+      "coverage: 未逐一驗證作者所稱首批 50 個示例；未操作複製功能、鍵盤操作與降低動效模式；未驗證與 denotes.dev 的部署關係",
+      "Nov28 詞彙：影片取樣只證明可見狀態；未測就地編輯儲存、密鑰查看／複製、鍵盤、降低動效或安全性；未逐項清點作者所稱 85 個詞彙"
     ],
     "ian-interactive-table-demo": [
       "互動驗證：未取得可執行 Demo；規範與文章的具體來源未在原帖交代"
@@ -3689,6 +3754,17 @@
     "voiceinput-fn-agent-dictation": [
       "images: 原影片含個人會話、筆記與長 Prompt，不保存原片或畫面；僅保留文字觀察。",
       "verification: 僅檢視官方文字與影片下緣三個時間點的裁切抽樣；未驗證 Fn 實際觸發、停止方式、文字回填、辨識準確率或詞庫學習。"
+    ],
+    "kubai-999-026-overlay-collision-avoidance": [
+      "verification: 僅核對官方原文、作者同串 Prompt 與影片抽樣；未操作示範或實測碰撞、鍵盤、焦點與輔助技術行為"
+    ],
+    "kubai-reference-rating-feedback": [
+      "images: Kubai 方法帖沒有獨立媒體或評星表實例；Riyvir 附帶影片未檢視、不作畫面證據",
+      "validation: 未取得客戶案例、成效數據或實際工作坊紀錄"
+    ],
+    "kubai-scheduled-payment-accordion-continuity": [
+      "attribution: 原帖未標明原始介面設計者與產品，尚未確認",
+      "verification: 僅官方影片抽樣與文字核對；未操作付款，未量測曲線、時長或驗證提交結果"
     ]
   },
   "next_run": [
@@ -3828,18 +3904,21 @@
     "rune-aqua-themed-chat",
     "studio-vibe-design-comparison-workflow",
     "vibe-design-early-member-card-export",
-    "voiceinput-fn-agent-dictation"
+    "voiceinput-fn-agent-dictation",
+    "kubai-999-026-overlay-collision-avoidance",
+    "kubai-reference-rating-feedback",
+    "kubai-scheduled-payment-accordion-continuity"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-11-27T17:05:45.998711+00:00",
+    "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
     "status": "success_recent_sample_only",
-    "details": "官方首頁近期樣本可讀；第三方索引仍為263條，停於11月25日16:11，不能視為今日完整列表。"
+    "details": "官方主頁近期樣本含026、Icons0.18、偏好評星與開發心得；第三方索引仍263條，停於11月25日，未取得完整時間軸，不能宣稱Nov27–29完整覆蓋。"
   },
   "historical_text_retry": {
-    "checked_at_utc": "2026-11-27T17:05:45.998711+00:00",
-    "003": "官方SSR無Tweet；官方oEmbed可讀摘要但以省略號截斷，全文缺漏保留。",
-    "006": "官方SSR無Tweet；官方oEmbed可讀摘要但以省略號截斷，全文缺漏保留。",
-    "021": "官方主帖可讀，但未取得直接Prompt回覆，缺漏保留。",
+    "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
+    "003": "官方SSR無Tweet，官方oEmbed仍是截斷摘要；缺漏保留。",
+    "006": "官方SSR無Tweet，官方oEmbed仍是截斷摘要；缺漏保留。",
+    "021": "官方主帖可讀，近期頁面樣本仍無直接作者Prompt回覆；缺漏保留。",
     "partial_embed_sources": {
       "003": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2FKubai087%2Fstatus%2F2115091203465290087&omit_script=1",
       "006": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2FKubai087%2Fstatus%2F2116198373040759107&omit_script=1"

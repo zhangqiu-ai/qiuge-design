@@ -1,0 +1,70 @@
+{
+  "source": "https://x.com/Kubai087/status/2126884429918503170",
+  "duration_seconds": 20.753,
+  "frames": [
+    {
+      "file": "01-collapsed.png",
+      "timestamp_seconds": 1,
+      "crop_xyxy": [
+        265,
+        290,
+        525,
+        615
+      ],
+      "redacted_original_xyxy": [
+        270,
+        340,
+        295,
+        357
+      ],
+      "sha256": "e0817a59b1b5e494617c4dc0039a1c42940906835f154bf4633027c3baa7a7f7"
+    },
+    {
+      "file": "02-schedule-expanded.png",
+      "timestamp_seconds": 5,
+      "crop_xyxy": [
+        265,
+        290,
+        525,
+        615
+      ],
+      "redacted_original_xyxy": [
+        280,
+        402,
+        308,
+        418
+      ],
+      "sha256": "4f4678a4d6345299d6041b0cbd4755a96e6ec54532bccdcecafe55fe903cd446"
+    },
+    {
+      "file": "03-inline-calendar.png",
+      "timestamp_seconds": 11,
+      "crop_xyxy": [
+        265,
+        290,
+        525,
+        615
+      ],
+      "redacted_original_xyxy": null,
+      "sha256": "00781182ade14e43a20bb94844ce45a6008d74ddd7fcf709863b03b7cbd6e3b1"
+    },
+    {
+      "file": "04-repeat-summary.png",
+      "timestamp_seconds": 17,
+      "crop_xyxy": [
+        265,
+        290,
+        525,
+        615
+      ],
+      "redacted_original_xyxy": [
+        280,
+        432,
+        308,
+        448
+      ],
+      "sha256": "bf89937abc8729269a12ff73598d436621c25fc23b23539e007cbc3577e254d6"
+    }
+  ],
+  "published_at": "2026-11-29T03:42:18+00:00"
+}

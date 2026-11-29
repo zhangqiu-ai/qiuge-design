@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **129 張卡片**：999 系列25張，其他設計參考 104 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **132 張卡片**：999 系列26張，其他設計參考 106 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-11-27（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-11-29（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -52,12 +52,15 @@
 | 023 | [枯白 023：點按、底欄、Safari 取色與 PWA 的行動網頁細節](../cases/kubai-999-023-mobile-web/case.md) | [X](https://x.com/Kubai087/status/2125029129619644704) |
 | 024 | [999 小技巧 024：讓點陣等待連到圖片揭示](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) | [X](https://x.com/Kubai087/status/2125220063301271808) |
 | 025 | [999 小技巧 025：依意圖調整懸停與切換延時](../cases/kubai-999-025-hover-timing/case.md) | [X](https://x.com/Kubai087/status/2125741330328391991) |
+| 026 | [枯白 026：浮層先避邊、再限高，保留內容與操作入口](../cases/kubai-999-026-overlay-collision-avoidance/case.md) | [X](https://x.com/Kubai087/status/2127034023092605166) |
 
 
 ## 其他設計卡片
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [參考評星：同時記錄1–5星與喜歡的理由](../cases/kubai-reference-rating-feedback/case.md) | collaboration, visual |
+| [預約付款：原卡片逐步展開日期與週期](../cases/kubai-scheduled-payment-accordion-continuity/case.md) | forms, visual, feedback |
 | [郵件原文與翻譯切換：保留閱讀區與頂部操作脈絡](../cases/mail-original-translation-switch/case.md) | content-editing, feedback, visual |
 | [側邊導覽收合：讓內容頁滑過靜止的選單](../cases/batuhan-sidenav-page-overlay/case.md) | navigation, visual |
 | [Musify 淺聽圖示：以傾斜音符與像素階梯建立識別](../cases/kubai-musify-icon/case.md) | visual |
@@ -348,3 +351,22 @@ rg -n -F '2119359092334743735' cases sources
 本來源新增2張：頁面覆蓋側欄的轉場比較，以及收藏問題上下文延伸的郵件原文／翻譯切換；補充1張：教程站的原子設計指引分發觀點。兩種轉場均以作者影片為觀察，未操作產品；郵件樣機鏡頭與產品內動效分開，保留問題至影片映射欄位未取得的缺漏。Logo推薦與既有收藏原作查重，仍不收錄：四張幾何作品圖不足以支持工具操作流程。插畫讚賞不建卡。
 
 官方首頁仍明列001–025，第三方263條索引停於11月25日，全歷史邊界未推進。003／006官方嵌入資料恢復可讀但仍截斷，不能解除全文缺漏；021仍缺直接Prompt回覆。
+
+
+## 2026-11-29：第 026 期、圖標更新與偏好回饋
+
+- 新增第 026 期[浮層避讓](../cases/kubai-999-026-overlay-collision-avoidance/case.md)：[官方原帖](https://x.com/Kubai087/status/2127034023092605166)與[同串 Prompt](https://x.com/Kubai087/status/2127034293885321653)全文已核對，保留五張局部影格；先翻向再限高內捲，長對話框保留標題與底部操作，提示與 Toast 避開固定列。數值為作者預設，未實測。
+- 新增[參考評星回饋方法](../cases/kubai-reference-rating-feedback/case.md)：客戶提供參考、1–5 星與喜歡的理由，保留 Kubai 與被引用作者 Riyvir 的方法歸屬。無評星表圖片或成效證據，缺漏保留。
+- [Icons 既有工作流](../cases/kubai-icons-generation-workflow/case.md)補入[0.18.0／Skill 3.0.0 公告](https://x.com/Kubai087/status/2126986207951471043)與四張影格；新增數量與 hover 修正均標為作者公告，未安裝驗證。
+- [Lumno 開發感想](https://x.com/Kubai087/status/2127023128274755749)核對後不收錄：沒有新的具體介面做法。
+- 官網本次仍列 025，官方 X 已明確發布 026；以已核對原帖確認新期數，不以網站未更新推論未發表。003／006 官方 SSR 仍無 Tweet、021 仍未取得直接 Prompt 回覆，原缺漏保留。
+- 官方主頁只提供近期樣本；第三方索引仍 263 條、停於 11 月 25 日，Nov27–29 不是完整覆蓋。保持 full-history=false 與全域邊界=null。本次新增3張、補充1張、13張圖片；未保留新原始影片。
+
+### 本次新增缺漏
+
+| 卡片 | 待補 |
+| --- | --- |
+| [026](../cases/kubai-999-026-overlay-collision-avoidance/case.md) | 未操作示範或實測碰撞、焦點、鍵盤與輔助技術 |
+| [參考評星](../cases/kubai-reference-rating-feedback/case.md) | 無評星表實例、引用影片未檢視、未取得客戶或工作坊成效 |
+
+- 另由點讚／收藏彙總發現[預約付款手風琴表單](../cases/kubai-scheduled-payment-accordion-continuity/case.md)，核對[官方原帖](https://x.com/Kubai087/status/2126884429918503170)與附片後保存四張影格；原始設計者未確認、未執行付款驗證。此卡在兩類來源共用，不重複計算實體卡片。

@@ -1,8 +1,8 @@
 ---
 title: 動效的空間連續：從觸發處出發，讓狀態變化有來處與去處
 tags: [visual, feedback, navigation]
-cards: 13
-date: 2026-11-28
+cards: 15
+date: 2026-11-29
 ---
 
 ## 問題
@@ -35,15 +35,18 @@ date: 2026-11-28
 | 可收合側欄 | 選單在下層不動，內容頁從上層滑過去遮住 | [batuhan](../cases/batuhan-sidenav-page-overlay/case.md) |
 | 底部面板、可拖小窗 | 跟手拖曳、邊界阻力、鬆手保留動量後吸附 | [gesture-sheet](../cases/gesture-sheet-momentum-rubberband/case.md) |
 | 工具列提示、資料卡 | 第一次延遲顯示，同組接續項目直接切換，移出時留緩衝 | [kubai-025](../cases/kubai-999-025-hover-timing/case.md) |
+| 條件式排程表單 | 原卡片增高、逐步換入日期與頻率，底部動作跟隨 | [預約付款](../cases/kubai-scheduled-payment-accordion-continuity/case.md) |
 
 ## 反例與邊界
 
-- **幾乎全是概念示範。** 13 張卡片裡只有 Transitions.dev 是 `kind: product`，而且它的鍵盤操作、reduced-motion 和實際時長都還沒實測（記在 `missing`）。其餘都是 `concept`，沒有任何一張附可用性或效能數據；「比較順」「體驗更好」都是作者的主觀說法。
+- **幾乎全是概念示範。** 15 張卡片裡只有 Transitions.dev 是 `kind: product`，而且它的鍵盤操作、reduced-motion 和實際時長都還沒實測（記在 `missing`）。其餘都是 `concept`，沒有任何一張附可用性或效能數據；「比較順」「體驗更好」都是作者的主觀說法。
 - **互動本身也沒驗證。** Emil、Batuhan、kubai-025、kubai-slowed 和 gesture-sheet 的 `missing` 都寫明：沒操作過元件，也沒量過時長、曲線或速度門檻。kubai-slowed 的影片是慢放的，而且各段倍率不一致，不能從影片秒數推算實際時長。
 - **原點規則的適用範圍。** 全頁切換和置中對話框沒有局部的觸發來源，Emil 的卡片並沒有證明這些情境也該從某個角展開。選單往上開、靠右對齊或撞到邊界翻向時，原點要重算，這是移植建議，原影片沒有示範。
 - **不要硬接。** 把語義無關的元素硬做成形變，或讓所有內容同時移動，都是反例（kubai-015）。大面積面板不適合套彈簧（kubai-011）。高頻操作、批次刪除不適合長動畫或材質化離場（kubai-014、kubai-slowed、transitions-dev）。
 - **動畫不能冒充狀態。** 形變結束不代表資料已經存好或刪掉。文案和圖示要由真實的狀態機驅動，也要補上取消、失敗和撤銷（kubai-slowed、kubai-014）。
 - **減少動態效果和替代操作。** 幾乎每張卡都要求提供 reduced-motion 版本，但只有 kubai-016 寫出具體的退化方式。拖曳和懸停不能是唯一入口，要有按鈕、鍵盤或點擊的替代方案（gesture-sheet、kubai-025、liquid-gooey）。被遮住的側欄要處理 Tab 順序、指標命中和輔助技術能否看到（batuhan）。
+
+- **先處理碰撞，再談展開方向**：[kubai-026](../cases/kubai-999-026-overlay-collision-avoidance/case.md) 示範靠邊翻向、限高內捲與避開固定播放器。翻向後要同步調整縮放原點是本文的移植推論；該卡僅為影片與作者規格，未驗證實際定位、鍵盤或焦點行為。
 
 ## 借鑑要點
 
@@ -71,3 +74,7 @@ date: 2026-11-28
 - [kubai-999-025-hover-timing](../cases/kubai-999-025-hover-timing/case.md)：依意圖調整懸停等待、接續切換和移出緩衝；concept，延時沒有實測。
 - [gesture-sheet-momentum-rubberband](../cases/gesture-sheet-momentum-rubberband/case.md)：拖曳、邊界阻力和慣性放在同一次手勢裡；concept，參數缺漏。
 - [motion-vocabulary-actionable-brief](../cases/motion-vocabulary-actionable-brief/case.md)：用空間一致性、layout animation 等詞彙寫可實作的需求；concept。
+
+- [kubai-999-026-overlay-collision-avoidance](../cases/kubai-999-026-overlay-collision-avoidance/case.md)：補充浮層靠邊翻向、限高及固定列避讓的邊界；concept，未實測互動與定位
+
+- [kubai-scheduled-payment-accordion-continuity](../cases/kubai-scheduled-payment-accordion-continuity/case.md)：排程開關帶出日期與頻率，容器增高時底部動作跟隨；concept，原設計者未確認、未量測或提交驗證

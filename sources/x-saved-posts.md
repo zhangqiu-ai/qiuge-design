@@ -1,12 +1,22 @@
 # X 點讚與收藏：產品設計收錄
 
-已初篩 119 份歷史彙總、949 個不同 status ID；台帳識別 293 則設計候選，共用來源以 status ID 查重。
+已初篩 120 份歷史彙總、956 個不同 status ID；台帳識別 297 則設計候選，共用來源以 status ID 查重。
 
-候選處理：183 則對應 156 張卡片，97 則不收錄，13 則待核對。卡片亦可能保留缺漏，見下表。
+候選處理：187 則對應 158 張卡片，97 則不收錄，13 則待核對。卡片亦可能保留缺漏，見下表。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
 每日與枯白來源一同檢查：09:00（UTC+8）。機器追蹤與檔案 SHA-256 見 [x-saved-posts.json](x-saved-posts.json)。
+
+## 2026-11-29：saved-source 分工檢查
+
+- 唯讀比對全部 120 份來源 SHA-256：僅新增 `X-2026-11-29.md`（7 個唯一 URL）；原 119 份未變，無刪除。live `read_thread` 已讀到 Nov29 上游 final：兩列表跨過舊邊界、無 cap、Chrome／X 正常；不代表完整 X 歷史。
+- 新增 [Captae：以下載佇列與階段詳情區分讀取、傳輸和入庫](../cases/captae-download-queue-stage-inspector/case.md)。核對官方完整原帖、逐張檢視五張原圖與官方 v0.3.0 發布，留存兩張相關原圖；未安裝或實測。
+- Topinspo `2126496619701108743` 及直接回覆 `2126496623559872554` 已核對官方原文、作者與時間；新影片實際檢視六張取樣、保留五張去除完整提示詞／示例密鑰字串的裁圖，已補入既有 [同流程卡](../cases/ian-design-terminology-comparison/case.md)。兩個 ID 分別保留「点赞、收藏」「点赞」，不另建卡。Kubai `2126884429918503170` 也已補入原始「点赞」來源，對應[預約付款新卡](../cases/kubai-scheduled-payment-accordion-continuity/case.md)；主線已核對完整原文與附片，四張影格保留身份去識別化。
+- 其餘三則增量摘要是開發模型分工、基礎設施費用與成本觀點，未見具體介面做法，不公開私人收藏摘要。
+- 有界重試三則文章：`2055980925452968351`、`2124087160907403401`、`2088831092379775198`。官方 SSR 仍只有 ArticleEntity 標題／preview，直接文章 HTTP 200 為通用殼，維持 pending；其餘歷史刪帖／停權證據保留。
+- 今日共新增兩張卡片、補充一張既有卡；四則候選完成來源決策。帳本合計 297 候選、187 收錄／合併、97 排除、13 pending、158 引用卡。Captae 對應等待與進度回饋、Topinspo 補充對應視覺減法；已補入對應模式並更新支持卡片與證據邊界。
+- 來源台帳、模式與卡片已整合；只修改本次收錄範圍，未修改 KB、記憶或排程，未新增原始影片。
 
 ## 2026-11-28：增量與一次性歷史補查
 
@@ -22,6 +32,8 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [預約付款概念：在同一卡片展開排程、日期與重複設定](../cases/kubai-scheduled-payment-accordion-continuity/case.md) | forms, visual, feedback |
+| [Captae：以下載佇列與階段詳情區分讀取、傳輸和入庫](../cases/captae-download-queue-stage-inspector/case.md) | feedback, data-display, navigation |
 | [Codexsplit 配置示範：依接入方式分組，區分已儲存、待測試與已連線](../cases/codexsplit-provider-setup-method-groups/case.md) | forms, feedback, permissions |
 | [動畫還原示範：把位移、文案與進場順序分開檢視](../cases/animation-recreation-frame-comparison-method/case.md) | visual, content-editing |
 | [OpenGame 示範：瀏覽遊戲模板時保留生成輸入區](../cases/opengame-template-gallery-persistent-composer/case.md) | search, ai-chat, content-editing |
@@ -169,6 +181,8 @@
 
 | 卡片 | 缺漏 |
 | --- | --- |
+| [預約付款概念：在同一卡片展開排程、日期與重複設定](../cases/kubai-scheduled-payment-accordion-continuity/case.md) | attribution: 原帖未標明原始介面設計者與產品，尚未確認；verification: 僅官方影片抽樣與文字核對；未操作付款，未量測曲線、時長或驗證提交結果 |
+| [Captae：以下載佇列與階段詳情區分讀取、傳輸和入庫](../cases/captae-download-queue-stage-inspector/case.md) | 互動驗證：僅核對作者五張公開展示圖及官方發布，未安裝或測試下載、取消、重試、搜尋與轉檔；圖中數據不代表實測結果 |
 | [21st 元件探索：由分類網格進入聚焦預覽與提示詞複用](../cases/21st-component-discovery-preview-prompt/case.md) | 複用驗證：未執行 Copy prompt 或測試生成程式 |
 | [Agent 通知需求：依嚴重程度升級觸達方式](../cases/agent-notification-severity-routing/case.md) | images: 原帖沒有附帶介面圖片或影片，本文保留文字方法或需求觀察 |
 | [Agent 工作區：依主要操作者配置中央內容](../cases/agent-primary-vs-editor-primary-workspace/case.md) | usability: 未做兩種配置的任務比較 |
@@ -211,7 +225,7 @@
 | [Hark：將對話與持續更新的資料卡並排](../cases/hark-chat-persistent-data-cards/case.md) | motion: 原帖僅取得靜態圖，無法核實所稱動效 |
 | [HeroUI 主題示範：以固定元件樣本對照風格與明暗](../cases/heroui-theme-shared-specimen-light-dark/case.md) | verification: 未安裝 Skill、未驗證樣式生成與可及性；僅觀察示範 |
 | [花叔設計工作流：先取品牌色，再用三個方向澄清需求](../cases/huashu-brand-reference-variants/case.md) | images: 原帖沒有附帶介面圖片或影片，本文保留文字方法或需求觀察 |
-| [Ian 設計詞彙工具：選詞後切換兩種可見狀態](../cases/ian-design-terminology-comparison/case.md) | coverage: 未逐一驗證作者所稱首批 50 個示例；未操作複製功能、鍵盤操作與降低動效模式；未驗證與 denotes.dev 的部署關係 |
+| [Ian 設計詞彙工具：選詞後切換兩種可見狀態](../cases/ian-design-terminology-comparison/case.md) | coverage: 未逐一驗證作者所稱首批 50 個示例；未操作複製功能、鍵盤操作與降低動效模式；未驗證與 denotes.dev 的部署關係；Nov28 詞彙：影片取樣只證明可見狀態；未測就地編輯儲存、密鑰查看／複製、鍵盤、降低動效或安全性；未逐項清點作者所稱 85 個詞彙 |
 | [iOS 狀態頁示例：以大數值、區間條與明細分級](../cases/ios-status-summary-card-hierarchy/case.md) | runtime: 未執行 App 或核對系統數值 |
 | [Kami：用字級、間距與淡分隔保留內容層級](../cases/kami-content-first-document-hierarchy/case.md) | comparison: 未取得完整前後版本與閱讀測試 |
 | [遞進圓角與連續曲率：先理順嵌套，再修飾輪廓](../cases/kubai-999-004-nested-continuous-corners/case.md) | compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試 |
@@ -362,7 +376,7 @@ HackGHT 完整原帖只是日後開源預告，本次排除；Kubai `21232664176
 
 Ian 視覺層級 `2124008184063086861`（Kubai RT `2124008455245820268`）、既有 Ian 詞彙工具 `2123582654503366977`、Kubai 圖標預告 `2123750291065712709` 全部交主線。本分工未修改 hierarchy／terminology／Kubai 卡片，未新增這三項 processed_posts；後續不能因本地檔案 hash 已更新而跳過 attribution。
 
-僅更新 saved-source 台帳及兩個新案例目錄；未提交、推送或修改來源知識庫。未保存原始影片、完整提示詞或私人帳戶資料。結果與 canonical 對照見 /tmp/nov22-saved-results.json。
+僅更新 saved-source 台帳及兩個新案例目錄；未提交、推送或修改來源知識庫。未保存原始影片、完整提示詞或私人帳戶資料。逐帖 canonical 對照保留於來源 JSON。
 
 
 本日3則共用來源已與主線合併：視覺層級、既有詞彙工具及雙色圖標預告，對應2張既有卡片，沒有重複建卡。收藏來源本輪新增2張、補充2張，14則待核對；原知識庫保持唯讀。新來源台帳的重複Markdown網址已正規化為canonical URL。
@@ -399,7 +413,7 @@ Ian 視覺層級 `2124008184063086861`（Kubai RT `2124008455245820268`）、既
 
 [Kubai PWA 更新 2124901875090968996](https://x.com/Kubai087/status/2124901875090968996)：摘要提及語言切換提示、行動底部導覽與閱讀改進。來源為 X-2026-11-24.md，原始來源欄精確為「点赞」。已核對官方同ID原文並併入既有教程站卡片，processed_posts 保留本日點讚來源，不重複建卡或下載相同素材。
 
-新增三則台帳的 saved_via 保留原始「点赞」，另存逐檔 saved_via_raw，不轉寫成「點讚」。六張保留圖片均只含設計區，去除聯絡人姓名、人像、車牌、歷史與底部執行資訊；沒有保存完整提示詞、原始影片或私人帳戶資料。未修改來源知識庫，提交推送結果以 Git 紀錄為準。此為內容／素材更新，未改應用功能，使用帳本一致性、連結與圖片驗證。結果見 /tmp/nov24-saved-results.json。
+新增三則台帳的 saved_via 保留原始「点赞」，另存逐檔 saved_via_raw，不轉寫成「點讚」。六張保留圖片均只含設計區，去除聯絡人姓名、人像、車牌、歷史與底部執行資訊；沒有保存完整提示詞、原始影片或私人帳戶資料。未修改來源知識庫，提交推送結果以 Git 紀錄為準。此為內容／素材更新，未改應用功能，使用帳本一致性、連結與圖片驗證。逐帖決策保留於來源 JSON。
 
 
 2026-11-24主線核對完成：本來源新增2張，補充1張共用教程站卡片的點讚出處；新增一鍵發布缺圖候選，總計16則待查。兩則歷史候選原文可讀、媒體仍403；其餘未重試者保留原狀。來源知識庫115份SHA未變；未推進完整X帳戶覆蓋邊界。
@@ -414,7 +428,7 @@ Ian 視覺層級 `2124008184063086861`（Kubai RT `2124008455245820268`）、既
 - 歷史 `2115516478254624914`：完整原文及官方影片恢復可讀，六張取樣逐張檢視，新增 [Alma 手機 Agent](../cases/alma-mobile-agent-native-remote-views/case.md)，保存三張去除任務、路徑與內容的設計區。沒有驗證網路、加密或實際操作。
 - 歷史 `2114624187449127136`：完整原文及附圖可讀，確認是 CLI 權限及內部提示比較，無具體介面做法，不收錄、不保存提示圖片。
 
-兩則歷史 pending 各一次官方重試，均解除待查；其餘 14 則歷史 pending 未重試，加上本日文章共 15 則。共新增三張卡片、保留七張圖片，無既有卡片改寫。僅刪除本次下載的兩個暫存原始影片，歷史素材保留。未修改 KB／記憶／排程，提交與推送結果以 Git 紀錄為準。本次為案例內容與素材更新，無應用功能變動，以台帳、圖片、來源雜湊與範圍檢查驗證。結果見 `/tmp/nov25-saved-results.json`。
+兩則歷史 pending 各一次官方重試，均解除待查；其餘 14 則歷史 pending 未重試，加上本日文章共 15 則。共新增三張卡片、保留七張圖片，無既有卡片改寫。僅刪除本次下載的兩個暫存原始影片，歷史素材保留。未修改 KB／記憶／排程，提交與推送結果以 Git 紀錄為準。本次為案例內容與素材更新，無應用功能變動，以台帳、圖片、來源雜湊與範圍檢查驗證。逐帖決策保留於來源 JSON。
 
 
 ## 2026-11-26 增量檢查（saved-source 分工）
@@ -427,7 +441,7 @@ Ian 視覺層級 `2124008184063086861`（Kubai RT `2124008455245820268`）、既
 - `2124437302068011026`：完整原文與原圖 HTTP 200，圖為效能工具 README 與終端輸出，未提供本庫範圍內的具體產品介面流程，改為不收錄；不保存原圖至倉庫。
 - `2124087160907403401`：原帖仍只有文章預覽，直接文章頁 HTTP 200 但無可讀全文；維持 pending，保留原缺漏。其餘十二則 pending 未重試。
 
-總候選仍為 277，170 則收錄／合併、94 則排除、13 則待查，共引用 145 張卡片。新增一張、更新零張既有卡片；無新影片或完整提示詞。歷史來源紀錄與完整 published_at 均保留；重試前欄位快照另存 verification_history。來源知識庫、記憶與排程維持唯讀；提交與推送結果以 Git 紀錄為準。以來源 SHA、台帳計數、卡片連結、圖片實際檢視及寫入範圍驗證；無應用功能變更。結果見 `/tmp/nov26-saved-results.json`。
+總候選仍為 277，170 則收錄／合併、94 則排除、13 則待查，共引用 145 張卡片。新增一張、更新零張既有卡片；無新影片或完整提示詞。歷史來源紀錄與完整 published_at 均保留；重試前欄位快照另存 verification_history。來源知識庫、記憶與排程維持唯讀；提交與推送結果以 Git 紀錄為準。以來源 SHA、台帳計數、卡片連結、圖片實際檢視及寫入範圍驗證；無應用功能變更。逐帖決策保留於來源 JSON。
 
 
 ## 2026-11-27 增量檢查（saved-source 分工）

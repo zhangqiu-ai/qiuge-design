@@ -1,8 +1,8 @@
 ---
 title: 等待與進度回饋：依任務長短與可預期性選擇等待呈現
 tags: [feedback, ai-chat, data-display, visual]
-cards: 12
-date: 2026-11-28
+cards: 13
+date: 2026-11-29
 ---
 ## 問題
 
@@ -33,10 +33,11 @@ date: 2026-11-28
 | 多工具、多子任務的 Agent | 對話內動作行＋逐項完成回報 | [工具呼叫](../cases/agent-toolcall-inline-status-rendering/case.md) |
 | 持續進行、反覆查看的活動 | 固定槽位的小型狀態，只更新主值 | [Live Activity](../cases/live-activity-stable-micro-status/case.md) |
 | 外部服務配置後的連線檢查 | 待測試與已連線在同一模型列替換，保留重新測試；儲存與應用另列狀態 | [Codexsplit](../cases/codexsplit-provider-setup-method-groups/case.md) |
+| 多檔讀取、下載及入庫 | 逐列顯示排隊、暫停、重試與傳輸量，詳情另列處理階段 | [Captae](../cases/captae-download-queue-stage-inspector/case.md) |
 
 ## 反例與邊界
 
-- **證據強度偏低**：12 張中只有 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 是 `kind: product`，且 `missing` 註明未執行擴充；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
+- **證據強度偏低**：13 張中 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 與 [Captae](../cases/captae-download-queue-stage-inspector/case.md) 為 `kind: product`；前者未執行擴充，後者僅靜態展示與發布資料、未安裝；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
 - **裝飾動態 vs. 真實進度**：[粒子過渡](../cases/kubai-ian-prompt-to-card-morph/case.md) 是固定約 5 秒的動畫，未接真實串流；其推論認為 3–5 秒短等待顯示百分比往往不準。[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 則提醒不要把長動畫當成必要等待，短等待與減少動態應簡化過渡。推論：兩者不衝突，裝飾動態只適合時長短且不可量化的等待，不能拉長實際等待。
 - **時長上限**：粒子過渡明列不適合超過 10 秒的長任務；Beam／Orbs 不適合用無限旋轉掩蓋卡住或斷線；小鎮下載不適合進度不確定或需頻繁取消重試的任務。
 - **不該出現中間態的情境**：pi 不適合需要原子提交的交易確認；017 不適合把扣款、不可逆刪除做成樂觀更新。
@@ -71,3 +72,5 @@ date: 2026-11-28
 - [live-activity-stable-micro-status](../cases/live-activity-stable-micro-status/case.md)：固定槽位的持續狀態小元件。`concept`，未確認系統實作
 
 - [codexsplit-provider-setup-method-groups](../cases/codexsplit-provider-setup-method-groups/case.md)：模型列區分待測試與已連線，保留重測入口；供應商儲存與應用採用分開。`concept`，僅影片抽樣、未實測
+
+- [captae-download-queue-stage-inspector](../cases/captae-download-queue-stage-inspector/case.md)：讀取、傳輸及入庫分階段，逐項狀態與恢復提示並列；product，僅靜態圖與官方發布資料，未實測
