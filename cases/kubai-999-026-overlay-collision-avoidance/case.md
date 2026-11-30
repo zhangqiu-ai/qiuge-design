@@ -7,6 +7,7 @@ platforms: [web]
 tags: [navigation, feedback, accessibility]
 source: https://x.com/Kubai087/status/2127034023092605166
 date: 2026-11-29
+updated: 2026-11-30
 published_at: "2026-11-29T13:36:44+00:00"
 series: kubai-999
 episode: "026"
@@ -61,3 +62,7 @@ missing: ["verification: 僅核對官方原文、作者同串 Prompt 與影片�
 - [原帖](https://x.com/Kubai087/status/2127034023092605166)：發布 `2026-11-29T13:36:44+00:00`，第 026 期；核對完整官方 NoteTweet。
 - [作者同串 Prompt](https://x.com/Kubai087/status/2127034293885321653)：核對完整 3095 字元內容，只摘要規格，不保存整段提示詞。
 - 官方 65.7 秒影片概覽取樣後，保留約 2.5、8.5、22.5、37.5、57.5 秒的五張局部影格，去除帳號、頭像與指標名稱，未保存原始影片。
+
+### 2026-11-30 官方文章補充
+
+[作者官網第 026 期](https://vibedesign.tips/026-overlay-avoidance/)現已公開，正文與 Prompt 可讀，與先前原帖連回同一期。作者明確寫出子選單向左翻轉時，開啟動畫的 `transform-origin` 也移到靠近觸發物的一側；這點由原先的移植建議補上官方文字依據，仍未操作示範或驗證實作。文章亦區分一般頁面浮層與可覆蓋固定列的 modal，不將「避開頂欄」套成所有層級的絕對規則。

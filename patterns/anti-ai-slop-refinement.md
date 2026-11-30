@@ -1,8 +1,8 @@
 ---
 title: 減少 AI Slop 感：先收斂系統與結構，再做視覺減法
 tags: [visual, content-editing, data-display]
-cards: 16
-date: 2026-11-29
+cards: 17
+date: 2026-11-30
 ---
 
 ## 問題
@@ -47,9 +47,11 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - **系統的完整度**：kubai-layered-design-system 的作者說完整系統不是必要前提；kubai-anti-slop-product-directives 認為一次性原型先建 token 未必划算。
 - **減色不能減掉語義**：ember-dashboard-visual-subtraction 與 component-theme-propagation-review 都提醒，警示、成功與資料系列的顏色不應一律淡化或換成品牌色。
 - **不適合的情境**：品牌官網與敘事型頁面需要的文案量和表現力，與文案減法相反（kubai-anti-slop-product-directives）。不要拿這套流程硬套「高級風」（ui-visual-refinement-sequence）。
-- **證據強度**：16 張卡中只有 astryx-theme-component-contract 是 `kind: product`，而且沒有驗證各元件的可及性；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）。
+- **證據強度**：17 張卡中只有 astryx-theme-component-contract 是 `kind: product`，而且沒有驗證各元件的可及性；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）。
 
 - **比較頁不等於效果驗收**：[Ian 詞彙對照](../cases/ian-design-terminology-comparison/case.md) 的大彩色標籤、錯位按鈕可能是刻意保留的反例；不能因詞條建議減法就把示範目前狀態寫成改善結果。必要狀態仍需文字，密鑰遮罩也不代替存取控制；卡片為 concept、未操作儲存與複製。
+
+- **字體樣張的比較條件**：[六字體樣張](../cases/athrix-six-font-shared-specimens/case.md)雖共用標題與正文，底色、字重與部分間距仍不同，不能把行數或重量差異全歸因於字體。原圖授權標籤未經核驗，不作採用許可。
 
 ## 借鑑要點
 
@@ -81,3 +83,5 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - [kubai-optical-alignment-blur](../cases/kubai-optical-alignment-blur/case.md)：模糊內容後比較視覺重量，做光學對齊。`concept`，missing 不為空
 
 - [ian-design-terminology-comparison](../cases/ian-design-terminology-comparison/case.md)：同一內容以兩態比較卡片按鈕對齊、狀態標記與閱讀／編輯呈現；concept，未逐項清點或驗證互動
+
+- [athrix-six-font-shared-specimens](../cases/athrix-six-font-shared-specimens/case.md)：以共同標題、正文、字母數字符號及尺寸梯度比較英文字體；concept，背景與字重不同，授權、字體檔及中文混排未核對

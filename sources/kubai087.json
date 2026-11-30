@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
+  "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 132,
+    "case_count": 134,
     "series_cards": 26,
-    "other_cards": 106,
+    "other_cards": 108,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -79,9 +79,9 @@
     },
     "note": "999 is the series name, not a claim that 999 posts have been published.",
     "last_check": {
-      "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
+      "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
       "official_mapping_url": "https://vibedesign.tips/",
-      "maximum_explicit_issue": "025",
+      "maximum_explicit_issue": "026",
       "mapping": [
         {
           "issue": "025",
@@ -214,11 +214,11 @@
       "landing_url": "https://vibedesign.tips/",
       "landing_maximum_explicit_issue": "025",
       "latest_official_x_issue": "026",
-      "note": "官網本次仍展示025；官方X原帖及作者回覆已明確確認026，兩個來源更新節奏不同。"
+      "note": "本次官網現列026，026文章正文與完整Prompt可讀；未由未見027推斷未發布。"
     }
   },
   "media": {
-    "images": 684,
+    "images": 694,
     "videos": 58,
     "retained": "Historical source videos plus sampled frames; episodes 017/018 and carousel variants retain selected frames only."
   },
@@ -3219,14 +3219,84 @@
       "checked_at_utc": "2026-11-29T17:09:51.941730+00:00",
       "original_author": "Kubai087（分析；原始設計者未確認）",
       "reason": "預約付款卡的排程／日期／週期逐步展開，保留四張去除身份的局部影格；與泛連續性卡不同流程。"
+    },
+    "2127298649973764440": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary",
+      "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
+      "published_at": "2026-11-30T07:08:16+00:00",
+      "card": "athrix-six-font-shared-specimens",
+      "original_author": "Kubai087",
+      "reason": "Kubai引用六款英文字體共同樣張；核對全部六原圖，不將圖上授權與人氣聲明視為驗證。"
+    },
+    "2127262050686841286": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary",
+      "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
+      "published_at": "2026-11-30T04:42:50+00:00",
+      "card": "athrix-six-font-shared-specimens",
+      "original_author": "athrix_codes",
+      "reason": "athrix_codes原始字體樣張，保留原作者與六張圖片來源。"
+    },
+    "2127326522352803855": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary",
+      "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
+      "published_at": "2026-11-30T08:59:01+00:00",
+      "card": "kubai-agent-ui-review",
+      "original_author": "Kubai087",
+      "reason": "同Agent介面審查流程合併；補測試資料、響應式、i18n、引導與語義決策建議。"
+    },
+    "2127329543677788513": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary",
+      "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
+      "published_at": "2026-11-30T09:11:01+00:00",
+      "card": "kubai-agent-ui-review",
+      "original_author": "Kubai087",
+      "reason": "直接作者補充：還原樣式只是前端工作一部分。"
+    },
+    "2127145411274310103": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary",
+      "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
+      "published_at": "2026-11-29T20:59:21+00:00",
+      "card": "kubai-agent-ui-review",
+      "original_author": "benjitaylor",
+      "reason": "被引用Benji Taylor原文：設計師參與前端；未把觀點當實證。"
+    },
+    "2127295090075058573": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary",
+      "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
+      "published_at": "2026-11-30T06:54:07+00:00",
+      "card": "bonjour-2026-ai-recap",
+      "original_author": "Kubai087",
+      "reason": "Kubai公開年報示範與原作者區分，保留四張去識別影格。"
+    },
+    "2127277673181548733": {
+      "decision": "collected_or_merged",
+      "verification": "official_public_primary",
+      "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
+      "published_at": "2026-11-30T05:44:54+00:00",
+      "card": "bonjour-2026-ai-recap",
+      "original_author": "bonjour_bio",
+      "reason": "Bonjour原作者發布文字與宣傳圖核對；未執行本機會話分析或上傳。"
+    },
+    "2127383431659291041": {
+      "decision": "not_selected",
+      "verification": "official_public_primary_text",
+      "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
+      "published_at": "2026-11-30T12:45:09+00:00",
+      "reason": "實體手機支架與購物袋的購買分享，沒有App／軟體介面或設計方法，不收錄。"
     }
   },
   "public_profile_snapshot_ids": [
     "2117840330712334480",
-    "2127034023092605166",
-    "2127023128274755749",
-    "2126986207951471043",
-    "2126909999192641801"
+    "2127383431659291041",
+    "2127326522352803855",
+    "2127298649973764440",
+    "2127295090075058573"
   ],
   "repost_aliases": {
     "2120215002594587073": {
@@ -3765,6 +3835,15 @@
     "kubai-scheduled-payment-accordion-continuity": [
       "attribution: 原帖未標明原始介面設計者與產品，尚未確認",
       "verification: 僅官方影片抽樣與文字核對；未操作付款，未量測曲線、時長或驗證提交結果"
+    ],
+    "athrix-six-font-shared-specimens": [
+      "verification: 未安裝字體或核對字體檔、授權與設計者資料；樣張標示僅為原圖內容",
+      "coverage: 僅英文樣張，未驗證中文混排、fallback、字形覆蓋、載入效能與小字可讀性"
+    ],
+    "bonjour-2026-ai-recap": [
+      "僅檢視公開宣傳圖及 Kubai 公開示範影片，未登入、匯入使用資料或生成私人年報",
+      "80.248 秒影片以每 5 秒一格抽樣 16 格，另檢視 6 張原尺寸關鍵影格；非逐格或音訊檢視",
+      "未驗證指數算法、指標真實性、費用換算、鍵盤操作、減少動態效果與下載完成；公開入口無法由網頁讀取工具取得"
     ]
   },
   "next_run": [
@@ -3907,18 +3986,20 @@
     "voiceinput-fn-agent-dictation",
     "kubai-999-026-overlay-collision-avoidance",
     "kubai-reference-rating-feedback",
-    "kubai-scheduled-payment-accordion-continuity"
+    "kubai-scheduled-payment-accordion-continuity",
+    "athrix-six-font-shared-specimens",
+    "bonjour-2026-ai-recap"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
+    "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
     "status": "success_recent_sample_only",
-    "details": "官方主頁近期樣本含026、Icons0.18、偏好評星與開發心得；第三方索引仍263條，停於11月25日，未取得完整時間軸，不能宣稱Nov27–29完整覆蓋。"
+    "details": "官方近期主頁樣本可讀；三則設計來源核對，實體購物分享排除。第三方仍263條，最近項11月25日；不是完整時間軸，不推進覆蓋邊界。"
   },
   "historical_text_retry": {
-    "checked_at_utc": "2026-11-29T17:06:40.530969+00:00",
-    "003": "官方SSR無Tweet，官方oEmbed仍是截斷摘要；缺漏保留。",
-    "006": "官方SSR無Tweet，官方oEmbed仍是截斷摘要；缺漏保留。",
-    "021": "官方主帖可讀，近期頁面樣本仍無直接作者Prompt回覆；缺漏保留。",
+    "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
+    "003": "官方SSR本次仍無Tweet，全文缺漏保留。",
+    "006": "官方SSR本次仍無Tweet，全文缺漏保留。",
+    "021": "官方主帖可讀，本次仍無直接作者Prompt回覆。",
     "partial_embed_sources": {
       "003": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2FKubai087%2Fstatus%2F2115091203465290087&omit_script=1",
       "006": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2FKubai087%2Fstatus%2F2116198373040759107&omit_script=1"
@@ -3930,6 +4011,13 @@
       "verification": "public_official_article_complete_prompt_block",
       "checked_at_utc": "2026-11-21T17:05:00.185829+00:00",
       "x_reply_id_verified": false
+    },
+    "026": {
+      "url": "https://vibedesign.tips/026-overlay-avoidance/",
+      "verification": "public_official_article_and_prompt_block_read",
+      "checked_at_utc": "2026-11-30T17:05:19.468182+00:00",
+      "x_reply_id_verified": true,
+      "x_reply_id": "2127034293885321653"
     }
   }
 }

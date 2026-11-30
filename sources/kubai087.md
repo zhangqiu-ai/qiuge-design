@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **132 張卡片**：999 系列26張，其他設計參考 106 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **134 張卡片**：999 系列26張，其他設計參考 108 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-11-29（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-11-30（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -59,6 +59,8 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [六款英文字體共同樣張](../cases/athrix-six-font-shared-specimens/case.md) | visual, data-display |
+| [Bonjour 年報：逐頁故事與分享卡](../cases/bonjour-2026-ai-recap/case.md) | data-display, visual, navigation |
 | [參考評星：同時記錄1–5星與喜歡的理由](../cases/kubai-reference-rating-feedback/case.md) | collaboration, visual |
 | [預約付款：原卡片逐步展開日期與週期](../cases/kubai-scheduled-payment-accordion-continuity/case.md) | forms, visual, feedback |
 | [郵件原文與翻譯切換：保留閱讀區與頂部操作脈絡](../cases/mail-original-translation-switch/case.md) | content-editing, feedback, visual |
@@ -370,3 +372,20 @@ rg -n -F '2119359092334743735' cases sources
 | [參考評星](../cases/kubai-reference-rating-feedback/case.md) | 無評星表實例、引用影片未檢視、未取得客戶或工作坊成效 |
 
 - 另由點讚／收藏彙總發現[預約付款手風琴表單](../cases/kubai-scheduled-payment-accordion-continuity/case.md)，核對[官方原帖](https://x.com/Kubai087/status/2126884429918503170)與附片後保存四張影格；原始設計者未確認、未執行付款驗證。此卡在兩類來源共用，不重複計算實體卡片。
+
+
+## 2026-11-30：字體比較、年報與協作方法
+
+- 新增[六款英文字體共同樣張](../cases/athrix-six-font-shared-specimens/case.md)，由[Kubai 引用](https://x.com/Kubai087/status/2127298649973764440)追到[athrix_codes 原帖](https://x.com/athrix_codes/status/2127262050686841286)，六張原圖均檢視。觀察同內容、字形與尺寸梯度；授權、字體檔、中文混排與可讀性未驗證。
+- 新增[Bonjour 年報](../cases/bonjour-2026-ai-recap/case.md)，保留四張已去識別的公開示範影格。區分[原作者](https://x.com/bonjour_bio/status/2127277673181548733)與[Kubai 示範](https://x.com/Kubai087/status/2127295090075058573)，未登入或執行本機資料分析、上傳及私人年報生成；費用與人格敘事不作實測。
+- [Agent 介面審查](../cases/kubai-agent-ui-review/case.md)合併[新協作評論](https://x.com/Kubai087/status/2127326522352803855)及同串補充：測試資料探索、響應式、i18n、引導與語義決策；仍需專業工程師把關，沒有成效數據。
+- [026 浮層卡](../cases/kubai-999-026-overlay-collision-avoidance/case.md)補入[現已公開的官網文章](https://vibedesign.tips/026-overlay-avoidance/)，確認翻向時同步調整 transform-origin 的作者文字規格，仍未操作驗證。官網現列026，不能推論027尚未發布。
+- [實體支架購物分享](https://x.com/Kubai087/status/2127383431659291041)核對文字後排除。003／006官方SSR仍無Tweet，021仍無直接Prompt回覆，原缺漏保留。
+- 本來源新增2張、補充2張，保存10張圖片／影格；完整帳戶歷史仍未遍歷，第三方索引仍263條、停於11月25日。未推進全域覆蓋邊界。
+
+### 本次新增待補
+
+| 卡片 | 缺漏 |
+| --- | --- |
+| [字體樣張](../cases/athrix-six-font-shared-specimens/case.md) | 未核對字體檔與授權；未測中文混排、fallback及可讀性 |
+| [Bonjour](../cases/bonjour-2026-ai-recap/case.md) | 僅公開展示抽樣，未測生成、指標、費用、下載及可及性；入口讀取受限 |

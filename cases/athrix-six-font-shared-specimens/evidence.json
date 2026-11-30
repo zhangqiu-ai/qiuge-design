@@ -1,0 +1,40 @@
+{
+  "canonical_status_id": "2127262050686841286",
+  "source": "https://x.com/athrix_codes/status/2127262050686841286",
+  "discovery": "https://x.com/Kubai087/status/2127298649973764440",
+  "published_at": "2026-11-30T04:42:50+00:00",
+  "discovered_post_published_at": "2026-11-30T07:08:16+00:00",
+  "method": "official_ssr_and_all_six_original_pbs_images_visually_inspected",
+  "images": [
+    {
+      "file": "01-instrument-serif.jpg",
+      "original_url": "https://pbs.twimg.com/media/HYWNhZFbEAAMx0u.jpg",
+      "sha256": "4cbd5ab502bc7cfda1d19068778c318d4c8c25ac43344ee9790dd19d5a813947"
+    },
+    {
+      "file": "02-general-sans.jpg",
+      "original_url": "https://pbs.twimg.com/media/HYWNh1Fa0AA6-40.jpg",
+      "sha256": "5c80a3882ec408cc306c93e7eb981374d8aeed58bc96f81830d48362fe6e4f50"
+    },
+    {
+      "file": "03-geist.jpg",
+      "original_url": "https://pbs.twimg.com/media/HYWNiT_awAAZN53.jpg",
+      "sha256": "3ebdbdf1db24b6b54ceb35bbe9e28270af21e7463f06797e3cfdc729ca714741"
+    },
+    {
+      "file": "04-satoshi.jpg",
+      "original_url": "https://pbs.twimg.com/media/HYWNiyCakAAO4si.jpg",
+      "sha256": "761cec3f737f73cdbc4e1592e25e63a912455ba1e32697214f0c73d7640a29d7"
+    },
+    {
+      "file": "05-cal-sans.jpg",
+      "original_url": "https://pbs.twimg.com/media/HYWNjPzakAAaXR9.jpg",
+      "sha256": "0468550d5f6670f92126e4e9a8d4077e80dc7b6a79445c9926716179537f4524"
+    },
+    {
+      "file": "06-inter.jpg",
+      "original_url": "https://pbs.twimg.com/media/HYWNjrgbwAA3S4F.jpg",
+      "sha256": "354db0cd3d99e04f08e4536180be521cab350f0a138412118a15487473432ea3"
+    }
+  ]
+}
