@@ -1,0 +1,64 @@
+{
+  "checked_at_utc": "2026-12-01T17:04:28.737869+00:00",
+  "source": "https://x.com/lencx_/status/2127472614927179811",
+  "published_at_ms": 1796063972000,
+  "method": "official_public_ssr_same_id_text_and_actual_media_review",
+  "images": [
+    {
+      "file": "01-detail.jpg",
+      "sha256": "1be41499e13b7269dd5a602bd11aa694a8655a521030c6140f915ed44edb9a61",
+      "source_post": "https://x.com/lencx_/status/2127472614927179811",
+      "media_url": "https://video.twimg.com/amplify_video/2127436908615593984/vid/avc1/1280x720/yd9_5h_4PD153hCg.mp4?tag=29",
+      "source_status_id": "2127449712064172086",
+      "video_seconds": 42.25,
+      "crop": null,
+      "redacted_rectangles": [],
+      "caption": "Stepper 用同一膠囊收納減號與加號。"
+    },
+    {
+      "file": "02-detail.jpg",
+      "sha256": "9bf8f1f38d7bf739cf2328d01a746a956ba893d91c7c88dede05f713ed7e8a66",
+      "source_post": "https://x.com/lencx_/status/2127472614927179811",
+      "media_url": "https://video.twimg.com/amplify_video/2127436908615593984/vid/avc1/1280x720/yd9_5h_4PD153hCg.mp4?tag=29",
+      "source_status_id": "2127449712064172086",
+      "video_seconds": 58.5,
+      "crop": [
+        100,
+        70,
+        1220,
+        610
+      ],
+      "redacted_rectangles": [
+        [
+          0,
+          150,
+          330,
+          530
+        ]
+      ],
+      "caption": "半透明設定與用量面板疊在背景上，主要動作用實色區分；裁除提示列與示例身份。",
+      "additional_crop_top_pixels": 35
+    },
+    {
+      "file": "03-detail.jpg",
+      "sha256": "d5b94fc8323d2d8a08ef7e256c4255ac3649b1467839b32d717c9d264b064f0f",
+      "source_post": "https://x.com/kelvinzhg/status/2127449712064172086",
+      "source_status_id": "2127449712064172086",
+      "media_url": "https://video.twimg.com/amplify_video/2127436908615593984/vid/avc1/1280x720/yd9_5h_4PD153hCg.mp4?tag=29",
+      "video_seconds": 22.75,
+      "crop": [
+        300,
+        440,
+        1020,
+        650
+      ],
+      "caption": "編寫浮層底部將附件預覽與取消、發送放在同一容器內，裁除收件者與輸入文字。"
+    }
+  ],
+  "privacy": "裁除或遮蔽個人識別、完整提示詞、示例憑證及本機環境；未保存原始影片",
+  "missing": [
+    "runtime: 未安裝、測效能、對比或鍵盤"
+  ],
+  "author": "kelvinzhg",
+  "curator": "lencx_"
+}

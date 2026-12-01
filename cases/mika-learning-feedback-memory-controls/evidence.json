@@ -1,0 +1,68 @@
+{
+  "checked_at_utc": "2026-12-01T17:04:28.737869+00:00",
+  "source": "https://x.com/wangzan101/status/2127394902711345321",
+  "published_at_ms": 1796045444000,
+  "method": "official_public_ssr_same_id_text_and_actual_media_review",
+  "images": [
+    {
+      "file": "01-detail.jpg",
+      "sha256": "0f807b73db4aa9c852113e9b82279c43a86c260d82325ce81d0249b0e9cba0e8",
+      "source_post": "https://x.com/wangzan101/status/2127394902711345321",
+      "media_url": "https://video.twimg.com/amplify_video/2127394825716617218/vid/avc1/720x1588/hT0mYV-zEh19lvhl.mp4?tag=29",
+      "source_status_id": "2127394902711345321",
+      "video_seconds": 11.73655,
+      "crop": [
+        0,
+        100,
+        720,
+        600
+      ],
+      "redacted_rectangles": [],
+      "caption": "教學頁先顯示正在整理成技能。"
+    },
+    {
+      "file": "02-detail.jpg",
+      "sha256": "c79c16188960ad0cd954120e8ac082ef742846684a9f18f383f928ab5adc643d",
+      "source_post": "https://x.com/wangzan101/status/2127394902711345321",
+      "media_url": "https://video.twimg.com/amplify_video/2127394825716617218/vid/avc1/720x1588/hT0mYV-zEh19lvhl.mp4?tag=29",
+      "source_status_id": "2127394902711345321",
+      "video_seconds": 21.79645,
+      "crop": [
+        0,
+        450,
+        720,
+        1300
+      ],
+      "redacted_rectangles": [
+        [
+          25,
+          225,
+          695,
+          405
+        ]
+      ],
+      "caption": "完成頁顯示勾號、學會了，以及回對話與再教一件；遮蔽完整示例任務。"
+    },
+    {
+      "file": "03-detail.jpg",
+      "sha256": "9ae7cdae3896caeb0c580130ee2272fbbb32c517ea1e99d8920d3042fd2632f0",
+      "source_post": "https://x.com/wangzan101/status/2127394902711345321",
+      "media_url": "https://video.twimg.com/amplify_video/2127394826391871489/vid/avc1/720x1588/VRaXBEDVkw5ewQgL.mp4?tag=29",
+      "source_status_id": "2127394902711345321",
+      "video_seconds": 24.48,
+      "crop": [
+        0,
+        700,
+        720,
+        1420
+      ],
+      "redacted_rectangles": [],
+      "caption": "五個記憶開關分開描述讀寫、原話、歸納、技能與任務歷史。"
+    }
+  ],
+  "privacy": "裁除或遮蔽個人識別、完整提示詞、示例憑證及本機環境；未保存原始影片",
+  "missing": [
+    "media: 同帖兩張靜態宣傳圖回應403，未保留；六段影片已各檢視四張取樣",
+    "runtime: 未驗證實機操作、記憶權限與資料刪除"
+  ]
+}

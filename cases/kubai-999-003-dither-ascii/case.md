@@ -7,10 +7,11 @@ platforms: [web]
 tags: [visual, forms]
 source: https://x.com/Kubai087/status/2115091203465290087
 date: 2026-11-11
+updated: 2026-12-01
 published_at: '2026-10-27T14:40:14Z'
 series: kubai-999
 episode: '003'
-missing: ["primary-full-text: 官方完整長文暫不可讀，細節以 FxTwitter 展開內容補充"]
+missing: ["primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證"]
 ---
 
 ## 問題
@@ -49,3 +50,10 @@ FxTwitter 補充文字把兩者拆開解釋：ASCII 依每格亮度選擇疏密�
 ## 相關實作
 
 另見[先生成影片再轉 ASCII 的首頁動效流程](../kubai-video-to-ascii-animation/case.md)，這是 imperry 的實作回饋，由 Kubai 引用稱讚；不把它當成本篇作者的效果測試。
+
+
+## 2026-12-01 官方網站補核
+
+[作者官網文章](https://vibedesign.tips/003-ascii-dither/)的正文已讀。官網明確區分 ASCII 的亮度到字元映射與 Dither 的 Bayer 閾值處理，並列同一滑桿在兩種效果中對應不同參數；切換效果時各自保留設定。這為既有卡片的參數分組補上作者網站依據，未執行濾鏡或驗證效能。
+
+X 官方逐帖頁面本次仍未提供 Tweet payload；官網是作者目前發布的設計說明，不推定與原帖全文或當年版本逐字相同，保留原帖全文缺漏。

@@ -1,0 +1,51 @@
+{
+  "checked_at_utc": "2026-12-01T17:04:28.737869+00:00",
+  "source": "https://x.com/I_am_oil_oil/status/2127375917425254651",
+  "published_at_ms": 1796040918000,
+  "method": "official_public_ssr_same_id_text_and_actual_media_review",
+  "images": [
+    {
+      "file": "01-detail.jpg",
+      "sha256": "ff8aa4e1163deb3faf1262851c8d5043a2889e08671cb6db240b01dccf983615",
+      "source_post": "https://x.com/I_am_oil_oil/status/2127375917425254651",
+      "media_url": "https://video.twimg.com/amplify_video/2127375604060426241/vid/avc1/1280x720/pnV0uBEsLfdhkusQ.mp4?tag=29",
+      "source_status_id": "2127375917425254651",
+      "video_seconds": 1.7515999999999998,
+      "crop": null,
+      "redacted_rectangles": [],
+      "caption": "加入按鈕在原位切換成綠色勾號與 Added，左側保留原版本對照。"
+    },
+    {
+      "file": "02-detail.jpg",
+      "sha256": "955b205a0277d07c91fb0ab074e201ae230eee43792eabcb2d45e3657ed4e75f",
+      "source_post": "https://x.com/I_am_oil_oil/status/2127375917425254651",
+      "media_url": "https://video.twimg.com/amplify_video/2127375604060426241/vid/avc1/1280x720/pnV0uBEsLfdhkusQ.mp4?tag=29",
+      "source_status_id": "2127375917425254651",
+      "video_seconds": 6.130599999999999,
+      "crop": null,
+      "redacted_rectangles": [],
+      "caption": "Shopping Bag 從商品頁右側展開，保留商品背景與結帳入口。"
+    },
+    {
+      "file": "03-detail.jpg",
+      "sha256": "51f099b59905e92642a0a79e84b0c58055fe7a28f07c410150cb6aa2a7266ab0",
+      "source_post": "https://x.com/I_am_oil_oil/status/2127375917425254651",
+      "media_url": "https://video.twimg.com/amplify_video/2127375604060426241/vid/avc1/1280x720/pnV0uBEsLfdhkusQ.mp4?tag=29",
+      "source_status_id": "2127375917425254651",
+      "video_seconds": 11.385399999999999,
+      "crop": [
+        30,
+        220,
+        420,
+        660
+      ],
+      "redacted_rectangles": [],
+      "caption": "卡片物理示範的封面選擇區，僅保留不含示例卡號的部分。"
+    }
+  ],
+  "privacy": "裁除或遮蔽個人識別、完整提示詞、示例憑證及本機環境；未保存原始影片",
+  "missing": [
+    "runtime: 未操作官網、驗證提交、鍵盤或降低動效",
+    "motion: 影片取樣未量測時長、曲線或中斷行為"
+  ]
+}

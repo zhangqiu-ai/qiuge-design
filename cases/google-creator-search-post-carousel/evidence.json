@@ -1,0 +1,39 @@
+{
+  "source": {
+    "id": "2127730573842252245",
+    "url": "https://x.com/Kubai087/status/2127730573842252245",
+    "author": "Kubai087",
+    "publishedAt": "2026-12-01T11:44:34+00:00",
+    "text": "今天看到好多人都在说  Google 的创作者页面，要求粉丝过万，我也去申请了下\n\n好处是在搜索流里面有一个独特的组件，并且能一键看到所有的平台精华帖\n\nhttps://t.co/bftYx54AqU https://t.co/muMHYBQpGo",
+    "media": [
+      {
+        "type": "photo",
+        "source": "https://pbs.twimg.com/media/HYc3rDcasAAE0AL.jpg"
+      },
+      {
+        "type": "photo",
+        "source": "https://pbs.twimg.com/media/HYc3rDcagAA7OAz.jpg"
+      }
+    ],
+    "verified": "X official SSR via /tmp/qiuge-nov29/fetch.py",
+    "decision": "selected",
+    "case": "cases/google-creator-search-post-carousel/case.md",
+    "patternmatches": [],
+    "gaps": [
+      "No interactive acceptance; source screenshots only",
+      "Eligibility claim not verified; second screenshot not retained because account identity and follower data visible"
+    ]
+  },
+  "files": [
+    {
+      "path": "cases/google-creator-search-post-carousel/01-search-posts.png",
+      "sha256": "0f680d2539c6181cef8a57fc225a8a47fd9a9ec840e5088c85e0616ee1a8fe17",
+      "size": [
+        532,
+        532
+      ]
+    }
+  ],
+  "privacy": "Design crop excludes account identity, follower data and attribution footer; no complete prompts",
+  "verification": "Original media and final crops visually inspected; no product execution"
+}

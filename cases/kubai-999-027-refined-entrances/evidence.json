@@ -1,0 +1,111 @@
+{
+  "source": "https://x.com/Kubai087/status/2127553264422129781",
+  "method": "official_SSR_NoteTweet_and_direct_author_Prompt_plus_video_sample",
+  "video_duration_seconds": 37.933,
+  "playback_note": "示範切換1x/0.25x且重播；影格秒數不是實際動畫時長。",
+  "frames": [
+    {
+      "file": "01-menu.png",
+      "seconds": 3,
+      "crop_xyxy": [
+        0,
+        0,
+        720,
+        900
+      ],
+      "redacted_original_xyxy": [
+        662,
+        170,
+        720,
+        201
+      ],
+      "sha256": "83a04ec74ad346d8833beafda0f41d62471aa12f4d5accfa7537d4197b10edf4"
+    },
+    {
+      "file": "02-submenu.png",
+      "seconds": 13,
+      "crop_xyxy": [
+        0,
+        0,
+        720,
+        900
+      ],
+      "redacted_original_xyxy": [
+        607,
+        331,
+        669,
+        361
+      ],
+      "sha256": "6926c22f8efc3b5a89388a2a76d440b28434f580f504745723ecc2190fff269a"
+    },
+    {
+      "file": "03-panel.png",
+      "seconds": 18.5,
+      "crop_xyxy": [
+        0,
+        0,
+        720,
+        900
+      ],
+      "redacted_original_xyxy": [
+        580,
+        171,
+        641,
+        201
+      ],
+      "sha256": "1e617e4e800dde5df049467add842401c89a6b806d716450789c08eea11f3451"
+    },
+    {
+      "file": "04-preview.png",
+      "seconds": 26,
+      "crop_xyxy": [
+        0,
+        0,
+        720,
+        900
+      ],
+      "redacted_original_xyxy": [
+        333,
+        325,
+        395,
+        355
+      ],
+      "sha256": "b7bea29c95e910a2f33657901647877b1102d62503a83f332b76e1134669222f"
+    },
+    {
+      "file": "05-toolbar-opening.png",
+      "seconds": 33.6,
+      "crop_xyxy": [
+        0,
+        0,
+        720,
+        900
+      ],
+      "redacted_original_xyxy": [
+        334,
+        411,
+        395,
+        441
+      ],
+      "sha256": "a5292677acabc0bb765de51cce42f72568e419c63ce994cf2af854087980aa79"
+    },
+    {
+      "file": "06-toolbar-complete.png",
+      "seconds": 35,
+      "crop_xyxy": [
+        0,
+        0,
+        720,
+        900
+      ],
+      "redacted_original_xyxy": [
+        334,
+        411,
+        395,
+        441
+      ],
+      "sha256": "c914db5a482efc5184da5a4893cfd41334b93eb77952650ee1b5e151a076c0e8"
+    }
+  ],
+  "published_at": "2026-12-01T00:00:00+00:00"
+}

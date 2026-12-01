@@ -1,8 +1,8 @@
 ---
 title: 等待與進度回饋：依任務長短與可預期性選擇等待呈現
 tags: [feedback, ai-chat, data-display, visual]
-cards: 13
-date: 2026-11-29
+cards: 15
+date: 2026-12-01
 ---
 ## 問題
 
@@ -37,7 +37,7 @@ date: 2026-11-29
 
 ## 反例與邊界
 
-- **證據強度偏低**：13 張中 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 與 [Captae](../cases/captae-download-queue-stage-inspector/case.md) 為 `kind: product`；前者未執行擴充，後者僅靜態展示與發布資料、未安裝；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
+- **證據強度偏低**：15 張中 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 與 [Captae](../cases/captae-download-queue-stage-inspector/case.md) 及 [Mika](../cases/mika-learning-feedback-memory-controls/case.md) 為 `kind: product`；pi未執行擴充、Captae未安裝，Mika未驗證實際技能保存；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
 - **裝飾動態 vs. 真實進度**：[粒子過渡](../cases/kubai-ian-prompt-to-card-morph/case.md) 是固定約 5 秒的動畫，未接真實串流；其推論認為 3–5 秒短等待顯示百分比往往不準。[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 則提醒不要把長動畫當成必要等待，短等待與減少動態應簡化過渡。推論：兩者不衝突，裝飾動態只適合時長短且不可量化的等待，不能拉長實際等待。
 - **時長上限**：粒子過渡明列不適合超過 10 秒的長任務；Beam／Orbs 不適合用無限旋轉掩蓋卡住或斷線；小鎮下載不適合進度不確定或需頻繁取消重試的任務。
 - **不該出現中間態的情境**：pi 不適合需要原子提交的交易確認；017 不適合把扣款、不可逆刪除做成樂觀更新。
@@ -74,3 +74,7 @@ date: 2026-11-29
 - [codexsplit-provider-setup-method-groups](../cases/codexsplit-provider-setup-method-groups/case.md)：模型列區分待測試與已連線，保留重測入口；供應商儲存與應用採用分開。`concept`，僅影片抽樣、未實測
 
 - [captae-download-queue-stage-inspector](../cases/captae-download-queue-stage-inspector/case.md)：讀取、傳輸及入庫分階段，逐項狀態與恢復提示並列；product，僅靜態圖與官方發布資料，未實測
+
+- [mika-learning-feedback-memory-controls](../cases/mika-learning-feedback-memory-controls/case.md)：技能整理中到學會確認提供下一步，另列持續記憶開關；product，完成標記不是保存驗收
+
+- [oil-motion-feedback-continuous-cart](../cases/oil-motion-feedback-continuous-cart/case.md)：加入商品的確認留在原按鈕，狀態與後續購物袋分開；concept，未驗證真實提交

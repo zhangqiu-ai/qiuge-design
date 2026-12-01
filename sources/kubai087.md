@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **134 張卡片**：999 系列26張，其他設計參考 108 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **138 張卡片**：999 系列27張，其他設計參考 111 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-11-30（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-01（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -53,12 +53,16 @@
 | 024 | [999 小技巧 024：讓點陣等待連到圖片揭示](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) | [X](https://x.com/Kubai087/status/2125220063301271808) |
 | 025 | [999 小技巧 025：依意圖調整懸停與切換延時](../cases/kubai-999-025-hover-timing/case.md) | [X](https://x.com/Kubai087/status/2125741330328391991) |
 | 026 | [枯白 026：浮層先避邊、再限高，保留內容與操作入口](../cases/kubai-999-026-overlay-collision-avoidance/case.md) | [X](https://x.com/Kubai087/status/2127034023092605166) |
+| 027 | [枯白027：分開入場的方向、表面、內容與背景節奏](../cases/kubai-999-027-refined-entrances/case.md) | [X](https://x.com/Kubai087/status/2127553264422129781) |
 
 
 ## 其他設計卡片
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [Matteo流體訊息氣泡](../cases/matteo-fluid-expandable-message-bubbles/case.md) | visual, data-display, feedback |
+| [Google 創作者搜尋卡](../cases/google-creator-search-post-carousel/case.md) | data-display, navigation |
+| [Translate 圖示對照](../cases/google-translate-layered-icon-comparison/case.md) | visual |
 | [六款英文字體共同樣張](../cases/athrix-six-font-shared-specimens/case.md) | visual, data-display |
 | [Bonjour 年報：逐頁故事與分享卡](../cases/bonjour-2026-ai-recap/case.md) | data-display, visual, navigation |
 | [參考評星：同時記錄1–5星與喜歡的理由](../cases/kubai-reference-rating-feedback/case.md) | collaboration, visual |
@@ -197,9 +201,9 @@
 | [Jackywine：以使用者回覆控制早報的漸進式披露](../cases/jackywine-progressive-disclosure-briefing/case.md) | images: 影片含個人筆記與對話，已檢視但不保存畫面；verification: 短片不能驗證未回覆時停止推送的實際行為 |
 | [Katya 圖示作品網站：網格探索、外觀切換與雙欄詳情](../cases/katya-icon-portfolio-appearance-detail/case.md) | live-site: 來源未附網站網址，未驗證正式上線、鍵盤及行動版操作；implementation: 未取得 Icon Composer 原檔或網站程式，tinted 製法僅由作者回覆確認 |
 | [網頁基礎修整：先理字級與留白，再刪裝飾和換照片](../cases/kev-type-spacing-design-baselines/case.md) | implementation: 未取得可執行頁面或樣式檔，無法驗證精確字級、間距及字重；validation: 作者示範沒有可用性、轉換率或可及性成效資料 |
-| [ASCII 與 Dither：只調圖像質感，保留登入內容](../cases/kubai-999-003-dither-ascii/case.md) | primary-full-text: 官方完整長文暫不可讀，細節以 FxTwitter 展開內容補充 |
+| [ASCII 與 Dither：只調圖像質感，保留登入內容](../cases/kubai-999-003-dither-ascii/case.md) | primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證 |
 | [遞進圓角與連續曲率：先理順嵌套，再修飾輪廓](../cases/kubai-999-004-nested-continuous-corners/case.md) | compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試 |
-| [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | primary-full-text: 官方完整長文暫不可讀，細節以 FxTwitter 展開內容補充 |
+| [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證 |
 | [999 小技巧 010：分層建立液態玻璃材質](../cases/kubai-999-010-liquid-glass/case.md) | prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt |
 | [枯白 012：讓訊息材質與對話動效使用同一套語言](../cases/kubai-999-012-message-bubble/case.md) | prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt |
 | [枯白 019：讓捲動進度驅動五種卡片互動](../cases/kubai-999-019-scroll-driven-cards/case.md) | runtime: 僅核對官方文字與示範影片，未操作實際捲動、回捲、手機版或 Reduce motion；未測效能；product: 作者教學示範，未確認畫面中的 lowlight.fm 為已上線產品 |
@@ -389,3 +393,23 @@ rg -n -F '2119359092334743735' cases sources
 | --- | --- |
 | [字體樣張](../cases/athrix-six-font-shared-specimens/case.md) | 未核對字體檔與授權；未測中文混排、fallback及可讀性 |
 | [Bonjour](../cases/bonjour-2026-ai-recap/case.md) | 僅公開展示抽樣，未測生成、指標、費用、下載及可及性；入口讀取受限 |
+
+
+## 2026-12-01：027入場節奏與兩種視覺參考
+
+- 新增[027入場節奏](../cases/kubai-999-027-refined-entrances/case.md)：[原帖](https://x.com/Kubai087/status/2127553264422129781)、[直接作者Prompt](https://x.com/Kubai087/status/2127571505987162195)與[官網正文](https://vibedesign.tips/027-elastic-entrances/)均可讀；六張影格區分選單、子選單、搜尋面板、預覽與工具列。作者自引用合併同卡，慢放／預設值不是實測結果。
+- 新增[Google創作者搜尋卡](../cases/google-creator-search-post-carousel/case.md)：橫向內容樣本與完整資料入口分層；資格門檻與互動未驗證，截圖去除帳號。
+- 新增[Translate圖示對照](../cases/google-translate-layered-icon-comparison/case.md)：原圖發布者與設計者分開，保留新版發布狀態未核實的缺漏；僅比較雙字形、疊片與折角。
+- tonal icons引用評論核對原文與五張影片取樣後不收錄：僅宣傳網格，沒有新增操作流程；不對相似性、原創性或法律作定論。
+- 歷史[003](../cases/kubai-999-003-dither-ascii/case.md)與[006](../cases/kubai-999-006-book-card/case.md)補核作者官網正文；006倒序收起與占位有官方依據，X原帖全文仍不可讀，不能當逐字恢復。021仍缺直接Prompt回覆。
+- 本來源新增4張（含收藏來源共用氣泡卡）、補充2張，14張新圖片／影格；索引仍263條、停於11月25日，保持完整歷史未完成與全域邊界=null。官網明列027，不能由未見028宣稱未發布。
+
+### 新卡待補
+
+| 卡片 | 缺漏 |
+| --- | --- |
+| [027](../cases/kubai-999-027-refined-entrances/case.md) | 未實測互動、時序、焦點、鍵盤及reduced-motion |
+| [搜尋卡](../cases/google-creator-search-post-carousel/case.md) | 未操作輪播及外跳；資格未核對 |
+| [圖示對照](../cases/google-translate-layered-icon-comparison/case.md) | 官方發布、設計者與實機辨識未核實 |
+
+- 收藏來源補查[Kubai引用](https://x.com/Kubai087/status/2127454896228364693)，追到[matteodotsui原帖](https://x.com/matteodotsui/status/2127423983351922744)，新增[流體訊息氣泡](../cases/matteo-fluid-expandable-message-bubbles/case.md)與六張去識別影格；僅視覺探索，未確認手勢、排序或正式產品。兩來源共用同卡。

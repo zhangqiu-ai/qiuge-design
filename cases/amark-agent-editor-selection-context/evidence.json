@@ -1,0 +1,29 @@
+{
+  "checked_at_utc": "2026-12-01T17:04:28.737869+00:00",
+  "source": "https://x.com/Arcadia_Bao/status/2126931638957609300",
+  "published_at_ms": 1795934993000,
+  "method": "official_public_ssr_same_id_text_and_actual_media_review",
+  "images": [
+    {
+      "file": "01-detail.jpg",
+      "sha256": "3cbad6c8322ad622352568b76d6dda60426054c265957af1f76c25c311e1b78e",
+      "source_post": "https://x.com/Arcadia_Bao/status/2126931638957609300",
+      "media_url": "https://pbs.twimg.com/media/HYRduCFbEAA4diJ.jpg",
+      "source_status_id": "2126931638957609300",
+      "video_seconds": null,
+      "crop": [
+        640,
+        30,
+        1195,
+        800
+      ],
+      "redacted_rectangles": [],
+      "caption": "文件側保留局部操作、固定引用與選區狀態，裁除完整 Agent 提示與會話列表。"
+    }
+  ],
+  "privacy": "裁除或遮蔽個人識別、完整提示詞、示例憑證及本機環境；未保存原始影片",
+  "missing": [
+    "runtime: 未執行引用、改寫、同步或撤銷",
+    "claim: 作者附圖宣稱同步不打架，未驗證同步正確性"
+  ]
+}

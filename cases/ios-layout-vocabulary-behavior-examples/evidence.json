@@ -1,0 +1,68 @@
+{
+  "checked_at_utc": "2026-12-01T17:04:28.737869+00:00",
+  "source": "https://x.com/awe0_io/status/2127232963733770726",
+  "published_at_ms": 1796006835000,
+  "method": "official_public_ssr_same_id_text_and_actual_media_review",
+  "images": [
+    {
+      "file": "01-detail.jpg",
+      "sha256": "b63bb6b626c04f74ae5250136158041f25accfdaf5d9c66a73ec3e3bc5cd8180",
+      "source_post": "https://x.com/awe0_io/status/2127232963733770726",
+      "media_url": "https://video.twimg.com/amplify_video/2127232935023845376/vid/avc1/960x720/4h163GoEBHhf-F7y.mp4?tag=29",
+      "source_status_id": "2127232963733770726",
+      "video_seconds": 1.2000000000000002,
+      "crop": [
+        28,
+        105,
+        635,
+        385
+      ],
+      "redacted_rectangles": [],
+      "caption": "Quick Actions 與 Wallet Stack 的起始狀態並排，裁除表單與聊天個資。"
+    },
+    {
+      "file": "02-detail.jpg",
+      "sha256": "476e1997117066a04158329ca736dab768ff113b0fbf7b9e4fb34c9afce97350",
+      "source_post": "https://x.com/awe0_io/status/2127232963733770726",
+      "media_url": "https://video.twimg.com/amplify_video/2127232935023845376/vid/avc1/960x720/4h163GoEBHhf-F7y.mp4?tag=29",
+      "source_status_id": "2127232963733770726",
+      "video_seconds": 7.800000000000001,
+      "crop": [
+        28,
+        105,
+        635,
+        385
+      ],
+      "redacted_rectangles": [],
+      "caption": "同一組格子呈現選單展開與單張卡片抬起。",
+      "additional_redaction_output_xyxy": [
+        [
+          420,
+          201,
+          451,
+          221
+        ]
+      ]
+    },
+    {
+      "file": "03-detail.jpg",
+      "sha256": "7d6912ec76e6d87c4cea9fb9af26fbbd80f127c09a115f2710303599425ce0af",
+      "source_post": "https://x.com/awe0_io/status/2127232963733770726",
+      "media_url": "https://video.twimg.com/amplify_video/2127232935023845376/vid/avc1/960x720/4h163GoEBHhf-F7y.mp4?tag=29",
+      "source_status_id": "2127232963733770726",
+      "video_seconds": 4.199999999999999,
+      "crop": [
+        330,
+        395,
+        640,
+        700
+      ],
+      "redacted_rectangles": [],
+      "caption": "Photo Grid 示範放大到單張照片。"
+    }
+  ],
+  "privacy": "裁除或遮蔽個人識別、完整提示詞、示例憑證及本機環境；未保存原始影片",
+  "missing": [
+    "runtime: 未執行示範，未確認 Apple 原生實作與鍵盤行為"
+  ]
+}

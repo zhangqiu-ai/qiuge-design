@@ -1,0 +1,44 @@
+{
+  "source": {
+    "id": "2127712504474440117",
+    "url": "https://x.com/Kubai087/status/2127712504474440117",
+    "author": "Kubai087",
+    "publishedAt": "2026-12-01T10:32:46+00:00",
+    "text": "图标设计语言逐步进入新时代了",
+    "media": [],
+    "verified": "X official SSR via /tmp/qiuge-nov29/fetch.py",
+    "decision": "selected",
+    "case": "cases/google-translate-layered-icon-comparison/case.md",
+    "patternmatches": [],
+    "gaps": [
+      "No interactive acceptance; source screenshots only",
+      "Google release not independently verified; image publisher is not established designer"
+    ],
+    "original": {
+      "id": "2127646015654408498",
+      "url": "https://x.com/applefiles_/status/2127646015654408498",
+      "author": "applefiles_",
+      "publishedAt": "2026-12-01T06:08:34+00:00",
+      "text": "Google Translate gets a new app icon on iOS https://t.co/e2jy3LI8jn",
+      "media": [
+        {
+          "type": "photo",
+          "source": "https://pbs.twimg.com/media/HYbqxdubQAA9NZF.jpg"
+        }
+      ],
+      "verified": "X official SSR via /tmp/qiuge-nov29/fetch.py"
+    }
+  },
+  "files": [
+    {
+      "path": "cases/google-translate-layered-icon-comparison/01-old-new.png",
+      "sha256": "fb48621087b66ccf7c61867af42791654fa2b30ce00a38ca58269be06a01c273",
+      "size": [
+        1020,
+        500
+      ]
+    }
+  ],
+  "privacy": "Design crop excludes account identity, follower data and attribution footer; no complete prompts",
+  "verification": "Original media and final crops visually inspected; no product execution"
+}

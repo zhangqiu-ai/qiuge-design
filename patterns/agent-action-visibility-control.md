@@ -1,13 +1,13 @@
 ---
 title: Agent 動作的可見與可控：工具狀態、提問、批准與風險確認
 tags: [ai-chat, feedback, permissions]
-cards: 13
-date: 2026-11-28
+cards: 16
+date: 2026-12-01
 ---
 
 ## 問題
 
-Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改共用的工作物。使用者需要知道它正在做什麼、做完了哪些、哪裡需要自己決定，也要能在有外部後果的動作前喊停，同時不讓 Agent 搶走自己的前景工作。13 張卡片中只有 4 張是 `kind: product`，其餘是概念稿、元件示範或文字建議，大多也沒有驗證過實際執行行為。
+Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改共用的工作物。使用者需要知道它正在做什麼、做完了哪些、哪裡需要自己決定，也要能在有外部後果的動作前喊停，同時不讓 Agent 搶走自己的前景工作。16 張卡片中只有 6 張是 `kind: product`，其餘是概念稿、元件示範或文字建議，大多也沒有驗證過實際執行行為。
 
 ## 共通做法
 
@@ -34,6 +34,8 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 | 開發中需要對照實際結果 | 對話旁內嵌小型預覽 | [Codex 內嵌預覽](../cases/codex-inline-browser-task-preview/case.md) |
 | Agent 與人同時使用電腦或瀏覽器 | 第二游標與目標外框；任務命名的背景分頁組 | [Bridge](../cases/bridge-background-agent-separate-cursor/case.md)、[Kaze](../cases/kubai-kaze-nondisruptive-browser/case.md) |
 | 使用者不在線 | 依 P0／P1／一般分級選擇通知通道 | [通知分級](../cases/agent-notification-severity-routing/case.md) |
+| 選擇委派角色 | 名冊和選單並列職責、模型、工具及只讀標記 | [角色名冊](../cases/agent-role-roster-mention-picker/case.md) |
+| 從操作學習與持續記憶 | 整理中、學會確認、不同資料用途開關分開 | [Mika](../cases/mika-learning-feedback-memory-controls/case.md) |
 
 ## 反例與邊界
 
@@ -43,7 +45,11 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 - **背景隔離未經驗證**：Bridge 的作者自己說第二游標只是視覺表達，而且不是所有 App 都適用（[Bridge](../cases/bridge-background-agent-separate-cursor/case.md)）。Kaze 分開分頁也不代表帳戶、權限或資料隔離（[Kaze](../cases/kubai-kaze-nondisruptive-browser/case.md)）。
 - **通知分級可能造成騷擾**：原帖沒有定義分級規則和升級超時。不要把每次進度更新都升級成電話（[通知分級](../cases/agent-notification-severity-routing/case.md)）。
 - **不需要時別用**：單步即時回答不需要動作記錄；選項之間沒有實質差異時不要提問；只有一個簡單改動時不需要提案表。
-- **證據強度**：9 張是 `kind: concept`，只有 AndroMeld、Palmier Pro、Dashi Taskboard、Kaze 是 `product`。[通知分級](../cases/agent-notification-severity-routing/case.md)與[修改方案比較表](../cases/codex-change-proposal-comparison-table/case.md)只有文字，沒有附圖。Beautiful UI、Peek UI、Codex 規劃提問、Codex 內嵌預覽、Bridge 與 Dashi 的 `missing` 都記著互動或執行行為未驗證。所有「降低不確定性」「更易掃讀」的說法都是卡片中的推論，沒有使用者研究或數據支持。
+- **證據強度**：10 張是 `kind: concept`，AndroMeld、Palmier Pro、Dashi Taskboard、Kaze、Mika 與 Lumimax 是 `product`；Mika僅公開展示，未測記憶權限或刪除。[通知分級](../cases/agent-notification-severity-routing/case.md)與[修改方案比較表](../cases/codex-change-proposal-comparison-table/case.md)只有文字，沒有附圖。Beautiful UI、Peek UI、Codex 規劃提問、Codex 內嵌預覽、Bridge 與 Dashi 的 `missing` 都記著互動或執行行為未驗證。所有「降低不確定性」「更易掃讀」的說法都是卡片中的推論，沒有使用者研究或數據支持。
+
+- **標籤不等於權限或能力證明**：[角色名冊](../cases/agent-role-roster-mention-picker/case.md)的只讀標記尚未驗證實際限制；[Mika](../cases/mika-learning-feedback-memory-controls/case.md)的學會確認與記憶開關也不證明技能保存、讀寫範圍或資料已刪除。
+
+- **引用可見不等於來源已可追溯**：[Lumimax](../cases/lumimax-cross-document-citation-comparison/case.md)把來源位置、口徑與引用編號放回回答，但尚未測點開後是否定位正確，也未驗證文件內容或數值；不能用引用樣式代替結果正確性。
 
 ## 借鑑要點
 
@@ -72,3 +78,8 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 - [palmier-agent-editable-timeline](../cases/palmier-agent-editable-timeline/case.md)：Agent 成果落在可檢查的剪輯時間線與局部 AI Edit。product
 - [dashi-taskboard-agent-status-columns](../cases/dashi-taskboard-agent-status-columns/case.md)：用狀態欄看板掃描多個 Agent 任務。product，`missing` 未驗證同步
 - [agent-notification-severity-routing](../cases/agent-notification-severity-routing/case.md)：依 P0／P1／一般分級選擇通知通道。concept，僅有文字
+
+- [agent-role-roster-mention-picker](../cases/agent-role-roster-mention-picker/case.md)：角色職責、模型、工具與只讀標記並列；concept，未驗證調度與權限
+- [mika-learning-feedback-memory-controls](../cases/mika-learning-feedback-memory-controls/case.md)：技能整理、完成與記憶資料用途開關分開；product，未實測保存或刪除
+
+- [lumimax-cross-document-citation-comparison](../cases/lumimax-cross-document-citation-comparison/case.md)：回答把來源欄與引用編號帶到比較表，作為可檢查成果的邊界補充；product，未驗證引用定位或正確性

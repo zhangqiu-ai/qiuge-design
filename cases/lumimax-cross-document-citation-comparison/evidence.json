@@ -1,0 +1,61 @@
+{
+  "checked_at_utc": "2026-12-01T17:04:28.737869+00:00",
+  "source": "https://x.com/xiaohu/status/2123645210697884105",
+  "published_at_ms": 1795151448000,
+  "method": "official_public_ssr_same_id_text_and_actual_media_review",
+  "images": [
+    {
+      "file": "01-detail.jpg",
+      "sha256": "ad49b67f453356ee96b1bd368beebfa4cea2e15c10dce15df19bff16de1e8903",
+      "source_post": "https://x.com/xiaohu/status/2123645210697884105",
+      "media_url": "https://video.twimg.com/amplify_video/2123643503939026944/vid/avc1/720x888/z5mLKrUPKIZY5D7z.mp4?tag=29",
+      "source_status_id": "2123645213025726917",
+      "video_seconds": 1.9166,
+      "crop": [
+        45,
+        365,
+        690,
+        888
+      ],
+      "redacted_rectangles": [],
+      "caption": "比較表把口徑、來源位置與數值放在同一列，數值旁附引用編號。"
+    },
+    {
+      "file": "02-detail.jpg",
+      "sha256": "c3a1342d611828c18baa442bc64556e024eadf2403b20ff3f6f872ade6fc5348",
+      "source_post": "https://x.com/xiaohu/status/2123645210697884105",
+      "media_url": "https://video.twimg.com/amplify_video/2123643503939026944/vid/avc1/720x888/z5mLKrUPKIZY5D7z.mp4?tag=29",
+      "source_status_id": "2123645213025726917",
+      "video_seconds": 6.7081,
+      "crop": [
+        45,
+        110,
+        690,
+        680
+      ],
+      "redacted_rectangles": [],
+      "caption": "回答延續三列比較表，列出各口徑的來源位置、數值與引用編號。"
+    },
+    {
+      "file": "03-detail.jpg",
+      "sha256": "68a202208f8cc0b1c24d340da841748ed9bd21f41387c60b5c4371df6e4220b4",
+      "source_post": "https://x.com/xiaohu/status/2123645210697884105",
+      "media_url": "https://video.twimg.com/amplify_video/2123643503939026944/vid/avc1/720x888/z5mLKrUPKIZY5D7z.mp4?tag=29",
+      "source_status_id": "2123645213025726917",
+      "video_seconds": 12.4579,
+      "crop": [
+        45,
+        40,
+        690,
+        880
+      ],
+      "redacted_rectangles": [],
+      "caption": "差異拆成逐項調整列表，各項附近保留引用編號。"
+    }
+  ],
+  "privacy": "裁除或遮蔽個人識別、完整提示詞、示例憑證及本機環境；未保存原始影片",
+  "missing": [
+    "runtime: 未測引用點開、原文定位、上傳、衝突檢測或知識庫正確性",
+    "scope: 僅核對續帖影片四張取樣；其餘功能宣稱非驗收"
+  ]
+}

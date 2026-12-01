@@ -1,0 +1,184 @@
+{
+  "author": "matteodotsui",
+  "source": "https://x.com/matteodotsui/status/2127423983351922744",
+  "publishedAt": "2026-11-30T15:26:17+00:00",
+  "quote": {
+    "author": "Kubai087",
+    "url": "https://x.com/Kubai087/status/2127454896228364693",
+    "publishedAt": "2026-11-30T17:29:08+00:00"
+  },
+  "provenance": "Main-fetched official X SSR JSON /tmp/qiuge-nov29/2127454896228364693.json; explicit quoted_tweet_results canonical ID matched",
+  "source_video": "https://video.twimg.com/amplify_video/2127423937982164992/vid/avc1/720x900/jROjTyfEnU546H7l.mp4?tag=29",
+  "duration_ms": 8993,
+  "media": [
+    {
+      "path": "cases/matteo-fluid-expandable-message-bubbles/01-state.png",
+      "seconds": 0,
+      "crop": [
+        375,
+        370,
+        540,
+        495
+      ],
+      "redactions": [
+        [
+          410,
+          411,
+          497,
+          457
+        ]
+      ],
+      "sha256": "cb902a8f068ace18fdd660423ba865aa0f25b28ed57a4b633770fd6faf051782"
+    },
+    {
+      "path": "cases/matteo-fluid-expandable-message-bubbles/02-state.png",
+      "seconds": 1.5,
+      "crop": [
+        335,
+        255,
+        510,
+        610
+      ],
+      "redactions": [
+        [
+          372,
+          296,
+          466,
+          340
+        ],
+        [
+          373,
+          409,
+          431,
+          452
+        ],
+        [
+          373,
+          524,
+          434,
+          565
+        ]
+      ],
+      "sha256": "3e48024412498126c9526219377b7f36a59155a2dff2ce2a35b4e2ea8b98fdb8"
+    },
+    {
+      "path": "cases/matteo-fluid-expandable-message-bubbles/03-state.png",
+      "seconds": 3,
+      "crop": [
+        260,
+        365,
+        600,
+        505
+      ],
+      "redactions": [
+        [
+          296,
+          405,
+          493,
+          462
+        ]
+      ],
+      "sha256": "0bbc59ad40cbf10a498dbc39f6fcc1f8ba6a24cf33b73f861b86578b0cc0bf13"
+    },
+    {
+      "path": "cases/matteo-fluid-expandable-message-bubbles/04-state.png",
+      "seconds": 4.5,
+      "crop": [
+        155,
+        375,
+        650,
+        545
+      ],
+      "redactions": [
+        [
+          182,
+          411,
+          594,
+          457
+        ]
+      ],
+      "sha256": "7a56a14063f0c9ea0c7abde9a745b63a7743e035e1feb267aebbb5b9e67d9618"
+    },
+    {
+      "path": "cases/matteo-fluid-expandable-message-bubbles/05-state.png",
+      "seconds": 6,
+      "crop": [
+        170,
+        335,
+        670,
+        535
+      ],
+      "redactions": [
+        [
+          236,
+          366,
+          288,
+          410
+        ],
+        [
+          339,
+          366,
+          403,
+          411
+        ],
+        [
+          460,
+          372,
+          570,
+          416
+        ],
+        [
+          562,
+          429,
+          628,
+          475
+        ],
+        [
+          175,
+          459,
+          272,
+          505
+        ],
+        [
+          297,
+          459,
+          350,
+          505
+        ],
+        [
+          394,
+          455,
+          482,
+          505
+        ]
+      ],
+      "sha256": "9d93eaf6dc7a8e92f7ae1279f57696e72823f34c93059e6243bfc59d13d3b542"
+    },
+    {
+      "path": "cases/matteo-fluid-expandable-message-bubbles/06-state.png",
+      "seconds": 8,
+      "crop": [
+        145,
+        375,
+        675,
+        500
+      ],
+      "redactions": [
+        [
+          176,
+          414,
+          633,
+          451
+        ]
+      ],
+      "sha256": "1806e52bd42716314bb661c4809f41a4c0f45563682271f07b9af4b43a0294d0"
+    }
+  ],
+  "privacy": "Avatar and identity region cropped out; every visible message text area covered by opaque rectangles; no new raw video saved",
+  "verification": "Six actual source frames and all six final privacy crops visually inspected; PNG decode, SHA-256 and local image links checked",
+  "gaps": [
+    "No interaction trigger verified",
+    "No released product or platform verified",
+    "No timings or spring parameters measured"
+  ]
+}

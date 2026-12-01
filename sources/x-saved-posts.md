@@ -1,12 +1,29 @@
 # X 點讚與收藏：產品設計收錄
 
-已初篩 121 份歷史彙總、956 個不同 status ID；台帳識別 297 則設計候選，共用來源以 status ID 查重。
+已初篩 122 份歷史彙總、980 個不同 status ID；台帳識別 305 則設計候選，共用來源以 status ID 查重。
 
-候選處理：188 則對應 158 張卡片，97 則不收錄，12 則待核對。卡片亦可能保留缺漏，見下表。
+候選處理：197 則對應 167 張卡片，97 則不收錄，11 則待核對。卡片亦可能保留缺漏，見下表。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
 每日與枯白來源一同檢查：09:00（UTC+8）。機器追蹤與檔案 SHA-256 見 [x-saved-posts.json](x-saved-posts.json)。
+
+## 2026-12-01：saved-source 分工檢查
+
+- 全部122份唯讀SHA比對：只新增 `X-2026-12-01.md`，原121份未變、無刪除；24個URL已初篩。
+- live `read_thread` 最新完成turn `01a23064-d709-7253-974f-87180e855de5`：Chrome恢復，新增24則（5則雙來源），兩頁無cap，跨Nov29成功邊界；不代表完整X歷史。
+- 六則非Kubai增量與一則歷史pending完成收錄，共新增七張卡、18張去識別化圖片；10段影片各檢視四張取樣，未保存原始影片。Mika兩張宣傳靜態圖403，保留缺漏；未安裝或執行產品。
+- 兩則有界歷史重試：Lumimax引用比較影片已核對，轉收錄；Cumora原帖只連官方倉庫，當前README不證明收藏時期版本，維持pending。未重探刪帖／停權。
+- Kubai `2127454896228364693`、`2127034023092605166` 已整合：氣泡新卡與026既有卡來源皆完成；`open_card_gaps` 已依實際卡片重建並同步003／006修訂。
+- 未改patterns、Kubai、Git、KB、記憶或排程；內容維護無應用功能變更，Playwright不適用。
+
+- [Agent 職位名冊：用角色職責與模型標籤輔助點名](../cases/agent-role-roster-mention-picker/case.md)
+- [Glisse：以背景透視與實色動作維持玻璃元件層級](../cases/glisse-translucent-component-hierarchy/case.md)
+- [Mika：把技能整理、學會確認與記憶開關分開](../cases/mika-learning-feedback-memory-controls/case.md)
+- [iOS 介面詞彙示範：用元件名稱加觸發描述需求](../cases/ios-layout-vocabulary-behavior-examples/case.md)
+- [Oil UI 動效示範：用原位確認與側邊購物袋串接操作](../cases/oil-motion-feedback-continuous-cart/case.md)
+- [Amark：在 Agent 旁編輯文件，將選區與快捷動作留在內容側](../cases/amark-agent-editor-selection-context/case.md)
+- [Lumimax：用來源欄與行內引用支撐跨文件比較](../cases/lumimax-cross-document-citation-comparison/case.md)
 
 ## 2026-11-30：saved-source 分工檢查
 
@@ -39,6 +56,8 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [Matteo流體訊息氣泡](../cases/matteo-fluid-expandable-message-bubbles/case.md) | visual, data-display, feedback |
+| [026浮層避讓](../cases/kubai-999-026-overlay-collision-avoidance/case.md) | navigation, feedback, accessibility |
 | [預約付款概念：在同一卡片展開排程、日期與重複設定](../cases/kubai-scheduled-payment-accordion-continuity/case.md) | forms, visual, feedback |
 | [Captae：以下載佇列與階段詳情區分讀取、傳輸和入庫](../cases/captae-download-queue-stage-inspector/case.md) | feedback, data-display, navigation |
 | [Codexsplit 配置示範：依接入方式分組，區分已儲存、待測試與已連線](../cases/codexsplit-provider-setup-method-groups/case.md) | forms, feedback, permissions |
@@ -236,7 +255,7 @@
 | [iOS 狀態頁示例：以大數值、區間條與明細分級](../cases/ios-status-summary-card-hierarchy/case.md) | runtime: 未執行 App 或核對系統數值 |
 | [Kami：用字級、間距與淡分隔保留內容層級](../cases/kami-content-first-document-hierarchy/case.md) | comparison: 未取得完整前後版本與閱讀測試 |
 | [遞進圓角與連續曲率：先理順嵌套，再修飾輪廓](../cases/kubai-999-004-nested-continuous-corners/case.md) | compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試 |
-| [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | primary-full-text: 官方完整長文暫不可讀，細節以 FxTwitter 展開內容補充 |
+| [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證 |
 | [999 小技巧 010：分層建立液態玻璃材質](../cases/kubai-999-010-liquid-glass/case.md) | prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt |
 | [枯白 012：讓訊息材質與對話動效使用同一套語言](../cases/kubai-999-012-message-bubble/case.md) | prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt |
 | [Kubai 圖標作品展示與工程檔贈送](../cases/kubai-icon-asset-release/case.md) | assets: 未收錄工程檔、領取結果與使用授權 |
@@ -475,3 +494,11 @@ Kubai `2125599807125561658` 在本檔來源為「点赞、收藏」，已核對�
 
 
 主線補齊Kubai問題出處：`2125599807125561658` 與原作者影片／直接答覆核對，新增[郵件原文與翻譯切換](../cases/mail-original-translation-switch/case.md)，保留問題至影片未返回直接reply-to的缺漏。本來源合計新增7張（含1張歷史回補及1張Kubai共用）、補充1張；12則仍待查。上游已恢復並補掃至前次成功邊界，不能據此宣稱全帳戶歷史完整。
+
+
+### 2026-12-01 主線整合完成
+
+- 補入[流體訊息氣泡](../cases/matteo-fluid-expandable-message-bubbles/case.md)：與Kubai來源共用、六張已去識別影格；另在[026既有卡](../cases/kubai-999-026-overlay-collision-avoidance/case.md)補上當日原始「点赞」來源，不重建卡。
+- 本來源新增8張（含1張歷史Lumimax補查與1張Kubai共用卡）、另合併1張既有卡的來源；24張圖片／影格。全部候選305則，197收錄／合併、97排除、11待核對，共引用167張。
+- 上游Chrome已恢復，24個新增URL與當日檔相符，已跨Nov29成功邊界；清除當前外掛離線缺口，保留Nov30歷史失敗記錄，不宣稱完整X匯出。
+- Amark圖中「同步不打架」是作者宣稱，未驗證；Lumimax圖說依實際保留比較表修正，不補不存在的分節。素材、模式、來源與本地連結已整合，提交結果以Git為準。

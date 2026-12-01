@@ -1,0 +1,45 @@
+{
+  "checked_at_utc": "2026-12-01T17:04:28.737869+00:00",
+  "source": "https://x.com/Khazix0918/status/2127583175929123025",
+  "published_at_ms": 1796090332000,
+  "method": "official_public_ssr_same_id_text_and_actual_media_review",
+  "images": [
+    {
+      "file": "01-detail.jpg",
+      "sha256": "ad4d12eaace069d18ede27922cc14f994a8b3e87cc4a03a6c14a5593483c8e8a",
+      "source_post": "https://x.com/Khazix0918/status/2127583175929123025",
+      "media_url": "https://pbs.twimg.com/media/HYao0BhakAAxrEW.jpg",
+      "source_status_id": "2127583175929123025",
+      "video_seconds": null,
+      "crop": [
+        265,
+        0,
+        1483,
+        780
+      ],
+      "redacted_rectangles": [],
+      "caption": "職位名冊用角色卡片並列職責、模型與工具。"
+    },
+    {
+      "file": "02-detail.jpg",
+      "sha256": "2d370d4d12b0def95f99c100f656f2963883fde5609e7f0751ce7747a0f15c3c",
+      "source_post": "https://x.com/Khazix0918/status/2127583175929123025",
+      "media_url": "https://pbs.twimg.com/media/HYaotofbMAA3Xjo.jpg",
+      "source_status_id": "2127583175929123025",
+      "video_seconds": null,
+      "crop": [
+        240,
+        498,
+        961,
+        719
+      ],
+      "redacted_rectangles": [],
+      "caption": "角色選單逐列列出職位、模型與工具，裁除完整輸入提示和本機資訊。"
+    }
+  ],
+  "privacy": "裁除或遮蔽個人識別、完整提示詞、示例憑證及本機環境；未保存原始影片",
+  "missing": [
+    "product: 未確認正式產品名稱或上線狀態",
+    "runtime: 未驗證 @ 選擇、跨 Agent 調度或只讀限制"
+  ]
+}
