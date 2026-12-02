@@ -1,0 +1,31 @@
+{
+  "checked_at_utc": "2026-12-02T17:07:59.427737+00:00",
+  "source": "https://x.com/0penBot/status/2127741915059589159",
+  "published_at": "2026-12-01T12:29:38+00:00",
+  "release_evidence": "https://open.bot/",
+  "verification": "official_ssr_full_text_and_video_samples; public_release_site",
+  "media": [
+    {
+      "file": "01-brief.png",
+      "timestamp_seconds": 0,
+      "sha256": "d5d0ce027d9d22bc4d6863745dfd1af042909dd9548c64a97deba5a9a974d8b3",
+      "privacy": "account headers and personal/demo content removed; no full prompts"
+    },
+    {
+      "file": "02-brief.png",
+      "timestamp_seconds": 2.5,
+      "sha256": "6e87b04ebd7bcd351cfe5a4fb1d5794ad674677bbe7c3bf8619a6dae962866ec",
+      "privacy": "account headers and personal/demo content removed; no full prompts"
+    },
+    {
+      "file": "03-brief.png",
+      "timestamp_seconds": 5,
+      "sha256": "7ecee82ab6aac0f21c4214a2deffab7894667c00fa5ab0fe0a07921ecec4a566",
+      "privacy": "account headers and personal/demo content removed; no full prompts"
+    }
+  ],
+  "pattern_match": "agent-action-visibility-control",
+  "limitations": [
+    "互動驗證：僅觀察官方示範，未測帳戶連線、待辦保存、批准權限、支付或失敗恢復"
+  ]
+}

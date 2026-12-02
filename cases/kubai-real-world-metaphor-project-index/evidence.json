@@ -1,0 +1,84 @@
+{
+  "source": "https://x.com/Kubai087/status/2127944923852988685",
+  "published_at": "2026-12-02T01:56:19+00:00",
+  "attribution": {
+    "poster": "Kubai087",
+    "role": "sharing and commentary",
+    "interface_designer": null
+  },
+  "verification": "Official SSR complete short text and all media fields; five existing samples and all five retained exact-time frames visually inspected",
+  "video": {
+    "id": "2127831796213493760",
+    "official_duration_ms": 4666,
+    "original_dimensions": [
+      1920,
+      1200
+    ],
+    "decoded_dimensions": [
+      1152,
+      720
+    ],
+    "decoded_fps": 60,
+    "retained_in_repository": false
+  },
+  "media": [
+    {
+      "file": "01-project-preview.png",
+      "timestamp_seconds": 0,
+      "dimensions": [
+        1152,
+        720
+      ],
+      "processing": "Full decoded design frame; no crop or mask",
+      "sha256": "53ef6b223f5ea45b21325d5c34bb1ba1aa85f1cb5354bc4701c9b2ed966c5889"
+    },
+    {
+      "file": "02-project-preview.png",
+      "timestamp_seconds": 1,
+      "dimensions": [
+        1152,
+        720
+      ],
+      "processing": "Full decoded design frame; no crop or mask",
+      "sha256": "b25f7ed0fc3a064c86b8e9a64f09bc3710ff01519aa9e7811aad69c8faaf9ed9"
+    },
+    {
+      "file": "03-project-preview.png",
+      "timestamp_seconds": 2,
+      "dimensions": [
+        1152,
+        720
+      ],
+      "processing": "Full decoded design frame; no crop or mask",
+      "sha256": "5a8a87e7d35ace51301be196a04a89f4c3ecb33be5e3ba10a36126a8ab2ae6fd"
+    },
+    {
+      "file": "04-project-preview.png",
+      "timestamp_seconds": 3,
+      "dimensions": [
+        1152,
+        720
+      ],
+      "processing": "Full decoded design frame; no crop or mask",
+      "sha256": "3e0ff81b54308bcac65868b940e460158d7f8117296485a626c564e6dc7744b4"
+    },
+    {
+      "file": "05-project-preview.png",
+      "timestamp_seconds": 4,
+      "dimensions": [
+        1152,
+        720
+      ],
+      "processing": "Full decoded design frame; no crop or mask",
+      "sha256": "3ebaea145f29a0d09e69d9659ed17e7ed574efbec8fa60cd5281b617df8438c3"
+    }
+  ],
+  "privacy": "No account headers, private data, credentials or full prompts visible. Project labels retained as interface content; running figure is blurred and not identifiable. No added masks.",
+  "gaps": [
+    "Original interface designer and site not identified",
+    "Release, actual navigation, input events, keyboard/touch, reduced-motion and performance not verified"
+  ],
+  "pattern_matches": [
+    "motion-spatial-continuity: candidate only; no pattern edits"
+  ]
+}

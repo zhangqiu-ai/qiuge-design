@@ -1,8 +1,8 @@
 ---
 title: 減少 AI Slop 感：先收斂系統與結構，再做視覺減法
 tags: [visual, content-editing, data-display]
-cards: 17
-date: 2026-11-30
+cards: 19
+date: 2026-12-02
 ---
 
 ## 問題
@@ -14,7 +14,7 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 下列順序是收錄者把各卡片串起來的審稿流程（推論）。各步驟的內容都來自卡片，排列順序則是本文的歸納；其中只有 [ui-visual-refinement-sequence](../cases/ui-visual-refinement-sequence/case.md) 明確給出「結構 → 視覺 → 狀態」的分輪順序。
 
 1. **先定頁面定位與內容主次**：先確認頁面給誰用、做什麼，再查內容順序、首屏與模組主次（[ui-visual-refinement-sequence](../cases/ui-visual-refinement-sequence/case.md) 第一輪；[kubai-anti-slop-product-directives](../cases/kubai-anti-slop-product-directives/case.md) 第 5 條「先確定頁面定位」；[kubai-design-principles-ai](../cases/kubai-design-principles-ai/case.md) 的「先釐清使用者與用途」）。
-2. **把散落的值收斂成 token**：深淺模式的灰階色、功能色與主題色用變數管理；圓角、描邊、投影與間距也收進全域變數（kubai-anti-slop-product-directives 第 1、3、4 條；[kubai-layered-design-system](../cases/kubai-layered-design-system/case.md) 的色彩層與樣式層）。品牌差異集中放在主題變數，元件只負責組合與行為（[astryx-theme-component-contract](../cases/astryx-theme-component-contract/case.md)，唯一的 `product` 卡）。
+2. **把散落的值收斂成 token**：深淺模式的灰階色、功能色與主題色用變數管理；圓角、描邊、投影與間距也收進全域變數（kubai-anti-slop-product-directives 第 1、3、4 條；[kubai-layered-design-system](../cases/kubai-layered-design-system/case.md) 的色彩層與樣式層）。品牌差異集中放在主題變數，元件只負責組合與行為（[astryx-theme-component-contract](../cases/astryx-theme-component-contract/case.md)，`product` 卡，元件可及性未驗證）。
 3. **修正元件語義**：參考成熟元件庫，寫出元件語義與 Do／Don't 範例，依語義選元件，再改掉用錯的地方（kubai-anti-slop-product-directives 第 2 條）。kubai-layered-design-system 把這一步放在「語義決策」層，用決策樹記錄「何時用什麼」，並往上連到範式（例如登入窗、多條件表格）。
 4. **統一對齊，再建立字級層次**：同一資訊層級採同一種對齊；字級只用少數幾級，卡片標題要比區塊標題低（[kubai-alignment-type-hierarchy](../cases/kubai-alignment-type-hierarchy/case.md)；[kev-type-spacing-design-baselines](../cases/kev-type-spacing-design-baselines/case.md)）。嵌套元素的間距依語義層級分配（kubai-anti-slop-product-directives 第 4 條）。
 5. **先刪文案，看結構是否站得住**：刪去標語、提示文字與次要標籤；頁面因此看不懂的話，改的是布局，不是把字補回去（[layout-before-helper-copy](../cases/layout-before-helper-copy/case.md)）。只顯示完成任務所需的內容（[agent-ui-copy-essential-information](../cases/agent-ui-copy-essential-information/case.md)）。標題與關鍵的鍵值對保留，說明文字改寫成書面語，並依使用頻率收進 tooltip 或 alert（kubai-anti-slop-product-directives 第 5 條）。
@@ -23,6 +23,8 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 8. **收尾才做幾何細修與互動狀態**：嵌套圓角依「內圓角 = 外圓角 − 間距」計算，連續圓角作為漸進增強（[kubai-999-004-nested-continuous-corners](../cases/kubai-999-004-nested-continuous-corners/case.md)）。圖文按鈕可以先模糊內容再比較視覺重量，做光學對齊（[kubai-optical-alignment-blur](../cases/kubai-optical-alignment-blur/case.md)）。最後補齊 hover、loading、空白、錯誤與手機適配（ui-visual-refinement-sequence 第三輪）。
 
 執行方式也有共識：每輪先列出問題並排序，一次只改影響最大的一項，並記錄數值（ui-visual-refinement-sequence）；內容與視窗固定，只改一個屬性再比較（kev-type-spacing-design-baselines、kubai-999-004 的同位切換補充）。
+
+[互動表格示範](../cases/ian-interactive-table-demo/case.md)把同一訂單資料的常駐篩選與單入口配置切換，並在相關控件旁放短註解。這支持以具體狀態比較規範；教學控制不應直接成為正式產品工具列，資料篩選與後端操作未驗證。
 
 ## 變體
 
@@ -47,11 +49,13 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - **系統的完整度**：kubai-layered-design-system 的作者說完整系統不是必要前提；kubai-anti-slop-product-directives 認為一次性原型先建 token 未必划算。
 - **減色不能減掉語義**：ember-dashboard-visual-subtraction 與 component-theme-propagation-review 都提醒，警示、成功與資料系列的顏色不應一律淡化或換成品牌色。
 - **不適合的情境**：品牌官網與敘事型頁面需要的文案量和表現力，與文案減法相反（kubai-anti-slop-product-directives）。不要拿這套流程硬套「高級風」（ui-visual-refinement-sequence）。
-- **證據強度**：17 張卡中只有 astryx-theme-component-contract 是 `kind: product`，而且沒有驗證各元件的可及性；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）。
+- **證據強度**：19 張卡中 astryx-theme-component-contract、Ian 詞彙對照與 Chrome 擴充管理列表為 `kind: product`；分別未驗證元件可及性、詞彙示範互動及實際列表操作；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）。
 
-- **比較頁不等於效果驗收**：[Ian 詞彙對照](../cases/ian-design-terminology-comparison/case.md) 的大彩色標籤、錯位按鈕可能是刻意保留的反例；不能因詞條建議減法就把示範目前狀態寫成改善結果。必要狀態仍需文字，密鑰遮罩也不代替存取控制；卡片為 concept、未操作儲存與複製。
+- **比較頁不等於效果驗收**：[Ian 詞彙對照](../cases/ian-design-terminology-comparison/case.md) 的大彩色標籤、錯位按鈕可能是刻意保留的反例；不能因詞條建議減法就把示範目前狀態寫成改善結果。必要狀態仍需文字，密鑰遮罩也不代替存取控制；卡片為 product、公開部署不代表已操作儲存與複製。
 
 - **字體樣張的比較條件**：[六字體樣張](../cases/athrix-six-font-shared-specimens/case.md)雖共用標題與正文，底色、字重與部分間距仍不同，不能把行數或重量差異全歸因於字體。原圖授權標籤未經核驗，不作採用許可。
+
+- **先驗證評審問題，不湊固定缺陷數**：[Chrome 擴充管理列表](../cases/chrome-extension-dashboard-review-layers/case.md)的原帖只有找問題的提問，沒有作者答案。單張大視窗、少量資料與本地隱私遮罩都不足以判定有缺陷；先檢查任務、入口與狀態，再用操作及不同資料量驗證。這是邊界補充，不是改善成效證據。
 
 ## 借鑑要點
 
@@ -82,6 +86,10 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - [kubai-999-004-nested-continuous-corners](../cases/kubai-999-004-nested-continuous-corners/case.md)：等距內縮圓角與連續曲率。`concept`，missing 不為空
 - [kubai-optical-alignment-blur](../cases/kubai-optical-alignment-blur/case.md)：模糊內容後比較視覺重量，做光學對齊。`concept`，missing 不為空
 
-- [ian-design-terminology-comparison](../cases/ian-design-terminology-comparison/case.md)：同一內容以兩態比較卡片按鈕對齊、狀態標記與閱讀／編輯呈現；concept，未逐項清點或驗證互動
+- [ian-design-terminology-comparison](../cases/ian-design-terminology-comparison/case.md)：同一內容以兩態比較卡片按鈕對齊、狀態標記與閱讀／編輯呈現；product，未逐項清點或驗證互動
 
 - [athrix-six-font-shared-specimens](../cases/athrix-six-font-shared-specimens/case.md)：以共同標題、正文、字母數字符號及尺寸梯度比較英文字體；concept，背景與字重不同，授權、字體檔及中文混排未核對
+
+- [chrome-extension-dashboard-review-layers](../cases/chrome-extension-dashboard-review-layers/case.md)：以導覽、頁面動作及資料列分層提出評審問題，避免從單張圖湊缺陷；product，未操作或驗證響應式
+
+- [ian-interactive-table-demo](../cases/ian-interactive-table-demo/case.md)：固定訂單資料比較篩選與操作配置，就地註解解釋當前規範；concept，未取得可執行Demo或規範原始出處。

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
+  "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 138,
+    "case_count": 142,
     "series_cards": 27,
-    "other_cards": 111,
+    "other_cards": 115,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -219,7 +219,7 @@
     }
   },
   "media": {
-    "images": 708,
+    "images": 732,
     "videos": 58,
     "retained": "Historical source videos plus sampled frames; episodes 017/018 and carousel variants retain selected frames only."
   },
@@ -3382,6 +3382,283 @@
       "checked_at_utc": "2026-12-01T17:11:13.623395+00:00",
       "verification": "official_public_primary_and_six_video_samples",
       "reason": "同一流體訊息氣泡概念，原作者與引用者分開；六張去識別影格，未確認操作觸發。"
+    },
+    "2128009434458972176": {
+      "decision": "not_selected",
+      "reason": "教程與付費社群／贊助推廣；未新增可獨立觀察的介面流程。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2128009434458972176",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-02T06:12:40+00:00",
+      "author": "Kubai087"
+    },
+    "2128160848917234043": {
+      "decision": "not_selected",
+      "reason": "上述推廣原帖的自轉發，無新介面內容。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2128160848917234043",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-02T16:14:20+00:00",
+      "author": "Kubai087",
+      "canonical_id": "2128009434458972176"
+    },
+    "2128135394332233891": {
+      "decision": "not_selected",
+      "reason": "引用抽象幾何風格探索；三張原圖均已看，無軟體介面、任務或互動。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2128135394332233891",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-02T14:33:11+00:00",
+      "author": "Kubai087",
+      "canonical_id": "2127770824463765615"
+    },
+    "2127770824463765615": {
+      "decision": "not_selected",
+      "reason": "三張線框立方體、漸變與紋理藝術探索，非具體軟體介面。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/lofikrish/status/2127770824463765615",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-01T14:24:31+00:00",
+      "author": "lofikrish"
+    },
+    "2127638156363333885": {
+      "decision": "repost_merged",
+      "reason": "027官方原帖自轉發，同內容不重建卡。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2127638156363333885",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-01T05:37:20+00:00",
+      "author": "Kubai087",
+      "cards": [
+        "kubai-999-027-refined-entrances"
+      ],
+      "canonical_id": "2127553264422129781"
+    },
+    "2127638673307087252": {
+      "decision": "collected_or_merged",
+      "reason": "RT Ian電動車白模三方案草稿；同圖原帖已核對，無真車或平台執行驗證。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2127638673307087252",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-01T05:39:23+00:00",
+      "author": "Kubai087",
+      "cards": [
+        "ian-ev-control-blueprint-sketch"
+      ],
+      "canonical_id": "2127604509417632162"
+    },
+    "2127604509417632162": {
+      "decision": "collected_or_merged",
+      "reason": "原作者電動車草稿，單張原圖已檢視並留存。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/ianneo_ai/status/2127604509417632162",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-01T03:23:38+00:00",
+      "author": "ianneo_ai",
+      "cards": [
+        "ian-ev-control-blueprint-sketch"
+      ]
+    },
+    "2127719524736827837": {
+      "decision": "not_selected",
+      "reason": "純代碼商業宣傳片與Skill宣傳，完整正文及57秒影片取樣已看；非產品操作介面案例。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2127719524736827837",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-01T11:00:40+00:00",
+      "author": "Kubai087",
+      "canonical_id": "2127717446014660631"
+    },
+    "2127717446014660631": {
+      "decision": "not_selected",
+      "reason": "純代碼商業宣傳片與Skill宣傳，完整正文及57秒影片取樣已看；非產品操作介面案例。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Leviwoyun/status/2127717446014660631",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-01T10:52:24+00:00",
+      "author": "Leviwoyun"
+    },
+    "2127811549406572792": {
+      "decision": "not_selected",
+      "reason": "Unlimited SVG開源模型／權重公告；5.6秒附片為魚圖生成展示，無軟體介面流程。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2127811549406572792",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-01T17:06:20+00:00",
+      "author": "Kubai087",
+      "canonical_id": "2127717476012335496"
+    },
+    "2127717476012335496": {
+      "decision": "not_selected",
+      "reason": "Unlimited SVG開源模型／權重公告；5.6秒附片為魚圖生成展示，無軟體介面流程。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/HYPERUU4122/status/2127717476012335496",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-01T10:52:32+00:00",
+      "author": "HYPERUU4122"
+    },
+    "2127941222652366999": {
+      "decision": "collected_or_merged",
+      "reason": "同一Mora訂單Demo的後續規範演示；合併既有表格比較卡，保留三張去識別影格。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2127941222652366999",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-02T01:41:37+00:00",
+      "author": "Kubai087",
+      "cards": [
+        "ian-interactive-table-demo"
+      ],
+      "canonical_id": "2127928587760312807"
+    },
+    "2127928587760312807": {
+      "decision": "collected_or_merged",
+      "reason": "影片比較搜尋欄位與篩選布局，並用就地註解說明；未實測Demo。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/ianneo_ai/status/2127928587760312807",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-02T00:51:24+00:00",
+      "author": "ianneo_ai",
+      "cards": [
+        "ian-interactive-table-demo"
+      ]
+    },
+    "2127944030629859387": {
+      "decision": "not_selected",
+      "reason": "媒介與軟體傳承的觀點評論；官方原文及所引完整長帖已讀，未提供具體介面問題或可操作做法。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2127944030629859387",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-02T01:52:46+00:00",
+      "author": "Kubai087",
+      "canonical_id": "2127942629627404612"
+    },
+    "2127942629627404612": {
+      "decision": "not_selected",
+      "reason": "軟體作為媒介的觀點文，無具體介面案例。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/ryolu_/status/2127942629627404612",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-02T01:47:12+00:00",
+      "author": "ryolu_"
+    },
+    "2127637783774974403": {
+      "decision": "pending_verification",
+      "reason": "Kubai對元件庫與競品結構的短評已核對；Niall完整教學與文內案例未取得，不依預覽推定全文內容。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2127637783774974403",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-01T05:35:51+00:00",
+      "author": "Kubai087",
+      "canonical_id": "2126904588364333381"
+    },
+    "2126904588364333381": {
+      "decision": "pending_verification",
+      "reason": "官方SSR僅提供Article標題／preview；直接官方article頁無plain_text或content_state，仍缺完整正文與文內媒體。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/NiallxYoung/status/2126904588364333381",
+      "verification": "official_public_SSR_article_title_preview_only; article_body_unavailable",
+      "published_at": "2026-11-29T05:02:24+00:00",
+      "author": "NiallxYoung",
+      "article_url": "https://x.com/i/article/2126898298791559168"
+    },
+    "2127947988446449877": {
+      "decision": "collected_or_merged",
+      "reason": "推薦Zachary動畫長文；官方preview明確延伸015，主線已將引用加入015；不把027／019推薦當成長文主題或全文證據。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2127947988446449877",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-02T02:08:30+00:00",
+      "author": "Kubai087",
+      "cards": [
+        "kubai-999-015-continuity"
+      ],
+      "canonical_id": "2127945353873768523"
+    },
+    "2127945353873768523": {
+      "decision": "pending_verification",
+      "reason": "主線Parfit已核對title／preview及article登錄，官方完整長文與文內媒體仍待補；015保留missing。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/ZacharyZhang/status/2127945353873768523",
+      "verification": "official_public_SSR_article_title_preview_only; article_body_unavailable",
+      "published_at": "2026-12-02T01:58:02+00:00",
+      "author": "ZacharyZhang",
+      "cards": [
+        "kubai-999-015-continuity"
+      ],
+      "article_url": "https://x.com/i/article/2127940073316388864"
+    },
+    "2128067146282635570": {
+      "decision": "collected_or_merged",
+      "reason": "Svelte／Solid／SwiftUI官方支援公告合併圖標工作流；一張圖已去帳號，不代表安裝或執行驗收。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2128067146282635570",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-02T10:01:59+00:00",
+      "author": "Kubai087",
+      "cards": [
+        "kubai-icons-generation-workflow"
+      ]
+    },
+    "2128067279762174177": {
+      "decision": "supporting_reference",
+      "reason": "同串作者感謝Svelte／Solid社群貢獻，不推定SwiftUI亦由該貢獻者完成。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2128067279762174177",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-02T10:02:31+00:00",
+      "author": "Kubai087",
+      "cards": [
+        "kubai-icons-generation-workflow"
+      ]
+    },
+    "2128087176881807692": {
+      "decision": "collected_or_merged",
+      "reason": "Chrome擴充管理列表層級評審；官方文字／原圖已核對並去識別，未取得作者答案、改版或帳戶操作驗證。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2128087176881807692",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-02T11:21:35+00:00",
+      "author": "Kubai087",
+      "cards": [
+        "chrome-extension-dashboard-review-layers"
+      ]
+    },
+    "2127944923852988685": {
+      "decision": "collected_or_merged",
+      "reason": "實物隱喻作品導覽：由Bohr核對影片與寫卡，原設計作者未確認。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2127944923852988685",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-02T01:56:19+00:00",
+      "author": "Kubai087",
+      "cards": [
+        "kubai-real-world-metaphor-project-index"
+      ]
+    },
+    "2127631536464044531": {
+      "decision": "collected_or_merged",
+      "reason": "寄念賀卡製作與收件展示；由Parfit核對媒體並寫卡。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Kubai087/status/2127631536464044531",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-01T05:11:02+00:00",
+      "author": "Kubai087",
+      "cards": [
+        "gimi-jinian-snowglobe-greeting-ritual"
+      ],
+      "canonical_id": "2127579289675849803"
+    },
+    "2127579289675849803": {
+      "decision": "collected_or_merged",
+      "reason": "寄念賀卡製作與收件展示；由Parfit核對媒體並寫卡。",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "source": "https://x.com/Gimi_min/status/2127579289675849803",
+      "verification": "official_public_SSR_complete_post",
+      "published_at": "2026-12-01T01:43:25+00:00",
+      "author": "Gimi_min",
+      "cards": [
+        "gimi-jinian-snowglobe-greeting-ritual"
+      ]
     }
   },
   "public_profile_snapshot_ids": [
@@ -3646,6 +3923,41 @@
     "2125267023513141498": {
       "original_id": "2125257519660470765",
       "original_author": "VigoCreativeAI"
+    },
+    "2128160848917234043": {
+      "original_id": "2128009434458972176",
+      "original_author": "Kubai087",
+      "verification": "official_RT_prefix_and_same_page_original_matching_text_or_media"
+    },
+    "2127638156363333885": {
+      "original_id": "2127553264422129781",
+      "original_author": "Kubai087",
+      "verification": "official_RT_prefix_and_same_page_original_matching_text_or_media"
+    },
+    "2127638673307087252": {
+      "original_id": "2127604509417632162",
+      "original_author": "ianneo_ai",
+      "verification": "official_RT_prefix_and_same_page_original_matching_text_or_media"
+    },
+    "2127719524736827837": {
+      "original_id": "2127717446014660631",
+      "original_author": "Leviwoyun",
+      "verification": "official_RT_prefix_and_same_page_original_matching_text_or_media"
+    },
+    "2127811549406572792": {
+      "original_id": "2127717476012335496",
+      "original_author": "HYPERUU4122",
+      "verification": "official_RT_prefix_and_same_page_original_matching_text_or_media"
+    },
+    "2127941222652366999": {
+      "original_id": "2127928587760312807",
+      "original_author": "ianneo_ai",
+      "verification": "official_RT_prefix_and_same_page_original_matching_text_or_media"
+    },
+    "2127631536464044531": {
+      "original_id": "2127579289675849803",
+      "original_author": "Gimi_min",
+      "verification": "official_RT_prefix_and_same_page_original_matching_text_or_media"
     }
   },
   "author_prompt_replies": {
@@ -3722,7 +4034,8 @@
     ],
     "ian-design-terminology-comparison": [
       "coverage: 未逐一驗證作者所稱首批 50 個示例；未操作複製功能、鍵盤操作與降低動效模式；未驗證與 denotes.dev 的部署關係",
-      "Nov28 詞彙：影片取樣只證明可見狀態；未測就地編輯儲存、密鑰查看／複製、鍵盤、降低動效或安全性；未逐項清點作者所稱 85 個詞彙"
+      "Nov28 詞彙：影片取樣只證明可見狀態；未測就地編輯儲存、密鑰查看／複製、鍵盤、降低動效或安全性；未逐項清點作者所稱 85 個詞彙",
+      "Dec1 詞彙：僅核對影片取樣，未逐項清點100詞；未測表格凍結、懸停值、字數計算、錄音權限、取消送出、鍵盤或降低動效"
     ],
     "ian-interactive-table-demo": [
       "互動驗證：未取得可執行 Demo；規範與文章的具體來源未在原帖交代"
@@ -3759,6 +4072,9 @@
     ],
     "kubai-999-012-message-bubble": [
       "prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt"
+    ],
+    "kubai-999-015-continuity": [
+      "Dec2 延伸文章：ZacharyZhang長文僅取得title／preview；官方article單次嘗試轉登入導引，未取得完整正文與文章內媒體"
     ],
     "kubai-999-019-scroll-driven-cards": [
       "runtime: 僅核對官方文字與示範影片，未操作實際捲動、回捲、手機版或 Reduce motion；未測效能",
@@ -3821,7 +4137,8 @@
       "assets: 未收錄工程檔、領取結果與使用授權"
     ],
     "kubai-icons-generation-workflow": [
-      "release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收"
+      "release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收",
+      "frameworks: 2026-12-02 Svelte／Solid／SwiftUI 支援為作者公告，正式套件版本與安裝／執行未驗證"
     ],
     "kubai-layered-design-system": [
       "images: 原帖為文字方法，沒有附帶介面圖片或影片",
@@ -3957,6 +4274,22 @@
     "matteo-fluid-expandable-message-bubbles": [
       "interaction: 影片未明示點擊、長按或自動合併的觸發條件，未操作原型",
       "implementation: 未確認產品、程式碼、動畫參數、訊息排序或減少動態支援；ios 僅指視覺語境，非已上線平台"
+    ],
+    "chrome-extension-dashboard-review-layers": [
+      "review: 原帖只要求找10個問題，沒有作者答案或改版；以下評審問題為收錄者推論",
+      "usage: 僅單張公開截圖，未操作歸檔、排序、發布、分頁或驗證響應式"
+    ],
+    "ian-ev-control-blueprint-sketch": [
+      "verification: 僅單張腦暴草稿，未確認正式產品、資料正確性、車輛連線、操作、可及性及 iOS 實作"
+    ],
+    "kubai-real-world-metaphor-project-index": [
+      "attribution: 原帖未交代介面原設計者、作品網站或實作來源",
+      "verification: 僅公開示範影片，未確認上線、點擊導覽、鍵盤、觸控、載入失敗或減少動態；未量測過渡參數"
+    ],
+    "gimi-jinian-snowglobe-greeting-ritual": [
+      "release: 作者原文提供jinianpost.com並稱網頁及小工具上新；本次官網不可讀，未獨立驗證公開部署或登入／付費邊界，保守標concept",
+      "runtime: 未測手機搖動、重力感應、發條手勢及圈數保存、音樂、蓋章音效、寄送或跨裝置接收",
+      "coverage: 宣傳片取樣未呈現完整拧發條操作；金雪日期彩蛋、擦窗花及音樂切換僅作者宣稱，未實測"
     ]
   },
   "next_run": [
@@ -3965,8 +4298,24 @@
     "Retain the incomplete full-history status until a complete timeline is actually traversed.",
     "Do not advance a global boundary after source access failures."
   ],
-  "pending_source_checks": {},
-  "latest_discovery_index_total": 263,
+  "pending_source_checks": {
+    "2127637783774974403": {
+      "reason": "Kubai對元件庫與競品結構的短評已核對；Niall完整教學與文內案例未取得，不依預覽推定全文內容。",
+      "source": "https://x.com/Kubai087/status/2127637783774974403",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
+    },
+    "2126904588364333381": {
+      "reason": "官方SSR僅提供Article標題／preview；直接官方article頁無plain_text或content_state，仍缺完整正文與文內媒體。",
+      "source": "https://x.com/NiallxYoung/status/2126904588364333381",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
+    },
+    "2127945353873768523": {
+      "reason": "主線Parfit已核對title／preview及article登錄，官方完整長文與文內媒體仍待補；015保留missing。",
+      "source": "https://x.com/ZacharyZhang/status/2127945353873768523",
+      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
+    }
+  },
+  "latest_discovery_index_total": 279,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -4105,7 +4454,11 @@
     "kubai-999-027-refined-entrances",
     "google-creator-search-post-carousel",
     "google-translate-layered-icon-comparison",
-    "matteo-fluid-expandable-message-bubbles"
+    "matteo-fluid-expandable-message-bubbles",
+    "chrome-extension-dashboard-review-layers",
+    "ian-ev-control-blueprint-sketch",
+    "kubai-real-world-metaphor-project-index",
+    "gimi-jinian-snowglobe-greeting-ritual"
   ],
   "last_profile_check": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -4143,5 +4496,46 @@
       "x_reply_id_verified": true,
       "x_reply_id": "2127571505987162195"
     }
+  },
+  "discovery_index_audit_2026_12_02": {
+    "index_advertised_total": 279,
+    "previous_total": 263,
+    "first_unique_items_checked": 20,
+    "unknown_ids_at_audit": 13,
+    "official_ssr_ids_checked": [
+      "2128160848917234043",
+      "2128135394332233891",
+      "2127638156363333885",
+      "2127631536464044531",
+      "2127638673307087252",
+      "2127637783774974403",
+      "2127719524736827837",
+      "2127811549406572792",
+      "2127941222652366999",
+      "2127944030629859387",
+      "2127944923852988685",
+      "2127947988446449877",
+      "2128009434458972176"
+    ],
+    "scope": "First 20 discovery items only, 13 previously unknown sources individually checked against official SSR; no full-history or 279-item coverage claim",
+    "report": "/tmp/dec02-index-audit.json",
+    "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
+  },
+  "last_source_check": {
+    "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+    "method": "official_SSR_for_13_index_unknown_ids_plus_assigned_Chrome_Icons_style_sources",
+    "status": "bounded_recent_sources_checked_with_article_gaps",
+    "full_history_complete": false
+  },
+  "current_source_decision_counts": {
+    "not_selected": 150,
+    "collected_or_merged": 256,
+    "supporting_reference": 16,
+    "edit_history_alias": 2,
+    "merged_update": 3,
+    "collected_partial": 1,
+    "supporting_existing": 11,
+    "repost_merged": 1,
+    "pending_verification": 3
   }
 }

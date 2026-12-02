@@ -1,8 +1,8 @@
 ---
 title: 動效的空間連續：從觸發處出發，讓狀態變化有來處與去處
 tags: [visual, feedback, navigation]
-cards: 19
-date: 2026-12-01
+cards: 21
+date: 2026-12-02
 ---
 
 ## 問題
@@ -44,7 +44,7 @@ date: 2026-12-01
 
 ## 反例與邊界
 
-- **幾乎全是概念示範。** 19 張卡片裡只有 Transitions.dev 是 `kind: product`，而且它的鍵盤操作、reduced-motion 和實際時長都還沒實測（記在 `missing`）。其餘都是 `concept`，沒有任何一張附可用性或效能數據；「比較順」「體驗更好」都是作者的主觀說法。
+- **幾乎全是概念示範。** 21 張卡片裡 Transitions.dev 與 Ramka 是 `kind: product`，而且兩者的鍵盤操作、reduced-motion 和實際時長都還沒實測（記在 `missing`）。其餘都是 `concept`，沒有任何一張附可用性或效能數據；「比較順」「體驗更好」都是作者的主觀說法。
 - **互動本身也沒驗證。** Emil、Batuhan、kubai-025、kubai-slowed 和 gesture-sheet 的 `missing` 都寫明：沒操作過元件，也沒量過時長、曲線或速度門檻。kubai-slowed 的影片是慢放的，而且各段倍率不一致，不能從影片秒數推算實際時長。
 - **原點規則的適用範圍。** 全頁切換和置中對話框沒有局部的觸發來源，Emil 的卡片並沒有證明這些情境也該從某個角展開。選單往上開、靠右對齊或撞到邊界翻向時，原點要重算，這是移植建議，原影片沒有示範。
 - **不要硬接。** 把語義無關的元素硬做成形變，或讓所有內容同時移動，都是反例（kubai-015）。大面積面板不適合套彈簧（kubai-011）。高頻操作、批次刪除不適合長動畫或材質化離場（kubai-014、kubai-slowed、transitions-dev）。
@@ -54,6 +54,10 @@ date: 2026-12-01
 - **先處理碰撞，再談展開方向**：[kubai-026](../cases/kubai-999-026-overlay-collision-avoidance/case.md) 示範靠邊翻向、限高內捲與避開固定播放器。11月30日已補核作者官網，明確要求翻向後同步調整縮放原點；此為文字規格，未驗證實際定位、鍵盤或焦點行為。
 
 - **不同示範的回彈規則不能硬合成單一數值**：[027](../cases/kubai-999-027-refined-entrances/case.md) 的較大搜尋面板仍展示少量overshoot與硬彈簧，和011對大面積表面的保守建議需依元件情境分辨；不將「越大越克制」解讀成影片所有大元件完全無回彈。片中含慢放與重播，圖中數值是作者展示，不是量測結果。
+
+- **脈絡連續不一定需要形變。** [Ramka](../cases/ramka-lightbox-image-context/case.md)以大圖與縮圖的目前外框維持位置脈絡；保留影格沒有證明共享元素動畫，勿從狀態相連推定轉場或手勢已實測。
+
+- **固定位置不代表換圖更容易理解。** [作品導覽分片換圖](../cases/kubai-real-world-metaphor-project-index/case.md)維持列表與預覽框的位置，但過渡中混合多張圖片；適合作品瀏覽的局部動效參考，不能據此推定精準比較或快速切換任務更有效。原介面作者與上線狀態未確認。
 
 ## 借鑑要點
 
@@ -92,3 +96,7 @@ date: 2026-12-01
 - [ios-layout-vocabulary-behavior-examples](../cases/ios-layout-vocabulary-behavior-examples/case.md)：名稱配快捷選單、卡片堆疊與照片展開狀態；concept，非Apple規範或原生實作驗收
 
 - [matteo-fluid-expandable-message-bubbles](../cases/matteo-fluid-expandable-message-bubbles/case.md)：短訊息拆分與融合共用材質和連接輪廓；concept，未確認觸發手勢或訊息規則
+
+- [ramka-lightbox-image-context](../cases/ramka-lightbox-image-context/case.md)：大圖與縮圖目前狀態同步，作為脈絡連續的邊界補充；product，未驗證鍵盤、焦點、虛擬列表效能或轉場。
+
+- [kubai-real-world-metaphor-project-index](../cases/kubai-real-world-metaphor-project-index/case.md)：固定列表與預覽框，局部水平分片換圖；concept，原設計者、事件綁定與執行行為未確認。

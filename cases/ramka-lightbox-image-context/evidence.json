@@ -1,0 +1,54 @@
+{
+  "checked_at_utc": "2026-12-02T17:07:59.427737+00:00",
+  "source": "https://x.com/artur_bien/status/2127758441342959727",
+  "published_at": "2026-12-01T13:35:18+00:00",
+  "release_evidence": "https://ramka.dev/",
+  "verification": "official_ssr_full_text_and_video_samples; public_release_site",
+  "media": [
+    {
+      "file": "01-lightbox.png",
+      "timestamp_seconds": 0,
+      "sha256": "7ff1948d390538ec306933701f3922aaa0a39f5a1536c4cee8259eb9035bfd04",
+      "privacy": "account headers and personal/demo content removed; no full prompts"
+    },
+    {
+      "file": "02-lightbox.png",
+      "timestamp_seconds": 5,
+      "sha256": "0a67fbaf81a3d43bcb362f59f9b46bfff2b96d4653594d8bad837364943d3182",
+      "privacy": "account headers and personal/demo content removed; no full prompts"
+    },
+    {
+      "file": "03-lightbox.png",
+      "timestamp_seconds": 20,
+      "sha256": "1965f469665d8f0df32ff55b4643ca07a7f76ba2e1b4aee3ff55f90c0b17a8ae",
+      "privacy": "account headers and personal/demo content removed; no full prompts"
+    }
+  ],
+  "pattern_match": "motion-spatial-continuity",
+  "limitations": [
+    "互動驗證：未安裝元件、測試虛擬列表規模、焦點回復、鍵盤、縮放或減少動態"
+  ],
+  "crop_correction": {
+    "checked_at_utc": "2026-12-02T17:12:59.847779+00:00",
+    "reason": "Bohr QA: restore full source photo extents in 02/03; correct 03 square-photo caption",
+    "source_frames": [
+      "2127758441342959727-0-02.png",
+      "2127758441342959727-0-05.png"
+    ],
+    "preserved_photo_regions": {
+      "02": [
+        40,
+        147,
+        658,
+        496
+      ],
+      "03": [
+        92,
+        64,
+        608,
+        579
+      ]
+    },
+    "privacy": "Only complete main photo, controls, photo counter and thumbnail rail retained; white masks remove surrounding chat and account header."
+  }
+}

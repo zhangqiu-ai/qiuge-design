@@ -1,0 +1,75 @@
+{
+  "source": "https://x.com/Gimi_min/status/2127579289675849803",
+  "canonical_id": "2127579289675849803",
+  "author": "Gimi (@Gimi_min)",
+  "published_at": "2026-12-01T01:43:25+00:00",
+  "repost": {
+    "id": "2127631536464044531",
+    "author": "Kubai087",
+    "published_at": "2026-12-01T05:11:02+00:00"
+  },
+  "checked_at_utc": "2026-12-02T17:20:07.714081+00:00",
+  "full_text": "official SSR NoteTweet read completely",
+  "video": {
+    "id": "2127576443328790528",
+    "duration_seconds": 60.133,
+    "inspected_source": "existing /tmp/qiuge-dec02/2127579289675849803-1.mp4",
+    "dimensions": [
+      720,
+      960
+    ],
+    "samples_inspected": 39,
+    "raw_video_created": false
+  },
+  "media": [
+    {
+      "file": "01-snowglobe.png",
+      "sample_seconds": 2,
+      "sha256": "ca894314c1473b35e6911b5da10a738899c75a4cdd1552c9923f4faf6f8bd14e",
+      "caption": "雪花球將照片置於玻璃球內，底座、裝飾與右側金色發條保留；照片人像已遮除。"
+    },
+    {
+      "file": "02-write-wishes.png",
+      "sample_seconds": 24,
+      "sha256": "cc5d2f075e0f937bf314f2ba4bc187d88a61c9cd8dca9f09fce7469a24040d78",
+      "caption": "寫祝福階段展示明信片背面與右側文字／字體選擇，頂部仍保留四階段導覽；個人內容已遮除。"
+    },
+    {
+      "file": "03-postmark.png",
+      "sample_seconds": 31,
+      "sha256": "ba7578a0072d2969d9082251883053931bdab98961fe39b2fb960a11e366be28",
+      "caption": "郵票旁出現紅色圓形日期郵戳；保留圖是郵戳結果，不是已寄達證據。"
+    },
+    {
+      "file": "04-wax-seal.png",
+      "sample_seconds": 33,
+      "sha256": "3d31bf88123ae62e73159cd4c09c4d706dfc2f15a5f7fed121d5c841919ffe6a",
+      "caption": "實體樣式印章壓向信封，底部可見紅色火漆；信封內照片原片已失焦。"
+    },
+    {
+      "file": "05-recipient-envelope.png",
+      "sample_seconds": 34,
+      "sha256": "e5f5411795f8285c4fd40ffdbb5a17c640a6ca0da21265c52a55723498d5cdc8",
+      "caption": "收件端顯示賀卡與半透明信封折線，頂部轉到TA打開階段；個人照片已遮除。"
+    },
+    {
+      "file": "06-winding-count.png",
+      "sample_seconds": 38,
+      "sha256": "8907cc5f2e2b63bb5b73c4c2535244bc2407d1461bb6373044b2eb91762ab9f5",
+      "caption": "收件畫面獨立寫出「TA親手為你拧了12圈發條」，讓製作動作成為可讀訊息。"
+    }
+  ],
+  "missing": [
+    "release: 作者原文提供jinianpost.com並稱網頁及小工具上新；本次官網不可讀，未獨立驗證公開部署或登入／付費邊界，保守標concept",
+    "runtime: 未測手機搖動、重力感應、發條手勢及圈數保存、音樂、蓋章音效、寄送或跨裝置接收",
+    "coverage: 宣傳片取樣未呈現完整拧發條操作；金雪日期彩蛋、擦窗花及音樂切換僅作者宣稱，未實測"
+  ],
+  "pattern_match": {
+    "path": "patterns/motion-spatial-continuity.md",
+    "basis": "物件操作連接製作至收件流程；不能以取樣推定全部轉場機制",
+    "edited": false
+  },
+  "qa_status": "PASS: Bohr independent read-only review of all six final images, captions, privacy, canonical dates and SHA",
+  "qa_review_thread": "01a237b9-bd8e-7062-ab3b-1f3f2ba232d5",
+  "qa_limit": "05 envelope folds are faint; demonstration is not delivery evidence. 06 shows12 turns only, not gesture/storage verification."
+}

@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **138 張卡片**：999 系列27張，其他設計參考 111 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **142 張卡片**：999 系列27張，其他設計參考 115 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-01（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-02（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -23,7 +23,7 @@
 
 ## 999 小技巧系列
 
-已確認篇號為 001–025。013 已由作者官網期號與 X 原帖回鏈確認；999 是系列名稱，不代表已發布 999 篇。
+已確認篇號為 001–027。013 已由作者官網期號與 X 原帖回鏈確認；999 是系列名稱，不代表已發布 999 篇。
 
 | 篇號 | 卡片 | 原帖 |
 | --- | --- | --- |
@@ -60,6 +60,10 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [寄念電子賀卡：把雪花球、蓋章與發條心意串成送禮流程](../cases/gimi-jinian-snowglobe-greeting-ritual/case.md) | content-editing, visual, feedback |
+| [作品導覽的分片換圖：把實物隱喻轉成局部過渡](../cases/kubai-real-world-metaphor-project-index/case.md) | navigation, visual |
+| [電動車控車草稿：以三個視角比較車況、空間與充電控制](../cases/ian-ev-control-blueprint-sketch/case.md) | data-display, forms, visual |
+| [Chrome 擴充管理列表：把評審拆成導覽、動作與表格層級](../cases/chrome-extension-dashboard-review-layers/case.md) | data-display, navigation |
 | [Matteo流體訊息氣泡](../cases/matteo-fluid-expandable-message-bubbles/case.md) | visual, data-display, feedback |
 | [Google 創作者搜尋卡](../cases/google-creator-search-post-carousel/case.md) | data-display, navigation |
 | [Translate 圖示對照](../cases/google-translate-layered-icon-comparison/case.md) | visual |
@@ -413,3 +417,100 @@ rg -n -F '2119359092334743735' cases sources
 | [圖示對照](../cases/google-translate-layered-icon-comparison/case.md) | 官方發布、設計者與實機辨識未核實 |
 
 - 收藏來源補查[Kubai引用](https://x.com/Kubai087/status/2127454896228364693)，追到[matteodotsui原帖](https://x.com/matteodotsui/status/2127423983351922744)，新增[流體訊息氣泡](../cases/matteo-fluid-expandable-message-bubbles/case.md)與六張去識別影格；僅視覺探索，未確認手勢、排序或正式產品。兩來源共用同卡。
+
+## 2026-12-02：近期來源核對與台帳整合
+
+- 第三方索引顯示 279 條（先前263）；本次僅核對前20個獨立條目，其中13個原未知ID逐一讀取官方SSR。索引總數增加16不等同新增16則已處理，也不代表279則或全帳戶歷史已覆蓋。保持 `full_account_history_complete: false`、`exclusive_incremental_boundary: null`。
+- 新增 Chrome 擴充管理列表審查與 Ian 電動車白模三方案卡；Icons 合併 Svelte／Solid／SwiftUI 公告，框架安裝與執行仍未驗證。
+- Ian「規範不該靠背」影片屬既有 Mora 表格比較 Demo，合併原卡；15秒為搜尋欄位策略、20秒為左側固定篩選，圖說已更正並重做移位姓名欄遮罩。
+- 027自轉發映射原帖；抽象風格探索、教程／付費社群推廣、純代碼商業宣傳片、Unlimited SVG生成素材及媒介觀點文分別保留官方核對後的排除理由。
+- Zachary推薦引用已合併015；原長文只有官方title／preview，仍待全文和文內媒體。Niall官網設計文章亦僅取得官方preview，直接article頁無完整正文；兩者不以第三方摘要補寫。
+- 已合併工作分工產物：[寄念電子賀卡：把雪花球、蓋章與發條心意串成送禮流程](../cases/gimi-jinian-snowglobe-greeting-ritual/case.md)，保留各卡觀察與未驗證邊界。
+- 已合併工作分工產物：[作品導覽的分片換圖：把實物隱喻轉成局部過渡](../cases/kubai-real-world-metaphor-project-index/case.md)，保留各卡觀察與未驗證邊界。
+
+### 當前全部 K 卡片缺漏（依 frontmatter 重建）
+
+| 卡片 | 待補 |
+| --- | --- |
+| [Adi 的復古 404：在電腦螢幕中呈現等待、失敗與返回](../cases/adi-retro-404-recovery/case.md) | 互動驗證：未確認縮放的確切觸發方式、按鈕目的地與鍵盤操作；上線證據：僅確認作者示範，未取得正式產品頁 |
+| [AI Studio 新版圖示：以圓形折射層扭曲白色輪廓](../cases/ai-studio-refractive-app-icon/case.md) | shipping: 已確認 AI Studio 商店頁存在，未確認本帖新版圖示已隨正式版本上線；implementation: 未取得 Figma 圖層、混合模式或可編輯檔，無法還原精確製作參數 |
+| [側邊導覽收合：讓內容頁滑過靜止的選單](../cases/batuhan-sidenav-page-overlay/case.md) | 互動驗證：僅檢視公開示範影格與畫面程式片段；未操作元件、核對完整實作、鍵盤焦點、隱藏內容可及性、窄視窗或減少動態效果；未確認正式產品發布 |
+| [Beautiful UI：將 Agent 提問與任務狀態拆成小型元件](../cases/beautifului-agent-approval-task-components/case.md) | verification: 僅核對公開示範，未驗證後端執行、套件授權與整體可及性 |
+| [游標行為驅動的自適應回饋：先凸顯解除阻擋的條件](../cases/cursor-behavior-adaptive-ui-feedback/case.md) | verification: 僅核對公開示範與作者文件；未驗證模型準確率、資料流、裝置差異或真實使用者感受 |
+| [Emil Kowalski 的下拉選單從觸發處縮放](../cases/emil-dropdown-trigger-transform-origin/case.md) | code: 原帖未提供可執行原始碼、縮放比例、時長與 easing；未驗證實作；product: 教學對照示範，沒有指定產品與正式上線版本證據；interaction: 影片未顯示實際點擊事件、鍵盤操作、焦點管理或減少動態效果模式 |
+| [Figma 的 OBJ 匯入示範：先調來源物件，再重複排列與轉動整組](../cases/figma-obj-import-repeat-transform/case.md) | implementation: 未取得作者自製外掛原始碼或公開下載入口，未實測OBJ／MTL匯入與簡化結果；verification: 僅觀察公開影片，未驗證圖層結構、重複物件更新與效能 |
+| [Fog Mail：以首頁摘要連到對應郵件分組](../cases/fog-mail-summary-to-mail-groups/case.md) | verification: 未安裝產品，摘要點擊捲動與v0.9.1修復僅據作者更新說明 |
+| [Design Engineer Notes：文章內逐步比較與手寫批註](../cases/ian-design-notes-reading-illustrations/case.md) | execution: 僅檢視作者公開錄影與宣傳圖片，未登入課程或操作配圖；未驗證動效的捲動觸發條件 |
+| [Ian 設計詞彙工具：選詞後切換兩種可見狀態](../cases/ian-design-terminology-comparison/case.md) | coverage: 未逐一驗證作者所稱首批 50 個示例；未操作複製功能、鍵盤操作與降低動效模式；未驗證與 denotes.dev 的部署關係；Nov28 詞彙：影片取樣只證明可見狀態；未測就地編輯儲存、密鑰查看／複製、鍵盤、降低動效或安全性；未逐項清點作者所稱 85 個詞彙；Dec1 詞彙：僅核對影片取樣，未逐項清點100詞；未測表格凍結、懸停值、字數計算、錄音權限、取消送出、鍵盤或降低動效 |
+| [互動表格示範：在同一訂單頁比較篩選與批次操作](../cases/ian-interactive-table-demo/case.md) | 互動驗證：未取得可執行 Demo；規範與文章的具體來源未在原帖交代 |
+| [多方案互動原型：先切整體方向，再替換局部卡片](../cases/ian-multi-option-interactive-prototypes/case.md) | 互動驗證：未取得可執行原型，僅核對原帖與示範影片 |
+| [IconSwapper：以大、小雙預覽編輯帶狀態的 Dock 圖示](../cases/iconswapper-live-dock-preview/case.md) | execution: 僅檢視官方示範影片，未安裝或驗證帳號資料同步；官網本次回應 403 |
+| [Jackywine：以使用者回覆控制早報的漸進式披露](../cases/jackywine-progressive-disclosure-briefing/case.md) | images: 影片含個人筆記與對話，已檢視但不保存畫面；verification: 短片不能驗證未回覆時停止推送的實際行為 |
+| [Katya 圖示作品網站：網格探索、外觀切換與雙欄詳情](../cases/katya-icon-portfolio-appearance-detail/case.md) | live-site: 來源未附網站網址，未驗證正式上線、鍵盤及行動版操作；implementation: 未取得 Icon Composer 原檔或網站程式，tinted 製法僅由作者回覆確認 |
+| [網頁基礎修整：先理字級與留白，再刪裝飾和換照片](../cases/kev-type-spacing-design-baselines/case.md) | implementation: 未取得可執行頁面或樣式檔，無法驗證精確字級、間距及字重；validation: 作者示範沒有可用性、轉換率或可及性成效資料 |
+| [ASCII 與 Dither：只調圖像質感，保留登入內容](../cases/kubai-999-003-dither-ascii/case.md) | primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證 |
+| [遞進圓角與連續曲率：先理順嵌套，再修飾輪廓](../cases/kubai-999-004-nested-continuous-corners/case.md) | compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試 |
+| [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證 |
+| [999 小技巧 010：分層建立液態玻璃材質](../cases/kubai-999-010-liquid-glass/case.md) | prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt |
+| [枯白 012：讓訊息材質與對話動效使用同一套語言](../cases/kubai-999-012-message-bubble/case.md) | prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt |
+| [枯白 015：用共享元素連接操作前後的介面狀態](../cases/kubai-999-015-continuity/case.md) | Dec2 延伸文章：ZacharyZhang長文僅取得title／preview；官方article單次嘗試轉登入導引，未取得完整正文與文章內媒體 |
+| [枯白 019：讓捲動進度驅動五種卡片互動](../cases/kubai-999-019-scroll-driven-cards/case.md) | runtime: 僅核對官方文字與示範影片，未操作實際捲動、回捲、手機版或 Reduce motion；未測效能；product: 作者教學示範，未確認畫面中的 lowlight.fm 為已上線產品 |
+| [枯白 020：依生效時機、值與動作選擇控制項](../cases/kubai-999-020-choice-controls/case.md) | 實測：僅核對官方文章與示範影片，未測試真實儲存、通知權限或鍵盤操作 |
+| [枯白 021：環內流體漸層與環外景深卡片切換](../cases/kubai-999-021-ring-cards/case.md) | prompt: 原帖提及附帶 Prompt，但本次未取得作者直接回覆；保留待補；互動實測：僅檢視官方影片，未操作 Playground 或驗證行動端效能、鍵盤及減少動態偏好 |
+| [Kubai 022：依語意與空間選擇空狀態](../cases/kubai-999-022-empty-states/case.md) | production: 僅核對作者教學示範，未驗證真實上線產品或成效；interaction: 未操作可執行示範，無法驗證鍵盤、讀屏、窄版與 reduced-motion 行為 |
+| [枯白 023：點按、底欄、Safari 取色與 PWA 的行動網頁細節](../cases/kubai-999-023-mobile-web/case.md) | verification: 未測 iPhone Safari 的點按／取色、鍵盤焦點、PWA 安裝與離線；影片為作者前後比較示例 |
+| [999 小技巧 024：讓點陣等待連到圖片揭示](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) | verification: 未執行生成服務，未驗證解碼時序、低階裝置性能、失敗與減少動態降級；reply: 官網提供Prompt文章，X直接Prompt回覆未取得 |
+| [999 小技巧 025：依意圖調整懸停與切換延時](../cases/kubai-999-025-hover-timing/case.md) | verification: 僅觀察作者比較影片，未操作互動示例、量測實際延時或驗證鍵盤／觸控／減少動態行為 |
+| [AI 圖標減法：收斂光影，再保留可調圖層](../cases/kubai-ai-icon-refinement/case.md) | attribution: 原始圖標案例僅致謝 @H_Stepania_，未附原帖連結 |
+| [Lody AI 登入示範的 ASCII 圖像與表單分區](../cases/kubai-ascii-login-reference/case.md) | source: 產品正式網址、上線狀態與設計署名待確認 |
+| [對話分支與可編輯筆觸：操作後保留原有結構](../cases/kubai-canvas-vector-interactions/case.md) | images: 日刊整頁截圖含範圍外內容，待接入純 UI 裁圖；references: 來源封包未附 Infinity／Rindraw 開發者與產品原始連結 |
+| [產品卡片的手繪油畫配圖與資源整理](../cases/kubai-card-illustration-resources/case.md) | assets: 已核對公開 Figma 連結，資源檔內容與使用授權尚未取得 |
+| [儀表盤卡片：總覽、時間篩選與單卡下鑽](../cases/kubai-dashboard-metric-drilldown/case.md) | attribution: 原帖未標示示範介面的原設計者或產品名稱；verification: 只觀察影片；未驗證資料正確性、篩選聯動範圍、鍵盤操作及正式上線狀態 |
+| [Lumno 的功能關聯空狀態 SVG](../cases/kubai-empty-state-svg/case.md) | primary-full-text: SVG 長文原帖的官方全文未取得，以 FxTwitter 展開內容補充；開源說明已核對官方嵌入全文 |
+| [流光玻璃的控件示例與視覺參考規範](../cases/kubai-fluid-glass-reference/case.md) | assets: 未收錄完整視覺參考規範 |
+| [固定玻璃參數換背景：先檢查卡片下方的色塊](../cases/kubai-glass-background-comparison/case.md) | attribution: @davidhaz 靈感原始連結未附於來源封包 |
+| [懸停快捷鍵教學：先留回想空間，再顯示提示](../cases/kubai-hover-shortcut-teaching/case.md) | attribution: 影片介面原作者與產品名稱未附於來源封包 |
+| [生成式介面等待過渡：把輸入框粒子揉成光團再展開為結果卡片](../cases/kubai-ian-prompt-to-card-morph/case.md) | attribution: 原帖僅致謝 @dominikmartn，未附原始靈感貼文連結 |
+| [Kubai 圖標作品展示與工程檔贈送](../cases/kubai-icon-asset-release/case.md) | assets: 未收錄工程檔、領取結果與使用授權 |
+| [Kubai Icons 的圖標庫與風格一致生成工作流](../cases/kubai-icons-generation-workflow/case.md) | release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收；frameworks: 2026-12-02 Svelte／Solid／SwiftUI 支援為作者公告，正式套件版本與安裝／執行未驗證 |
+| [設計系統分層：從色彩變數一路維護到語義決策](../cases/kubai-layered-design-system/case.md) | images: 原帖為文字方法，沒有附帶介面圖片或影片；validation: 未附實際系統或前後效果，沒有可用性或維護成本的驗證 |
+| [Linux 宣傳片參考：2.5D、線框與強對比排版](../cases/kubai-linux-motion-vocabulary/case.md) | author: 原帖未列宣傳片製作者或可核對的原始發布連結 |
+| [Lumno：新標籤頁的材質與時間字體選擇](../cases/kubai-lumno-new-tab-materials/case.md) | images: 1.10 更新帖未附材質近照，現有影片來自較早發布帖 |
+| [Orbit Clocks 的時鐘屏保與風格選擇](../cases/kubai-macos-lockscreen/case.md) | images: dingyi 發布原帖的附圖未包含於本批 metadata |
+| [雜誌式教程索引：先看設計，再取用指令](../cases/kubai-magazine-design-notes/case.md) | copy: 已見複製入口；本次點擊後剪貼簿未取得內容，未驗證成功；export: Get all tips 要求登入，未驗證下載內容或 Agent 自動讀取；mobile-fix: 11 月 23 日點按閃跳修正與 Safari 取色改善為作者公告；未重現前後或實機驗證 |
+| [Musify 淺聽圖示：以傾斜音符與像素階梯建立識別](../cases/kubai-musify-icon/case.md) | validation: 未獨立核對 App Store 現行版本是否採用此圖示；未驗證小尺寸辨識與各系統外觀 |
+| [光學對齊：先模糊元素，再比較視覺重量](../cases/kubai-optical-alignment-blur/case.md) | attribution: 未確認原影片作者與首次發布日期 |
+| [DSH-to-Figma 的參考圖到可編輯介面流程](../cases/kubai-reference-to-figma/case.md) | assets: 未收錄生成的 Figma 檔案，圖層可編輯性未獨立驗證 |
+| [列表邊緣漸變：用淡出方向提示還能捲動](../cases/kubai-scroll-gradient-affordance/case.md) | implementation: 原帖未提供完整程式或可操作示例；未測試瀏覽器相容性與鍵盤操作 |
+| [慢放 UI 微回饋：讓形變對應操作與結果](../cases/kubai-slowed-ui-microfeedback/case.md) | attribution: 片尾署名 Kabarza，未核對原始發布頁與元件實作；behavior: 未操作元件，長按取消、失敗及鍵盤狀態未驗證 |
+| [進度色條、逐幀挑選與行旁答案：把變化留在內容附近](../cases/kubai-timeline-content-interactions/case.md) | images: 日刊整頁截圖含範圍外內容，待接入純 UI 裁圖；references: 來源封包未附 OnCue／Beavery／Ratio 開發者與產品原始連結 |
+| [Arion 語音輸入介面：把插入結果與帳戶等待分開呈現](../cases/kubai-voice-input-ui/case.md) | attribution: Stv_Lynn 為被引帳號，原圖設計署名尚未取得 |
+| [郵件原文與翻譯切換：保留閱讀區與頂部操作脈絡](../cases/mail-original-translation-switch/case.md) | release: 作者當時表示此小動效尚未發布；產品名稱未確認，未測實際翻譯、錯誤或設定保存；mapping: 問答頁提供原作者影片與直接答覆，但未回傳Kubai問題至影片的直接reply_to欄位 |
+| [Medalsmith 首次使用引導：徽章展示、日曆與跨裝置](../cases/medalsmith-onboarding/case.md) | observation: 未觀察「開始使用」後的主介面；未核實徽章運動與手勢、裝置姿態之間的因果關係；availability: 上架及平台來自作者聲明，未獨立核實商店頁面；iCloud 與 MCP 僅觀察到介紹文案，未實測 |
+| [MONO 記帳：錢包角色圖示與對話中的結構化帳目](../cases/mono-bookkeeping-conversation-cards/case.md) | runtime: 未安裝產品；文字／語音／截圖解析、帳目儲存及修正流程未實測；interaction: 靜態宣傳圖沒有展示輸入到結果的等待、錯誤與確認狀態 |
+| [Monofactory：從產品定義、選擇題與 PRD 接到設計、構建及成長迭代](../cases/monofactory-product-definition-design-build/case.md) | creator: 原帖發布者可確認，實際介面設計與影片創作者未確認；usage: 僅觀察發布影片，未操作產品或驗證生成、構建、安裝、發布與分享；website: monofactory.ai 本次無法讀取 |
+| [Night Dial 以晨昏線連動的日夜旋鈕](../cases/night-dial-day-night-toggle/case.md) | product: 未核實此示範用於已上線產品；平台依網頁模板連結分類；authorship: 已核實原始發文者，未獨立確認所有視覺素材的設計歸屬 |
+| [Peek Search：把模糊風格搜尋整理成三個可執行方向](../cases/noax-peek-search-style-directions/case.md) | verification: 僅觀察作者示範與公開首頁，未實際提交搜尋、生成或驗收 MCP；mapping: Kubai RT 缺少直接 retweet-target 欄位，原帖對應由作者、正文前綴與同頁原帖交叉支持 |
+| [OJO 展示：把團隊能力、需求稿與裝置預覽接成流程](../cases/ojo-agent-team-to-canvas-prototype/case.md) | runtime: 僅官方展示，未驗證團隊執行與畫布編輯；plugin: 未安裝新插件，未驗證外部Agent連結專案、資料讀寫與原型生成 |
+| [Peek UI：將來源、工具與批准拆成可掃讀元件](../cases/peek-ui-component-gallery/case.md) | runtime: 未安裝元件、未驗證批准計時與真正工具執行；數量及Agent相容性為作者宣傳說明 |
+| [確認卡片的波浪轉場：讓光帶沿內容表面掃過](../cases/peekdesign-wave-confirmation-transition/case.md) | attribution: 原帖發布者為 PeekDesign，未確認實際動效設計者；verification: 僅檢視示範影片，未確認上線產品、完整跨頁流程、效能或減少動態效果設定 |
+| [RicoUI Blocks：分類預覽旁常駐當前元件的安裝入口](../cases/ricoui-component-preview-install/case.md) | 操作驗證：未執行安裝、複製、鍵盤或減少動態效果測試 |
+| [Rune 衍生 Aqua 主題：把聊天氣泡與設定控制項連成同一套材質](../cases/rune-aqua-themed-chat/case.md) | release: 僅核對作者實際介面截圖，未核實此衍生主題公開發布或隨 Rune 上線；interaction: 沒有影片；未觀察切換、串流、等待及訊息進出場動效 |
+| [Studio 的設計比較工作流：逐項列出改動，也保留不適用的邊界](../cases/studio-vibe-design-comparison-workflow/case.md) | coverage: 僅閱讀導言及 001A–001D、002A–002C、003A–003D 共 11 列，未逐項核對其餘 63 列或 23 個作品；verification: 僅檢視作者公開文字與三張靜態比較圖，未實測產品、動態時序或上線狀態；images: 002C 原圖文字呈方塊，不能據此讀出選單項目 |
+| [Vibe Design Tips：早期會員紀念卡的翻面預覽與影片匯出](../cases/vibe-design-early-member-card-export/case.md) | image-export: 官影片可見 Save image 入口，未驗證產出檔案；video-export: 官影片可見進度與 Video saved，未獨立下載核對檔案；gyroscope: 作者聲明與公開程式含裝置方向權限分支，未做手機實機測試；public-flow: 已讀公開網站與資產；瀏覽器不可用，未實際操作入口或建立個人卡片 |
+| [叭哥說語音輸入：以 Fn 啟動聽寫，在原工作區顯示聆聽浮條](../cases/voiceinput-fn-agent-dictation/case.md) | images: 原影片含個人會話、筆記與長 Prompt，不保存原片或畫面；僅保留文字觀察。；verification: 僅檢視官方文字與影片下緣三個時間點的裁切抽樣；未驗證 Fn 實際觸發、停止方式、文字回填、辨識準確率或詞庫學習。 |
+| [枯白 026：浮層先避邊、再限高，保留內容與操作入口](../cases/kubai-999-026-overlay-collision-avoidance/case.md) | verification: 僅核對官方原文、作者同串 Prompt 與影片抽樣；未操作示範或實測碰撞、鍵盤、焦點與輔助技術行為 |
+| [Kubai 的設計參考回饋：1–5 星與喜歡的原因](../cases/kubai-reference-rating-feedback/case.md) | images: Kubai 方法帖沒有獨立媒體或評星表實例；Riyvir 附帶影片未檢視、不作畫面證據；validation: 未取得客戶案例、成效數據或實際工作坊紀錄 |
+| [預約付款概念：在同一卡片展開排程、日期與重複設定](../cases/kubai-scheduled-payment-accordion-continuity/case.md) | attribution: 原帖未標明原始介面設計者與產品，尚未確認；verification: 僅官方影片抽樣與文字核對；未操作付款，未量測曲線、時長或驗證提交結果 |
+| [六款英文字體樣張：以共同文字、字形與尺寸梯度比較](../cases/athrix-six-font-shared-specimens/case.md) | verification: 未安裝字體或核對字體檔、授權與設計者資料；樣張標示僅為原圖內容；coverage: 僅英文樣張，未驗證中文混排、fallback、字形覆蓋、載入效能與小字可讀性 |
+| [Bonjour! 年報：把 AI 使用指標編成逐頁故事與分享卡](../cases/bonjour-2026-ai-recap/case.md) | 僅檢視公開宣傳圖及 Kubai 公開示範影片，未登入、匯入使用資料或生成私人年報；80.248 秒影片以每 5 秒一格抽樣 16 格，另檢視 6 張原尺寸關鍵影格；非逐格或音訊檢視；未驗證指數算法、指標真實性、費用換算、鍵盤操作、減少動態效果與下載完成；公開入口無法由網頁讀取工具取得 |
+| [枯白 027：入場按方向變形，分開表面、內容與背景節奏](../cases/kubai-999-027-refined-entrances/case.md) | verification: 僅原文、作者規格及影片抽樣；未操作示範或量測實際曲線、時長、焦點、鍵盤與reduced-motion行為 |
+| [Google 創作者搜尋卡：貼文橫列與完整資料入口](../cases/google-creator-search-post-carousel/case.md) | usage: 僅觀察作者截圖，未操作輪播、關注或跨平台跳轉；eligibility: 粉絲門檻為發文者說法，未核對官方資格；不作產品規則 |
+| [Google Translate 圖示對照：保留雙字形與疊片，簡化折角](../cases/google-translate-layered-icon-comparison/case.md) | release: iOS 新圖示為發文者陳述，未核對 Google 或 App Store 當前版本；author: applefiles_ 是比較圖發布者，實際圖示設計者未確認；usage: 未測主畫面、小尺寸或深色模式辨識 |
+| [Matteo 的流體訊息氣泡：短訊息合併、展開與重新聚合](../cases/matteo-fluid-expandable-message-bubbles/case.md) | interaction: 影片未明示點擊、長按或自動合併的觸發條件，未操作原型；implementation: 未確認產品、程式碼、動畫參數、訊息排序或減少動態支援；ios 僅指視覺語境，非已上線平台 |
+| [Chrome 擴充管理列表：把評審拆成導覽、動作與表格層級](../cases/chrome-extension-dashboard-review-layers/case.md) | review: 原帖只要求找10個問題，沒有作者答案或改版；以下評審問題為收錄者推論；usage: 僅單張公開截圖，未操作歸檔、排序、發布、分頁或驗證響應式 |
+| [電動車控車草稿：以三個視角比較車況、空間與充電控制](../cases/ian-ev-control-blueprint-sketch/case.md) | verification: 僅單張腦暴草稿，未確認正式產品、資料正確性、車輛連線、操作、可及性及 iOS 實作 |
+| [作品導覽的分片換圖：把實物隱喻轉成局部過渡](../cases/kubai-real-world-metaphor-project-index/case.md) | attribution: 原帖未交代介面原設計者、作品網站或實作來源；verification: 僅公開示範影片，未確認上線、點擊導覽、鍵盤、觸控、載入失敗或減少動態；未量測過渡參數 |
+| [寄念電子賀卡：把雪花球、蓋章與發條心意串成送禮流程](../cases/gimi-jinian-snowglobe-greeting-ritual/case.md) | release: 作者原文提供jinianpost.com並稱網頁及小工具上新；本次官網不可讀，未獨立驗證公開部署或登入／付費邊界，保守標concept；runtime: 未測手機搖動、重力感應、發條手勢及圈數保存、音樂、蓋章音效、寄送或跨裝置接收；coverage: 宣傳片取樣未呈現完整拧發條操作；金雪日期彩蛋、擦窗花及音樂切換僅作者宣稱，未實測 |
+
+以上為本次讀取各卡 frontmatter 的缺漏快照；既有歷史段落保留當時紀錄，不用舊缺漏覆寫新狀態。

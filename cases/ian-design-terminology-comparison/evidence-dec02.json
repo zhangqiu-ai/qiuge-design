@@ -1,0 +1,59 @@
+{
+  "scope": "Dec2 supplement only; existing 01-22 assets unchanged",
+  "checked_at_utc": "2026-12-02T17:10:00.586674+00:00",
+  "source": "https://x.com/ianneo_ai/status/2127619879436214311",
+  "published_at": "2026-12-01T04:24:43+00:00",
+  "direct_reply": {
+    "url": "https://x.com/ianneo_ai/status/2127619883253031104",
+    "published_at": "2026-12-01T04:24:44+00:00",
+    "expanded_url": "https://topinspo.design/vocabulary?feel=new"
+  },
+  "video_id": "2127619776877047809",
+  "duration_seconds": 31.498,
+  "original_dimensions": [
+    1900,
+    1490
+  ],
+  "sample_count_inspected": 16,
+  "retained_frames": [
+    {
+      "file": "23-dec01-hanging-aligned.png",
+      "sample_seconds": 0,
+      "caption": "懸掛對齊示例的文字續行沿同一左緣排列，序號在獨立窄欄。",
+      "sha256": "bffbc79357a6fc7ce77202efeed4ef163ebcc8f0d76f2e38ca4ea0f9253221d7"
+    },
+    {
+      "file": "24-dec01-hanging-guides.png",
+      "sample_seconds": 2,
+      "caption": "同一懸掛對齊狀態出現20px槽位與左緣輔助線；不是另一個反例狀態。",
+      "sha256": "f097df5f240c447b0878d4a9353d0c0cc59fa15795da7f13d1933a8d7e963d46"
+    },
+    {
+      "file": "25-dec01-sparkline.png",
+      "sample_seconds": 8,
+      "caption": "選中迷你趨勢線，以主數值配單色折線；取樣時尚未出現懸停數值提示。",
+      "sha256": "d2dd9299df87865b75dcfb762201734340673f5d4757d7513c572319b2bd432c"
+    },
+    {
+      "file": "26-dec01-unfrozen-column.png",
+      "sample_seconds": 16,
+      "caption": "選中隨表格滾走的反例，原名稱首欄已離開視窗，Plan成為最左側可見欄。",
+      "sha256": "bb6b85be57ada585234d91f2bf534424c244ec69b4db12ee0c55e44ffc82137c"
+    },
+    {
+      "file": "27-dec01-character-limit.png",
+      "sample_seconds": 24,
+      "caption": "選中精準計數高亮，框內顯示-6及紅色圓環，尾部craft.淡紅高亮，Save呈灰色。",
+      "sha256": "cc1ed94f93c6d8fc2930ec65b526e97e8ffd77608ee3c906e1c2402cbd9d7899"
+    },
+    {
+      "file": "28-dec01-voice-waveform.png",
+      "sample_seconds": 28,
+      "caption": "選中實時聲波，輸入區並列取消、單色波形、0:12計時與確認入口。",
+      "sha256": "74699d820778a0d8e20f49bb22b9905a227af50ae262cfeb06a61facaf14689f"
+    }
+  ],
+  "privacy": "cropped to demonstration only; no account headers, full prompts or mock credentials retained",
+  "kind_basis": "existing product public deployment evidence retained; this supplement is video observation only",
+  "missing": "Dec1 詞彙：僅核對影片取樣，未逐項清點100詞；未測表格凍結、懸停值、字數計算、錄音權限、取消送出、鍵盤或降低動效"
+}

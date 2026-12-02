@@ -1,13 +1,13 @@
 ---
 title: Agent 動作的可見與可控：工具狀態、提問、批准與風險確認
 tags: [ai-chat, feedback, permissions]
-cards: 16
-date: 2026-12-01
+cards: 17
+date: 2026-12-02
 ---
 
 ## 問題
 
-Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改共用的工作物。使用者需要知道它正在做什麼、做完了哪些、哪裡需要自己決定，也要能在有外部後果的動作前喊停，同時不讓 Agent 搶走自己的前景工作。16 張卡片中只有 6 張是 `kind: product`，其餘是概念稿、元件示範或文字建議，大多也沒有驗證過實際執行行為。
+Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改共用的工作物。使用者需要知道它正在做什麼、做完了哪些、哪裡需要自己決定，也要能在有外部後果的動作前喊停，同時不讓 Agent 搶走自己的前景工作。17 張卡片中有 7 張是 `kind: product`，其餘是概念稿、元件示範或文字建議，大多也沒有驗證過實際執行行為。
 
 ## 共通做法
 
@@ -36,6 +36,7 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 | 使用者不在線 | 依 P0／P1／一般分級選擇通知通道 | [通知分級](../cases/agent-notification-severity-routing/case.md) |
 | 選擇委派角色 | 名冊和選單並列職責、模型、工具及只讀標記 | [角色名冊](../cases/agent-role-roster-mention-picker/case.md) |
 | 從操作學習與持續記憶 | 整理中、學會確認、不同資料用途開關分開 | [Mika](../cases/mika-learning-feedback-memory-controls/case.md) |
+| 每日摘要與待處理事項 | 概覽總數、時間軸、待辦與批准狀態分區 | [OpenBot](../cases/openbot-daily-brief-action-summary/case.md) |
 
 ## 反例與邊界
 
@@ -45,7 +46,7 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 - **背景隔離未經驗證**：Bridge 的作者自己說第二游標只是視覺表達，而且不是所有 App 都適用（[Bridge](../cases/bridge-background-agent-separate-cursor/case.md)）。Kaze 分開分頁也不代表帳戶、權限或資料隔離（[Kaze](../cases/kubai-kaze-nondisruptive-browser/case.md)）。
 - **通知分級可能造成騷擾**：原帖沒有定義分級規則和升級超時。不要把每次進度更新都升級成電話（[通知分級](../cases/agent-notification-severity-routing/case.md)）。
 - **不需要時別用**：單步即時回答不需要動作記錄；選項之間沒有實質差異時不要提問；只有一個簡單改動時不需要提案表。
-- **證據強度**：10 張是 `kind: concept`，AndroMeld、Palmier Pro、Dashi Taskboard、Kaze、Mika 與 Lumimax 是 `product`；Mika僅公開展示，未測記憶權限或刪除。[通知分級](../cases/agent-notification-severity-routing/case.md)與[修改方案比較表](../cases/codex-change-proposal-comparison-table/case.md)只有文字，沒有附圖。Beautiful UI、Peek UI、Codex 規劃提問、Codex 內嵌預覽、Bridge 與 Dashi 的 `missing` 都記著互動或執行行為未驗證。所有「降低不確定性」「更易掃讀」的說法都是卡片中的推論，沒有使用者研究或數據支持。
+- **證據強度**：10 張是 `kind: concept`，AndroMeld、Palmier Pro、Dashi Taskboard、Kaze、Mika、Lumimax 與 OpenBot 是 `product`；Mika僅公開展示，未測記憶權限或刪除。[通知分級](../cases/agent-notification-severity-routing/case.md)與[修改方案比較表](../cases/codex-change-proposal-comparison-table/case.md)只有文字，沒有附圖。Beautiful UI、Peek UI、Codex 規劃提問、Codex 內嵌預覽、Bridge 與 Dashi 的 `missing` 都記著互動或執行行為未驗證。所有「降低不確定性」「更易掃讀」的說法都是卡片中的推論，沒有使用者研究或數據支持。
 
 - **標籤不等於權限或能力證明**：[角色名冊](../cases/agent-role-roster-mention-picker/case.md)的只讀標記尚未驗證實際限制；[Mika](../cases/mika-learning-feedback-memory-controls/case.md)的學會確認與記憶開關也不證明技能保存、讀寫範圍或資料已刪除。
 
@@ -83,3 +84,5 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 - [mika-learning-feedback-memory-controls](../cases/mika-learning-feedback-memory-controls/case.md)：技能整理、完成與記憶資料用途開關分開；product，未實測保存或刪除
 
 - [lumimax-cross-document-citation-comparison](../cases/lumimax-cross-document-citation-comparison/case.md)：回答把來源欄與引用編號帶到比較表，作為可檢查成果的邊界補充；product，未驗證引用定位或正確性
+
+- [openbot-daily-brief-action-summary](../cases/openbot-daily-brief-action-summary/case.md)：總數、時間軸與待辦分層，勾選後剩餘數變化；product，僅觀察示範，批准標籤不證明實際授權或支付。

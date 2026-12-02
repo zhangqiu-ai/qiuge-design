@@ -1,0 +1,28 @@
+{
+  "source": "https://x.com/Kubai087/status/2128067146282635570",
+  "published_at": "2026-12-02T10:01:59+00:00",
+  "author_reply": {
+    "source": "https://x.com/Kubai087/status/2128067279762174177",
+    "published_at": "2026-12-02T10:02:31+00:00",
+    "scope": "Svelte and Solid community contribution attribution only"
+  },
+  "verification": "Official X SSR complete text and all media fields via user-provided fetch.py; one photo, no video; visually inspected original and redacted retained image",
+  "media": [
+    {
+      "file": "16-framework-tabs.png",
+      "source_url": "https://pbs.twimg.com/media/HYhperubsAA7SdK.jpg",
+      "size": [
+        1200,
+        680
+      ],
+      "redaction": "White rectangle x27..210 y381..404 removes Designed by account row",
+      "sha256": "ce5f1493c8fd7622c307975ee56fccae98822d91f39a6b25efb133da4a864ae8"
+    }
+  ],
+  "gaps": [
+    "Framework releases/packages not independently checked",
+    "No Svelte/Solid/SwiftUI installation or execution",
+    "Static photo does not demonstrate switching or animation"
+  ],
+  "pattern_matches": []
+}

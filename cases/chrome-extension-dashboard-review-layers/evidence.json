@@ -1,0 +1,71 @@
+{
+  "source": "https://x.com/Kubai087/status/2128087176881807692",
+  "published_at": "2026-12-02T11:21:35+00:00",
+  "method": "official_SSR_and_original_pbs_image_visually_inspected",
+  "redacted_original_xyxy": [
+    [
+      570,
+      500,
+      1110,
+      590
+    ],
+    [
+      570,
+      645,
+      1060,
+      730
+    ],
+    [
+      1420,
+      505,
+      1990,
+      582
+    ],
+    [
+      1420,
+      650,
+      1990,
+      732
+    ],
+    [
+      2070,
+      505,
+      2395,
+      582
+    ],
+    [
+      2070,
+      650,
+      2395,
+      732
+    ],
+    [
+      1990,
+      185,
+      2490,
+      245
+    ]
+  ],
+  "images": [
+    {
+      "file": "01-page-hierarchy.png",
+      "crop_xyxy": [
+        0,
+        126,
+        2830,
+        1874
+      ],
+      "sha256": "a3c5bce08c51f2f65744ab16efd6f700f842280e89f0daf6f595087fc7307b63"
+    },
+    {
+      "file": "02-table-and-actions.png",
+      "crop_xyxy": [
+        508,
+        126,
+        2830,
+        870
+      ],
+      "sha256": "2a510b28783fc1cbd88121f94c01de6955eda98a4eabf51293495e8ca8a3a73b"
+    }
+  ]
+}

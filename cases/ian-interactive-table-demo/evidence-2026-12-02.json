@@ -1,0 +1,32 @@
+{
+  "original_id": "2127928587760312807",
+  "repost_id": "2127941222652366999",
+  "duration_seconds": 32.933,
+  "media": [
+    {
+      "file": "04-spec-15s.png",
+      "timestamp_seconds": 15,
+      "sha256": "74535fdf2b4149215eeab9512543943209d3f903c3c3d364c99391a04cca6dbe",
+      "redactions": "Customer/owner name-avatar columns and account masked for each layout; 20s responsible-person filter options also masked; browser/desktop cropped"
+    },
+    {
+      "file": "05-spec-20s.png",
+      "timestamp_seconds": 20,
+      "sha256": "8d919259324408e50aeb9dc983aca57791ceba8606a9db371dd4fb7db5017142",
+      "redactions": "Customer/owner name-avatar columns and account masked for each layout; 20s responsible-person filter options also masked; browser/desktop cropped"
+    },
+    {
+      "file": "06-spec-30s.png",
+      "timestamp_seconds": 30,
+      "sha256": "c11f1c25d3a3b4989a6c71173eff06ee552c495f2a8d59a8eae5cade951ee898",
+      "redactions": "Customer/owner name-avatar columns and account masked for each layout; 20s responsible-person filter options also masked; browser/desktop cropped"
+    }
+  ],
+  "verification": "Official SSR, seven full-duration samples and three retained frames viewed; same Mora workflow",
+  "new_raw_video_retained": false,
+  "qa_corrections": [
+    "15s caption identifies search field selector, not filters",
+    "20s caption identifies fixed left filters, not dropdown",
+    "Widened column masks and covered responsible-person list"
+  ]
+}
