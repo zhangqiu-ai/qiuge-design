@@ -1,0 +1,87 @@
+{
+  "checked_at_utc": "2026-12-03T17:12:47.643053+00:00",
+  "card": "levi-ui-optical-mechanical-specimen-gallery",
+  "kind": "concept",
+  "sources": [
+    {
+      "status_id": "2128151449372905974",
+      "url": "https://x.com/Leviwoyun/status/2128151449372905974",
+      "author": "Leviwoyun",
+      "published_at": "2026-12-02T15:36:59+00:00",
+      "text_kind": "NoteTweet",
+      "full_text_read": true,
+      "full_text_characters": 569,
+      "full_text_sha256": "41d775ca87b9e462ae1d5b4eb02aacb64441a619ba2bbf79a1944a510d55dfeb",
+      "source_json": "/tmp/qiuge-nov29/2128151449372905974.json",
+      "quoted_id": "2128116931588952448",
+      "video_attempts": [
+        {
+          "url": "https://video.twimg.com/amplify_video/2128151421728223232/vid/avc1/1620x1350/fLRLg8XWCU3EjgBO.mp4?tag=29",
+          "result": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2128151421728223232/vid/avc1/864x720/fs0QATxtqzZabrMd.mp4?tag=29",
+          "result": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "video_duration_seconds": 6,
+      "video_viewed": false,
+      "article_full_text_gap": false
+    },
+    {
+      "status_id": "2128116931588952448",
+      "url": "https://x.com/Leviwoyun/status/2128116931588952448",
+      "author": "Leviwoyun",
+      "published_at": "2026-12-02T13:19:49+00:00",
+      "text_kind": "NoteTweet",
+      "full_text_read": true,
+      "full_text_characters": 449,
+      "full_text_sha256": "cc5591048b95346be57760f89885f767bc46b61c696b63a79a6484c054f14bae",
+      "source_json": "/tmp/qiuge-nov29/2128116931588952448.json",
+      "quoted_id": null,
+      "video_attempts": [
+        {
+          "url": "https://video.twimg.com/amplify_video/2128116722536427520/vid/avc1/1620x1350/_RGT-zwrX04C1zjT.mp4?tag=29",
+          "result": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2128116722536427520/vid/avc1/864x720/dBieTIFcwxXJxv0n.mp4?tag=29",
+          "result": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "video_duration_seconds": 6,
+      "video_viewed": false,
+      "article_full_text_gap": false
+    }
+  ],
+  "observed_media": [
+    {
+      "filename": "01-optical-poster.jpg",
+      "source_status_id": "2128151449372905974",
+      "official_url": "https://pbs.twimg.com/amplify_video_thumb/2128151421728223232/img/ro_HlPlSyzHJkxhY.jpg",
+      "type": "official_video_poster_not_extracted_frame",
+      "visually_inspected": true,
+      "sha256": "0b4286c23d83b34e576f848d3cc40f520e177bfb35178f300c66532188950e77",
+      "privacy_redaction_required": false
+    },
+    {
+      "filename": "02-mechanical-poster.jpg",
+      "source_status_id": "2128116931588952448",
+      "official_url": "https://pbs.twimg.com/amplify_video_thumb/2128116722536427520/img/6uWi1O9SK0hmbhc2.jpg",
+      "type": "official_video_poster_not_extracted_frame",
+      "visually_inspected": true,
+      "sha256": "ada770be013c70454d78bd64fcf905c820f1b183bff428a2facdfe52b7f8f4de",
+      "privacy_redaction_required": false
+    }
+  ],
+  "missing": [
+    "media: 5.0與4.0官方6秒影片原尺寸及720p版本均HTTP403；僅取得並檢視兩張官方影片封面，未觀察動效時序",
+    "runtime: 未執行示例或驗證WebGL2、取色準確率、效能、拖曳、選區及鍵盤操作；不代表Apple官方規範或正式產品"
+  ],
+  "claims_verified": false,
+  "runtime_tested": false,
+  "raw_video_retained": false,
+  "full_prompts_retained": false,
+  "privacy_review": "Both official media-only posters visually inspected: no account chrome, personal details, contact information, credentials or complete prompts; Prompt is a generic node label. Original images copied without alteration.",
+  "merge_reason": "Same author UI Design specimen series; no existing same-series card. 5.0 and quoted4.0 combined in one card. Earlier K-ledger same-author source2127717446014660631 is a distinct advertising/Skill post marked not_selected, not an existing card."
+}

@@ -1,8 +1,8 @@
 ---
 title: 等待與進度回饋：依任務長短與可預期性選擇等待呈現
 tags: [feedback, ai-chat, data-display, visual]
-cards: 15
-date: 2026-12-01
+cards: 17
+date: 2026-12-03
 ---
 ## 問題
 
@@ -18,6 +18,8 @@ date: 2026-12-01
 6. **多步 Agent 工作要把「正在做什麼」寫成可讀的動作行**：小圖標＋動作名稱＋對象組成一行插在對話中，子任務逐項回報完成並列出仍在處理的項目（[工具呼叫](../cases/agent-toolcall-inline-status-rendering/case.md)）；Orbs 以 Solving、Searching、Connecting 等動詞標示狀態（[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md)）。
 7. **把等待動態限制在局部，主要內容與入口保持固定**：Border beam 只在輸入框邊緣移動、文字區不變（[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md)）；Live Activity 概念固定箭頭、主值、時間的槽位，只讓距離數字變化（[Live Activity](../cases/live-activity-stable-micro-status/case.md)）；長回答期間側欄與輸入區留在邊緣（[浮望](../cases/fuwang-chat-growing-response-scroll/case.md)）。
 8. **失敗與恢復是等待設計的一部分**：樂觀變更失敗後原列顯示 Couldn’t save 與 Retry（[017](../cases/kubai-999-017-waiting-states/case.md)）；錯誤卡、重試入口與重試中狀態分開畫（[詞典](../cases/vibe-coding-dictionary-state-motion-examples/case.md)）。幾乎每張卡的「移植時注意」都要求補逾時、取消、失敗、重試與減少動態版本。
+
+[028](../cases/kubai-999-028-layout-shift/case.md)進一步區分：等待時鎖住按鈕當前尺寸、只換載入圖示，結果確定後再平滑改寬；表單提示／錯誤共用預留行，數字另處理位數增加。這些是作者規格與影片對照，未量測CLS或執行期行為。
 
 ## 變體
 
@@ -37,13 +39,15 @@ date: 2026-12-01
 
 ## 反例與邊界
 
-- **證據強度偏低**：15 張中 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 與 [Captae](../cases/captae-download-queue-stage-inspector/case.md) 及 [Mika](../cases/mika-learning-feedback-memory-controls/case.md) 為 `kind: product`；pi未執行擴充、Captae未安裝，Mika未驗證實際技能保存；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
+- **證據強度偏低**：17 張中 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 與 [Captae](../cases/captae-download-queue-stage-inspector/case.md) 、[Mika](../cases/mika-learning-feedback-memory-controls/case.md) 與 [Dots Engine](../cases/dots-engine-loader-gallery/case.md) 為 `kind: product`；pi未執行擴充、Captae未安裝，Mika未驗證實際技能保存；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
 - **裝飾動態 vs. 真實進度**：[粒子過渡](../cases/kubai-ian-prompt-to-card-morph/case.md) 是固定約 5 秒的動畫，未接真實串流；其推論認為 3–5 秒短等待顯示百分比往往不準。[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 則提醒不要把長動畫當成必要等待，短等待與減少動態應簡化過渡。推論：兩者不衝突，裝飾動態只適合時長短且不可量化的等待，不能拉長實際等待。
 - **時長上限**：粒子過渡明列不適合超過 10 秒的長任務；Beam／Orbs 不適合用無限旋轉掩蓋卡住或斷線；小鎮下載不適合進度不確定或需頻繁取消重試的任務。
 - **不該出現中間態的情境**：pi 不適合需要原子提交的交易確認；017 不適合把扣款、不可逆刪除做成樂觀更新。
 - **部分結果的誤讀**：pi 要求未知值不可先顯示為零；工具呼叫卡要求不把「已呼叫」畫成「已完成」；浮望要求使用者往上讀時停止跟隨，並提供回到最新位置的入口（移植建議，非影片已驗證）。
 
 - **儲存不等於連線或已生效**：[Codexsplit](../cases/codexsplit-provider-setup-method-groups/case.md) 的抽樣畫面只支持待測試與已連線的結果狀態，未核對完整測試過程，也未實測後端或應用重啟。不能把結果標籤當作操作成功的獨立證據。
+
+- **效果庫的分類不是任務狀態證明**：[Dots Engine](../cases/dots-engine-loader-gallery/case.md)以相同卡片規格比較模式、排列及點形，並區分Loaders／Progress／Results；目前只看公開畫廊與靜態截圖，沒有證明每種效果能表達真實進度或全部範例已測。
 
 ## 借鑑要點
 
@@ -78,3 +82,6 @@ date: 2026-12-01
 - [mika-learning-feedback-memory-controls](../cases/mika-learning-feedback-memory-controls/case.md)：技能整理中到學會確認提供下一步，另列持續記憶開關；product，完成標記不是保存驗收
 
 - [oil-motion-feedback-continuous-cart](../cases/oil-motion-feedback-continuous-cart/case.md)：加入商品的確認留在原按鈕，狀態與後續購物袋分開；concept，未驗證真實提交
+
+- [kubai-999-028-layout-shift](../cases/kubai-999-028-layout-shift/case.md)：載入、錯誤、數字與選中態先定占位；concept，含錯誤反例，未量測CLS或操作Demo。
+- [dots-engine-loader-gallery](../cases/dots-engine-loader-gallery/case.md)：固定卡片規格比較載入模式與變體；product，未安裝、逐項清點或驗證效能／可及性。

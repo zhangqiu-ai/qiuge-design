@@ -1,0 +1,133 @@
+{
+  "source": "https://x.com/Kubai087/status/2128290620401697210",
+  "published_at": "2026-12-03T00:50:00+00:00",
+  "episode": "028",
+  "author_prompt_reply": {
+    "id": "2128294096821481956",
+    "published_at": "2026-12-03T01:03:49+00:00",
+    "reply_to": "2128290620401697210",
+    "full_text_chars": 9966
+  },
+  "official_article": "https://vibedesign.tips/028-layout-shift/",
+  "video": {
+    "id": "2128201597784371200",
+    "duration_ms": 55658,
+    "decoded_dimensions": [
+      1080,
+      1440
+    ],
+    "samples_inspected": 19,
+    "retained_in_repository": false
+  },
+  "media": [
+    {
+      "file": "01-no-media-space.png",
+      "timestamp_seconds": 0,
+      "caption": "媒體尚未到達時只有三個標題，尚未留出圖片高度。",
+      "crop_original_xyxy": [
+        70,
+        156,
+        1011,
+        947
+      ],
+      "masked_original_xyxy": [
+        374,
+        515,
+        470,
+        567
+      ],
+      "sha256": "3fd48af45171b94cc58d607dd31da8fa0e0fa14347c75c2df18668971090f55d"
+    },
+    {
+      "file": "02-reserved-media.png",
+      "timestamp_seconds": 6,
+      "caption": "三張圖片在同一列完整呈現，綠色虛線包住預留的內容區。",
+      "crop_original_xyxy": [
+        70,
+        156,
+        1011,
+        947
+      ],
+      "masked_original_xyxy": [
+        493,
+        793,
+        589,
+        843
+      ],
+      "sha256": "343b23dc350720c10f13fbbcd32f2548d0abc871b7d387fe312d781f5effb0d3"
+    },
+    {
+      "file": "03-locked-busy-button.png",
+      "timestamp_seconds": 18,
+      "caption": "按鈕進入等待態，只留旋轉圖示；左側 Share 與按鈕組在原區域。",
+      "crop_original_xyxy": [
+        70,
+        156,
+        1011,
+        947
+      ],
+      "masked_original_xyxy": [
+        970,
+        339,
+        1066,
+        387
+      ],
+      "sha256": "0f415bec87268979efb3044ff2babc7d66f18ff4ee2845fb1e94ddbfd9a6445e"
+    },
+    {
+      "file": "04-error-counterexample.png",
+      "timestamp_seconds": 24,
+      "caption": "紅色錯誤插入輸入框下方，篩選與圖片下移；這張是反例。",
+      "crop_original_xyxy": [
+        70,
+        156,
+        1011,
+        947
+      ],
+      "masked_original_xyxy": [
+        981,
+        412,
+        1076,
+        459
+      ],
+      "sha256": "7be9a175409d837bc7e7050b171a9aa04e2d771cd00e3a3b1d8680ca7d4c1ba4"
+    },
+    {
+      "file": "05-tabular-progress.png",
+      "timestamp_seconds": 39,
+      "caption": "匯入行以 67% 與 Cancel 並列，綠框標記數字更新的局部區域。",
+      "crop_original_xyxy": [
+        70,
+        156,
+        1011,
+        947
+      ],
+      "masked_original_xyxy": [
+        652,
+        348,
+        747,
+        396
+      ],
+      "sha256": "107f92e3682e49ad0e5f433d7558da3e7be83ea53c6c07edf666adec3fb23893"
+    },
+    {
+      "file": "06-fixed-tab-width.png",
+      "timestamp_seconds": 51,
+      "caption": "Links 選中加粗，整條篩選仍共用固定位置；綠框標記對照區。",
+      "crop_original_xyxy": [
+        70,
+        156,
+        1011,
+        947
+      ],
+      "masked_original_xyxy": [
+        360,
+        504,
+        454,
+        550
+      ],
+      "sha256": "b8e7685f8e9ecfc552ab1e74e465da3e0dec03b7609c5db3c350a370fd898a21"
+    }
+  ],
+  "verification": "official full NoteTweet, direct author reply, official article and video samples; no runtime or CLS measurement"
+}

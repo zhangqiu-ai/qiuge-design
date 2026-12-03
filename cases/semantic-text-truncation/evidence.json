@@ -1,0 +1,131 @@
+{
+  "source": "https://x.com/Nil_phy_dreamer/status/2128451792451129829",
+  "canonical_id": "2128451792451129829",
+  "aliases": [
+    "https://x.com/Kubai087/status/2128514979678843327",
+    "https://twitter.com/Nil_phy_dreamer/status/2128451792451129829",
+    "https://twitter.com/Kubai087/status/2128514979678843327"
+  ],
+  "alias_ids": [
+    "2128451792451129829",
+    "2128514979678843327"
+  ],
+  "relation": "Kubai quote → original",
+  "posts": [
+    {
+      "id": "2128451792451129829",
+      "url": "https://x.com/Nil_phy_dreamer/status/2128451792451129829",
+      "author": "Nil_phy_dreamer",
+      "published_at_utc": "2026-12-03T11:30:26+00:00",
+      "published_at_los_angeles": "2026-12-03T03:30:26-08:00",
+      "full_text_read": true,
+      "full_text_field": "NoteTweet",
+      "media_count": 1
+    },
+    {
+      "id": "2128514979678843327",
+      "url": "https://x.com/Kubai087/status/2128514979678843327",
+      "author": "Kubai087",
+      "published_at_utc": "2026-12-03T15:41:31+00:00",
+      "published_at_los_angeles": "2026-12-03T07:41:31-08:00",
+      "full_text_read": true,
+      "full_text_field": "details.full_text",
+      "media_count": 0
+    }
+  ],
+  "checked_at_utc": "2026-12-03T17:09:34.887778+00:00",
+  "official_full_text": {
+    "source_path": "/tmp/qiuge-nov29/Kubai087.json",
+    "sha256": "68df138dfa64f3771fa9bfb7952886215fae0df0d05216c7aa1f05708b0184a4",
+    "status": "all four full text fields read; NoteTweet used where available; no new fullprompts stored"
+  },
+  "media": [
+    {
+      "file": "01-truncation.png",
+      "sha256": "c8e00481f5aabbafa3a2c7f4d979a6f86f872552b1c34a3511ef12b23a1d0f40",
+      "dimensions": [
+        1888,
+        1080
+      ],
+      "caption": "約 1 秒：三欄均從尾端省略，附件及路徑的重複前綴遮住差異。",
+      "sample_seconds_approx": 1,
+      "privacy": "design-only demonstration; no account, avatar, messages or credentials visible; lower-right tiny creator watermark masked"
+    },
+    {
+      "file": "02-truncation.png",
+      "sha256": "386814327aba23cab187edf346fdb2b2b939bb776e7c3121f353962db7dca82c",
+      "dimensions": [
+        1888,
+        1080
+      ],
+      "caption": "約 4 秒：附件仍從尾端截斷，Northwind／Acme仍可區分，但兩組各自的兩個附件無法區分；紅色提示標出問題。",
+      "sample_seconds_approx": 4,
+      "privacy": "design-only demonstration; no account, avatar, messages or credentials visible; lower-right tiny creator watermark masked"
+    },
+    {
+      "file": "03-truncation.png",
+      "sha256": "dab4fb7fe071008d52b9f7bbd05e9e23c2ebc7d21dc04a0863b3ec1a1c221f12",
+      "dimensions": [
+        1888,
+        1080
+      ],
+      "caption": "約 6 秒：附件改省略中間，保留公司名開頭及 signed.pdf／redline.docx 尾端。",
+      "sample_seconds_approx": 6,
+      "privacy": "design-only demonstration; no account, avatar, messages or credentials visible; lower-right tiny creator watermark masked"
+    },
+    {
+      "file": "04-truncation.png",
+      "sha256": "7a0494b150b82d5b590a42811ca384f61ebe0d20f607208da86a9d6a6c2fef78",
+      "dimensions": [
+        1888,
+        1080
+      ],
+      "caption": "約 9 秒：路徑改省略開頭，露出 invoice-table.tsx、invoice-filters.tsx 等檔名。",
+      "sample_seconds_approx": 9,
+      "privacy": "design-only demonstration; no account, avatar, messages or credentials visible; lower-right tiny creator watermark masked"
+    },
+    {
+      "file": "05-truncation.png",
+      "sha256": "241b271c2a882ced668b02ecc0de8f7aa6f2ff421afd18614167a2b365b67528",
+      "dimensions": [
+        1888,
+        1080
+      ],
+      "caption": "約 12 秒：三種省略位置隨欄寬變窄，仍保留各欄用來辨識的文字區段。",
+      "sample_seconds_approx": 12,
+      "privacy": "design-only demonstration; no account, avatar, messages or credentials visible; lower-right tiny creator watermark masked"
+    },
+    {
+      "file": "06-truncation.png",
+      "sha256": "53674ed57ba94e3766e0b6758b4774417dbcaf3529b17cdbd9286438782d35fe",
+      "dimensions": [
+        1888,
+        1080
+      ],
+      "caption": "約 16 秒：結束狀態並排尾端、中間、開頭省略，標題總結移除重複、留下差異。",
+      "sample_seconds_approx": 16,
+      "privacy": "design-only demonstration; no account, avatar, messages or credentials visible; lower-right tiny creator watermark masked"
+    }
+  ],
+  "missing": [
+    "runtime: 僅觀察示範影片，未執行 CSS、鍵盤／輔助技術、完整值展開或窄欄互動",
+    "semantic-example: episode 語義縮寫僅見 Kubai 全文，沒有附圖或可操作範例"
+  ],
+  "qa_status": "PASS: all 6 retained images in this card visually reviewed in montage, captions checked; tiny embedded attribution areas additionally masked; hashes and decoding rechecked. Independent agent review unavailable.",
+  "runtime_tested": false,
+  "new_raw_video_saved": false,
+  "figma_mcp_used": false,
+  "account_actions": false,
+  "video": {
+    "id": "2128450678968221696",
+    "duration_seconds": 18.3,
+    "stream_dimensions": [
+      1888,
+      1080
+    ],
+    "all_media_count": 1,
+    "inspection": "entire clip sampled at 2 fps, 37 nonempty frames viewed in contact sheet; six keyframes retained",
+    "timing_precision": "fps filter representative times; approximate +/-0.5s",
+    "text_discrepancy": "third item says end in official NoteTweet; video says Cut the start"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "canonical_product_flow": "dots-engine-loader-gallery",
+  "deduplication": "no same-product same-flow match; new card",
+  "aliases": [
+    "Dots Engine",
+    "dotsengine.dev",
+    "點陣載入效果庫"
+  ],
+  "posts": [
+    {
+      "id": "2128370588335092043",
+      "canonical_url": "https://x.com/Kubai087/status/2128370588335092043",
+      "published_utc": "2026-12-03T06:07:46+00:00",
+      "published_los_angeles": "2026-12-02T22:07:46-08:00",
+      "published_shanghai": "2026-12-03T14:07:46+08:00",
+      "text_without_handles": "一个很棒的点阵加载效果库\n\nhttps://t.co/w5XDBVAxcg",
+      "url_entities": [
+        {
+          "display_url": "dotsengine.dev",
+          "expanded_url": "https://dotsengine.dev/",
+          "indices": [
+            14,
+            37
+          ],
+          "url": "https://t.co/w5XDBVAxcg"
+        }
+      ],
+      "author": "Kubai087"
+    }
+  ],
+  "assets": [
+    {
+      "file": "01-gallery.png",
+      "sha256": "ce4886cc0b1d01572ae27641adfb60ba9ed5ecbf63ed1b4cf7ebea7d568fea17",
+      "visually_reviewed": true,
+      "crop_note": "Partial gallery viewport; heading and rightmost card edge clipped; no claim of complete gallery coverage"
+    },
+    {
+      "file": "02-link-preview.png",
+      "sha256": "0b5be1d7c122b7f36bcf7ad21c181d5574151ff8a1d5cea46a8b69f43c8f69f8",
+      "visually_reviewed": true
+    }
+  ],
+  "verification": "public promotional media/page observation only; no installation or account operation",
+  "review_method": "public browser screenshots and SSR url_entities",
+  "source_json_sha256": "d56272a16fd14bfac2ff7fe15bce2c931338eea2c876b193fd9fa0f4e26dbef3",
+  "source_media": {
+    "attached_media": [],
+    "link_preview_url": "https://pbs.twimg.com/card_img/2127827398905212928/N42_0EPr?format=png&name=orig",
+    "website": "https://dotsengine.dev/",
+    "screenshot_url": "https://dotsengine.dev/examples"
+  }
+}

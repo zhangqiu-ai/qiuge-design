@@ -1,0 +1,83 @@
+{
+  "canonical_product_flow": "quick-hues-color-editing",
+  "deduplication": "no same-product same-flow match; new card",
+  "aliases": [
+    "Quick Hues",
+    "Quick Hues 一鍵換色相",
+    "Figma plugin"
+  ],
+  "posts": [
+    {
+      "id": "2128302026803282048",
+      "canonical_url": "https://x.com/RanchoJX/status/2128302026803282048",
+      "published_utc": "2026-12-03T01:35:19+00:00",
+      "published_los_angeles": "2026-12-02T17:35:19-08:00",
+      "published_shanghai": "2026-12-03T09:35:19+08:00",
+      "text_without_handles": "如何让复杂的色彩模型拥有简单、直观的交互体验，一直是一个值得探索的设计命题。\nQuick Hues（Figma 插件）的此次更新，是我对图形色彩编辑交互的又一次尝试，让复杂的色彩调整变得更加简单与自由。 https://t.co/P8c2AGAB8V",
+      "url_entities": [],
+      "author": "RanchoJX"
+    },
+    {
+      "id": "2128303914957320687",
+      "canonical_url": "https://x.com/Kubai087/status/2128303914957320687",
+      "published_utc": "2026-12-03T01:42:49+00:00",
+      "published_los_angeles": "2026-12-02T17:42:49-08:00",
+      "published_shanghai": "2026-12-03T09:42:49+08:00",
+      "text_without_handles": "如何让复杂的色彩模型拥有简单、直观的交互体验，一直是一个值得探索的设计命题。\nQuick Hues（Figma 插件）的此次更新，是我对图形色彩编辑交互的又一次尝试，让复杂的色彩调整变得更加简单与自由。 https://t.co/P8c2AGAB8V",
+      "url_entities": [],
+      "author": "Kubai087"
+    }
+  ],
+  "assets": [
+    {
+      "file": "01-state.png",
+      "sha256": "821ca4aee3690bf3f129aba1a16eb5d492a7519a8f0308ea61ddfe541afc471f",
+      "visually_reviewed": true
+    },
+    {
+      "file": "02-state.png",
+      "sha256": "6fd7e6312961e04d858645fa409b9c411eafea10c82a1b3695e6d656e4f39c3e",
+      "visually_reviewed": true
+    },
+    {
+      "file": "03-state.png",
+      "sha256": "c53e2555a42740841eb0c5a931127d31a2e509f12b1ac060728649a925d2698e",
+      "visually_reviewed": true
+    },
+    {
+      "file": "04-state.png",
+      "sha256": "db4d7e4a18857371b4d43b5fb042cb51add45133f14a56e14f6c60be0951664c",
+      "visually_reviewed": true
+    },
+    {
+      "file": "05-state.png",
+      "sha256": "ad250d33967edab5a16ed0e10da2d4cb0ded53cd4098270daf4bb46e3bb3aa8c",
+      "visually_reviewed": true
+    },
+    {
+      "file": "06-state.png",
+      "sha256": "4c28dce920f6f165f6688dfc2abf7dfc4038e618d4ca01a242c7fabecbad5c5e",
+      "visually_reviewed": true
+    }
+  ],
+  "verification": "public promotional media/page observation only; no installation or account operation",
+  "review_method": "contact sheets every 3s through 69s; six retained frames",
+  "source_json_sha256": "cbadd4d0b9fc10ce0b525b7fa2b01a728614d9274b43511a2e6119c2da186712",
+  "source_media": {
+    "url": "https://video.twimg.com/amplify_video/2128300955750043648/vid/avc1/868x720/pi4Ya57JbAD8GdOD.mp4?tag=14",
+    "sha256": "7bcfb5193869493abde759c1842b28dad107ad33cad770e108987d7d70e22dfe",
+    "duration_seconds": 69.738,
+    "retained_seconds": [
+      0,
+      15,
+      24,
+      39,
+      57,
+      66
+    ],
+    "original_retained": false,
+    "thumbnail_sha256": "d3f89074c164a2a58e03a0710297c731efbfc2ef7b7a07ed3d669a8eed67c173",
+    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128300955750043648/img/C0Q9SRac_YqaqL9A.jpg"
+  },
+  "thumbnail_status": "fetched and visually reviewed; duplicate of video opening; not retained"
+}
