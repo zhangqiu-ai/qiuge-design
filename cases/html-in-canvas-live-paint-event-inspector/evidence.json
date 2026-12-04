@@ -1,0 +1,103 @@
+{
+  "source": "https://x.com/ChromiumDev/status/2128494879529394356",
+  "canonical_id": "2128494879529394356",
+  "checked_at_utc": "2026-12-04T17:07:01.959849+00:00",
+  "official_full_text": {
+    "read": true,
+    "field": "NoteTweet",
+    "response_sha256": "20cf10b1cf31797501e614aff3c5dbaf9a16c2815d63025d043670490cd41080"
+  },
+  "published_at_utc": "2026-12-03T14:21:39+00:00",
+  "media": [
+    {
+      "file": "01-detail.png",
+      "sha256": "4a931b1f8cd11e0b7324f410ce4d3667769174b15c786aafb795e5e77501ef29",
+      "media_index": 1,
+      "sample_time_seconds": 3.44,
+      "crop": [
+        10,
+        90,
+        695,
+        720
+      ],
+      "redaction_rectangles": [
+        [
+          45,
+          304,
+          275,
+          342
+        ]
+      ],
+      "caption": "示範區含文字輸入、hover 區與計數按鈕，旁邊顯示繪製事件次數與紀錄。"
+    },
+    {
+      "file": "02-detail.png",
+      "sha256": "6d607fa84ef0913cc94b328ba42dbff90c3ea30138588fec76d04ecb108dad82",
+      "media_index": 1,
+      "sample_time_seconds": 20.64,
+      "crop": [
+        10,
+        90,
+        695,
+        720
+      ],
+      "redaction_rectangles": [
+        [
+          45,
+          304,
+          275,
+          342
+        ]
+      ],
+      "caption": "輸入框取得焦點，STATS 與 LOG 區保留在旁邊。"
+    },
+    {
+      "file": "03-detail.png",
+      "sha256": "0ad6915dcb0fa87b57f0896a36ab857bcf47d578c0bcbe32197dd397e8b9bbef",
+      "media_index": 1,
+      "sample_time_seconds": 29.25,
+      "crop": [
+        10,
+        90,
+        695,
+        720
+      ],
+      "redaction_rectangles": [
+        [
+          45,
+          304,
+          275,
+          342
+        ]
+      ],
+      "caption": "後段輸入狀態改變，LOG 逐列顯示 changedElements；示例姓名已遮蔽。"
+    }
+  ],
+  "videos_inspected": [
+    {
+      "media_index": 1,
+      "sample_times_seconds": [
+        3.44,
+        12.04,
+        20.64,
+        29.25
+      ],
+      "source_url": "https://video.twimg.com/amplify_video/2128494843559059456/vid/avc1/1108x720/-dcdXG8ujR1YHXX8.mp4?tag=16"
+    }
+  ],
+  "raw_video_saved": false,
+  "runtime_tested": false,
+  "limitations": [
+    "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+  ],
+  "duplicate_check": "same status ID and product/flow searched in both ledgers and cases before writing; no shared K match",
+  "classification": {
+    "kind": "concept",
+    "product": null,
+    "checked_at_utc": "2026-12-04T17:17:49.859589+00:00",
+    "basis": "本卡收錄Chromium技術教學與除錯示例頁，以concept標示；不將語意UI展示解讀成正式產品或完整無障礙驗收。",
+    "official_public_availability_sources": [],
+    "runtime_tested": false,
+    "video_version_match_verified": false
+  }
+}

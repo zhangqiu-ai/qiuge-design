@@ -1,0 +1,79 @@
+{
+  "source": "https://x.com/Kubai087/status/2128682384568754193",
+  "published_at": "2026-12-04T02:46:44+00:00",
+  "verification": "official_full_short_post; single_video_samples; official_skills_and_resources_text",
+  "official_pages": [
+    "https://vibedesign.tips/skills/",
+    "https://vibedesign.tips/resources/"
+  ],
+  "video": {
+    "id": "2128682255728123904",
+    "duration_ms": 29650,
+    "decoded_dimensions": [
+      1614,
+      1080
+    ],
+    "sample_count_inspected": 15,
+    "retained_in_repository": false
+  },
+  "media": [
+    {
+      "file": "15-dec04-visual-tips.png",
+      "timestamp_seconds": 0,
+      "caption": "Tips以圖片預覽卡呈現教學，頂部仍保留類別與Tips／Skills／Resources／Saved導覽。",
+      "crop_original_xyxy": [
+        280,
+        110,
+        1536,
+        1005
+      ],
+      "masked_original_xyxy": [
+        1506,
+        116,
+        1533,
+        146
+      ],
+      "sha256": "00b1a77f0f8ae6cb383900bca611599cfc73530f31ad4c34ab9bdbd14742e07e"
+    },
+    {
+      "file": "16-dec04-skill-index.png",
+      "timestamp_seconds": 6,
+      "caption": "Skills把同批教學改成文字卡片索引，標題下並列Search Skills與一次取得集合的複製入口。",
+      "crop_original_xyxy": [
+        280,
+        110,
+        1536,
+        1005
+      ],
+      "masked_original_xyxy": [
+        1506,
+        116,
+        1533,
+        146
+      ],
+      "sha256": "7702d9b1cbf65bf21e8960596fa925822f5954675aca91d54dca936d508afce5"
+    },
+    {
+      "file": "17-dec04-resource-catalog.png",
+      "timestamp_seconds": 8,
+      "caption": "Resources以四欄圖片卡分組呈現外部資源，每卡保留名稱和一句用途，頂部分類隨頁面改變。",
+      "crop_original_xyxy": [
+        280,
+        110,
+        1536,
+        1005
+      ],
+      "masked_original_xyxy": [
+        1506,
+        116,
+        1533,
+        146
+      ],
+      "sha256": "43c1438a917fc6cde3aeaeca50d3d2d304f1c00ee4b43729432a9e38f3a12d53"
+    }
+  ],
+  "limitations": [
+    "No search, copy, save or install execution",
+    "No external resource licensing or accessibility verification"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "source": "https://x.com/WrongNebula/status/2128203228391395390",
+  "canonical_id": "2128203228391395390",
+  "checked_at_utc": "2026-12-04T17:07:01.959849+00:00",
+  "official_full_text": {
+    "read": true,
+    "field": "details.full_text",
+    "response_sha256": "6cff0baea73e7172b9d5cdf080c51091fffc5757cea3c86664c3d0538b4acc99"
+  },
+  "published_at_utc": "2026-12-02T19:02:44+00:00",
+  "media": [
+    {
+      "file": "01-detail.png",
+      "sha256": "8a5c871a6e51da336b5821e8944ecbf88814d9115c386a260d5839913436b496",
+      "media_index": 1,
+      "sample_time_seconds": 21.26,
+      "crop": [
+        600,
+        0,
+        1280,
+        720
+      ],
+      "redaction_rectangles": [],
+      "caption": "模型預覽以粉紅色突出異常區域，並顯示 NON-MANIFOLD 警告。"
+    },
+    {
+      "file": "02-detail.png",
+      "sha256": "c7d3283c9715e3ed5bb03f4cb95efa43b9090d686b5d1c523703d7373740d5e0",
+      "media_index": 1,
+      "sample_time_seconds": 74.4,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "redaction_rectangles": [],
+      "caption": "模型旁列出 top_rim、vertical、sides 等具名選擇器及其作用部位。"
+    },
+    {
+      "file": "03-detail.png",
+      "sha256": "a7774f71f714cdc4a71d850a7eb5cc6c5f57e7a8736609dc84a54ecf8e380bfc",
+      "media_index": 1,
+      "sample_time_seconds": 180.67,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "redaction_rectangles": [],
+      "caption": "匯出示例將模型預覽與指標面板並排，底部列出多種輸出格式。"
+    }
+  ],
+  "videos_inspected": [
+    {
+      "media_index": 1,
+      "sample_times_seconds": [
+        21.26,
+        74.4,
+        127.53,
+        180.67
+      ],
+      "source_url": "https://video.twimg.com/amplify_video/2128201553509257216/vid/avc1/1280x720/anKcZWpvh5zJeLvS.mp4?tag=29"
+    }
+  ],
+  "raw_video_saved": false,
+  "runtime_tested": false,
+  "limitations": [
+    "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+  ],
+  "duplicate_check": "same status ID and product/flow searched in both ledgers and cases before writing; no shared K match",
+  "classification": {
+    "kind": "concept",
+    "product": "Forma",
+    "checked_at_utc": "2026-12-04T17:17:49.859589+00:00",
+    "basis": "[Forma工具本體](https://github.com/wrong-nebula/forma)與[發布紀錄](https://github.com/wrong-nebula/forma/releases)公開提供，但本卡選存的是宣傳片中的選擇器、比較與匯出圖解，未確認這組GUI已交付，因此限定畫面為concept。",
+    "official_public_availability_sources": [
+      "https://github.com/wrong-nebula/forma",
+      "https://github.com/wrong-nebula/forma/releases"
+    ],
+    "runtime_tested": false,
+    "video_version_match_verified": false
+  }
+}

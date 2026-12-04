@@ -6,17 +6,17 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-03T17:12:47.643053+00:00",
+  "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
   "coverage": {
-    "archive_files": 124,
-    "distinct_archive_status_ids": 1001,
-    "design_candidates": 316,
+    "archive_files": 125,
+    "distinct_archive_status_ids": 1014,
+    "design_candidates": 330,
     "decision_counts": {
-      "collected_or_merged": 203,
-      "not_selected": 99,
-      "pending_verification": 14
+      "collected_or_merged": 210,
+      "not_selected": 102,
+      "pending_verification": 18
     },
-    "cards_referenced": 170,
+    "cards_referenced": 177,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
@@ -24,10 +24,10 @@
     "upstream_additions_known": true,
     "upstream_gap": null,
     "upstream_recovery": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "status": "incremental_scan_crossed_previous_success_boundary",
-      "turn_id": "01a23ab5-7d29-7730-88f7-9d5986f466ae",
-      "evidence": "live read_thread latest final：7新增，均点赞；Chrome啟動後兩頁跨前次成功邊界、無cap，不等同完整X匯出。"
+      "turn_id": "01a23fd6-d63f-72d1-b76e-6c94d0c6ba15",
+      "evidence": "live read_thread最新final：13新增、1雙來源；Chrome與X正常，兩頁跨Dec3成功邊界，無cap。不等同完整歷史匯出。"
     }
   },
   "input_files": [
@@ -526,6 +526,10 @@
     {
       "filename": "X-2026-12-03.md",
       "sha256": "ff26773c8da16b91456743242c35b5fafb55a0cd993275e8db55f6360a474ffc"
+    },
+    {
+      "filename": "X-2026-12-04.md",
+      "sha256": "1230a275eee1d4133ffbc902a93c4d174b5f81e618ef15561cfda2ea89871003"
     }
   ],
   "processed_posts": {
@@ -7730,15 +7734,54 @@
           "value": "点赞"
         }
       ],
-      "checked_at_utc": "2026-12-03T17:09:01.485426+00:00",
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
       "decision": "pending_verification",
       "cards": [],
-      "verification": "official_ssr_two_bounded_attempts_no_target_tweet",
+      "verification": "official_syndication_truncated_notetweet_video_four_samples",
       "missing": [
-        "primary_text: 兩次官方SSR未解析出目標Tweet，未取得原文",
-        "primary_media: 未取得官方原帖媒體清單，不能以摘要推定字幕流程介面"
+        "primary_text: 官方SSR無目標Tweet；官方syndication只有截短正文及NoteTweet ID",
+        "fulltext_gap: 教學影片四張取樣不是文章／原帖全文"
       ],
-      "note": "摘要僅為Baocut發現線索；不依摘要建立介面卡片。"
+      "note": "四張取樣為字幕時間戳、講者與語序的圖解教學，未見完整應用操作；部分媒體恢復但全文缺漏仍pending。",
+      "verification_history": [
+        {
+          "recorded_at_utc": "2026-12-04T17:08:01.757510+00:00",
+          "previous_record": {
+            "url": "https://x.com/dotey/status/2128196006265164000",
+            "author": "dotey",
+            "archive_files": [
+              "X-2026-12-03.md"
+            ],
+            "saved_via": [
+              "点赞"
+            ],
+            "saved_via_raw": [
+              {
+                "archive_file": "X-2026-12-03.md",
+                "value": "点赞"
+              }
+            ],
+            "checked_at_utc": "2026-12-03T17:09:01.485426+00:00",
+            "decision": "pending_verification",
+            "cards": [],
+            "verification": "official_ssr_two_bounded_attempts_no_target_tweet",
+            "missing": [
+              "primary_text: 兩次官方SSR未解析出目標Tweet，未取得原文",
+              "primary_media: 未取得官方原帖媒體清單，不能以摘要推定字幕流程介面"
+            ],
+            "note": "摘要僅為Baocut發現線索；不依摘要建立介面卡片。"
+          }
+        }
+      ],
+      "latest_retry": {
+        "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+        "attempts": 1,
+        "method": "official_ssr_with_one_bounded_syndication_followup",
+        "media_inspected": true,
+        "video_samples": 4,
+        "raw_video_saved": false,
+        "text_complete": false
+      }
     },
     "2128218433359606181": {
       "url": "https://x.com/dotey/status/2128218433359606181",
@@ -7778,15 +7821,58 @@
           "value": "点赞"
         }
       ],
-      "checked_at_utc": "2026-12-03T17:09:01.485426+00:00",
-      "decision": "pending_verification",
-      "cards": [],
-      "verification": "official_ssr_full_notetweet_media_http403",
-      "missing": [
-        "primary_media: 官方1152x720與576x360影片各一次HTTP403，未檢視操作介面"
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "decision": "collected_or_merged",
+      "cards": [
+        "industrial-agent-connect-examples-client-sync"
       ],
-      "note": "完整NoteTweet可讀；作者宣稱一鍵接入、案例復現與客戶端同步，關鍵操作影片未取得，不從原文推定介面細節。",
-      "published_at": "2026-12-02T05:44:23+00:00"
+      "verification": "official_ssr_full_notetweet_video_four_samples",
+      "missing": [
+        "version-match: 當前官方公開提供證據不代表示範影片與現行版本相同",
+        "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+      ],
+      "note": "Dec4影片恢復，可見連接分類、案例空間與Agent客戶端同步；四張取樣實看，三張裁掉人像、授權資料、桌面與帳號。未安裝或測試接入。",
+      "published_at": "2026-12-02T05:44:23+00:00",
+      "verification_history": [
+        {
+          "recorded_at_utc": "2026-12-04T17:08:01.757510+00:00",
+          "previous_record": {
+            "url": "https://x.com/GoGoFly23/status/2128002315445837986",
+            "author": "GoGoFly23",
+            "archive_files": [
+              "X-2026-12-03.md"
+            ],
+            "saved_via": [
+              "点赞"
+            ],
+            "saved_via_raw": [
+              {
+                "archive_file": "X-2026-12-03.md",
+                "value": "点赞"
+              }
+            ],
+            "checked_at_utc": "2026-12-03T17:09:01.485426+00:00",
+            "decision": "pending_verification",
+            "cards": [],
+            "verification": "official_ssr_full_notetweet_media_http403",
+            "missing": [
+              "primary_media: 官方1152x720與576x360影片各一次HTTP403，未檢視操作介面"
+            ],
+            "note": "完整NoteTweet可讀；作者宣稱一鍵接入、案例復現與客戶端同步，關鍵操作影片未取得，不從原文推定介面細節。",
+            "published_at": "2026-12-02T05:44:23+00:00"
+          }
+        }
+      ],
+      "latest_retry": {
+        "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+        "attempts": 1,
+        "method": "official_ssr_and_streamed_video_frames",
+        "media_inspected": true,
+        "video_samples": 4,
+        "raw_video_saved": false,
+        "text_complete": true
+      },
+      "kind": "product"
     },
     "2128151449372905974": {
       "url": "https://x.com/Leviwoyun/status/2128151449372905974",
@@ -7839,6 +7925,370 @@
       "provenance_type": "quoted_context_not_independently_saved",
       "quoted_original_id": null,
       "discovered_via_status_id": "2128151449372905974"
+    },
+    "2128668244651487317": {
+      "url": "https://x.com/meow2149/status/2128668244651487317",
+      "author": "meow2149",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [
+        "hindsight-release-chapter-visual-examples"
+      ],
+      "verification": "official_ssr_full_text",
+      "published_at": "2026-12-04T01:50:32+00:00",
+      "decision": "collected_or_merged",
+      "missing": [
+        "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+      ],
+      "note": "官方原文完整核對；每段附片檢視四張取樣，保存三張去識別裁圖；非產品實測。",
+      "kind": "concept"
+    },
+    "2128430039532552672": {
+      "url": "https://x.com/TommyLin777/status/2128430039532552672",
+      "author": "TommyLin777",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "published_at": "2026-12-03T10:04:00+00:00",
+      "decision": "pending_verification",
+      "missing": [
+        "primary_media: 官方附帶兩張圖片均單次HTTP403；未見建模流程介面"
+      ],
+      "note": "原帖全文可讀；不憑摘要推定FreeCAD操作細節。"
+    },
+    "2128370554411585905": {
+      "url": "https://x.com/HeLi8866/status/2128370554411585905",
+      "author": "HeLi8866",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "published_at": "2026-12-03T06:07:38+00:00",
+      "decision": "not_selected",
+      "missing": [],
+      "note": "原帖全文及附片四張取樣已核對；內容為模型分工的community concept流程圖，非具體產品操作介面；不採信其Google發布或性能宣稱。"
+    },
+    "2128661056256176308": {
+      "url": "https://x.com/GaoShanZkk/status/2128661056256176308",
+      "author": "GaoShanZkk",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [
+        "heypcb-agent-step-ledger-canvas"
+      ],
+      "verification": "official_ssr_full_text",
+      "published_at": "2026-12-04T01:21:59+00:00",
+      "decision": "collected_or_merged",
+      "missing": [
+        "version-match: 當前官方公開提供證據不代表示範影片與現行版本相同",
+        "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+      ],
+      "note": "官方原文完整核對；每段附片檢視四張取樣，保存三張去識別裁圖；非產品實測。",
+      "kind": "product"
+    },
+    "2128119975802208653": {
+      "url": "https://x.com/CommunismHaruh1/status/2128119975802208653",
+      "author": "CommunismHaruh1",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "published_at": "2026-12-02T13:31:55+00:00",
+      "decision": "not_selected",
+      "missing": [],
+      "note": "NoteTweet全文及三張原圖逐張核對：版本海報、工程平面圖與圖紙輸出，未展示可借鑑的軟體介面流程。"
+    },
+    "2128338687045857426": {
+      "url": "https://x.com/TommyLin777/status/2128338687045857426",
+      "author": "TommyLin777",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "published_at": "2026-12-03T04:01:00+00:00",
+      "decision": "pending_verification",
+      "missing": [
+        "primary_media: 第一張為GitHub列表；第二、三張官方原圖均單次HTTP403，未見AutoCAD操作介面"
+      ],
+      "note": "原帖全文及可讀第一張已核對；尚不能判斷是否包含具體介面做法。"
+    },
+    "2128563226766115002": {
+      "url": "https://x.com/lencx_/status/2128563226766115002",
+      "author": "lencx_",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [
+        "html-in-canvas-live-paint-event-inspector"
+      ],
+      "verification": "official_ssr_unavailable_with_bounded_syndication_followup",
+      "decision": "pending_verification",
+      "missing": [
+        "primary_text: 兩次SSR無目標Tweet；官方syndication只有截短正文和NoteTweet ID，未得轉述全文"
+      ],
+      "note": "引用來源ChromiumDev 2128494879529394356已另核對全文及四張影片取樣並建卡；轉述帖全文缺漏保留，不虛構已讀完整。",
+      "related_context_id": "2128494879529394356",
+      "full_text_read": false
+    },
+    "2128597439124746602": {
+      "url": "https://x.com/dotey/status/2128597439124746602",
+      "author": "dotey",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [
+        "design-vocabulary-category-example-request"
+      ],
+      "verification": "official_ssr_full_text",
+      "published_at": "2026-12-03T21:09:11+00:00",
+      "decision": "collected_or_merged",
+      "missing": [
+        "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+      ],
+      "note": "官方原文完整核對；每段附片檢視四張取樣，保存三張去識別裁圖；非產品實測。",
+      "kind": "concept"
+    },
+    "2128410515127021683": {
+      "url": "https://x.com/waylybaye/status/2128410515127021683",
+      "author": "waylybaye",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "published_at": "2026-12-03T08:46:25+00:00",
+      "decision": "not_selected",
+      "missing": [],
+      "note": "原帖及引用原帖全文可讀，沒有附圖影片；內容為模型試用比較，未見具體介面設計。"
+    },
+    "2128026328871952420": {
+      "url": "https://x.com/addyosmani/status/2128026328871952420",
+      "author": "addyosmani",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [],
+      "verification": "official_ssr_article_title_preview_only",
+      "published_at": "2026-12-02T07:19:48+00:00",
+      "decision": "pending_verification",
+      "missing": [
+        "primary_article_text: 官方SSR ArticleEntity只含title與preview，無文章全文"
+      ],
+      "note": "上游final提及文章摘要，不替代本支原文核對；本次官方回應只有文章標題及preview，維持pending，不據摘要排除或建卡。",
+      "article_id": "2127631642999336960",
+      "article_full_text": false
+    },
+    "2128203228391395390": {
+      "url": "https://x.com/WrongNebula/status/2128203228391395390",
+      "author": "WrongNebula",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [
+        "forma-semantic-selector-model-preview"
+      ],
+      "verification": "official_ssr_full_text",
+      "published_at": "2026-12-02T19:02:44+00:00",
+      "decision": "collected_or_merged",
+      "missing": [
+        "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+      ],
+      "note": "官方原文完整核對；每段附片檢視四張取樣，保存三張去識別裁圖；非產品實測。",
+      "kind": "concept"
+    },
+    "2128348753279238189": {
+      "url": "https://x.com/leaf_sanren/status/2128348753279238189",
+      "author": "leaf_sanren",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [
+        "editroom-agent-cursor-multitrack-context"
+      ],
+      "verification": "official_ssr_full_text",
+      "published_at": "2026-12-03T04:41:00+00:00",
+      "decision": "collected_or_merged",
+      "missing": [
+        "version-match: 當前官方公開提供證據不代表示範影片與現行版本相同",
+        "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+      ],
+      "note": "官方原文完整核對；每段附片檢視四張取樣，保存三張去識別裁圖；非產品實測。",
+      "kind": "product"
+    },
+    "2128425258000454011": {
+      "url": "https://x.com/lxfater/status/2128425258000454011",
+      "author": "lxfater",
+      "archive_files": [
+        "X-2026-12-04.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-04.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "cards": [],
+      "verification": "official_ssr_http404_syndication_tombstone",
+      "decision": "pending_verification",
+      "missing": [
+        "primary_text: 官方SSR HTTP404；一次官方syndication明示作者刪帖",
+        "primary_media: 官方原帖不可取得"
+      ],
+      "note": "維持pending；Forma同產品另一篇作者原帖已獨立建卡，但不能代替本帖全文。",
+      "related_context_id": "2128203228391395390"
+    },
+    "2128494879529394356": {
+      "url": "https://x.com/ChromiumDev/status/2128494879529394356",
+      "author": "ChromiumDev",
+      "archive_files": [],
+      "saved_via": [],
+      "related_saved_source_ids": [
+        "2128563226766115002"
+      ],
+      "source_role": "quoted_original_context_not_independently_saved",
+      "decision": "collected_or_merged",
+      "cards": [
+        "html-in-canvas-live-paint-event-inspector"
+      ],
+      "verification": "official_ssr_full_text_four_video_samples",
+      "published_at": "2026-12-03T14:21:39+00:00",
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "missing": [
+        "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+      ],
+      "kind": "concept"
     }
   },
   "pending_source_ids": [
@@ -7855,382 +8305,414 @@
     "2088831092379775198",
     "2127945353873768523",
     "2128196006265164000",
-    "2128002315445837986"
+    "2128430039532552672",
+    "2128338687045857426",
+    "2128563226766115002",
+    "2128026328871952420",
+    "2128425258000454011"
   ],
   "open_card_gaps": {
+    "app-shell-stable-sidebar-toggle": [
+      "互動驗證：僅核對作者公開示範，未操作元件、測試鍵盤／窄視窗或量測動畫參數；未確認正式發布"
+    ],
+    "kubai-icons-generation-workflow": [
+      "licensing-Dec4: 本次僅記作者公開說明；未比對授權文件版本或驗證Skill重發布邊界，不替代逐項授權核對",
+      "release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收",
+      "frameworks: 2026-12-02 Svelte／Solid／SwiftUI 支援為作者公告，正式套件版本與安裝／執行未驗證"
+    ],
+    "mail-original-translation-switch": [
+      "release: 作者當時表示此小動效尚未發布；產品名稱未確認，未測實際翻譯、錯誤或設定保存",
+      "mapping: 問答頁提供原作者影片與直接答覆，但未回傳Kubai問題至影片的直接reply_to欄位"
+    ],
+    "shadcn-workflow-and-fleet-layouts": [
+      "implementation: 未核對元件來源、真實資料與互動行為"
+    ],
     "21st-component-discovery-preview-prompt": [
       "複用驗證：未執行 Copy prompt 或測試生成程式"
     ],
-    "agent-notification-severity-routing": [
-      "images: 原帖沒有附帶介面圖片或影片，本文保留文字方法或需求觀察"
+    "bridge-background-agent-separate-cursor": [
+      "行為驗證：僅讀作者文章與公開圖，未測試背景輸入隔離或 App 相容性"
     ],
-    "agent-primary-vs-editor-primary-workspace": [
-      "usability: 未做兩種配置的任務比較"
+    "dual-agent-searchable-model-picker": [
+      "runtime: 原帖為預告，未驗證搜尋、切換與相容性"
     ],
-    "agent-role-roster-mention-picker": [
-      "product: 未確認正式產品名稱或上線狀態",
-      "runtime: 未驗證 @ 選擇、跨 Agent 調度或只讀限制"
+    "swiftui-today-layout-comparison": [
+      "product: 原文未交代影片中任務 App 的產品身分"
     ],
-    "agent-ui-copy-essential-information": [
-      "images：原貼文無圖片或示範介面",
-      "成效：未提供文案前後對照或測試"
+    "muse-charm-touch-conversation-entry": [
+      "images: 已下載並檢視原帖影片四張影格，但均為舞台演說或大會標誌，未顯示本文硬體操作，故不作介面證據",
+      "verification: 硬體發布資訊未以 Meta 官方消息獨立核實"
     ],
-    "alma-inline-interactive-tree-widget": [
-      "互動驗證：僅核對作者公開影片，未執行產品或驗證功能正確性"
+    "claude-artifact-install-as-desktop-app": [
+      "互動驗證：僅核對官方 beta 示範；未實際安裝、測試 Windows、連接器、通知、選單列或權限拒絕流程"
     ],
-    "alma-mobile-agent-native-remote-views": [
-      "互動驗證：僅觀察作者影片；未操作 App、測試連線切換、端到端加密、圖片傳輸或實際發送指令"
+    "rikyu-logo-construction-result-preview": [
+      "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
     ],
-    "amark-agent-editor-selection-context": [
-      "runtime: 未執行引用、改寫、同步或撤銷",
-      "claim: 作者附圖宣稱同步不打架，未驗證同步正確性"
+    "dashi-taskboard-agent-status-columns": [
+      "runtime: 未驗證狀態同步、拖曳或完成條件"
+    ],
+    "lumimax-cross-document-citation-comparison": [
+      "runtime: 未測引用點開、原文定位、上傳、衝突檢測或知識庫正確性",
+      "scope: 僅核對續帖影片四張取樣；其餘功能宣稱非驗收"
+    ],
+    "soft-skeuo-single-metaphor-icons": [
+      "交付驗證：未取得技能輸出檔案或驗證小尺寸效果"
+    ],
+    "voicekey-summary-history-detail-layout": [
+      "比較驗證：僅比較作者公開截圖，未執行新舊版本"
+    ],
+    "soft-skeuomorphic-airplane-window-icon": [
+      "prompt: 原帖未提供可重現的完整提示詞"
+    ],
+    "portfolio-monochrome-product-proof-layout": [
+      "交付驗證：僅為生成案例圖，未開啟或操作作品集"
+    ],
+    "captae-download-queue-stage-inspector": [
+      "互動驗證：僅核對作者五張公開展示圖及官方發布，未安裝或測試下載、取消、重試、搜尋與轉檔；圖中數據不代表實測結果"
     ],
     "animation-recreation-frame-comparison-method": [
       "原片對照：未提供參考原片及誤差資料，無法核驗還原精度",
       "互動驗證：未執行作者方法或驗證實際時長／曲線"
     ],
-    "app-icon-shelf-detail-color-index": [
-      "來源識別：圖庫品牌未由原文確認；素材授權未核對"
+    "kami-content-first-document-hierarchy": [
+      "comparison: 未取得完整前後版本與閱讀測試"
     ],
-    "app-shell-stable-sidebar-toggle": [
-      "互動驗證：僅核對作者公開示範，未操作元件、測試鍵盤／窄視窗或量測動畫參數；未確認正式發布"
+    "ios-status-summary-card-hierarchy": [
+      "runtime: 未執行 App 或核對系統數值"
+    ],
+    "kubai-scheduled-payment-accordion-continuity": [
+      "attribution: 原帖未標明原始介面設計者與產品，尚未確認",
+      "verification: 僅官方影片抽樣與文字核對；未操作付款，未量測曲線、時長或驗證提交結果"
+    ],
+    "guizang-component-motion-workbench": [
+      "互動驗證：只有作者公開截圖，未操作工作台、驗證參數、匯出或正式發布；不能從截圖推定點陣動畫過程"
+    ],
+    "kubai-icon-asset-release": [
+      "assets: 未收錄工程檔、領取結果與使用授權"
+    ],
+    "easycolab-model-import-search-dialog": [
+      "verification: 未執行登入、模型下載、Token 儲存或跨平台驗收"
+    ],
+    "llm-wiki-file-skill-chat-context": [
+      "行為驗證：未執行 @檔案、/skill 或寫檔；僅檢視發布示範"
+    ],
+    "gemini-alpine-essay-editorial-hierarchy": [
+      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
+    ],
+    "layout-before-helper-copy": [
+      "images: 原帖為文字指令，未附實際頁面的前後對照"
+    ],
+    "pi-generative-ui-progressive-widget-render": [
+      "runtime: 僅核對作者文章與動圖，未執行擴充"
     ],
     "apple-status-icon-optical-balance-analysis": [
       "官方設計證據：文章為作者重繪與分析，未確認 Apple 原稿或上線產品",
       "文章素材：08、14、17 號來源下載回應 404；本卡所引六圖皆已取得並檢視"
     ],
-    "ar-gallery-model-roster": [
-      "runtime: 僅核對錄影，未實測模型載入與 iPhone AR"
-    ],
-    "baocut-agent-entry-and-project-context": [
-      "implementation: 原帖為原型，CLI 與 API 整合未驗證"
-    ],
-    "baocut-icon-variant-size-review": [
-      "export: 未驗證輸出檔格式與系統實際顯示"
-    ],
-    "baocut-subtitle-style-preview": [
-      "fix-verification: 原帖記錄預覽文字過高的修正要求，未提供本次可驗證的修復測試"
-    ],
-    "baocut-watermark-preview-inspector": [
-      "互動／交付：僅核對作者公開原型與文字，未操作原型或驗證正式匯出"
-    ],
-    "baoyu-design-imported-system-local-preview": [
-      "匯入互動：附圖未展示完整 Design System 匯入與選擇流程；未執行工具"
-    ],
-    "beam-orbs-labeled-ai-waiting-feedback": [
-      "lifecycle: 原片未呈現真實任務的觸發、取消、完成與失敗"
-    ],
-    "bridge-background-agent-separate-cursor": [
-      "行為驗證：僅讀作者文章與公開圖，未測試背景輸入隔離或 App 相容性"
-    ],
-    "call-booking-progressive-slot-picker": [
-      "runtime: 概念動畫未驗證時區、占位衝突與寄信"
-    ],
-    "captae-download-queue-stage-inspector": [
-      "互動驗證：僅核對作者五張公開展示圖及官方發布，未安裝或測試下載、取消、重試、搜尋與轉檔；圖中數據不代表實測結果"
-    ],
-    "cell-architecture-model-exploration": [
-      "accuracy: 教學精度未核驗，作者亦明說僅前兩個模型完成"
-    ],
-    "chunui-component-demo-catalog": [
-      "device: 未安裝 Demo 或驗證真機及訂閱流程"
-    ],
-    "cindy-artifact-editor-surface-preview": [
-      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
-    ],
-    "claude-artifact-install-as-desktop-app": [
-      "互動驗證：僅核對官方 beta 示範；未實際安裝、測試 Windows、連接器、通知、選單列或權限拒絕流程"
-    ],
-    "codex-change-proposal-comparison-table": [
-      "images: 原帖未附表格範例，僅可核對文字建議"
-    ],
-    "codex-inline-browser-task-preview": [
-      "互動驗證：單張公開截圖，未測試內嵌瀏覽器"
-    ],
-    "codex-planning-choice-question-card": [
-      "互動驗證：單張圖未核實複選、鍵盤或跳過後行為"
-    ],
-    "codexsplit-provider-setup-method-groups": [
-      "verification: 僅核對原帖與影片抽樣，未安裝或實測配置、連線與重啟行為；未核對全片逐段操作"
-    ],
-    "coss-heroui-component-state-gallery": [
-      "accessibility: 未測鍵盤、螢幕閱讀器與錯誤狀態"
-    ],
-    "dashi-taskboard-agent-status-columns": [
-      "runtime: 未驗證狀態同步、拖曳或完成條件"
-    ],
-    "design-skill-comparison-shared-scenarios": [
-      "評測重現：未執行原作者測試或取得完整提示與環境"
-    ],
-    "dual-agent-searchable-model-picker": [
-      "runtime: 原帖為預告，未驗證搜尋、切換與相容性"
-    ],
-    "easycolab-model-import-search-dialog": [
-      "verification: 未執行登入、模型下載、Token 儲存或跨平台驗收"
-    ],
-    "editable-artifact-review-contract": [
-      "images: 原帖未附介面圖片；只能核實文字中的欄位與評註構想"
-    ],
-    "electronics-101-circuit-linked-explanations": [
-      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
-    ],
-    "fable-lime-ui-state-mosaic": [
-      "prompt: 原帖未提供生成方法或設計規格",
-      "runtime: 影片不能證明所有元件已實作可用"
-    ],
-    "figma-ui-output-summary-and-details": [
-      "figma: 未核對原檔圖層、可編輯性或轉換速度"
-    ],
-    "fuwang-chat-growing-response-scroll": [
-      "發布／互動：畫面側欄標示浮望，但原帖未交代正式產品或發布狀態；未操作 App，未核對手動捲動中斷跟隨、鍵盤與減少動態效果"
-    ],
-    "gemini-alpine-essay-editorial-hierarchy": [
-      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
-    ],
-    "gesture-sheet-momentum-rubberband": [
-      "parameters: 原帖影片未提供速度門檻與彈簧參數"
-    ],
-    "glisse-translucent-component-hierarchy": [
-      "runtime: 未安裝、測效能、對比或鍵盤"
-    ],
-    "guizang-component-motion-workbench": [
-      "互動驗證：只有作者公開截圖，未操作工作台、驗證參數、匯出或正式發布；不能從截圖推定點陣動畫過程"
-    ],
-    "gzh-design-theme-components-mobile-reading": [
-      "平台保真：未實際貼入公眾號編輯器驗證"
-    ],
-    "hark-chat-persistent-data-cards": [
-      "motion: 原帖僅取得靜態圖，無法核實所稱動效"
-    ],
-    "heroui-theme-shared-specimen-light-dark": [
-      "verification: 未安裝 Skill、未驗證樣式生成與可及性；僅觀察示範"
+    "app-icon-shelf-detail-color-index": [
+      "來源識別：圖庫品牌未由原文確認；素材授權未核對"
     ],
     "huashu-brand-reference-variants": [
       "images: 原帖沒有附帶介面圖片或影片，本文保留文字方法或需求觀察"
+    ],
+    "url-audit-hero-input-output-preview": [
+      "產品識別：貼文所述 design.md 服務與附圖的品牌分析文案不一致，待核對"
     ],
     "ian-design-terminology-comparison": [
       "coverage: 未逐一驗證作者所稱首批 50 個示例；未操作複製功能、鍵盤操作與降低動效模式；未驗證與 denotes.dev 的部署關係",
       "Nov28 詞彙：影片取樣只證明可見狀態；未測就地編輯儲存、密鑰查看／複製、鍵盤、降低動效或安全性；未逐項清點作者所稱 85 個詞彙",
       "Dec1 詞彙：僅核對影片取樣，未逐項清點100詞；未測表格凍結、懸停值、字數計算、錄音權限、取消送出、鍵盤或降低動效"
     ],
+    "design-skill-comparison-shared-scenarios": [
+      "評測重現：未執行原作者測試或取得完整提示與環境"
+    ],
+    "reference-ui-structure-asset-calibration": [
+      "execution: 未執行原帖的還原工作流或量測差異"
+    ],
+    "alma-mobile-agent-native-remote-views": [
+      "互動驗證：僅觀察作者影片；未操作 App、測試連線切換、端到端加密、圖片傳輸或實際發送指令"
+    ],
+    "openmotion-template-preview-studio": [
+      "互動驗證：僅觀察作者發布影片，未執行模板重建、時間軸編輯或匯出；不採信宣傳中的還原率"
+    ],
+    "industrial-agent-connect-examples-client-sync": [
+      "version-match: 當前官方公開提供證據不代表示範影片與現行版本相同",
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+    ],
+    "alma-inline-interactive-tree-widget": [
+      "互動驗證：僅核對作者公開影片，未執行產品或驗證功能正確性"
+    ],
+    "agent-role-roster-mention-picker": [
+      "product: 未確認正式產品名稱或上線狀態",
+      "runtime: 未驗證 @ 選擇、跨 Agent 調度或只讀限制"
+    ],
+    "transitions-dev-state-preserving-components": [
+      "runtime: 未實測鍵盤、減少動態效果與複製出的程式碼"
+    ],
+    "hark-chat-persistent-data-cards": [
+      "motion: 原帖僅取得靜態圖，無法核實所稱動效"
+    ],
+    "tldraw-storyboard-math-explanation": [
+      "runtime: 未驗證腳本操控、離線行為或影片輸出"
+    ],
+    "visual-style-inspector-prompt-handoff": [
+      "runtime: 未驗證生成描述與實際修改是否一致"
+    ],
+    "agent-primary-vs-editor-primary-workspace": [
+      "usability: 未做兩種配置的任務比較"
+    ],
+    "beam-orbs-labeled-ai-waiting-feedback": [
+      "lifecycle: 原片未呈現真實任務的觸發、取消、完成與失敗"
+    ],
+    "design-vocabulary-category-example-request": [
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+    ],
+    "codexsplit-provider-setup-method-groups": [
+      "verification: 僅核對原帖與影片抽樣，未安裝或實測配置、連線與重啟行為；未核對全片逐段操作"
+    ],
+    "share-days-card-template-preview": [
+      "images: 已遮除示範中人物名稱與頭像，局部視覺細節不保留"
+    ],
+    "agent-ui-copy-essential-information": [
+      "images：原貼文無圖片或示範介面",
+      "成效：未提供文案前後對照或測試"
+    ],
+    "gzh-design-theme-components-mobile-reading": [
+      "平台保真：未實際貼入公眾號編輯器驗證"
+    ],
+    "mobile-agent-testers-device-language-comparison": [
+      "verification: 未執行測試工具，未逐項重現作者所報問題"
+    ],
+    "portfolio-preview-project-grid": [
+      "comparison: 未與原網站逐項對照或實測導覽"
+    ],
+    "baocut-subtitle-style-preview": [
+      "fix-verification: 原帖記錄預覽文字過高的修正要求，未提供本次可驗證的修復測試"
+    ],
+    "levi-ui-optical-mechanical-specimen-gallery": [
+      "media: 5.0與4.0官方6秒影片原尺寸及720p版本均HTTP403；僅取得並檢視兩張官方影片封面，未觀察動效時序",
+      "runtime: 未執行示例或驗證WebGL2、取色準確率、效能、拖曳、選區及鍵盤操作；不代表Apple官方規範或正式產品"
+    ],
     "ios-layout-vocabulary-behavior-examples": [
       "runtime: 未執行示範，未確認 Apple 原生實作與鍵盤行為"
     ],
-    "ios-status-summary-card-hierarchy": [
-      "runtime: 未執行 App 或核對系統數值"
+    "codex-planning-choice-question-card": [
+      "互動驗證：單張圖未核實複選、鍵盤或跳過後行為"
     ],
-    "kami-content-first-document-hierarchy": [
-      "comparison: 未取得完整前後版本與閱讀測試"
+    "baocut-watermark-preview-inspector": [
+      "互動／交付：僅核對作者公開原型與文字，未操作原型或驗證正式匯出"
     ],
-    "kubai-999-004-nested-continuous-corners": [
-      "compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試"
+    "vibe-coding-dictionary-state-motion-examples": [
+      "行為驗證：來源為圖解教程，未執行示例或測量性能；卡片選存六張相關圖，不是全文十八張圖的副本"
     ],
-    "kubai-999-006-book-card": [
-      "primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證"
+    "opengame-template-gallery-persistent-composer": [
+      "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
     ],
-    "kubai-999-010-liquid-glass": [
-      "prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt"
+    "coss-heroui-component-state-gallery": [
+      "accessibility: 未測鍵盤、螢幕閱讀器與錯誤狀態"
     ],
-    "kubai-999-012-message-bubble": [
-      "prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt"
-    ],
-    "kubai-999-015-continuity": [
-      "Dec2 延伸文章：ZacharyZhang長文僅取得title／preview；官方article單次嘗試轉登入導引，未取得完整正文與文章內媒體"
-    ],
-    "kubai-999-026-overlay-collision-avoidance": [
-      "verification: 僅核對官方原文、作者同串 Prompt 與影片抽樣；未操作示範或實測碰撞、鍵盤、焦點與輔助技術行為"
-    ],
-    "kubai-icon-asset-release": [
-      "assets: 未收錄工程檔、領取結果與使用授權"
-    ],
-    "kubai-icons-generation-workflow": [
-      "release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收",
-      "frameworks: 2026-12-02 Svelte／Solid／SwiftUI 支援為作者公告，正式套件版本與安裝／執行未驗證"
+    "mono-charts-contextual-chart-gallery": [
+      "runtime: 未測元件互動、CLI 安裝與真實資料映射"
     ],
     "kubai-layered-design-system": [
       "images: 原帖為文字方法，沒有附帶介面圖片或影片",
       "validation: 未附實際系統或前後效果，沒有可用性或維護成本的驗證"
     ],
-    "kubai-magazine-design-notes": [
-      "copy: 已見複製入口；本次點擊後剪貼簿未取得內容，未驗證成功",
-      "export: Get all tips 要求登入，未驗證下載內容或 Agent 自動讀取",
-      "mobile-fix: 11 月 23 日點按閃跳修正與 Safari 取色改善為作者公告；未重現前後或實機驗證"
+    "kubai-999-026-overlay-collision-avoidance": [
+      "verification: 僅核對官方原文、作者同串 Prompt 與影片抽樣；未操作示範或實測碰撞、鍵盤、焦點與輔助技術行為"
     ],
-    "kubai-scheduled-payment-accordion-continuity": [
-      "attribution: 原帖未標明原始介面設計者與產品，尚未確認",
-      "verification: 僅官方影片抽樣與文字核對；未操作付款，未量測曲線、時長或驗證提交結果"
-    ],
-    "kubai-slowed-ui-microfeedback": [
-      "attribution: 片尾署名 Kabarza，未核對原始發布頁與元件實作",
-      "behavior: 未操作元件，長按取消、失敗及鍵盤狀態未驗證"
-    ],
-    "layout-before-helper-copy": [
-      "images: 原帖為文字指令，未附實際頁面的前後對照"
-    ],
-    "liquid-gooey-detached-control-motion": [
-      "產品上線狀態：僅核對公開元件示範，未執行元件或驗證正式產品"
-    ],
-    "live-activity-stable-micro-status": [
-      "互動／上線：僅核對作者公開動態展示，未確認實際 App、系統 Live Activity 實作、點擊或背景更新行為"
-    ],
-    "llm-wiki-file-skill-chat-context": [
-      "行為驗證：未執行 @檔案、/skill 或寫檔；僅檢視發布示範"
-    ],
-    "lumimax-cross-document-citation-comparison": [
-      "runtime: 未測引用點開、原文定位、上傳、衝突檢測或知識庫正確性",
-      "scope: 僅核對續帖影片四張取樣；其餘功能宣稱非驗收"
-    ],
-    "lumina-creature-anatomy-cross-section": [
-      "accuracy: 生成的幻想生物未經解剖或教材精度核驗"
-    ],
-    "magazine-responsive-layout-breakpoint-preview": [
-      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
-    ],
-    "mail-original-translation-switch": [
-      "release: 作者當時表示此小動效尚未發布；產品名稱未確認，未測實際翻譯、錯誤或設定保存",
-      "mapping: 問答頁提供原作者影片與直接答覆，但未回傳Kubai問題至影片的直接reply_to欄位"
-    ],
-    "maitian-cross-platform-dashboard-calendar": [
-      "media: 原始高畫質影片下載不完整，改用官方 606×360 版本；裁圖小字辨識有限",
-      "verification: 未安裝麥田或發布助手，未驗證平台資料、轉化計算與實際發布行為"
-    ],
-    "matteo-fluid-expandable-message-bubbles": [
-      "interaction: 影片未明示點擊、長按或自動合併的觸發條件，未操作原型",
-      "implementation: 未確認產品、程式碼、動畫參數、訊息排序或減少動態支援；ios 僅指視覺語境，非已上線平台"
-    ],
-    "mika-learning-feedback-memory-controls": [
-      "media: 同帖兩張靜態宣傳圖回應403，未保留；六段影片已各檢視四張取樣",
-      "runtime: 未驗證實機操作、記憶權限與資料刪除"
-    ],
-    "mobile-agent-testers-device-language-comparison": [
-      "verification: 未執行測試工具，未逐項重現作者所報問題"
-    ],
-    "mono-charts-contextual-chart-gallery": [
-      "runtime: 未測元件互動、CLI 安裝與真實資料映射"
-    ],
-    "morphicons-icon-transition-playground": [
-      "package: 未核對套件體積、演算法與無依賴聲明"
-    ],
-    "motion-taxonomy-labeled-examples": [
-      "parameters: 原帖未提供逐項曲線、時長與互動程式"
-    ],
-    "muse-charm-touch-conversation-entry": [
-      "images: 已下載並檢視原帖影片四張影格，但均為舞台演說或大會標誌，未顯示本文硬體操作，故不作介面證據",
-      "verification: 硬體發布資訊未以 Meta 官方消息獨立核實"
+    "codex-change-proposal-comparison-table": [
+      "images: 原帖未附表格範例，僅可核對文字建議"
     ],
     "oil-motion-feedback-continuous-cart": [
       "runtime: 未操作官網、驗證提交、鍵盤或降低動效",
       "motion: 影片取樣未量測時長、曲線或中斷行為"
     ],
-    "ojo-agent-team-to-canvas-prototype": [
-      "runtime: 僅官方展示，未驗證團隊執行與畫布編輯",
-      "plugin: 未安裝新插件，未驗證外部Agent連結專案、資料讀寫與原型生成"
+    "x-contextual-rocket-like": [
+      "images: 原帖未附素材，無法核對火箭動畫的觸發與結束影格"
     ],
-    "omnicad-geometry-replay-progress": [
-      "互動驗證：僅核對作者公開影片，未執行產品或驗證功能正確性"
+    "heypcb-agent-step-ledger-canvas": [
+      "version-match: 當前官方公開提供證據不代表示範影片與現行版本相同",
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
     ],
-    "one-click-post-source-destination-transfer": [
-      "互動驗證：僅核對公開原帖與單張圖片；未安裝插件、測試登入授權、內容轉換、發布或失敗恢復"
+    "gesture-sheet-momentum-rubberband": [
+      "parameters: 原帖影片未提供速度門檻與彈簧參數"
     ],
-    "openbot-daily-brief-action-summary": [
-      "互動驗證：僅觀察官方示範，未測帳戶連線、待辦保存、批准權限、支付或失敗恢復"
-    ],
-    "opengame-template-gallery-persistent-composer": [
-      "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
-    ],
-    "openmotion-template-preview-studio": [
-      "互動驗證：僅觀察作者發布影片，未執行模板重建、時間軸編輯或匯出；不採信宣傳中的還原率"
-    ],
-    "pi-generative-ui-progressive-widget-render": [
-      "runtime: 僅核對作者文章與動圖，未執行擴充"
-    ],
-    "portfolio-monochrome-product-proof-layout": [
-      "交付驗證：僅為生成案例圖，未開啟或操作作品集"
-    ],
-    "portfolio-preview-project-grid": [
-      "comparison: 未與原網站逐項對照或實測導覽"
-    ],
-    "prism-color-picker-variants": [
-      "互動驗證：僅核對三段公開示範，未操作元件、測試鍵盤或核對光學模型；未確認正式發布"
+    "ar-gallery-model-roster": [
+      "runtime: 僅核對錄影，未實測模型載入與 iPhone AR"
     ],
     "ramka-lightbox-image-context": [
       "互動驗證：未安裝元件、測試虛擬列表規模、焦點回復、鍵盤、縮放或減少動態"
     ],
-    "raycast-command-primary-secondary": [
-      "motion: 影片是帶講解的剪輯，三張關鍵影格不是同一次完整操作"
+    "heroui-theme-shared-specimen-light-dark": [
+      "verification: 未安裝 Skill、未驗證樣式生成與可及性；僅觀察示範"
     ],
-    "reference-ui-structure-asset-calibration": [
-      "execution: 未執行原帖的還原工作流或量測差異"
+    "cell-architecture-model-exploration": [
+      "accuracy: 教學精度未核驗，作者亦明說僅前兩個模型完成"
     ],
-    "rikyu-logo-construction-result-preview": [
-      "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
+    "kubai-999-010-liquid-glass": [
+      "prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt"
     ],
-    "shadcn-workflow-and-fleet-layouts": [
-      "implementation: 未核對元件來源、真實資料與互動行為"
+    "mika-learning-feedback-memory-controls": [
+      "media: 同帖兩張靜態宣傳圖回應403，未保留；六段影片已各檢視四張取樣",
+      "runtime: 未驗證實機操作、記憶權限與資料刪除"
     ],
-    "share-days-card-template-preview": [
-      "images: 已遮除示範中人物名稱與頭像，局部視覺細節不保留"
+    "forma-semantic-selector-model-preview": [
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
     ],
-    "siri-contextual-card-editing": [
-      "release: 無官方產品版本證據，保守視為示範",
-      "interaction: 關鍵影格無法核實全局手勢與直接編輯的完整步驟"
+    "agent-notification-severity-routing": [
+      "images: 原帖沒有附帶介面圖片或影片，本文保留文字方法或需求觀察"
     ],
-    "soft-skeuo-single-metaphor-icons": [
-      "交付驗證：未取得技能輸出檔案或驗證小尺寸效果"
+    "kubai-slowed-ui-microfeedback": [
+      "attribution: 片尾署名 Kabarza，未核對原始發布頁與元件實作",
+      "behavior: 未操作元件，長按取消、失敗及鍵盤狀態未驗證"
     ],
-    "soft-skeuomorphic-airplane-window-icon": [
-      "prompt: 原帖未提供可重現的完整提示詞"
+    "motion-taxonomy-labeled-examples": [
+      "parameters: 原帖未提供逐項曲線、時長與互動程式"
     ],
-    "swiftui-today-layout-comparison": [
-      "product: 原文未交代影片中任務 App 的產品身分"
+    "lumina-creature-anatomy-cross-section": [
+      "accuracy: 生成的幻想生物未經解剖或教材精度核驗"
+    ],
+    "prism-color-picker-variants": [
+      "互動驗證：僅核對三段公開示範，未操作元件、測試鍵盤或核對光學模型；未確認正式發布"
+    ],
+    "hindsight-release-chapter-visual-examples": [
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+    ],
+    "kubai-999-012-message-bubble": [
+      "prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt"
+    ],
+    "webcam-glider-body-input-feedback": [
+      "互動驗證：未實際測試姿勢控制、延遲或替代輸入"
+    ],
+    "maitian-cross-platform-dashboard-calendar": [
+      "media: 原始高畫質影片下載不完整，改用官方 606×360 版本；裁圖小字辨識有限",
+      "verification: 未安裝麥田或發布助手，未驗證平台資料、轉化計算與實際發布行為"
+    ],
+    "chunui-component-demo-catalog": [
+      "device: 未安裝 Demo 或驗證真機及訂閱流程"
+    ],
+    "baoyu-design-imported-system-local-preview": [
+      "匯入互動：附圖未展示完整 Design System 匯入與選擇流程；未執行工具"
+    ],
+    "glisse-translucent-component-hierarchy": [
+      "runtime: 未安裝、測效能、對比或鍵盤"
+    ],
+    "fable-lime-ui-state-mosaic": [
+      "prompt: 原帖未提供生成方法或設計規格",
+      "runtime: 影片不能證明所有元件已實作可用"
+    ],
+    "matteo-fluid-expandable-message-bubbles": [
+      "interaction: 影片未明示點擊、長按或自動合併的觸發條件，未操作原型",
+      "implementation: 未確認產品、程式碼、動畫參數、訊息排序或減少動態支援；ios 僅指視覺語境，非已上線平台"
+    ],
+    "omnicad-geometry-replay-progress": [
+      "互動驗證：僅核對作者公開影片，未執行產品或驗證功能正確性"
+    ],
+    "ojo-agent-team-to-canvas-prototype": [
+      "runtime: 僅官方展示，未驗證團隊執行與畫布編輯",
+      "plugin: 未安裝新插件，未驗證外部Agent連結專案、資料讀寫與原型生成"
+    ],
+    "cindy-artifact-editor-surface-preview": [
+      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
+    ],
+    "one-click-post-source-destination-transfer": [
+      "互動驗證：僅核對公開原帖與單張圖片；未安裝插件、測試登入授權、內容轉換、發布或失敗恢復"
+    ],
+    "liquid-gooey-detached-control-motion": [
+      "產品上線狀態：僅核對公開元件示範，未執行元件或驗證正式產品"
+    ],
+    "amark-agent-editor-selection-context": [
+      "runtime: 未執行引用、改寫、同步或撤銷",
+      "claim: 作者附圖宣稱同步不打架，未驗證同步正確性"
+    ],
+    "magazine-responsive-layout-breakpoint-preview": [
+      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
+    ],
+    "editroom-agent-cursor-multitrack-context": [
+      "version-match: 當前官方公開提供證據不代表示範影片與現行版本相同",
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+    ],
+    "html-in-canvas-live-paint-event-inspector": [
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+    ],
+    "kubai-999-006-book-card": [
+      "primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證"
+    ],
+    "openbot-daily-brief-action-summary": [
+      "互動驗證：僅觀察官方示範，未測帳戶連線、待辦保存、批准權限、支付或失敗恢復"
+    ],
+    "electronics-101-circuit-linked-explanations": [
+      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
+    ],
+    "kubai-magazine-design-notes": [
+      "Dec4-library: 未操作新增集合搜尋、收藏、複製或安裝，也未審核集合內容、外部資源授權及鍵盤／讀屏行為",
+      "copy: 已見複製入口；本次點擊後剪貼簿未取得內容，未驗證成功",
+      "export: Get all tips 要求登入，未驗證下載內容或 Agent 自動讀取",
+      "mobile-fix: 11 月 23 日點按閃跳修正與 Safari 取色改善為作者公告；未重現前後或實機驗證"
+    ],
+    "fuwang-chat-growing-response-scroll": [
+      "發布／互動：畫面側欄標示浮望，但原帖未交代正式產品或發布狀態；未操作 App，未核對手動捲動中斷跟隨、鍵盤與減少動態效果"
+    ],
+    "call-booking-progressive-slot-picker": [
+      "runtime: 概念動畫未驗證時區、占位衝突與寄信"
     ],
     "taste-skill-design-parameter-boundaries": [
       "images: 原帖未附同頁參數比較或成品素材",
       "parameters: 原帖未給出可直接重現的參數範圍"
     ],
-    "tldraw-storyboard-math-explanation": [
-      "runtime: 未驗證腳本操控、離線行為或影片輸出"
+    "figma-ui-output-summary-and-details": [
+      "figma: 未核對原檔圖層、可編輯性或轉換速度"
     ],
-    "transitions-dev-state-preserving-components": [
-      "runtime: 未實測鍵盤、減少動態效果與複製出的程式碼"
+    "kubai-999-015-continuity": [
+      "Dec2 延伸文章：ZacharyZhang長文僅取得title／preview；官方article單次嘗試轉登入導引，未取得完整正文與文章內媒體"
     ],
-    "url-audit-hero-input-output-preview": [
-      "產品識別：貼文所述 design.md 服務與附圖的品牌分析文案不一致，待核對"
+    "live-activity-stable-micro-status": [
+      "互動／上線：僅核對作者公開動態展示，未確認實際 App、系統 Live Activity 實作、點擊或背景更新行為"
     ],
-    "vibe-coding-dictionary-state-motion-examples": [
-      "行為驗證：來源為圖解教程，未執行示例或測量性能；卡片選存六張相關圖，不是全文十八張圖的副本"
+    "codex-inline-browser-task-preview": [
+      "互動驗證：單張公開截圖，未測試內嵌瀏覽器"
     ],
-    "visual-style-inspector-prompt-handoff": [
-      "runtime: 未驗證生成描述與實際修改是否一致"
+    "baocut-agent-entry-and-project-context": [
+      "implementation: 原帖為原型，CLI 與 API 整合未驗證"
     ],
-    "voicekey-summary-history-detail-layout": [
-      "比較驗證：僅比較作者公開截圖，未執行新舊版本"
+    "editable-artifact-review-contract": [
+      "images: 原帖未附介面圖片；只能核實文字中的欄位與評註構想"
     ],
-    "webcam-glider-body-input-feedback": [
-      "互動驗證：未實際測試姿勢控制、延遲或替代輸入"
+    "raycast-command-primary-secondary": [
+      "motion: 影片是帶講解的剪輯，三張關鍵影格不是同一次完整操作"
     ],
-    "x-contextual-rocket-like": [
-      "images: 原帖未附素材，無法核對火箭動畫的觸發與結束影格"
+    "kubai-999-004-nested-continuous-corners": [
+      "compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試"
     ],
-    "levi-ui-optical-mechanical-specimen-gallery": [
-      "media: 5.0與4.0官方6秒影片原尺寸及720p版本均HTTP403；僅取得並檢視兩張官方影片封面，未觀察動效時序",
-      "runtime: 未執行示例或驗證WebGL2、取色準確率、效能、拖曳、選區及鍵盤操作；不代表Apple官方規範或正式產品"
+    "baocut-icon-variant-size-review": [
+      "export: 未驗證輸出檔格式與系統實際顯示"
+    ],
+    "morphicons-icon-transition-playground": [
+      "package: 未核對套件體積、演算法與無依賴聲明"
+    ],
+    "siri-contextual-card-editing": [
+      "release: 無官方產品版本證據，保守視為示範",
+      "interaction: 關鍵影格無法核實全局手勢與直接編輯的完整步驟"
     ]
   },
   "next_run": [
-    "Dec3 UI Design5.0及引用4.0已合併一張概念卡；正文完整、官方封面已檢視，影片403/互動缺漏保留，不再等待主線研究。",
-    "Baocut原文未取得、工業插件影片兩版本403；保留pending，不循環重試。",
-    "其餘歷史pending依明確線索有界補查；文章預覽不等同全文。"
+    "保留所有pending及fulltext gaps；先看本次具體失敗原因，再有界重試。",
+    "轉述lencx_全文缺漏與已核對Chromium原始上下文分開記錄。",
+    "共用K來源或同產品流程先交主線；本次未改Kledger與patterns。"
   ],
   "pending_retry_summary": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "retried_ids": [
-      "2055980925452968351",
-      "2124087160907403401"
+      "2128196006265164000",
+      "2128002315445837986"
     ],
-    "resolved": [],
-    "remaining": 14,
-    "notice": "兩則各一次官方SSR，仍缺文章全文；其餘歷史pending未重試。"
+    "resolved": [
+      "2128002315445837986"
+    ],
+    "remaining": 18,
+    "notice": "兩則有界重試；工業插件影片恢復轉收錄；Baocut只取得截短正文及四張教學影片取樣，維持fulltext gap。其他歷史pending未重探。"
   },
   "incremental_screening": [
     {
@@ -8654,6 +9136,41 @@
         "2128116931588952448"
       ],
       "related_context_records_added": 1
+    },
+    {
+      "date": "2026-12-04",
+      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "archive_files_hashed": 125,
+      "new_files": [
+        "X-2026-12-04.md"
+      ],
+      "changed_files": [],
+      "deleted_files": [],
+      "new_status_ids": [
+        "2128668244651487317",
+        "2128430039532552672",
+        "2128370554411585905",
+        "2128661056256176308",
+        "2128119975802208653",
+        "2128338687045857426",
+        "2128563226766115002",
+        "2128597439124746602",
+        "2128410515127021683",
+        "2128026328871952420",
+        "2128203228391395390",
+        "2128348753279238189",
+        "2128425258000454011"
+      ],
+      "posts_screened": 13,
+      "design_candidates": 13,
+      "related_context_records_added": 1,
+      "shared_ids_deferred_to_main": [],
+      "shared_handoff_complete": true,
+      "cards_created": 7,
+      "cards_merged": 0,
+      "historical_pending_retried": 2,
+      "historical_pending_resolved": 1,
+      "basis": "13則逐帖官方資料核對；5則建卡、3則不選、5則pending；另1則Chromium官方引用上下文建卡及1則歷史pending建卡。共7新卡21裁圖。"
     }
   ]
 }

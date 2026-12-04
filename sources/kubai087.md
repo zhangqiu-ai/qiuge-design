@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **148 張卡片**：999 系列28張，其他設計參考 120 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **150 張卡片**：999 系列28張，其他設計參考 122 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-03（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-04（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -60,6 +60,8 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [Simple 3D 的曲線拉伸與文字貼花：在曲面上直接預覽調整](../cases/simple3d-extrusion-decals/case.md) | content-editing, visual, feedback |
+| [航班伴侶：用局部紅框修正，把同一視覺擴成三種場景](../cases/ian-flight-companion-visual-iteration/case.md) | visual, data-display, navigation |
 | [寄念電子賀卡：把雪花球、蓋章與發條心意串成送禮流程](../cases/gimi-jinian-snowglobe-greeting-ritual/case.md) | content-editing, visual, feedback |
 | [作品導覽的分片換圖：把實物隱喻轉成局部過渡](../cases/kubai-real-world-metaphor-project-index/case.md) | navigation, visual |
 | [電動車控車草稿：以三個視角比較車況、空間與充電控制](../cases/ian-ev-control-blueprint-sketch/case.md) | data-display, forms, visual |
@@ -183,7 +185,7 @@
 
 ## 素材與待補
 
-目前保存 757 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
+目前保存 771 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
 
 以下依當前卡片frontmatter更新；歷史段落保留當時快照。
 
@@ -205,7 +207,7 @@
 | [Jackywine：以使用者回覆控制早報的漸進式披露](../cases/jackywine-progressive-disclosure-briefing/case.md) | images: 影片含個人筆記與對話，已檢視但不保存畫面；verification: 短片不能驗證未回覆時停止推送的實際行為 |
 | [Katya 圖示作品網站：網格探索、外觀切換與雙欄詳情](../cases/katya-icon-portfolio-appearance-detail/case.md) | live-site: 來源未附網站網址，未驗證正式上線、鍵盤及行動版操作；implementation: 未取得 Icon Composer 原檔或網站程式，tinted 製法僅由作者回覆確認 |
 | [網頁基礎修整：先理字級與留白，再刪裝飾和換照片](../cases/kev-type-spacing-design-baselines/case.md) | implementation: 未取得可執行頁面或樣式檔，無法驗證精確字級、間距及字重；validation: 作者示範沒有可用性、轉換率或可及性成效資料 |
-| [ASCII 與 Dither：只調圖像質感，保留登入內容](../cases/kubai-999-003-dither-ascii/case.md) | primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證 |
+| [ASCII 與 Dither：只調圖像質感，保留登入內容](../cases/kubai-999-003-dither-ascii/case.md) | verification: 已補核官方原帖完整長文；未操作濾鏡、測效能、字體相容性或驗證原圖回退 |
 | [遞進圓角與連續曲率：先理順嵌套，再修飾輪廓](../cases/kubai-999-004-nested-continuous-corners/case.md) | compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試 |
 | [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證 |
 | [999 小技巧 010：分層建立液態玻璃材質](../cases/kubai-999-010-liquid-glass/case.md) | prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt |
@@ -229,12 +231,12 @@
 | [懸停快捷鍵教學：先留回想空間，再顯示提示](../cases/kubai-hover-shortcut-teaching/case.md) | attribution: 影片介面原作者與產品名稱未附於來源封包 |
 | [生成式介面等待過渡：把輸入框粒子揉成光團再展開為結果卡片](../cases/kubai-ian-prompt-to-card-morph/case.md) | attribution: 原帖僅致謝 @dominikmartn，未附原始靈感貼文連結 |
 | [Kubai 圖標作品展示與工程檔贈送](../cases/kubai-icon-asset-release/case.md) | assets: 未收錄工程檔、領取結果與使用授權 |
-| [Kubai Icons 的圖標庫與風格一致生成工作流](../cases/kubai-icons-generation-workflow/case.md) | release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收；frameworks: 2026-12-02 Svelte／Solid／SwiftUI 支援為作者公告，正式套件版本與安裝／執行未驗證 |
+| [Kubai Icons 的圖標庫與風格一致生成工作流](../cases/kubai-icons-generation-workflow/case.md) | licensing-Dec4: 本次僅記作者公開說明；未比對授權文件版本或驗證Skill重發布邊界，不替代逐項授權核對；release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收；frameworks: 2026-12-02 Svelte／Solid／SwiftUI 支援為作者公告，正式套件版本與安裝／執行未驗證 |
 | [設計系統分層：從色彩變數一路維護到語義決策](../cases/kubai-layered-design-system/case.md) | images: 原帖為文字方法，沒有附帶介面圖片或影片；validation: 未附實際系統或前後效果，沒有可用性或維護成本的驗證 |
 | [Linux 宣傳片參考：2.5D、線框與強對比排版](../cases/kubai-linux-motion-vocabulary/case.md) | author: 原帖未列宣傳片製作者或可核對的原始發布連結 |
 | [Lumno：新標籤頁的材質與時間字體選擇](../cases/kubai-lumno-new-tab-materials/case.md) | images: 1.10 更新帖未附材質近照，現有影片來自較早發布帖 |
 | [Orbit Clocks 的時鐘屏保與風格選擇](../cases/kubai-macos-lockscreen/case.md) | images: dingyi 發布原帖的附圖未包含於本批 metadata |
-| [雜誌式教程索引：先看設計，再取用指令](../cases/kubai-magazine-design-notes/case.md) | copy: 已見複製入口；本次點擊後剪貼簿未取得內容，未驗證成功；export: Get all tips 要求登入，未驗證下載內容或 Agent 自動讀取；mobile-fix: 11 月 23 日點按閃跳修正與 Safari 取色改善為作者公告；未重現前後或實機驗證 |
+| [雜誌式教程索引：先看設計，再取用指令](../cases/kubai-magazine-design-notes/case.md) | Dec4-library: 未操作新增集合搜尋、收藏、複製或安裝，也未審核集合內容、外部資源授權及鍵盤／讀屏行為；copy: 已見複製入口；本次點擊後剪貼簿未取得內容，未驗證成功；export: Get all tips 要求登入，未驗證下載內容或 Agent 自動讀取；mobile-fix: 11 月 23 日點按閃跳修正與 Safari 取色改善為作者公告；未重現前後或實機驗證 |
 | [Musify 淺聽圖示：以傾斜音符與像素階梯建立識別](../cases/kubai-musify-icon/case.md) | validation: 未獨立核對 App Store 現行版本是否採用此圖示；未驗證小尺寸辨識與各系統外觀 |
 | [光學對齊：先模糊元素，再比較視覺重量](../cases/kubai-optical-alignment-blur/case.md) | attribution: 未確認原影片作者與首次發布日期 |
 | [DSH-to-Figma 的參考圖到可編輯介面流程](../cases/kubai-reference-to-figma/case.md) | assets: 未收錄生成的 Figma 檔案，圖層可編輯性未獨立驗證 |
@@ -275,6 +277,8 @@
 | [ASCII Dither：依濾鏡切換參數的 Figma 插件面板](../cases/ascii-dither-figma-plugin/case.md) | runtime: 僅收錄作者公開圖片，未安裝或操作插件；匯入、PNG 匯出、預設保存、免費與不聯網均未實測；listing: 社區上架僅由作者全文及附圖支持；未獨立驗證現行商店頁或樓下直達連結 |
 | [Quick Hues：把多色色彩編輯放進可旋轉的模型](../cases/quick-hues-color-editing/case.md) | verification: 僅觀察作者示範，未安裝插件；多選、色彩模型精度、復原與鍵盤操作未驗證 |
 | [Dots Engine：用同規格預覽卡比較點陣載入效果](../cases/dots-engine-loader-gallery/case.md) | verification: 未安裝、未驗證整合、效能與無障礙；未逐一檢視全部 238 範例 |
+| [Simple 3D 的曲線拉伸與文字貼花：在曲面上直接預覽調整](../cases/simple3d-extrusion-decals/case.md) | availability: 僅見 Developer VM 示範，未驗證公開插件入口或安裝使用；verification: 矢量輸出為作者聲稱，未驗證輸出圖層結構；未連續播放影片，採全時段每兩秒抽樣 |
+| [航班伴侶：用局部紅框修正，把同一視覺擴成三種場景](../cases/ian-flight-companion-visual-iteration/case.md) | article-images: 11 張文內圖中的 2 張公開圖片回傳 HTTP 403；motion: 未播放嵌入影片、未操作原型，動效僅有作者敘述 |
 
 ## 查找方式
 
@@ -542,3 +546,11 @@ rg -n -F '2119359092334743735' cases sources
 - 028完整原帖、作者直接Prompt回覆、官網正文及19張影片取樣已核對；六張保留圖含錯誤反例。Prompt不作本庫指令，未量測CLS或執行Demo。
 - 官方主頁樣本與索引前12項核對；索引顯示287條，不代表全數覆蓋。全帳戶歷史仍不完整，exclusive_incremental_boundary維持null。
 - 歷史021本輪重試仍只返回主帖，直接Prompt回覆缺口保留；Niall／Zachary長文待補未解除。免費、上架、效果數量與模型改善均分開標示為作者或頁面主張。
+
+
+## 2026-12-04：索引延伸、編輯工具與原文回補
+
+- 新增2張：Simple3D曲線／貼花編輯、Ian航班伴侶視覺迭代；更新3張：既有雜誌式教程索引的Skills／Resources集合頁、Icons作者取得邊界簡述、003官方原帖全文。共14張新留存圖片／影格。集合頁按同產品同流程合併，不重建卡。
+- Ian完整文章由官方status SSR取得，不是profile preview；兩張文內圖403、動效未驗證。003一次有界補查取得6743字元原始NoteTweet，解除全文缺口；媒體ID沿用既有影片，未新增視覺驗證。
+- 更正003追蹤檔誤把「被教程索引引用」寫成canonical別名的關係，保留舊記錄於verification_history；原status正確對應003卡。同型的006／017／013亦按既有卡片與官網期號映射恢復原status關係，只修索引關聯，不宣稱重新讀到全文或媒體。
+- 官方主頁與索引前14項已核對；索引293條不代表完整覆蓋。系列官網目前明示028，不據此斷言其他地方沒有新篇。全歷史仍false、邊界null，既有Niall／Zachary長文缺口保留。

@@ -1,0 +1,82 @@
+{
+  "source": "https://x.com/meow2149/status/2128668244651487317",
+  "canonical_id": "2128668244651487317",
+  "checked_at_utc": "2026-12-04T17:07:01.959849+00:00",
+  "official_full_text": {
+    "read": true,
+    "field": "NoteTweet",
+    "response_sha256": "7f0b7c3f20ee8bf7530924b416518b5623320913c8155cd21350cc0acf888319"
+  },
+  "published_at_utc": "2026-12-04T01:50:32+00:00",
+  "media": [
+    {
+      "file": "01-detail.png",
+      "sha256": "732b743ee170196d47a70248c1e19c5cc67cee649d122c27e1707999748a2c0f",
+      "media_index": 1,
+      "sample_time_seconds": 7.36,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "redaction_rectangles": [],
+      "caption": "年度回顧用一張前景卡呈現常用 Agent 與記憶數，後方卡片露出邊緣。"
+    },
+    {
+      "file": "02-detail.png",
+      "sha256": "515e0f35e2d4bbeb65981499777368cd4b65a04689b28089c60c925f5fede50b",
+      "media_index": 1,
+      "sample_time_seconds": 25.76,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "redaction_rectangles": [],
+      "caption": "關鍵字章節以刪除線和藍底區分常見詞與查詢主題。"
+    },
+    {
+      "file": "03-detail.png",
+      "sha256": "6041599774ed951c08b3e7b422c05cbbeaa03666ffef971e426b36f07dc0d628",
+      "media_index": 1,
+      "sample_time_seconds": 62.56,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "redaction_rectangles": [],
+      "caption": "數字章節把更新依功能區分組，使用同色方塊與連線呈現關係。"
+    }
+  ],
+  "videos_inspected": [
+    {
+      "media_index": 1,
+      "sample_times_seconds": [
+        7.36,
+        25.76,
+        44.16,
+        62.56
+      ],
+      "source_url": "https://video.twimg.com/amplify_video/2128524223433875456/vid/avc1/1280x720/ttHLlt7nzoBnvtO0.mp4?tag=29"
+    }
+  ],
+  "raw_video_saved": false,
+  "runtime_tested": false,
+  "limitations": [
+    "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+  ],
+  "duplicate_check": "same status ID and product/flow searched in both ledgers and cases before writing; no shared K match",
+  "classification": {
+    "kind": "concept",
+    "product": "Hindsight",
+    "checked_at_utc": "2026-12-04T17:17:49.859589+00:00",
+    "basis": "本卡收錄更新說明動畫的章節與示例編排，不把動畫整體當成可操作產品頁。即使Hindsight產品已發布，這些圖解仍以concept標示。",
+    "official_public_availability_sources": [],
+    "runtime_tested": false,
+    "video_version_match_verified": false
+  }
+}

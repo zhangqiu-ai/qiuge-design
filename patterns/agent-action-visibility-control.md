@@ -1,13 +1,13 @@
 ---
 title: Agent 動作的可見與可控：工具狀態、提問、批准與風險確認
 tags: [ai-chat, feedback, permissions]
-cards: 17
-date: 2026-12-02
+cards: 19
+date: 2026-12-04
 ---
 
 ## 問題
 
-Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改共用的工作物。使用者需要知道它正在做什麼、做完了哪些、哪裡需要自己決定，也要能在有外部後果的動作前喊停，同時不讓 Agent 搶走自己的前景工作。17 張卡片中有 7 張是 `kind: product`，其餘是概念稿、元件示範或文字建議，大多也沒有驗證過實際執行行為。
+Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改共用的工作物。使用者需要知道它正在做什麼、做完了哪些、哪裡需要自己決定，也要能在有外部後果的動作前喊停，同時不讓 Agent 搶走自己的前景工作。19 張卡片中有 9 張是 `kind: product`，其餘是概念稿、元件示範或文字建議，大多也沒有驗證過實際執行行為。
 
 ## 共通做法
 
@@ -20,6 +20,8 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 7. **修改提案逐項列出，方便分項審查**：一個修改佔一列，同列寫「要改什麼／改後結果／程式碼位置」（[修改方案比較表](../cases/codex-change-proposal-comparison-table/case.md)）。Agent 的成果直接落在使用者熟悉的工作物上，例如剪輯時間線與 Inspector 的局部 AI Edit，人可以用原本的工具檢查（[Palmier Pro](../cases/palmier-agent-editable-timeline/case.md)）。
 8. **背景執行要標示 Agent 的作用範圍**：用第二個游標加上發光外框標出目標視窗，避免打斷前景（[Bridge](../cases/bridge-background-agent-separate-cursor/case.md)）。瀏覽器任務放進按任務命名的背景分頁組（[Kaze](../cases/kubai-kaze-nondisruptive-browser/case.md)）。
 9. **離線通知依嚴重程度升級通道**：一般消息走 webhook 與應用內通知，P1 發簡訊，P0 打電話（[通知分級](../cases/agent-notification-severity-routing/case.md)）。
+
+[HeyPCB](../cases/heypcb-agent-step-ledger-canvas/case.md)把Running／Finished工具步驟留在工程畫布旁；[Editroom](../cases/editroom-agent-cursor-multitrack-context/case.md)在時間線上用具名游標標記執行者。兩者為公開提供的product，但本次僅觀察展示取樣：完成標籤不證明板層正確，游標不證明並行修改或衝突處理已驗證。
 
 ## 變體
 
@@ -46,7 +48,7 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 - **背景隔離未經驗證**：Bridge 的作者自己說第二游標只是視覺表達，而且不是所有 App 都適用（[Bridge](../cases/bridge-background-agent-separate-cursor/case.md)）。Kaze 分開分頁也不代表帳戶、權限或資料隔離（[Kaze](../cases/kubai-kaze-nondisruptive-browser/case.md)）。
 - **通知分級可能造成騷擾**：原帖沒有定義分級規則和升級超時。不要把每次進度更新都升級成電話（[通知分級](../cases/agent-notification-severity-routing/case.md)）。
 - **不需要時別用**：單步即時回答不需要動作記錄；選項之間沒有實質差異時不要提問；只有一個簡單改動時不需要提案表。
-- **證據強度**：10 張是 `kind: concept`，AndroMeld、Palmier Pro、Dashi Taskboard、Kaze、Mika、Lumimax 與 OpenBot 是 `product`；Mika僅公開展示，未測記憶權限或刪除。[通知分級](../cases/agent-notification-severity-routing/case.md)與[修改方案比較表](../cases/codex-change-proposal-comparison-table/case.md)只有文字，沒有附圖。Beautiful UI、Peek UI、Codex 規劃提問、Codex 內嵌預覽、Bridge 與 Dashi 的 `missing` 都記著互動或執行行為未驗證。所有「降低不確定性」「更易掃讀」的說法都是卡片中的推論，沒有使用者研究或數據支持。
+- **證據強度**：10 張是 `kind: concept`，AndroMeld、Palmier Pro、Dashi Taskboard、Kaze、Mika、Lumimax、OpenBot、HeyPCB 與 Editroom 是 `product`；Mika僅公開展示，未測記憶權限或刪除。[通知分級](../cases/agent-notification-severity-routing/case.md)與[修改方案比較表](../cases/codex-change-proposal-comparison-table/case.md)只有文字，沒有附圖。Beautiful UI、Peek UI、Codex 規劃提問、Codex 內嵌預覽、Bridge 與 Dashi 的 `missing` 都記著互動或執行行為未驗證。所有「降低不確定性」「更易掃讀」的說法都是卡片中的推論，沒有使用者研究或數據支持。
 
 - **標籤不等於權限或能力證明**：[角色名冊](../cases/agent-role-roster-mention-picker/case.md)的只讀標記尚未驗證實際限制；[Mika](../cases/mika-learning-feedback-memory-controls/case.md)的學會確認與記憶開關也不證明技能保存、讀寫範圍或資料已刪除。
 
@@ -86,3 +88,6 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 - [lumimax-cross-document-citation-comparison](../cases/lumimax-cross-document-citation-comparison/case.md)：回答把來源欄與引用編號帶到比較表，作為可檢查成果的邊界補充；product，未驗證引用定位或正確性
 
 - [openbot-daily-brief-action-summary](../cases/openbot-daily-brief-action-summary/case.md)：總數、時間軸與待辦分層，勾選後剩餘數變化；product，僅觀察示範，批准標籤不證明實際授權或支付。
+
+- [heypcb-agent-step-ledger-canvas](../cases/heypcb-agent-step-ledger-canvas/case.md)：工程畫布旁保留工具步驟狀態；product，不是同一塊板的連續生成驗收。
+- [editroom-agent-cursor-multitrack-context](../cases/editroom-agent-cursor-multitrack-context/case.md)：多軌素材上保留具名游標與預覽；product，未驗證每個游標的修改、並行或衝突處理。

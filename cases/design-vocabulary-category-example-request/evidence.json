@@ -1,0 +1,92 @@
+{
+  "source": "https://x.com/dotey/status/2128597439124746602",
+  "canonical_id": "2128597439124746602",
+  "checked_at_utc": "2026-12-04T17:07:01.959849+00:00",
+  "official_full_text": {
+    "read": true,
+    "field": "NoteTweet",
+    "response_sha256": "b5f3dffea18cd43760f9b1a93f0e17513beeb05e087dfdb2f82728e13631b22e"
+  },
+  "published_at_utc": "2026-12-03T21:09:11+00:00",
+  "media": [
+    {
+      "file": "01-detail.png",
+      "sha256": "8c1fdc26c6c1ba3fb9a5bdc145de592b7faa3f3ad217885bcba66a318da913b5",
+      "media_index": 2,
+      "sample_time_seconds": 41.18,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "redaction_rectangles": [],
+      "caption": "十二個詞以遊戲手感、介面體驗與系統可靠三欄分組。"
+    },
+    {
+      "file": "02-detail.png",
+      "sha256": "bf6df0bfb265b303fde013b460645fb581c4385a8ce1acc7bd47204c77fd4148",
+      "media_index": 2,
+      "sample_time_seconds": 144.11,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "redaction_rectangles": [],
+      "caption": "感知延遲以分段時間尺呈現，左下角另放可轉成需求的短句。"
+    },
+    {
+      "file": "03-detail.png",
+      "sha256": "a63723ea653c626503be3fd7d569717c2ff009c1c0b2f1317f743e9519d076a1",
+      "media_index": 2,
+      "sample_time_seconds": 247.05,
+      "crop": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "redaction_rectangles": [],
+      "caption": "活性以電梯與呼叫按鈕作示例，左側保留英文詞、中文名及一句定義。"
+    }
+  ],
+  "videos_inspected": [
+    {
+      "media_index": 1,
+      "sample_times_seconds": [
+        41.99,
+        146.96,
+        251.93,
+        356.9
+      ],
+      "source_url": "https://video.twimg.com/amplify_video/2128596980796358656/vid/avc1/1280x720/W4AYSYEagDzYFAFj.mp4?tag=29"
+    },
+    {
+      "media_index": 2,
+      "sample_times_seconds": [
+        41.18,
+        144.11,
+        247.05,
+        349.99
+      ],
+      "source_url": "https://video.twimg.com/amplify_video/2128596981010329600/vid/avc1/1280x720/sQs7SgI2mGFTU1Rc.mp4?tag=29"
+    }
+  ],
+  "raw_video_saved": false,
+  "runtime_tested": false,
+  "limitations": [
+    "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+  ],
+  "duplicate_check": "same status ID and product/flow searched in both ledgers and cases before writing; no shared K match",
+  "classification": {
+    "kind": "concept",
+    "product": null,
+    "checked_at_utc": "2026-12-04T17:17:49.859589+00:00",
+    "basis": "本卡收錄十二個詞彙的分類、圖解與需求句教學動畫，以concept標示；不是正式產品流程或經驗證的理論定義。",
+    "official_public_availability_sources": [],
+    "runtime_tested": false,
+    "video_version_match_verified": false
+  }
+}

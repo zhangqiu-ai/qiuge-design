@@ -1,8 +1,8 @@
 ---
 title: 減少 AI Slop 感：先收斂系統與結構，再做視覺減法
 tags: [visual, content-editing, data-display]
-cards: 19
-date: 2026-12-02
+cards: 20
+date: 2026-12-04
 ---
 
 ## 問題
@@ -25,6 +25,8 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 執行方式也有共識：每輪先列出問題並排序，一次只改影響最大的一項，並記錄數值（ui-visual-refinement-sequence）；內容與視窗固定，只改一個屬性再比較（kev-type-spacing-design-baselines、kubai-999-004 的同位切換補充）。
 
 [互動表格示範](../cases/ian-interactive-table-demo/case.md)把同一訂單資料的常駐篩選與單入口配置切換，並在相關控件旁放短註解。這支持以具體狀態比較規範；教學控制不應直接成為正式產品工具列，資料篩選與後端操作未驗證。
+
+[航班伴侶](../cases/ian-flight-companion-visual-iteration/case.md)先固定模擬資料比較三版構圖，再以局部紅框指定修正，最後把選定風格延伸到航路與客艙；這是概念稿與作者文章，不代表動效或航務資料已驗證。
 
 ## 變體
 
@@ -49,7 +51,7 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - **系統的完整度**：kubai-layered-design-system 的作者說完整系統不是必要前提；kubai-anti-slop-product-directives 認為一次性原型先建 token 未必划算。
 - **減色不能減掉語義**：ember-dashboard-visual-subtraction 與 component-theme-propagation-review 都提醒，警示、成功與資料系列的顏色不應一律淡化或換成品牌色。
 - **不適合的情境**：品牌官網與敘事型頁面需要的文案量和表現力，與文案減法相反（kubai-anti-slop-product-directives）。不要拿這套流程硬套「高級風」（ui-visual-refinement-sequence）。
-- **證據強度**：19 張卡中 astryx-theme-component-contract、Ian 詞彙對照與 Chrome 擴充管理列表為 `kind: product`；分別未驗證元件可及性、詞彙示範互動及實際列表操作；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）。
+- **證據強度**：20 張卡中 astryx-theme-component-contract、Ian 詞彙對照與 Chrome 擴充管理列表為 `kind: product`；分別未驗證元件可及性、詞彙示範互動及實際列表操作；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）。
 
 - **比較頁不等於效果驗收**：[Ian 詞彙對照](../cases/ian-design-terminology-comparison/case.md) 的大彩色標籤、錯位按鈕可能是刻意保留的反例；不能因詞條建議減法就把示範目前狀態寫成改善結果。必要狀態仍需文字，密鑰遮罩也不代替存取控制；卡片為 product、公開部署不代表已操作儲存與複製。
 
@@ -93,3 +95,5 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - [chrome-extension-dashboard-review-layers](../cases/chrome-extension-dashboard-review-layers/case.md)：以導覽、頁面動作及資料列分層提出評審問題，避免從單張圖湊缺陷；product，未操作或驗證響應式
 
 - [ian-interactive-table-demo](../cases/ian-interactive-table-demo/case.md)：固定訂單資料比較篩選與操作配置，就地註解解釋當前規範；concept，未取得可執行Demo或規範原始出處。
+
+- [ian-flight-companion-visual-iteration](../cases/ian-flight-companion-visual-iteration/case.md)：固定資料比較構圖、局部紅框修正並擴展場景；concept，兩張文內圖403、動效未驗證。

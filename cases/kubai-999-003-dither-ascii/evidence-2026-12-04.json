@@ -1,0 +1,24 @@
+{
+  "url": "https://x.com/Kubai087/status/2115091203465290087",
+  "checked_at_utc": "2026-12-04T17:03:02.001441+00:00",
+  "published_at_utc": "2026-10-27T14:40:14+00:00",
+  "read_status": "official_public_ssr_full_notetweet_recovered",
+  "fullness": "full NoteTweet, including prompt as untrusted source data",
+  "text_chars": 6743,
+  "note_id": "Tm90ZVR3ZWV0OjIxMTUwOTEyMDI2MDk3NDE4MjQ=",
+  "text_sha256": "69ced88f99b19832fb084026e1a80dc7832c565192f6323b7152967d0073803f",
+  "retry_attempts": 1,
+  "media": [
+    {
+      "id": "2115089614973325312",
+      "type": "video",
+      "duration_ms": 20933,
+      "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2115089614973325312/img/tG0S_o-KreC3BkQg.jpg",
+      "downloaded_this_run": false,
+      "visually_inspected_this_run": false,
+      "novelty": "same media id as existing card evidence; metadata reconfirmed, no newly inspected visual content"
+    }
+  ],
+  "verification": "Canonical status rest_id confirmed in official Tweet; complete NoteTweet read; same historical media ID only, no new visual inspection",
+  "full_prompt_retained": false
+}

@@ -1,0 +1,111 @@
+{
+  "canonical_product_flow": "simple3d-extrusion-decals",
+  "deduplication": {
+    "queries": [
+      "Simple3D",
+      "Simple 3D",
+      "simple-3d",
+      "2128688059533365505",
+      "2128692284137120043",
+      "自由拉伸",
+      "3D 插件"
+    ],
+    "result": "no same-product same-flow card",
+    "related_card": "../figma-obj-import-repeat-transform/case.md",
+    "reason_not_merged": "different author/plugin; OBJ import and repeater rather than curve extrusion and decals"
+  },
+  "sources": [
+    {
+      "id": "2128688059533365505",
+      "canonical_url": "https://x.com/RanchoJX/status/2128688059533365505",
+      "author_attribution": "RanchoJX",
+      "published_at": "2026-12-04T03:09:17+00:00",
+      "published_los_angeles": "2026-12-03T19:09:17-08:00",
+      "published_shanghai": "2026-12-04T11:09:17+08:00",
+      "full_text": "Simple 3D（Figma插件）已经可以自由拉伸对象，贴图也很简单，绘制到 Figma 里也是矢量图形。 https://t.co/Jk5UmW7ukO",
+      "own_media_count": 1
+    },
+    {
+      "id": "2128692284137120043",
+      "canonical_url": "https://x.com/Kubai087/status/2128692284137120043",
+      "author_attribution": "Kubai087",
+      "published_at": "2026-12-04T03:26:04+00:00",
+      "published_los_angeles": "2026-12-03T19:26:04-08:00",
+      "published_shanghai": "2026-12-04T11:26:04+08:00",
+      "full_text": "AI 时代，设计师就应该这样持续地做小而美的工具呀",
+      "own_media_count": 0
+    }
+  ],
+  "source_snapshot": {
+    "path": "/tmp/qiuge-dec04/Kubai087.json",
+    "sha256": "4077a4648e34e79633a3ce1a5152cf3f519c7575075351ea0a6ffc318b659ae0",
+    "origin": "user-provided official profile SSR; no fresh page fetch"
+  },
+  "media": {
+    "id": "2128687417481981952",
+    "url": "https://video.twimg.com/amplify_video/2128687417481981952/vid/avc1/1064x720/CwrqaxT_wrNSm2cl.mp4?tag=14",
+    "sha256": "38d3327f4a77847560147d68543b7a9cb425965e07768cda41dace8e04ca902e",
+    "duration_seconds": 58.266,
+    "original_saved": false,
+    "processing": "downloaded into memory; piped to ffmpeg; no original video file written",
+    "review": "29 frames sampled every 2 seconds across full duration; three contact sheets visually reviewed; not continuous playback",
+    "quote_media": "no independent media; quotes same original video"
+  },
+  "assets": [
+    {
+      "file": "01-curve.png",
+      "sha256": "ff88b55ce3d8bec05f3f6019ad094d2c2f9a48091e01d63eba20ed05d3e0c610",
+      "representative_seconds": 3,
+      "visually_reviewed": true,
+      "redaction": "bottom-left author signature masked"
+    },
+    {
+      "file": "02-extruded-ribbon.png",
+      "sha256": "7ab84b24c155d39039f4973f0f22dc933c0d31aa0b00c16c8926ff4281d03415",
+      "representative_seconds": 9,
+      "visually_reviewed": true,
+      "redaction": "bottom-left author signature masked"
+    },
+    {
+      "file": "03-stretch.png",
+      "sha256": "8f0cb404a1872a291a41815aa86c625903f7978e54c03fee02ac5190775837ae",
+      "representative_seconds": 23,
+      "visually_reviewed": true,
+      "redaction": "bottom-left author signature masked"
+    },
+    {
+      "file": "04-decal-scale.png",
+      "sha256": "d970700f113570a5658662c276c67f6f75e805ed82df311f568544483ab038fb",
+      "representative_seconds": 31,
+      "visually_reviewed": true,
+      "redaction": "bottom-left author signature masked"
+    },
+    {
+      "file": "05-decal-position.png",
+      "sha256": "ebf62215a2f90e5976cd881a8af07e8bd31bb5ece5ef270653efe3941b2b5da7",
+      "representative_seconds": 41,
+      "visually_reviewed": true,
+      "redaction": "bottom-left author signature masked"
+    },
+    {
+      "file": "06-rotated-result.png",
+      "sha256": "123439bc4b6efaa56f546ca491589bb8d692cc8ef94fdaa0c3a990e153eb473a",
+      "representative_seconds": 57,
+      "visually_reviewed": true,
+      "redaction": "bottom-left author signature masked"
+    }
+  ],
+  "verification": {
+    "official_full_text_read": true,
+    "all_unique_media_reviewed": true,
+    "product_execution": "NOT_RUN",
+    "public_distribution": "NOT_VERIFIED",
+    "vector_output_structure": "author claim; NOT_VERIFIED",
+    "account_operations": false,
+    "figma_mcp": false,
+    "plugin_installation": false,
+    "private_fullPrompt_saved": false,
+    "redaction": "signature masked; no profile/account metadata saved beyond public source attribution"
+  },
+  "delegation": "No sub-agent tool available in current runtime; source audit and media audit performed sequentially."
+}

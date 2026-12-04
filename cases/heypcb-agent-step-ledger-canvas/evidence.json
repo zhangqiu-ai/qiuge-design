@@ -1,0 +1,106 @@
+{
+  "source": "https://x.com/GaoShanZkk/status/2128661056256176308",
+  "canonical_id": "2128661056256176308",
+  "checked_at_utc": "2026-12-04T17:07:01.959849+00:00",
+  "official_full_text": {
+    "read": true,
+    "field": "NoteTweet",
+    "response_sha256": "65af82c0b8554a705d1d5c8d8734056aa46bb9e98240fc51f465706b0e79ac71"
+  },
+  "published_at_utc": "2026-12-04T01:21:59+00:00",
+  "media": [
+    {
+      "file": "01-detail.png",
+      "sha256": "ce1b693d7a9368017831d15dfd9a800e119533a3a25d93ceaa66ba8ee99f39de",
+      "media_index": 1,
+      "sample_time_seconds": 4.17,
+      "crop": [
+        100,
+        100,
+        1178,
+        655
+      ],
+      "redaction_rectangles": [
+        [
+          100,
+          100,
+          385,
+          215
+        ]
+      ],
+      "caption": "左側保留 Running 與 Finished 步驟，右側顯示 PCB 佈線。"
+    },
+    {
+      "file": "02-detail.png",
+      "sha256": "4973c5b7df8822f693f00f9ac61a2359b4c283ff7ed07982de04c824f7924533",
+      "media_index": 1,
+      "sample_time_seconds": 25.01,
+      "crop": [
+        100,
+        100,
+        1178,
+        655
+      ],
+      "redaction_rectangles": [
+        [
+          100,
+          100,
+          385,
+          215
+        ]
+      ],
+      "caption": "另一個工程例子的畫布呈現走線與銅面，左欄仍保留工具步驟。"
+    },
+    {
+      "file": "03-detail.png",
+      "sha256": "18355f4faf98850d6c387563ef40f74e8c6e2d9808b54ecd52de15ac4d9d1016",
+      "media_index": 1,
+      "sample_time_seconds": 35.43,
+      "crop": [
+        100,
+        100,
+        1178,
+        655
+      ],
+      "redaction_rectangles": [
+        [
+          100,
+          100,
+          385,
+          215
+        ]
+      ],
+      "caption": "3D 例子使用分離的板層與零件呈現結構，側邊仍可對照執行進度。"
+    }
+  ],
+  "videos_inspected": [
+    {
+      "media_index": 1,
+      "sample_times_seconds": [
+        4.17,
+        14.59,
+        25.01,
+        35.43
+      ],
+      "source_url": "https://video.twimg.com/amplify_video/2115611552363462656/vid/avc1/1280x720/ykD6CHYWfSPhZ-0v.mp4?tag=29"
+    }
+  ],
+  "raw_video_saved": false,
+  "runtime_tested": false,
+  "limitations": [
+    "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+  ],
+  "duplicate_check": "same status ID and product/flow searched in both ledgers and cases before writing; no shared K match",
+  "classification": {
+    "kind": "product",
+    "product": "HeyPCB",
+    "checked_at_utc": "2026-12-04T17:17:49.859589+00:00",
+    "basis": "[官方網站](https://heypcb.ai/)與[發布紀錄](https://heypcb.ai/shipit)提供產品入口並記錄Inky逐階段進度介面，支持公開提供。這不證明本片版本與當前服務一致，亦未驗證工程結果。",
+    "official_public_availability_sources": [
+      "https://heypcb.ai/",
+      "https://heypcb.ai/shipit"
+    ],
+    "runtime_tested": false,
+    "video_version_match_verified": false
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "canonical_url": "https://x.com/i/article/2128816632130834433",
+  "status_url": "https://x.com/ianneo_ai/status/2128824110746878115",
+  "quote_url": "https://x.com/Kubai087/status/2128828468033192320",
+  "checked_at_utc": "2026-12-04T17:06:04.210413+00:00",
+  "published_at_utc": "2026-12-04T12:09:54+00:00",
+  "read_status": "full_article_in_public_official_status_ssr",
+  "fullness": "full structured article; not preview",
+  "plain_text_chars": 4409,
+  "blocks": 156,
+  "entity_types": [
+    "DIVIDER",
+    "LINK",
+    "MARKDOWN",
+    "MEDIA",
+    "TWEET"
+  ],
+  "proof": {
+    "full_content_state": true,
+    "plain_text_present": true,
+    "five_steps_and_conclusion_present": true,
+    "markdown_entities_present": true,
+    "media_entities_count": 11
+  },
+  "article_direct_read": {
+    "name": "ian-article",
+    "url": "https://x.com/i/article/2128816632130834433",
+    "checked_at_utc": "2026-12-04T17:03:02.001132+00:00",
+    "attempts": 1,
+    "method": "normal public HTTP GET; no cookies; no retry",
+    "http_status": 200,
+    "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2128816632130834433&mode=login",
+    "bytes": 32258,
+    "sha256": "6b6b98a89422c47be6dc934daa29fa6974bfc913f1378338b1d6f77ca0c0720b",
+    "tweet_ids": [],
+    "html_path": "/tmp/dec04-article-evidence/ian-article.html",
+    "tweets_path": "/tmp/dec04-article-evidence/ian-article.tweets.json"
+  },
+  "status_read": {
+    "name": "ian-status",
+    "url": "https://x.com/ianneo_ai/status/2128824110746878115",
+    "checked_at_utc": "2026-12-04T17:03:01.998576+00:00",
+    "attempts": 1,
+    "method": "normal public HTTP GET; no cookies; no retry",
+    "http_status": 200,
+    "final_url": "https://x.com/ianneo_ai/status/2128824110746878115",
+    "bytes": 395087,
+    "sha256": "4819b77eb763ec2fa3cb0e42079f25763ca3b6ac6b05efaba54b63768acb2b42",
+    "tweet_ids": [
+      "2128824110746878115",
+      "2128851537162293314",
+      "2128851405175927173",
+      "2128839497303609673",
+      "2128079101349224843",
+      "2128141346666099153"
+    ],
+    "html_path": "/tmp/dec04-article-evidence/ian-status.html",
+    "tweets_path": "/tmp/dec04-article-evidence/ian-status.tweets.json"
+  },
+  "browser_read": {
+    "status": "initial loading then tool timeout; browser inventory subsequently empty",
+    "authenticated_article_body_observed": false,
+    "historical_status_navigation_confirmed": false
+  },
+  "media_downloaded": 9,
+  "media_failed_403": [
+    {
+      "index": 8,
+      "url": "https://pbs.twimg.com/media/HYsXUSEbQAAhC3f.jpg",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "index": 10,
+      "url": "https://pbs.twimg.com/media/HYsXo6oakAAAjHx.jpg",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "media_retained": [
+    {
+      "file": "01-layout-directions.jpg",
+      "source_url": "https://pbs.twimg.com/media/HYsX2D9aUAAt3J2.jpg",
+      "media_id": "2128821466405949440",
+      "redactions_px": [
+        [
+          474,
+          537,
+          566,
+          558
+        ],
+        [
+          474,
+          633,
+          718,
+          687
+        ],
+        [
+          832,
+          716,
+          1006,
+          751
+        ]
+      ],
+      "redaction_reason": "Hide illustrative passenger name, ticket number and barcode; source states mock data. No account UI or full prompt retained.",
+      "visually_inspected": true,
+      "sha256": "ae5e07f8a85f699756be7abbbcbbe8fff7d6ebade9610feef7e0781b4e12f14d"
+    },
+    {
+      "file": "02-ticket-redline.jpg",
+      "source_url": "https://pbs.twimg.com/media/HYsXlgfakAANKS-.jpg",
+      "media_id": "2128821182006988800",
+      "redactions_px": [
+        [
+          145,
+          233,
+          313,
+          259
+        ],
+        [
+          706,
+          222,
+          880,
+          251
+        ],
+        [
+          144,
+          370,
+          494,
+          425
+        ],
+        [
+          705,
+          356,
+          1048,
+          414
+        ]
+      ],
+      "redaction_reason": "Hide illustrative passenger name, ticket number and barcode; source states mock data. No account UI or full prompt retained.",
+      "visually_inspected": true,
+      "sha256": "45561f1c853dd978bff2764c009db06635d3215f9d8ff040d3e5d92308586515"
+    },
+    {
+      "file": "03-first-three-screens.jpg",
+      "source_url": "https://pbs.twimg.com/media/HYsYLBAbcAAhuo3.jpg",
+      "media_id": "2128821826390552576",
+      "redactions_px": [
+        [
+          116,
+          552,
+          262,
+          576
+        ],
+        [
+          115,
+          646,
+          376,
+          700
+        ]
+      ],
+      "redaction_reason": "Hide illustrative passenger name, ticket number and barcode; source states mock data. No account UI or full prompt retained.",
+      "visually_inspected": true,
+      "sha256": "cfe5253d6e59dadffc4b121ce93823493cf3dcfa4a8615b7b1acf3791ec44b44"
+    },
+    {
+      "file": "04-basin-cabin.jpg",
+      "source_url": "https://pbs.twimg.com/media/HYsYQUSbcAAqlD3.jpg",
+      "media_id": "2128821917465669632",
+      "redactions_px": [
+        [
+          115,
+          546,
+          260,
+          572
+        ],
+        [
+          115,
+          645,
+          374,
+          698
+        ]
+      ],
+      "redaction_reason": "Hide illustrative passenger name, ticket number and barcode; source states mock data. No account UI or full prompt retained.",
+      "visually_inspected": true,
+      "sha256": "a01ec399d5cf2bf554e6c31a6dca8023a20fe1474d2b212925a8d6cedc4b2896"
+    },
+    {
+      "file": "05-bay-cabin.jpg",
+      "source_url": "https://pbs.twimg.com/media/HYsYjK1aMAEfJDK.jpg",
+      "media_id": "2128822241345548289",
+      "redactions_px": [
+        [
+          115,
+          546,
+          260,
+          572
+        ],
+        [
+          115,
+          645,
+          374,
+          698
+        ]
+      ],
+      "redaction_reason": "Hide illustrative passenger name, ticket number and barcode; source states mock data. No account UI or full prompt retained.",
+      "visually_inspected": true,
+      "sha256": "7fa592222c0abf777a2679f4c2f1f416b1a712f2d23dfc4a0659bc2707fbb749"
+    }
+  ],
+  "embedded_tweets": {
+    "ids": [
+      "2128079101349224843",
+      "2128141346666099153"
+    ],
+    "status": "embedded text payload available in same official response; videos not downloaded or played; animation not verified"
+  },
+  "dedup": {
+    "canonical_match": false,
+    "product_flow_match": false,
+    "queries": [
+      "2128816632130834433",
+      "2128824110746878115",
+      "2128079101349224843",
+      "2128141346666099153",
+      "航班|航路|登機|客艙|flight"
+    ],
+    "decision": "new concept card; no existing flight companion flow found"
+  },
+  "card_path": "/Users/feature/code/qiuge-design/cases/ian-flight-companion-visual-iteration/case.md",
+  "remaining_uncertainty": [
+    "two article images returned HTTP 403",
+    "concept images and author account, no runnable prototype or motion acceptance",
+    "model names and popularity numbers are author claims, not independently verified"
+  ],
+  "raw_evidence_dir": "/tmp/dec04-article-evidence",
+  "media_review_qa": {
+    "date": "2026-12-04",
+    "successful_downloads": 9,
+    "all_successful_images_individually_viewed": true,
+    "viewing_method": "All nine downloaded originals individually opened with view_image; contact sheet was supplementary.",
+    "prior_review_scope": "Prior turn individually viewed five retained originals only; other four were previously seen only in contact sheet.",
+    "not_retained": [
+      {
+        "index": 1,
+        "media_id": "2128822627578101760",
+        "source_url": "https://pbs.twimg.com/media/HYsY5pqbQAAugIE.jpg",
+        "original_visually_inspected": true,
+        "observation": "四種飛行產品首頁沿用銀白金屬與淺藍票卡，分別換主視覺、指標及導覽。",
+        "reason_not_retained": "屬正文彩蛋的跨場景延伸，超出本卡登機／航路／客艙的修稿主線；不增加同流程狀態證據。",
+        "original_local_path": "/tmp/dec04-article-evidence/ian-01.jpg"
+      },
+      {
+        "index": 2,
+        "media_id": "2128822749544230912",
+        "source_url": "https://pbs.twimg.com/media/HYsZAwBasAApe_K.jpg",
+        "original_visually_inspected": true,
+        "observation": "橫向排列需求、草稿、多方案與終稿，方案 B 有選定框與箭頭。",
+        "reason_not_retained": "是多階段縮小拼圖，與已保存的原尺寸流程重複；不能拿拼圖文字替代局部證據。",
+        "original_local_path": "/tmp/dec04-article-evidence/ian-02.jpg"
+      },
+      {
+        "index": 4,
+        "media_id": "2128821620911575041",
+        "source_url": "https://pbs.twimg.com/media/HYsX_DibEAEQlk9.jpg",
+        "original_visually_inspected": true,
+        "observation": "同一白模客機的九種角度，包含正視、側視、俯視與斜向。",
+        "reason_not_retained": "屬可選素材準備，並非新增頁面狀態；補記於正文，不增加第六張素材表。",
+        "original_local_path": "/tmp/dec04-article-evidence/ian-04.jpg"
+      },
+      {
+        "index": 11,
+        "media_id": "2128822103474667520",
+        "source_url": "https://pbs.twimg.com/media/HYsYbJObgAAr4ty.jpg",
+        "original_visually_inspected": true,
+        "observation": "三屏中間版：海灣地圖仍在圓角框內，顯示 FL380 與 38,000 ft；客艙已有暖光。",
+        "reason_not_retained": "介於盆地版與無硬框海灣版之間；保留現有前後兩版足以比較，正文補記此過渡，避免省略拆框的具體做法。",
+        "original_local_path": "/tmp/dec04-article-evidence/ian-11.jpg"
+      }
+    ],
+    "scope": "Only Ian case.md and evidence.json updated; no other source/card/ledger changes."
+  }
+}

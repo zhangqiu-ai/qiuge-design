@@ -1,0 +1,86 @@
+{
+  "source": "https://x.com/GoGoFly23/status/2128002315445837986",
+  "canonical_id": "2128002315445837986",
+  "checked_at_utc": "2026-12-04T17:07:01.959849+00:00",
+  "official_full_text": {
+    "read": true,
+    "field": "NoteTweet",
+    "response_sha256": "d7542e32e69e4f573ac9fa5faefb8da2ae078bd09e95b369c821f26f9d06ea94"
+  },
+  "published_at_utc": "2026-12-02T05:44:23+00:00",
+  "media": [
+    {
+      "file": "01-detail.png",
+      "sha256": "5c73ba04f41db2aea17360c0313500785f12d02793dd3b8664d8e8f598ad8ce3",
+      "media_index": 1,
+      "sample_time_seconds": 53.35,
+      "crop": [
+        378,
+        70,
+        955,
+        590
+      ],
+      "redaction_rectangles": [],
+      "caption": "連接頁按 CAD、CAE、EDA 分類列出軟體，每個項目保留圖示與狀態。"
+    },
+    {
+      "file": "02-detail.png",
+      "sha256": "0adb49a470cc89faf029b5eaa5fee6afb869a28726cadeace0bbc7339a1d9973",
+      "media_index": 1,
+      "sample_time_seconds": 91.46,
+      "crop": [
+        378,
+        90,
+        1050,
+        605
+      ],
+      "redaction_rectangles": [],
+      "caption": "案例空間把工程示例做成含縮圖、類別與操作鈕的卡片網格。"
+    },
+    {
+      "file": "03-detail.png",
+      "sha256": "2330708b11b06ca4dc0ec5c5fca9123e39ea14f12b3172f6921014f12bfacc8d",
+      "media_index": 1,
+      "sample_time_seconds": 129.57,
+      "crop": [
+        378,
+        198,
+        951,
+        545
+      ],
+      "redaction_rectangles": [],
+      "caption": "同步到 Agent 桌面端將客戶端、偵測／同步狀態與各自同步鈕並列。"
+    }
+  ],
+  "videos_inspected": [
+    {
+      "media_index": 1,
+      "sample_times_seconds": [
+        15.24,
+        53.35,
+        91.46,
+        129.57
+      ],
+      "source_url": "https://video.twimg.com/amplify_video/2127998103295045632/vid/avc1/1152x720/9DKbbO7C4-r4kjPD.mp4?tag=29"
+    }
+  ],
+  "raw_video_saved": false,
+  "runtime_tested": false,
+  "limitations": [
+    "runtime: 僅核對公開展示，未安裝、操作或測試實際功能",
+    "crops: 案例頁只保留上方部分網格；連接頁與同步面板為局部裁圖，不含完整頁面"
+  ],
+  "duplicate_check": "same status ID and product/flow searched in both ledgers and cases before writing; no shared K match",
+  "classification": {
+    "kind": "product",
+    "product": "EngiAxis Connector",
+    "checked_at_utc": "2026-12-04T17:17:49.859589+00:00",
+    "basis": "原帖連到[EngiAxis Connector官方分發倉庫](https://github.com/Cai-aa/EngiAxis-Connector)，[v1.6.5發布頁](https://github.com/Cai-aa/EngiAxis-Connector/releases/tag/v1.6.5)提供分發版本，支持產品公開提供。未安裝，也未確認影片版本與當前發行包相同。",
+    "official_public_availability_sources": [
+      "https://github.com/Cai-aa/EngiAxis-Connector",
+      "https://github.com/Cai-aa/EngiAxis-Connector/releases/tag/v1.6.5"
+    ],
+    "runtime_tested": false,
+    "video_version_match_verified": false
+  }
+}

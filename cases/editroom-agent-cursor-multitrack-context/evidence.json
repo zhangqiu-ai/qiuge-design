@@ -1,0 +1,85 @@
+{
+  "source": "https://x.com/leaf_sanren/status/2128348753279238189",
+  "canonical_id": "2128348753279238189",
+  "checked_at_utc": "2026-12-04T17:07:01.959849+00:00",
+  "official_full_text": {
+    "read": true,
+    "field": "NoteTweet",
+    "response_sha256": "3d58c7c95854a4000651b18df703dc50aca3e088eacf6abc52e0941d38a78a41"
+  },
+  "published_at_utc": "2026-12-03T04:41:00+00:00",
+  "media": [
+    {
+      "file": "01-detail.png",
+      "sha256": "3cfa97171337fd4ab5515f59c141da657f31316ee0d0351d5e741652b4570e39",
+      "media_index": 1,
+      "sample_time_seconds": 1.62,
+      "crop": [
+        0,
+        0,
+        1320,
+        720
+      ],
+      "redaction_rectangles": [],
+      "caption": "素材庫、中央預覽、右側 Sequence 設定與下方多軌時間線同時可見。"
+    },
+    {
+      "file": "02-detail.png",
+      "sha256": "746e183d22fb1ede9df687498781b5193739d06a079c436c826eb51d7fd95bb6",
+      "media_index": 1,
+      "sample_time_seconds": 5.68,
+      "crop": [
+        0,
+        0,
+        1320,
+        720
+      ],
+      "redaction_rectangles": [],
+      "caption": "不同顏色的具名游標出現在不同片段附近，中央預覽改為線框素材。"
+    },
+    {
+      "file": "03-detail.png",
+      "sha256": "d2d9722ae0feea5f4c9f9ad27a677e169a3ee97b064201c6f8635f610c765783",
+      "media_index": 1,
+      "sample_time_seconds": 13.8,
+      "crop": [
+        0,
+        0,
+        1320,
+        720
+      ],
+      "redaction_rectangles": [],
+      "caption": "後段取樣顯示擬真城市預覽，時間線與音訊波形仍可見。"
+    }
+  ],
+  "videos_inspected": [
+    {
+      "media_index": 1,
+      "sample_times_seconds": [
+        1.62,
+        5.68,
+        9.74,
+        13.8
+      ],
+      "source_url": "https://video.twimg.com/amplify_video/2128339257689595904/vid/avc1/1320x720/8PRJEMUEJZKvyCLC.mp4?tag=29"
+    }
+  ],
+  "raw_video_saved": false,
+  "runtime_tested": false,
+  "limitations": [
+    "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+  ],
+  "duplicate_check": "same status ID and product/flow searched in both ledgers and cases before writing; no shared K match",
+  "classification": {
+    "kind": "product",
+    "product": "Editroom",
+    "checked_at_utc": "2026-12-04T17:17:49.859589+00:00",
+    "basis": "[作者官網](https://robbietilton.com/editroom)提供Mac下載，[官方Release](https://github.com/robbietilton/Editroom/releases/tag/v1.2.7)標示Editroom 1.2.7，支持公開提供。當前發布不等於影片版本、並行剪輯或衝突處理已驗證。",
+    "official_public_availability_sources": [
+      "https://robbietilton.com/editroom",
+      "https://github.com/robbietilton/Editroom/releases/tag/v1.2.7"
+    ],
+    "runtime_tested": false,
+    "video_version_match_verified": false
+  }
+}

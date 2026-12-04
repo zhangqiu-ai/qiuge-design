@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-03T17:13:54.535069+00:00",
+  "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 148,
+    "case_count": 150,
     "series_cards": 28,
-    "other_cards": 120,
+    "other_cards": 122,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -81,16 +81,14 @@
     },
     "note": "999 is the series name, not a claim that 999 posts have been published.",
     "last_check": {
-      "checked_at_utc": "2026-12-03T17:13:54.535069+00:00",
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
       "official_mapping_url": "https://vibedesign.tips/",
       "maximum_explicit_issue": "028",
-      "latest_url": "https://vibedesign.tips/028-layout-shift/",
-      "x_id": "2128290620401697210",
-      "scope": "Officialcurrentindexand028article; notacompleteXhistory"
+      "scope": "Currentofficialindexonly; doesnotprovenohigherissueelsewhere"
     }
   },
   "media": {
-    "images": 757,
+    "images": 771,
     "videos": 58,
     "retained": "Historical source videos plus sampled frames; episodes 017/018 and carousel variants retain selected frames only."
   },
@@ -1356,9 +1354,28 @@
       "decision": "collected_or_merged",
       "checked_at_utc": "2026-11-19T17:03:57.173818+00:00",
       "verification": "official_public_post",
-      "canonical_id": "2120362989849366844",
-      "card": "kubai-magazine-design-notes",
-      "published_at": "2026-11-14T03:44:34+00:00"
+      "canonical_id": "2121449185014845794",
+      "card": "kubai-999-017-waiting-states",
+      "published_at": "2026-11-14T03:44:34+00:00",
+      "verification_history": [
+        {
+          "superseded_at_utc": "2026-12-04T17:13:26.979893+00:00",
+          "previous_record": {
+            "checked_at_utc": "2026-11-19T17:03:57.173818+00:00",
+            "verification": "official_public_post",
+            "canonical_id": "2120362989849366844",
+            "card": "kubai-magazine-design-notes"
+          },
+          "note": "Existing card source and official-series mapping identify this as an independent original post. Magazine source is an index link, not canonical alias. No fresh text or media availability claim."
+        }
+      ],
+      "cards": [
+        "kubai-999-017-waiting-states"
+      ],
+      "source": "https://x.com/Kubai087/status/2121449185014845794",
+      "linked_from_index_post": "2120362989849366844",
+      "mapping_checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "mapping_verification": "existing_card_canonical_source_and_official_series_mapping; no_new_source_read"
     },
     "2121284062983983257": {
       "decision": "merged_update",
@@ -1709,8 +1726,27 @@
       "decision": "collected_or_merged",
       "checked_at_utc": "2026-11-19T17:03:57.173818+00:00",
       "verification": "official_public_post",
-      "canonical_id": "2120362989849366844",
-      "card": "kubai-magazine-design-notes"
+      "canonical_id": "2119359092334743735",
+      "card": "kubai-999-unnumbered-shockwave",
+      "verification_history": [
+        {
+          "superseded_at_utc": "2026-12-04T17:13:26.979893+00:00",
+          "previous_record": {
+            "checked_at_utc": "2026-11-19T17:03:57.173818+00:00",
+            "verification": "official_public_post",
+            "canonical_id": "2120362989849366844",
+            "card": "kubai-magazine-design-notes"
+          },
+          "note": "Existing card source and official-series mapping identify this as an independent original post. Magazine source is an index link, not canonical alias. No fresh text or media availability claim."
+        }
+      ],
+      "cards": [
+        "kubai-999-unnumbered-shockwave"
+      ],
+      "source": "https://x.com/Kubai087/status/2119359092334743735",
+      "linked_from_index_post": "2120362989849366844",
+      "mapping_checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "mapping_verification": "existing_card_canonical_source_and_official_series_mapping; no_new_source_read"
     },
     "2122492414598459820": {
       "decision": "collected_or_merged",
@@ -1845,17 +1881,56 @@
     },
     "2115091203465290087": {
       "decision": "collected_or_merged",
-      "checked_at_utc": "2026-11-19T17:03:57.173818+00:00",
-      "verification": "official_public_post",
-      "canonical_id": "2120362989849366844",
-      "card": "kubai-magazine-design-notes"
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "verification": "official_SSR_full_NoteTweet_recovered_6743_chars; original_rest_id_verified; same_media_ID_only",
+      "canonical_id": "2115091203465290087",
+      "card": "kubai-999-003-dither-ascii",
+      "verification_history": [
+        {
+          "superseded_at_utc": "2026-12-04T17:13:26.979893+00:00",
+          "previous_record": {
+            "checked_at_utc": "2026-11-19T17:03:57.173818+00:00",
+            "verification": "official_public_post",
+            "canonical_id": "2120362989849366844",
+            "card": "kubai-magazine-design-notes"
+          },
+          "note": "Old canonical mapping pointed to the magazine index that linked this post, not a repost alias. Canonical status restored using the official Tweet rest_id."
+        }
+      ],
+      "source": "https://x.com/Kubai087/status/2115091203465290087",
+      "author": "Kubai087",
+      "published_at": "2026-10-27T14:40:14+00:00",
+      "cards": [
+        "kubai-999-003-dither-ascii"
+      ],
+      "linked_from_index_post": "2120362989849366844",
+      "evidence": "cases/kubai-999-003-dither-ascii/evidence-2026-12-04.json"
     },
     "2116198373040759107": {
       "decision": "collected_or_merged",
       "checked_at_utc": "2026-11-19T17:03:57.173818+00:00",
       "verification": "official_public_post",
-      "canonical_id": "2120362989849366844",
-      "card": "kubai-magazine-design-notes"
+      "canonical_id": "2116198373040759107",
+      "card": "kubai-999-006-book-card",
+      "verification_history": [
+        {
+          "superseded_at_utc": "2026-12-04T17:13:26.979893+00:00",
+          "previous_record": {
+            "checked_at_utc": "2026-11-19T17:03:57.173818+00:00",
+            "verification": "official_public_post",
+            "canonical_id": "2120362989849366844",
+            "card": "kubai-magazine-design-notes"
+          },
+          "note": "Existing card source and official-series mapping identify this as an independent original post. Magazine source is an index link, not canonical alias. No fresh text or media availability claim."
+        }
+      ],
+      "cards": [
+        "kubai-999-006-book-card"
+      ],
+      "source": "https://x.com/Kubai087/status/2116198373040759107",
+      "linked_from_index_post": "2120362989849366844",
+      "mapping_checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "mapping_verification": "existing_card_canonical_source_and_official_series_mapping; no_new_source_read"
     },
     "2123458251861971238": {
       "decision": "collected_or_merged",
@@ -3693,16 +3768,152 @@
       "verification": "official_public_SSR_full_text; annual_stats_image_reviewed",
       "published_at": "2026-12-03T04:30:31+00:00",
       "author": "Kubai087"
+    },
+    "2128688059533365505": {
+      "decision": "collected_or_merged",
+      "reason": "Simple3D曲線拉伸與貼花編輯示範；六張影格，未確認公開提供或矢量輸出。",
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "source": "https://x.com/RanchoJX/status/2128688059533365505",
+      "author": "RanchoJX",
+      "published_at": "2026-12-04T03:09:17+00:00",
+      "verification": "official_public_SSR_full_text_and_media_review",
+      "cards": [
+        "simple3d-extrusion-decals"
+      ]
+    },
+    "2128692284137120043": {
+      "decision": "collected_or_merged",
+      "reason": "Simple3D曲線拉伸與貼花編輯示範；六張影格，未確認公開提供或矢量輸出。",
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "source": "https://x.com/Kubai087/status/2128692284137120043",
+      "author": "Kubai087",
+      "published_at": "2026-12-04T03:26:04+00:00",
+      "verification": "official_public_SSR_full_text_and_media_review",
+      "cards": [
+        "simple3d-extrusion-decals"
+      ],
+      "canonical_id": "2128688059533365505"
+    },
+    "2128682384568754193": {
+      "decision": "merged_update",
+      "reason": "Skills及Resources為既有教程查找／取用流程延伸，合併雜誌索引卡；三張裁圖，未執行複製安裝。",
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "source": "https://x.com/Kubai087/status/2128682384568754193",
+      "author": "Kubai087",
+      "published_at": "2026-12-04T02:46:44+00:00",
+      "verification": "official_public_SSR_full_text_and_media_review",
+      "cards": [
+        "kubai-magazine-design-notes"
+      ]
+    },
+    "2128686542499795388": {
+      "decision": "not_selected",
+      "reason": "作者自評社交原帖排版，沒有新的網站流程，不推定為網站故障。",
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "source": "https://x.com/Kubai087/status/2128686542499795388",
+      "author": "Kubai087",
+      "published_at": "2026-12-04T03:03:15+00:00",
+      "verification": "official_SSR_full_reply_text"
+    },
+    "2128738513214685353": {
+      "decision": "merged_update",
+      "reason": "Icons作者公開取得／授權簡述與被引推薦合併舊卡；無附圖，不推定條款對象、精確範圍或安裝結果。",
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "source": "https://x.com/Kubai087/status/2128738513214685353",
+      "author": "Kubai087",
+      "published_at": "2026-12-04T06:29:46+00:00",
+      "verification": "official_SSR_full_text_and_quote_relation; no_attached_media",
+      "cards": [
+        "kubai-icons-generation-workflow"
+      ],
+      "canonical_id": "2128713992419827845"
+    },
+    "2128713992419827845": {
+      "decision": "merged_update",
+      "reason": "Icons作者公開取得／授權簡述與被引推薦合併舊卡；無附圖，不推定條款對象、精確範圍或安裝結果。",
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "source": "https://x.com/xiaobobo0713/status/2128713992419827845",
+      "author": "xiaobobo0713",
+      "published_at": "2026-12-04T04:52:20+00:00",
+      "verification": "official_SSR_full_text_and_quote_relation; no_attached_media",
+      "cards": [
+        "kubai-icons-generation-workflow"
+      ]
+    },
+    "2128824110746878115": {
+      "decision": "collected_or_merged",
+      "reason": "官方status SSR取得完整ArticleEntity正文與素材索引；五張去識別圖，兩圖403，動效未驗證。",
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "source": "https://x.com/ianneo_ai/status/2128824110746878115",
+      "author": "ianneo_ai",
+      "published_at": "2026-12-04T12:09:54+00:00",
+      "verification": "official_status_SSR_complete_article_content_state_and_plain_text",
+      "cards": [
+        "ian-flight-companion-visual-iteration"
+      ],
+      "article_id": "2128816632130834433",
+      "article_url": "https://x.com/i/article/2128816632130834433",
+      "article_plain_text_chars": 4409,
+      "article_blocks": 156
+    },
+    "2128828468033192320": {
+      "decision": "collected_or_merged",
+      "reason": "官方status SSR取得完整ArticleEntity正文與素材索引；五張去識別圖，兩圖403，動效未驗證。",
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "source": "https://x.com/Kubai087/status/2128828468033192320",
+      "author": "Kubai087",
+      "published_at": "2026-12-04T12:27:13+00:00",
+      "verification": "official_status_SSR_complete_article_content_state_and_plain_text",
+      "cards": [
+        "ian-flight-companion-visual-iteration"
+      ],
+      "canonical_id": "2128824110746878115",
+      "article_id": "2128816632130834433",
+      "article_url": "https://x.com/i/article/2128816632130834433",
+      "article_plain_text_chars": 4409,
+      "article_blocks": 156
+    },
+    "2128666226985672963": {
+      "decision": "not_selected",
+      "reason": "設計與Agent協作的概括觀點，無具體介面配置、流程示例或可操作方法。",
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "source": "https://x.com/Kubai087/status/2128666226985672963",
+      "author": "Kubai087",
+      "published_at": "2026-12-04T01:42:31+00:00",
+      "verification": "official_SSR_full_short_text; no_interface_claims"
+    },
+    "2128537288468578319": {
+      "decision": "not_selected",
+      "reason": "設計與Agent協作的概括觀點，無具體介面配置、流程示例或可操作方法。",
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "source": "https://x.com/kosta4a/status/2128537288468578319",
+      "author": "kosta4a",
+      "published_at": "2026-12-03T17:10:10+00:00",
+      "verification": "official_SSR_full_short_text; no_interface_claims"
+    },
+    "2128670482593685690": {
+      "decision": "supporting_existing",
+      "reason": "引用既有028布局偏移原帖，沒有新的設計實例，不重建卡。",
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "source": "https://x.com/Kubai087/status/2128670482593685690",
+      "author": "Kubai087",
+      "published_at": "2026-12-04T01:59:26+00:00",
+      "verification": "official_SSR_quote_relationship_and_full_comment",
+      "cards": [
+        "kubai-999-028-layout-shift"
+      ],
+      "canonical_id": "2128290620401697210"
     }
   },
   "public_profile_snapshot_ids": [
     "2117840330712334480",
-    "2128514979678843327",
-    "2128451792451129829",
-    "2128481976034476144",
-    "2128447909255680247",
-    "2128447129614201191",
-    "2128380757542625298"
+    "2128828468033192320",
+    "2128824110746878115",
+    "2128738513214685353",
+    "2128713992419827845",
+    "2128692284137120043",
+    "2128688059533365505",
+    "2128682384568754193"
   ],
   "repost_aliases": {
     "2120215002594587073": {
@@ -4105,7 +4316,7 @@
       "validation: 作者示範沒有可用性、轉換率或可及性成效資料"
     ],
     "kubai-999-003-dither-ascii": [
-      "primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證"
+      "verification: 已補核官方原帖完整長文；未操作濾鏡、測效能、字體相容性或驗證原圖回退"
     ],
     "kubai-999-004-nested-continuous-corners": [
       "compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試"
@@ -4183,6 +4394,7 @@
       "assets: 未收錄工程檔、領取結果與使用授權"
     ],
     "kubai-icons-generation-workflow": [
+      "licensing-Dec4: 本次僅記作者公開說明；未比對授權文件版本或驗證Skill重發布邊界，不替代逐項授權核對",
       "release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收",
       "frameworks: 2026-12-02 Svelte／Solid／SwiftUI 支援為作者公告，正式套件版本與安裝／執行未驗證"
     ],
@@ -4200,6 +4412,7 @@
       "images: dingyi 發布原帖的附圖未包含於本批 metadata"
     ],
     "kubai-magazine-design-notes": [
+      "Dec4-library: 未操作新增集合搜尋、收藏、複製或安裝，也未審核集合內容、外部資源授權及鍵盤／讀屏行為",
       "copy: 已見複製入口；本次點擊後剪貼簿未取得內容，未驗證成功",
       "export: Get all tips 要求登入，未驗證下載內容或 Agent 自動讀取",
       "mobile-fix: 11 月 23 日點按閃跳修正與 Safari 取色改善為作者公告；未重現前後或實機驗證"
@@ -4357,6 +4570,14 @@
     ],
     "dots-engine-loader-gallery": [
       "verification: 未安裝、未驗證整合、效能與無障礙；未逐一檢視全部 238 範例"
+    ],
+    "simple3d-extrusion-decals": [
+      "availability: 僅見 Developer VM 示範，未驗證公開插件入口或安裝使用",
+      "verification: 矢量輸出為作者聲稱，未驗證輸出圖層結構；未連續播放影片，採全時段每兩秒抽樣"
+    ],
+    "ian-flight-companion-visual-iteration": [
+      "article-images: 11 張文內圖中的 2 張公開圖片回傳 HTTP 403",
+      "motion: 未播放嵌入影片、未操作原型，動效僅有作者敘述"
     ]
   },
   "next_run": [
@@ -4382,7 +4603,7 @@
       "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
     }
   },
-  "latest_discovery_index_total": 287,
+  "latest_discovery_index_total": 293,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -4531,16 +4752,18 @@
     "semantic-text-truncation",
     "ascii-dither-figma-plugin",
     "quick-hues-color-editing",
-    "dots-engine-loader-gallery"
+    "dots-engine-loader-gallery",
+    "simple3d-extrusion-decals",
+    "ian-flight-companion-visual-iteration"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-03T17:13:54.535069+00:00",
+    "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
     "status": "success_recent_sample_only",
-    "details": "官方主頁七個ID樣本；索引前12項及028官網補查，不是完整帳戶時間軸。"
+    "details": "Officialprofile8IDs, first14discoveryitems; index293notfullhistory"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
-    "003": "X官方SSR仍無Tweet；作者官網正文已補核，保留X原帖全文缺漏。",
+    "003": "Dec4官方原帖完整NoteTweet已恢復；Dec1失敗保留為歷史，未新增影片實看證據。",
     "006": "X官方SSR仍無Tweet；作者官網補核倒序收起與占位，保留X原帖全文缺漏。",
     "021": "官方主帖可讀，仍未取得直接作者Prompt回覆。",
     "partial_embed_sources": {
@@ -4551,6 +4774,14 @@
       "checked_at_utc": "2026-12-03T17:13:54.535069+00:00",
       "attempts": 1,
       "result": "Officialmainpostonly; no direct author Prompt reply returned; existinggapretained"
+    },
+    "003_latest_retry": {
+      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "attempts": 1,
+      "status": "full_official_NoteTweet_recovered",
+      "text_chars": 6743,
+      "primary_text_gap_resolved": true,
+      "new_visual_inspection": false
     }
   },
   "official_article_prompt_sources": {
@@ -4607,19 +4838,19 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-03T17:13:54.535069+00:00",
-    "method": "official_profile_SSR; first_12_discovery_items; official_028_article_and_direct_author_reply; visual_media_review",
-    "status": "bounded_recent_sources_checked",
+    "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+    "method": "official_profile_and_status_SSR; official_site; bounded14item_index; mediareview",
+    "status": "bounded_recent_sources_checked; historical003textrecovered",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 153,
-    "collected_or_merged": 259,
+    "not_selected": 156,
+    "collected_or_merged": 263,
     "supporting_reference": 16,
     "edit_history_alias": 2,
-    "merged_update": 3,
+    "merged_update": 6,
     "collected_partial": 1,
-    "supporting_existing": 11,
+    "supporting_existing": 12,
     "repost_merged": 2,
     "pending_verification": 3
   },
@@ -4702,5 +4933,111 @@
       }
     ],
     "scope": "First12only; total increase8 does not establish8newposts or completehistory"
+  },
+  "discovery_index_audit_2026_12_04": {
+    "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+    "index_advertised_total": 293,
+    "previous_total": 287,
+    "first_unique_items_checked": 14,
+    "unknown_ids_at_audit": 5,
+    "source_items": [
+      {
+        "item": "/items/x6lnqurtwk6awb5mgc1ib3tb5",
+        "ids": [
+          "2128828468033192320"
+        ]
+      },
+      {
+        "item": "/items/n0403l6lapea07d8n16az0npl",
+        "ids": [
+          "2128738513214685353"
+        ]
+      },
+      {
+        "item": "/items/b6z0xe2xkaudt8gegko1hfnvn",
+        "ids": [
+          "2128692284137120043"
+        ]
+      },
+      {
+        "item": "/items/utpx644m8fufwv7xfkruzrc1d",
+        "ids": [
+          "2128666226985672963"
+        ]
+      },
+      {
+        "item": "/items/pbgjkhpyxhp6kqnin0aioxjd9",
+        "ids": [
+          "2128670482593685690"
+        ]
+      },
+      {
+        "item": "/items/tvx30ms6s1fhqxzdpcjpmitba",
+        "ids": [
+          "2128514979678843327"
+        ]
+      },
+      {
+        "item": "/items/egu2pkwzghmysm4ef101sqxv2",
+        "ids": [
+          "2128481976034476144"
+        ]
+      },
+      {
+        "item": "/items/stqimx3hfpi67feodhq4es9o6",
+        "ids": [
+          "2128447909255680247"
+        ]
+      },
+      {
+        "item": "/items/jmfttxfopjxfio2ta1vnx8iie",
+        "ids": [
+          "2128369894765072455"
+        ]
+      },
+      {
+        "item": "/items/kip3qkbc8ardl6fntpsxjb8i3",
+        "ids": [
+          "2128370588335092043"
+        ]
+      },
+      {
+        "item": "/items/e1unzlos1aigknke6rjkrrxqd",
+        "ids": [
+          "2128380757542625298"
+        ]
+      },
+      {
+        "item": "/items/wld5l30s1dub6ijq3cupwwhk3",
+        "ids": [
+          "2128346118027362486"
+        ]
+      },
+      {
+        "item": "/items/mk7h9l44xru1fz8o47j3bd5lx",
+        "ids": [
+          "2128303914957320687"
+        ]
+      },
+      {
+        "item": "/items/j3vaofnq2txuzl7ebvln6wtc0",
+        "ids": [
+          "2128190830318141884"
+        ]
+      }
+    ],
+    "scope": "First14only; totalincrease6 doesnotestablish6newpostsorfullcoverage"
+  },
+  "series_source_mapping_audit": {
+    "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+    "scope": "28existingseriescardprimarysourceIDs checked for explicit contradictory canonical mappings only",
+    "corrected_status_ids": [
+      "2115091203465290087",
+      "2116198373040759107",
+      "2121449185014845794",
+      "2119359092334743735"
+    ],
+    "reason": "Index membership had been mislabeled as canonical alias; originalsource IDs restored",
+    "source_availability_unchanged_except_003": true
   }
 }
