@@ -6,17 +6,17 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+  "checked_at_utc": "2026-12-05T17:09:28.116596+00:00",
   "coverage": {
-    "archive_files": 125,
-    "distinct_archive_status_ids": 1014,
-    "design_candidates": 330,
+    "archive_files": 126,
+    "distinct_archive_status_ids": 1026,
+    "design_candidates": 344,
     "decision_counts": {
-      "collected_or_merged": 210,
-      "not_selected": 102,
-      "pending_verification": 18
+      "collected_or_merged": 215,
+      "not_selected": 107,
+      "pending_verification": 22
     },
-    "cards_referenced": 177,
+    "cards_referenced": 180,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
@@ -24,10 +24,10 @@
     "upstream_additions_known": true,
     "upstream_gap": null,
     "upstream_recovery": {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "status": "incremental_scan_crossed_previous_success_boundary",
-      "turn_id": "01a23fd6-d63f-72d1-b76e-6c94d0c6ba15",
-      "evidence": "live read_thread最新final：13新增、1雙來源；Chrome與X正常，兩頁跨Dec3成功邊界，無cap。不等同完整歷史匯出。"
+      "turn_id": "01a24504-c7e0-75c3-a8cd-e5a22088b873",
+      "evidence": "live read_thread較舊automation x heartbeat final：12新增、4雙來源、likes49/bookmarks31；Chrome正常，兩頁跨上次成功邊界，無cap。最新ad-hoc問答不作掃描結果。"
     }
   },
   "input_files": [
@@ -530,6 +530,10 @@
     {
       "filename": "X-2026-12-04.md",
       "sha256": "1230a275eee1d4133ffbc902a93c4d174b5f81e618ef15561cfda2ea89871003"
+    },
+    {
+      "filename": "X-2026-12-05.md",
+      "sha256": "fb7add670557d41e47253f9686e2f33e102cb2bc2bffc089f5bc89ab5b346e48"
     }
   ],
   "processed_posts": {
@@ -7969,15 +7973,65 @@
           "value": "点赞"
         }
       ],
-      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
       "cards": [],
       "verification": "official_ssr_full_text",
       "published_at": "2026-12-03T10:04:00+00:00",
       "decision": "pending_verification",
       "missing": [
-        "primary_media: 官方附帶兩張圖片均單次HTTP403；未見建模流程介面"
+        "primary_media: 第一張圖片403；第二張恢復並實看，為README內聊天與FreeCAD模型並排；仍未取得全部附圖"
       ],
-      "note": "原帖全文可讀；不憑摘要推定FreeCAD操作細節。"
+      "note": "Dec5有界重試，原文完整；媒體尚未齊全，保留pending，不以缺圖作排除。",
+      "verification_history": [
+        {
+          "recorded_at_utc": "2026-12-05T17:08:00.278713+00:00",
+          "previous_record": {
+            "url": "https://x.com/TommyLin777/status/2128430039532552672",
+            "author": "TommyLin777",
+            "archive_files": [
+              "X-2026-12-04.md"
+            ],
+            "saved_via": [
+              "点赞"
+            ],
+            "saved_via_raw": [
+              {
+                "archive_file": "X-2026-12-04.md",
+                "value": "点赞"
+              }
+            ],
+            "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+            "cards": [],
+            "verification": "official_ssr_full_text",
+            "published_at": "2026-12-03T10:04:00+00:00",
+            "decision": "pending_verification",
+            "missing": [
+              "primary_media: 官方附帶兩張圖片均單次HTTP403；未見建模流程介面"
+            ],
+            "note": "原帖全文可讀；不憑摘要推定FreeCAD操作細節。"
+          }
+        }
+      ],
+      "latest_retry": {
+        "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+        "attempts": 1,
+        "method": "official_ssr_full_text_and_each_attached_image_once",
+        "text_complete": true,
+        "media_results": [
+          {
+            "id": "2128430039532552672",
+            "index": 0,
+            "type": "photo",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "id": "2128430039532552672",
+            "index": 1,
+            "type": "photo",
+            "image": "/tmp/qiuge-dec05-saved/2128430039532552672-1.jpg"
+          }
+        ]
+      }
     },
     "2128370554411585905": {
       "url": "https://x.com/HeLi8866/status/2128370554411585905",
@@ -8069,15 +8123,71 @@
           "value": "点赞"
         }
       ],
-      "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
       "cards": [],
       "verification": "official_ssr_full_text",
       "published_at": "2026-12-03T04:01:00+00:00",
       "decision": "pending_verification",
       "missing": [
-        "primary_media: 第一張為GitHub列表；第二、三張官方原圖均單次HTTP403，未見AutoCAD操作介面"
+        "primary_media: 三張官方圖片本次各一次HTTP403，尚未取得完整介面素材"
       ],
-      "note": "原帖全文及可讀第一張已核對；尚不能判斷是否包含具體介面做法。"
+      "note": "Dec5有界重試，原文完整；媒體尚未齊全，保留pending，不以缺圖作排除。",
+      "verification_history": [
+        {
+          "recorded_at_utc": "2026-12-05T17:08:00.278713+00:00",
+          "previous_record": {
+            "url": "https://x.com/TommyLin777/status/2128338687045857426",
+            "author": "TommyLin777",
+            "archive_files": [
+              "X-2026-12-04.md"
+            ],
+            "saved_via": [
+              "点赞"
+            ],
+            "saved_via_raw": [
+              {
+                "archive_file": "X-2026-12-04.md",
+                "value": "点赞"
+              }
+            ],
+            "checked_at_utc": "2026-12-04T17:08:01.757510+00:00",
+            "cards": [],
+            "verification": "official_ssr_full_text",
+            "published_at": "2026-12-03T04:01:00+00:00",
+            "decision": "pending_verification",
+            "missing": [
+              "primary_media: 第一張為GitHub列表；第二、三張官方原圖均單次HTTP403，未見AutoCAD操作介面"
+            ],
+            "note": "原帖全文及可讀第一張已核對；尚不能判斷是否包含具體介面做法。"
+          }
+        }
+      ],
+      "latest_retry": {
+        "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+        "attempts": 1,
+        "method": "official_ssr_full_text_and_each_attached_image_once",
+        "text_complete": true,
+        "media_results": [
+          {
+            "id": "2128338687045857426",
+            "index": 0,
+            "type": "photo",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "id": "2128338687045857426",
+            "index": 1,
+            "type": "photo",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "id": "2128338687045857426",
+            "index": 2,
+            "type": "photo",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        ]
+      }
     },
     "2128563226766115002": {
       "url": "https://x.com/lencx_/status/2128563226766115002",
@@ -8289,6 +8399,576 @@
         "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
       ],
       "kind": "concept"
+    },
+    "2128902136973197576": {
+      "url": "https://x.com/GeekCatX/status/2128902136973197576",
+      "archive_files": [
+        "X-2026-12-05.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-05.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "missing": [],
+      "decision": "not_selected",
+      "note": "完整原文為本地 Agent 工作系統設定指示，無具體產品介面流程；不保存完整提示詞。",
+      "media_verification": []
+    },
+    "2128771739090063477": {
+      "url": "https://x.com/vanillaCitron/status/2128771739090063477",
+      "archive_files": [
+        "X-2026-12-05.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-05.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "missing": [],
+      "author": "vanillaCitron",
+      "published_at": "2026-12-04T08:41:47+00:00",
+      "media_count": 0,
+      "decision": "not_selected",
+      "note": "完整原文徵求遠端 iOS 開發方案，無附帶介面素材。",
+      "media_verification": []
+    },
+    "2129048115101765947": {
+      "url": "https://x.com/xqliu/status/2129048115101765947",
+      "archive_files": [
+        "X-2026-12-05.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-05.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "missing": [],
+      "author": "xqliu",
+      "published_at": "2026-12-05T03:00:01+00:00",
+      "media_count": 1,
+      "decision": "not_selected",
+      "note": "完整原文與唯一127.5秒影片四張取樣核對：品牌、效能及agent迴圈工程示意，未見具體產品操作介面；不以效能宣稱建卡。",
+      "media_verification": [
+        {
+          "id": "2129048115101765947",
+          "index": 0,
+          "type": "video",
+          "failures": [
+            "HTTP Error 403: Forbidden"
+          ],
+          "frames": [
+            "/tmp/qiuge-dec05-saved/2129048115101765947-0-0.jpg",
+            "/tmp/qiuge-dec05-saved/2129048115101765947-0-1.jpg",
+            "/tmp/qiuge-dec05-saved/2129048115101765947-0-2.jpg",
+            "/tmp/qiuge-dec05-saved/2129048115101765947-0-3.jpg"
+          ],
+          "duration": 127.5
+        }
+      ]
+    },
+    "2128874409268236497": {
+      "url": "https://x.com/parkgo_dev/status/2128874409268236497",
+      "archive_files": [
+        "X-2026-12-05.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-05.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "missing": [],
+      "author": "parkgo_dev",
+      "published_at": "2026-12-04T15:29:46+00:00",
+      "media_count": 0,
+      "decision": "not_selected",
+      "note": "完整原文討論終端狀態與恢復協議，無附帶介面媒體。",
+      "media_verification": []
+    },
+    "2128808329606750633": {
+      "url": "https://x.com/stringers_cn/status/2128808329606750633",
+      "archive_files": [
+        "X-2026-12-05.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-05.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "cards": [
+        "stringers-style-gallery-specimen-copy"
+      ],
+      "verification": "official_ssr_full_text",
+      "missing": [],
+      "author": "stringers_cn",
+      "published_at": "2026-12-04T11:07:11+00:00",
+      "media_count": 0,
+      "decision": "collected_or_merged",
+      "related_context_id": "2128795192967020787",
+      "note": "轉述完整原文可讀；追到作者全文、直接公開入口回覆與唯一影片四張取樣，併入一張卡。",
+      "media_verification": []
+    },
+    "2128861947647127559": {
+      "url": "https://x.com/laopai1990/status/2128861947647127559",
+      "archive_files": [
+        "X-2026-12-05.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-05.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "missing": [],
+      "author": "laopai1990",
+      "published_at": "2026-12-04T14:40:15+00:00",
+      "media_count": 0,
+      "decision": "not_selected",
+      "note": "完整轉述列出本地知識目錄與工作原則，無附帶具體介面；引用長文另保留全文pending。",
+      "media_verification": []
+    },
+    "2128546860163879229": {
+      "url": "https://x.com/gregisenberg/status/2128546860163879229",
+      "archive_files": [
+        "X-2026-12-05.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-05.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "cards": [],
+      "verification": "official_ssr_article_title_preview_only",
+      "missing": [
+        "primary_article_text: ArticleEntity只有title/preview；直接article單次嘗試轉登入頁，無可讀全文",
+        "primary_media: 文章內全部素材未取得"
+      ],
+      "author": "gregisenberg",
+      "published_at": "2026-12-03T17:48:12+00:00",
+      "media_count": 0,
+      "decision": "pending_verification",
+      "article_id": "2128540039353139200",
+      "article_full_text": false,
+      "note": "本帖短文只有文章連結；中文解讀與搭建提示詞不替代原文章全文。",
+      "media_verification": []
+    },
+    "2128688426455343424": {
+      "url": "https://x.com/blackanger/status/2128688426455343424",
+      "archive_files": [
+        "X-2026-12-05.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-05.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "missing": [
+        "primary_media: 作者發布影片兩種尺寸皆HTTP403，無法觀察跨裝置與標籤狀態流程",
+        "primary_media: 本帖唯一附圖單次HTTP403"
+      ],
+      "author": "blackanger",
+      "published_at": "2026-12-04T03:10:44+00:00",
+      "media_count": 1,
+      "decision": "pending_verification",
+      "related_context_id": "2128542537535365125",
+      "note": "本帖完整原文可讀；共用Mitchell發布帖與官方公開下載頁已核對，未用文字聲稱建立介面卡。",
+      "media_verification": [
+        {
+          "id": "2128688426455343424",
+          "index": 0,
+          "type": "photo",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    "2128790162385895889": {
+      "url": "https://x.com/67bruh67/status/2128790162385895889",
+      "archive_files": [
+        "X-2026-12-05.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-05.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "cards": [
+        "design-skill-guide-category-progress-cards"
+      ],
+      "verification": "official_ssr_full_text",
+      "missing": [],
+      "author": "67bruh67",
+      "published_at": "2026-12-04T09:55:00+00:00",
+      "media_count": 1,
+      "decision": "collected_or_merged",
+      "note": "完整NoteTweet及唯一29.2秒影片四張取樣已實看，收錄教學展示介面，不當Google產品驗收。",
+      "media_verification": [
+        {
+          "id": "2128790162385895889",
+          "index": 0,
+          "type": "video",
+          "frames": [
+            "/tmp/qiuge-dec05-saved/2128790162385895889-0-0.jpg",
+            "/tmp/qiuge-dec05-saved/2128790162385895889-0-1.jpg",
+            "/tmp/qiuge-dec05-saved/2128790162385895889-0-2.jpg",
+            "/tmp/qiuge-dec05-saved/2128790162385895889-0-3.jpg"
+          ],
+          "duration": 29.2
+        }
+      ]
+    },
+    "2128910723875287473": {
+      "url": "https://x.com/dingyi/status/2128910723875287473",
+      "archive_files": [
+        "X-2026-12-05.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-05.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-05T17:09:28.116596+00:00",
+      "cards": [
+        "juice-prompt-starters-loading"
+      ],
+      "verification": "official_ssr_full_text_plus_main_assigned_sidecar_visual_evidence",
+      "missing": [
+        "未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證"
+      ],
+      "author": "dingyi",
+      "published_at": "2026-12-04T17:54:04+00:00",
+      "media_count": 0,
+      "decision": "collected_or_merged",
+      "related_context_id": "2128907172826288167",
+      "note": "依主線指定側線既有卡整合；原帖與Ding轉述合併同一canonical。只收錄可見輸入列、任務類型與等待layout，不採信模型benchmark，不推定點擊因果、上線或生成成功。",
+      "media_verification": [],
+      "verification_history": [
+        {
+          "recorded_at_utc": "2026-12-05T17:09:28.116596+00:00",
+          "previous_record": {
+            "url": "https://x.com/dingyi/status/2128910723875287473",
+            "archive_files": [
+              "X-2026-12-05.md"
+            ],
+            "saved_via": [
+              "点赞"
+            ],
+            "saved_via_raw": [
+              {
+                "archive_file": "X-2026-12-05.md",
+                "value": "点赞"
+              }
+            ],
+            "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+            "cards": [],
+            "verification": "official_ssr_full_text",
+            "missing": [
+              "shared_integration: 卡片由主線指定Juice側線完成；本支僅交完整正文、收藏標記與媒體metadata",
+              "primary_media: 本支官方發布影片兩種尺寸HTTP403；以側線最終證據為準"
+            ],
+            "author": "dingyi",
+            "published_at": "2026-12-04T17:54:04+00:00",
+            "media_count": 0,
+            "decision": "pending_verification",
+            "shared_owner": "main_assigned_juice_side_task",
+            "related_context_id": "2128907172826288167",
+            "note": "依用戶分工不新增或改寫Juice卡片；不可將metadata交接視為卡片完成。",
+            "media_verification": []
+          }
+        }
+      ],
+      "canonical_url": "https://x.com/skirano/status/2128907172826288167",
+      "canonical_source_id": "2128907172826288167",
+      "shared_integration_complete": true,
+      "sidecar_evidence": {
+        "report": "/tmp/dec05-index-sidecar.json",
+        "card_evidence": "cases/juice-prompt-starters-loading/evidence.json",
+        "duration_seconds": 39.366,
+        "retained_frames": [
+          {
+            "file": "01-starters.jpg",
+            "approx_seconds": 12.5,
+            "sha256": "04d29dff08e3d96215366138f908cc63995b98d4aa99bb498d50a079120bc2e1"
+          },
+          {
+            "file": "02-input-focus.jpg",
+            "approx_seconds": 13.5,
+            "sha256": "05b5e71dcebab23319365fa1f5e0b778a5d58b52c9ec40ab6035d85c84c597a8"
+          },
+          {
+            "file": "03-loading.jpg",
+            "approx_seconds": 18.5,
+            "sha256": "eaf398ef3f040e19c0120487c32e505da9971fa8157c6fd08a1e8a61178bbb5e"
+          }
+        ],
+        "method": "Direct remote ffmpeg decode; no source video file saved. fps=1/2 gives 20 samples over entire duration; fps=1 detail sampling gives 9 additional samples n=12..20. All samples visually inspected.",
+        "new_fetch_performed": false
+      }
+    },
+    "2128907172826288167": {
+      "url": "https://x.com/skirano/status/2128907172826288167",
+      "archive_files": [
+        "X-2026-12-05.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-05.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-12-05T17:09:28.116596+00:00",
+      "cards": [
+        "juice-prompt-starters-loading"
+      ],
+      "verification": "official_ssr_full_text_plus_main_assigned_sidecar_visual_evidence",
+      "missing": [
+        "未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證"
+      ],
+      "author": "skirano",
+      "published_at": "2026-12-04T17:39:57+00:00",
+      "media_count": 1,
+      "decision": "collected_or_merged",
+      "related_context_id": null,
+      "note": "依主線指定側線既有卡整合；原帖與Ding轉述合併同一canonical。只收錄可見輸入列、任務類型與等待layout，不採信模型benchmark，不推定點擊因果、上線或生成成功。",
+      "media_verification": [
+        {
+          "id": "2128907172826288167",
+          "index": 0,
+          "type": "video",
+          "failures": [
+            "HTTP Error 403: Forbidden",
+            "HTTP Error 403: Forbidden"
+          ]
+        }
+      ],
+      "verification_history": [
+        {
+          "recorded_at_utc": "2026-12-05T17:09:28.116596+00:00",
+          "previous_record": {
+            "url": "https://x.com/skirano/status/2128907172826288167",
+            "archive_files": [
+              "X-2026-12-05.md"
+            ],
+            "saved_via": [
+              "点赞",
+              "收藏"
+            ],
+            "saved_via_raw": [
+              {
+                "archive_file": "X-2026-12-05.md",
+                "value": "点赞、收藏"
+              }
+            ],
+            "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+            "cards": [],
+            "verification": "official_ssr_full_text",
+            "missing": [
+              "shared_integration: 卡片由主線指定Juice側線完成；本支僅交完整正文、收藏標記與媒體metadata",
+              "primary_media: 本支官方發布影片兩種尺寸HTTP403；以側線最終證據為準"
+            ],
+            "author": "skirano",
+            "published_at": "2026-12-04T17:39:57+00:00",
+            "media_count": 1,
+            "decision": "pending_verification",
+            "shared_owner": "main_assigned_juice_side_task",
+            "related_context_id": null,
+            "note": "依用戶分工不新增或改寫Juice卡片；不可將metadata交接視為卡片完成。",
+            "media_verification": [
+              {
+                "id": "2128907172826288167",
+                "index": 0,
+                "type": "video",
+                "failures": [
+                  "HTTP Error 403: Forbidden",
+                  "HTTP Error 403: Forbidden"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "canonical_url": "https://x.com/skirano/status/2128907172826288167",
+      "canonical_source_id": "2128907172826288167",
+      "shared_integration_complete": true,
+      "sidecar_evidence": {
+        "report": "/tmp/dec05-index-sidecar.json",
+        "card_evidence": "cases/juice-prompt-starters-loading/evidence.json",
+        "duration_seconds": 39.366,
+        "retained_frames": [
+          {
+            "file": "01-starters.jpg",
+            "approx_seconds": 12.5,
+            "sha256": "04d29dff08e3d96215366138f908cc63995b98d4aa99bb498d50a079120bc2e1"
+          },
+          {
+            "file": "02-input-focus.jpg",
+            "approx_seconds": 13.5,
+            "sha256": "05b5e71dcebab23319365fa1f5e0b778a5d58b52c9ec40ab6035d85c84c597a8"
+          },
+          {
+            "file": "03-loading.jpg",
+            "approx_seconds": 18.5,
+            "sha256": "eaf398ef3f040e19c0120487c32e505da9971fa8157c6fd08a1e8a61178bbb5e"
+          }
+        ],
+        "method": "Direct remote ffmpeg decode; no source video file saved. fps=1/2 gives 20 samples over entire duration; fps=1 detail sampling gives 9 additional samples n=12..20. All samples visually inspected.",
+        "new_fetch_performed": false
+      }
+    },
+    "2128871993495994442": {
+      "url": "https://x.com/Gorden_Sun/status/2128871993495994442",
+      "archive_files": [
+        "X-2026-12-05.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-05.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "missing": [
+        "primary_media: 作者發布影片兩種尺寸皆HTTP403，無法觀察跨裝置與標籤狀態流程"
+      ],
+      "author": "Gorden_Sun",
+      "published_at": "2026-12-04T15:20:10+00:00",
+      "media_count": 0,
+      "decision": "pending_verification",
+      "related_context_id": "2128542537535365125",
+      "note": "本帖完整原文可讀；共用Mitchell發布帖與官方公開下載頁已核對，未用文字聲稱建立介面卡。",
+      "media_verification": []
+    },
+    "2128795192967020787": {
+      "url": "https://x.com/komako2026/status/2128795192967020787",
+      "archive_files": [],
+      "saved_via": [],
+      "saved_via_raw": [],
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "cards": [
+        "stringers-style-gallery-specimen-copy"
+      ],
+      "verification": "official_ssr_full_text",
+      "missing": [],
+      "author": "komako2026",
+      "published_at": "2026-12-04T10:14:59+00:00",
+      "media_count": 1,
+      "source_role": "linked_context",
+      "media_verification": [
+        {
+          "id": "2128795192967020787",
+          "index": 0,
+          "type": "video",
+          "frames": [
+            "/tmp/qiuge-dec05-saved/2128795192967020787-0-0.jpg",
+            "/tmp/qiuge-dec05-saved/2128795192967020787-0-1.jpg",
+            "/tmp/qiuge-dec05-saved/2128795192967020787-0-2.jpg",
+            "/tmp/qiuge-dec05-saved/2128795192967020787-0-3.jpg"
+          ],
+          "duration": 19.5
+        }
+      ],
+      "decision": "collected_or_merged",
+      "note": "Stringers轉述直接指向的作者原帖，非獨立收藏；作者回覆2128795642348855528提供公開風格庫及官方倉庫。"
+    },
+    "2128542537535365125": {
+      "url": "https://x.com/mitchellh/status/2128542537535365125",
+      "archive_files": [],
+      "saved_via": [],
+      "saved_via_raw": [],
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "cards": [],
+      "verification": "official_ssr_full_text",
+      "missing": [
+        "primary_media: 唯一影片最高兩種mp4尺寸皆HTTP403"
+      ],
+      "author": "mitchellh",
+      "published_at": "2026-12-03T17:31:02+00:00",
+      "media_count": 1,
+      "source_role": "linked_context",
+      "media_verification": [
+        {
+          "id": "2128542537535365125",
+          "index": 0,
+          "type": "video",
+          "failures": [
+            "HTTP Error 403: Forbidden",
+            "HTTP Error 403: Forbidden"
+          ]
+        }
+      ],
+      "decision": "pending_verification",
+      "note": "官方原文明示公開提供，官方superlogical.com/rex下載頁可讀；未取得介面影片，不把未實測誤分類concept。"
     }
   },
   "pending_source_ids": [
@@ -8309,7 +8989,11 @@
     "2128338687045857426",
     "2128563226766115002",
     "2128026328871952420",
-    "2128425258000454011"
+    "2128425258000454011",
+    "2128546860163879229",
+    "2128688426455343424",
+    "2128871993495994442",
+    "2128542537535365125"
   ],
   "open_card_gaps": {
     "app-shell-stable-sidebar-toggle": [
@@ -8638,7 +9322,7 @@
       "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
     ],
     "kubai-999-006-book-card": [
-      "primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證"
+      "verification: 原帖全文已恢復；未操作翻頁、中斷、鍵盤、觸控或測效能，舊證據未記媒體ID故未確認與當前素材同ID"
     ],
     "openbot-daily-brief-action-summary": [
       "互動驗證：僅觀察官方示範，未測帳戶連線、待辦保存、批准權限、支付或失敗恢復"
@@ -8695,6 +9379,16 @@
     "siri-contextual-card-editing": [
       "release: 無官方產品版本證據，保守視為示範",
       "interaction: 關鍵影格無法核實全局手勢與直接編輯的完整步驟"
+    ],
+    "stringers-style-gallery-specimen-copy": [
+      "interaction: 未安裝 Skill、操作多選或驗證複製與換膚；公開入口本次 TLS 連線失敗，發布證據來自作者原帖與直接入口回覆"
+    ],
+    "design-skill-guide-category-progress-cards": [
+      "release: 原帖展示作者製作的技能介紹影片，未提供此教學介面的可操作發布證據",
+      "interaction: 未驗證卡片切換、分類導覽或鍵盤操作；不是 Google 產品操作驗收"
+    ],
+    "juice-prompt-starters-loading": [
+      "未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證"
     ]
   },
   "next_run": [
@@ -8703,16 +9397,13 @@
     "共用K來源或同產品流程先交主線；本次未改Kledger與patterns。"
   ],
   "pending_retry_summary": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "retried_ids": [
-      "2128196006265164000",
-      "2128002315445837986"
+      "2128430039532552672",
+      "2128338687045857426"
     ],
-    "resolved": [
-      "2128002315445837986"
-    ],
-    "remaining": 18,
-    "notice": "兩則有界重試；工業插件影片恢復轉收錄；Baocut只取得截短正文及四張教學影片取樣，維持fulltext gap。其他歷史pending未重探。"
+    "resolved": 0,
+    "remaining_other_pending_not_retried": 16
   },
   "incremental_screening": [
     {
@@ -9171,6 +9862,45 @@
       "historical_pending_retried": 2,
       "historical_pending_resolved": 1,
       "basis": "13則逐帖官方資料核對；5則建卡、3則不選、5則pending；另1則Chromium官方引用上下文建卡及1則歷史pending建卡。共7新卡21裁圖。"
+    },
+    {
+      "date": "2026-12-05",
+      "checked_at_utc": "2026-12-05T17:08:00.278713+00:00",
+      "archive_files_hashed": 126,
+      "new_files": [
+        "X-2026-12-05.md"
+      ],
+      "changed_files": [],
+      "deleted_files": [],
+      "new_status_ids": [
+        "2128902136973197576",
+        "2128771739090063477",
+        "2129048115101765947",
+        "2128874409268236497",
+        "2128808329606750633",
+        "2128861947647127559",
+        "2128546860163879229",
+        "2128688426455343424",
+        "2128790162385895889",
+        "2128910723875287473",
+        "2128907172826288167",
+        "2128871993495994442"
+      ],
+      "posts_screened": 12,
+      "design_candidates": 12,
+      "related_context_records_added": 2,
+      "shared_ids_deferred_to_main": [],
+      "shared_handoff_complete": true,
+      "cards_created": 2,
+      "cards_merged": 0,
+      "historical_pending_retried": 2,
+      "historical_pending_resolved": 0,
+      "basis": "12則官方原文逐帖核對；本支2新卡、5不選、3pending，另2則Juice依指定側線既有卡合併；2引用上下文（1卡/1媒體pending）。歷史兩帖缺圖仍pending。",
+      "shared_integrated_ids": [
+        "2128907172826288167",
+        "2128910723875287473"
+      ],
+      "shared_cards_integrated": 1
     }
   ]
 }

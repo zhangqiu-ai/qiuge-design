@@ -1,0 +1,63 @@
+{
+  "checked_at_utc": "2026-12-05T17:06:30.161429+00:00",
+  "source_id": "2128790162385895889",
+  "method": "official_x_ssr_full_text_and_all_attached_video_four_samples",
+  "observed_samples": 4,
+  "not_full_video_playback": true,
+  "raw_video_saved": false,
+  "full_prompt_saved": false,
+  "images": [
+    {
+      "file": "01-state.png",
+      "sha256": "30eaa3be154cc8809ac9e2fe71f8b07b8534b1c62d79c24294ba086b80ce4251",
+      "sample_index": 0,
+      "crop": [
+        0,
+        0,
+        1080,
+        1360
+      ],
+      "redacted": true,
+      "privacy_processing": "Creator handle removed by bottom crop; progress line retained"
+    },
+    {
+      "file": "02-state.png",
+      "sha256": "2a1cf9652d1f4c35d740e424764b28f404dc75ddc49d200ee1369b1ba39d5796",
+      "sample_index": 1,
+      "crop": [
+        0,
+        0,
+        1080,
+        1360
+      ],
+      "redacted": true,
+      "privacy_processing": "Creator handle removed by bottom crop; progress line retained"
+    },
+    {
+      "file": "03-state.png",
+      "sha256": "eec8cd959d96d17282ff4b53790ed3ddf5e24f407e720cecd178a5f3227b4811",
+      "sample_index": 3,
+      "crop": [
+        0,
+        0,
+        1080,
+        1360
+      ],
+      "redacted": true,
+      "privacy_processing": "Creator handle removed by bottom crop; progress line retained"
+    }
+  ],
+  "interaction_tested": false,
+  "source_url": "https://x.com/67bruh67/status/2128790162385895889",
+  "author": "67bruh67",
+  "published_at": "2026-12-04T09:55:00+00:00",
+  "classification_basis": "作者原帖為技能資源的生成影片展示，無此教學介面公開交付證據；非因未操作而分類",
+  "video_duration_seconds": 29.2,
+  "sample_fractions": [
+    0.08,
+    0.35,
+    0.62,
+    0.88
+  ],
+  "all_attached_media_accounted_for": true
+}

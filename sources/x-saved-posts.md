@@ -1,12 +1,22 @@
 # X 點讚與收藏：產品設計收錄
 
-已初篩 125 份歷史彙總、1014 個不同 status ID；台帳識別 330 則設計候選／上下文來源，共用來源以 status ID 查重。
+已初篩 126 份歷史彙總、1026 個不同 status ID；台帳識別 344 則設計候選／上下文來源，共用來源以 status ID 查重。
 
-候選處理：210 則對應 177 張卡片，102 則不收錄，18 則待核對。卡片亦可能保留缺漏，見下表。
+候選處理：215 則對應 180 張卡片，107 則不收錄，22 則待核對。卡片亦可能保留缺漏，見下表。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
 每日與枯白來源一同檢查：09:00（UTC+8）。機器追蹤與檔案 SHA-256 見 [x-saved-posts.json](x-saved-posts.json)。
+
+## 2026-12-05：saved-source 增量與有界補查
+
+- 唯讀重算126份來源SHA：只新增 `X-2026-12-05.md`，原125份未變、無刪除，12個新URL與4則雙來源。已讀最新ad-hoc final，另向前找到automation x heartbeat turn `01a24504-c7e0-75c3-a8cd-e5a22088b873`，確認likes49／bookmarks31、兩頁跨舊邊界、無cap；不等同完整X匯出。
+- 新增 [Stringers風格庫](../cases/stringers-style-gallery-specimen-copy/case.md) 與 [技能教學卡片導覽](../cases/design-skill-guide-category-progress-cards/case.md)，兩段官方影片各實看四張取樣，保留各三張設計區。Stringers由作者全文及公開入口回覆支持product；教學示範為concept，不因未操作而分類。
+- Rex兩則轉述與官方發布帖全文可讀，官網公開下載頁HTTP200；發布影片兩尺寸皆403、blackanger單圖403，保留媒體pending，不據文字推定跨裝置操作。Greg長文僅title／preview，直接article轉登入，保留全文及文章內素材pending。
+- Juice發布帖 `2128907172826288167`（原始「点赞、收藏」）與Ding `2128910723875287473`（原始「点赞」）已依指定側線[既有卡](../cases/juice-prompt-starters-loading/case.md)整合，同一canonical原帖，不另建卡。側線保留約12.5／13.5秒輸入區與18.5秒等待的三張畫面；本支先前403保留在歷史，不再當成當前媒體缺漏。現行missing依卡片：未操作產品、未證實類型按鈕／送出行為及結果／錯誤恢復；不採信model benchmark。Airband、VISUALOS 及 006／021 的核對結果記於枯白來源追蹤檔。
+- 其餘5則不收錄：本地Agent設定指示、開發環境求助、協議工程討論、目錄組織解讀與fframes宣傳。fframes唯一影片實看四張取樣，為品牌／效能／工程示意，無具體產品操作流程，不把效能宣稱當成驗證。
+- 歷史FreeCAD與best-cad各一次原文及逐張官方附圖重試：FreeCAD第二圖恢復，為README中的聊天與模型；第一圖仍403，best-cad三圖皆403，兩則維持pending。未重試其他歷史候選。
+- 只改X兩帳與兩個新卡目錄；未操作Git、KB、記憶、排程、Kledger或patterns。無應用功能變更，使用來源SHA、帳本與素材／連結驗證；未新增原片、完整提示詞或模擬憑證。完整分工報告見 `/tmp/dec05-saved-report.json`。
 
 ## 2026-12-04：saved-source 分工檢查
 
@@ -223,7 +233,7 @@
 
 ## 待補素材與全文
 
-以下依當前引用卡片frontmatter更新；原文已讀與功能未測分開記錄。
+以下依當前引用卡片 frontmatter 更新；原文已讀與功能未測分開記錄。
 
 | 卡片 | 缺漏 |
 | --- | --- |
@@ -327,7 +337,7 @@
 | [Magazine Layout：以寬度滑桿對照區域重排與 CSS](../cases/magazine-responsive-layout-breakpoint-preview/case.md) | 互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式 |
 | [Editroom 展示：多軌素材與具名游標保留剪輯脈絡](../cases/editroom-agent-cursor-multitrack-context/case.md) | version-match: 當前官方公開提供證據不代表示範影片與現行版本相同；runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
 | [HTML-in-Canvas 示範：將輸入狀態與繪製事件並排](../cases/html-in-canvas-live-paint-event-inspector/case.md) | runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
-| [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證 |
+| [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | verification: 原帖全文已恢復；未操作翻頁、中斷、鍵盤、觸控或測效能，舊證據未記媒體ID故未確認與當前素材同ID |
 | [OpenBot：把每日摘要分成總數、時軸與待處理動作](../cases/openbot-daily-brief-action-summary/case.md) | 互動驗證：僅觀察官方示範，未測帳戶連線、待辦保存、批准權限、支付或失敗恢復 |
 | [Electronics 101：把可操作電路、原理圖與課程放在同一頁](../cases/electronics-101-circuit-linked-explanations/case.md) | 互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式 |
 | [雜誌式教程索引：先看設計，再取用指令](../cases/kubai-magazine-design-notes/case.md) | Dec4-library: 未操作新增集合搜尋、收藏、複製或安裝，也未審核集合內容、外部資源授權及鍵盤／讀屏行為；copy: 已見複製入口；本次點擊後剪貼簿未取得內容，未驗證成功；export: Get all tips 要求登入，未驗證下載內容或 Agent 自動讀取；mobile-fix: 11 月 23 日點按閃跳修正與 Safari 取色改善為作者公告；未重現前後或實機驗證 |
@@ -345,6 +355,9 @@
 | [BaoCut 圖標：先比較語義方向，再以小尺寸及 Dock 校準](../cases/baocut-icon-variant-size-review/case.md) | export: 未驗證輸出檔格式與系統實際顯示 |
 | [Morphicons：在同一預覽位置比較圖標變形與彈性](../cases/morphicons-icon-transition-playground/case.md) | package: 未核對套件體積、演算法與無依賴聲明 |
 | [Siri AI 示範：在卡片網格上方顯示帶脈絡的回答](../cases/siri-contextual-card-editing/case.md) | release: 無官方產品版本證據，保守視為示範；interaction: 關鍵影格無法核實全局手勢與直接編輯的完整步驟 |
+| [Stringers：從風格卡瀏覽到四屏規範對照](../cases/stringers-style-gallery-specimen-copy/case.md) | interaction: 未安裝 Skill、操作多選或驗證複製與換膚；公開入口本次 TLS 連線失敗，發布證據來自作者原帖與直接入口回覆 |
+| [設計技能教學展示：分類、卡片與章節進度保持同一位置](../cases/design-skill-guide-category-progress-cards/case.md) | release: 原帖展示作者製作的技能介紹影片，未提供此教學介面的可操作發布證據；interaction: 未驗證卡片切換、分類導覽或鍵盤操作；不是 Google 產品操作驗收 |
+| [Juice：以任務類型提示輸入範圍，另呈現等待狀態](../cases/juice-prompt-starters-loading/case.md) | 未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證 |
 
 ## 待核對來源
 

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+  "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 150,
+    "case_count": 152,
     "series_cards": 28,
-    "other_cards": 122,
+    "other_cards": 124,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -81,14 +81,14 @@
     },
     "note": "999 is the series name, not a claim that 999 posts have been published.",
     "last_check": {
-      "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
       "official_mapping_url": "https://vibedesign.tips/",
       "maximum_explicit_issue": "028",
       "scope": "Currentofficialindexonly; doesnotprovenohigherissueelsewhere"
     }
   },
   "media": {
-    "images": 771,
+    "images": 775,
     "videos": 58,
     "retained": "Historical source videos plus sampled frames; episodes 017/018 and carousel variants retain selected frames only."
   },
@@ -1908,8 +1908,8 @@
     },
     "2116198373040759107": {
       "decision": "collected_or_merged",
-      "checked_at_utc": "2026-11-19T17:03:57.173818+00:00",
-      "verification": "official_public_post",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "verification": "official_SSR_original_rest_id_and_full_NoteTweet; no_new_visual_or_runtime_test",
       "canonical_id": "2116198373040759107",
       "card": "kubai-999-006-book-card",
       "verification_history": [
@@ -1922,6 +1922,16 @@
             "card": "kubai-magazine-design-notes"
           },
           "note": "Existing card source and official-series mapping identify this as an independent original post. Magazine source is an index link, not canonical alias. No fresh text or media availability claim."
+        },
+        {
+          "superseded_at_utc": "2026-12-05T17:13:13.413698+00:00",
+          "previous_record": {
+            "checked_at_utc": "2026-11-19T17:03:57.173818+00:00",
+            "verification": "official_public_post",
+            "canonical_id": "2116198373040759107",
+            "card": "kubai-999-006-book-card"
+          },
+          "note": "Bounded normal public GET recovered full original text or direct author Prompt reply; no new visual/runtime acceptance."
         }
       ],
       "cards": [
@@ -1930,7 +1940,10 @@
       "source": "https://x.com/Kubai087/status/2116198373040759107",
       "linked_from_index_post": "2120362989849366844",
       "mapping_checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
-      "mapping_verification": "existing_card_canonical_source_and_official_series_mapping; no_new_source_read"
+      "mapping_verification": "existing_card_canonical_source_and_official_series_mapping; no_new_source_read",
+      "author": "Kubai087",
+      "published_at": "2026-10-30T15:59:43+00:00",
+      "evidence": "cases/kubai-999-006-book-card/evidence-2026-12-05.json"
     },
     "2123458251861971238": {
       "decision": "collected_or_merged",
@@ -2197,10 +2210,28 @@
     },
     "2123579578098536608": {
       "decision": "collected_or_merged",
-      "checked_at_utc": "2026-11-21T17:05:00.185829+00:00",
-      "verification": "official_public_primary",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "verification": "official_SSR_original_rest_id_and_full_NoteTweet; no_new_visual_or_runtime_test",
       "published_at": "2026-11-20T00:50:00+00:00",
-      "card": "kubai-999-021-ring-cards"
+      "card": "kubai-999-021-ring-cards",
+      "verification_history": [
+        {
+          "superseded_at_utc": "2026-12-05T17:13:13.413698+00:00",
+          "previous_record": {
+            "checked_at_utc": "2026-11-21T17:05:00.185829+00:00",
+            "verification": "official_public_primary",
+            "card": "kubai-999-021-ring-cards"
+          },
+          "note": "Bounded normal public GET recovered full original text or direct author Prompt reply; no new visual/runtime acceptance."
+        }
+      ],
+      "source": "https://x.com/Kubai087/status/2123579578098536608",
+      "author": "Kubai087",
+      "canonical_id": "2123579578098536608",
+      "cards": [
+        "kubai-999-021-ring-cards"
+      ],
+      "evidence": "cases/kubai-999-021-ring-cards/evidence-2026-12-05.json"
     },
     "2123640171841368384": {
       "decision": "collected_or_merged",
@@ -3903,17 +3934,164 @@
         "kubai-999-028-layout-shift"
       ],
       "canonical_id": "2128290620401697210"
+    },
+    "2128662832321605728": {
+      "decision": "collected_or_merged",
+      "reason": "Airband單張選單介面：總開關、裝置與待機策略分層；官網倉庫正常讀到README及下載入口，音訊與延遲未測。",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/kaeden_dev/status/2128662832321605728",
+      "author": "kaeden_dev",
+      "published_at": "2026-12-04T01:29:02+00:00",
+      "verification": "official_public_SSR_complete_text_and_media_review",
+      "cards": [
+        "airband-menubar-audio-state"
+      ]
+    },
+    "2129211911531323743": {
+      "decision": "collected_or_merged",
+      "reason": "引用Airband工具，區分curator與原作者，按原status建一張卡。",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/Kubai087/status/2129211911531323743",
+      "author": "Kubai087",
+      "published_at": "2026-12-05T13:50:53+00:00",
+      "verification": "official_public_SSR_complete_text_and_media_review",
+      "cards": [
+        "airband-menubar-audio-state"
+      ],
+      "canonical_id": "2128662832321605728"
+    },
+    "2128662834024444015": {
+      "decision": "supporting_reference",
+      "reason": "作者提供官方倉庫／更新說明，僅補發布與使用邊界，無對應新畫面。",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/kaeden_dev/status/2128662834024444015",
+      "author": "kaeden_dev",
+      "published_at": "2026-12-04T01:29:02+00:00",
+      "verification": "official_SSR_full_author_reply_text_and_public_repository",
+      "cards": [
+        "airband-menubar-audio-state"
+      ]
+    },
+    "2128954405034885478": {
+      "decision": "supporting_reference",
+      "reason": "作者提供官方倉庫／更新說明，僅補發布與使用邊界，無對應新畫面。",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/kaeden_dev/status/2128954405034885478",
+      "author": "kaeden_dev",
+      "published_at": "2026-12-04T20:47:38+00:00",
+      "verification": "official_SSR_full_author_reply_text_and_public_repository",
+      "cards": [
+        "airband-menubar-audio-state"
+      ]
+    },
+    "2128907172826288167": {
+      "decision": "collected_or_merged",
+      "reason": "Juice宣傳片的輸入類型提示與等待狀態；三張UI影格，不採信model benchmark，不推定GUI公開交付。",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/skirano/status/2128907172826288167",
+      "author": "skirano",
+      "published_at": "2026-12-04T17:39:57+00:00",
+      "verification": "official_public_SSR_complete_text_and_media_review",
+      "cards": [
+        "juice-prompt-starters-loading"
+      ]
+    },
+    "2129062989445873865": {
+      "decision": "collected_or_merged",
+      "reason": "Juice宣傳片的輸入類型提示與等待狀態；三張UI影格，不採信model benchmark，不推定GUI公開交付。",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/Kubai087/status/2129062989445873865",
+      "author": "Kubai087",
+      "published_at": "2026-12-05T03:59:07+00:00",
+      "verification": "official_public_SSR_complete_text_and_media_review",
+      "cards": [
+        "juice-prompt-starters-loading"
+      ],
+      "canonical_id": "2128907172826288167"
+    },
+    "2128909601357836447": {
+      "decision": "not_selected",
+      "reason": "VISUALOS132四張諷刺插畫已逐張檢視：影子揭露睡覺、洗澡、穿衣與吃麵；無產品UI流程。",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/Kubai087/status/2128909601357836447",
+      "author": "Kubai087",
+      "published_at": "2026-12-04T17:49:36+00:00",
+      "verification": "official_public_SSR_complete_text_and_media_review",
+      "canonical_id": "2128847374390894713"
+    },
+    "2128847374390894713": {
+      "decision": "not_selected",
+      "reason": "VISUALOS132四張諷刺插畫已逐張檢視：影子揭露睡覺、洗澡、穿衣與吃麵；無產品UI流程。",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/VigoCreativeAI/status/2128847374390894713",
+      "author": "VigoCreativeAI",
+      "published_at": "2026-12-04T13:42:20+00:00",
+      "verification": "official_public_SSR_complete_text_and_media_review"
+    },
+    "2129230571385856364": {
+      "decision": "not_selected",
+      "reason": "作者明示無證據的UI風尚／硬體成本猜測；沒有具體方法或可觀察介面比較。",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/Kubai087/status/2129230571385856364",
+      "author": "Kubai087",
+      "published_at": "2026-12-05T15:05:02+00:00",
+      "verification": "official_SSR_full_short_text; no_visual_claims"
+    },
+    "2129163370955960680": {
+      "decision": "not_selected",
+      "reason": "對flat與AI繁複風格的概括觀點，無具體產品流程或可驗證方法。",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/dariusdan/status/2129163370955960680",
+      "author": "dariusdan",
+      "published_at": "2026-12-05T10:38:00+00:00",
+      "verification": "official_SSR_full_short_text; no_visual_claims"
+    },
+    "2129100161754558595": {
+      "decision": "not_selected",
+      "reason": "設計與自媒體創作習慣感想，沒有具體UI方法。",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/Kubai087/status/2129100161754558595",
+      "author": "Kubai087",
+      "published_at": "2026-12-05T06:26:49+00:00",
+      "verification": "official_SSR_full_short_text; no_visual_claims"
+    },
+    "2129181447223460030": {
+      "decision": "supporting_existing",
+      "reason": "詢問026介紹影片的製作與音樂方法是否有人感興趣；未提供實際方法或Skill，不重建卡。",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/Kubai087/status/2129181447223460030",
+      "author": "Kubai087",
+      "published_at": "2026-12-05T11:49:49+00:00",
+      "verification": "official_SSR_full_comment_and_quote_relationship",
+      "cards": [
+        "kubai-999-026-overlay-collision-avoidance"
+      ],
+      "canonical_id": "2127034023092605166"
+    },
+    "2123580564272034300": {
+      "decision": "supporting_reference",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "source": "https://x.com/Kubai087/status/2123580564272034300",
+      "author": "Kubai087",
+      "published_at": "2026-11-20T00:53:55+00:00",
+      "cards": [
+        "kubai-999-021-ring-cards"
+      ],
+      "canonical_id": "2123580564272034300",
+      "verification": "official_full_NoteTweet_12096chars; same_author_id_and_direct_reply_to_confirmed",
+      "reply_to": "2123579578098536608",
+      "evidence": "cases/kubai-999-021-ring-cards/evidence-2026-12-05.json"
     }
   },
   "public_profile_snapshot_ids": [
     "2117840330712334480",
-    "2128828468033192320",
-    "2128824110746878115",
-    "2128738513214685353",
-    "2128713992419827845",
-    "2128692284137120043",
-    "2128688059533365505",
-    "2128682384568754193"
+    "2129230571385856364",
+    "2129163370955960680",
+    "2129211911531323743",
+    "2128662832321605728",
+    "2129181447223460030",
+    "2127034023092605166",
+    "2129100161754558595"
   ],
   "repost_aliases": {
     "2120215002594587073": {
@@ -4212,6 +4390,10 @@
     "2128303914957320687": {
       "original_id": "2128302026803282048",
       "original_author": "RanchoJX"
+    },
+    "2128909601357836447": {
+      "original_id": "2128847374390894713",
+      "original_author": "VigoCreativeAI"
     }
   },
   "author_prompt_replies": {
@@ -4254,6 +4436,9 @@
     ],
     "028": [
       "2128294096821481956"
+    ],
+    "021": [
+      "2123580564272034300"
     ]
   },
   "open_card_gaps": {
@@ -4322,7 +4507,7 @@
       "compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試"
     ],
     "kubai-999-006-book-card": [
-      "primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證"
+      "verification: 原帖全文已恢復；未操作翻頁、中斷、鍵盤、觸控或測效能，舊證據未記媒體ID故未確認與當前素材同ID"
     ],
     "kubai-999-010-liquid-glass": [
       "prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt"
@@ -4341,7 +4526,6 @@
       "實測：僅核對官方文章與示範影片，未測試真實儲存、通知權限或鍵盤操作"
     ],
     "kubai-999-021-ring-cards": [
-      "prompt: 原帖提及附帶 Prompt，但本次未取得作者直接回覆；保留待補",
       "互動實測：僅檢視官方影片，未操作 Playground 或驗證行動端效能、鍵盤及減少動態偏好"
     ],
     "kubai-999-022-empty-states": [
@@ -4578,6 +4762,13 @@
     "ian-flight-companion-visual-iteration": [
       "article-images: 11 張文內圖中的 2 張公開圖片回傳 HTTP 403",
       "motion: 未播放嵌入影片、未操作原型，動效僅有作者敘述"
+    ],
+    "airband-menubar-audio-state": [
+      "runtime: 僅官方單張截圖與文字，未安裝、切換開關、量測音質／延遲、測試裝置相容或待機行為",
+      "version: 當前公開下載與更新說明不證明截圖對應版本；未取得診斷及更新偏好設定畫面"
+    ],
+    "juice-prompt-starters-loading": [
+      "未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證"
     ]
   },
   "next_run": [
@@ -4603,7 +4794,7 @@
       "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
     }
   },
-  "latest_discovery_index_total": 293,
+  "latest_discovery_index_total": 299,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -4754,26 +4945,29 @@
     "quick-hues-color-editing",
     "dots-engine-loader-gallery",
     "simple3d-extrusion-decals",
-    "ian-flight-companion-visual-iteration"
+    "ian-flight-companion-visual-iteration",
+    "airband-menubar-audio-state",
+    "juice-prompt-starters-loading"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
+    "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
     "status": "success_recent_sample_only",
-    "details": "Officialprofile8IDs, first14discoveryitems; index293notfullhistory"
+    "details": "Officialprofile8IDs plus first12discoveryitems; 299indexentriesnotfullaccountcoverage"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
     "003": "Dec4官方原帖完整NoteTweet已恢復；Dec1失敗保留為歷史，未新增影片實看證據。",
-    "006": "X官方SSR仍無Tweet；作者官網補核倒序收起與占位，保留X原帖全文缺漏。",
-    "021": "官方主帖可讀，仍未取得直接作者Prompt回覆。",
+    "006": "Dec5官方完整NoteTweet9873字元已恢復；舊媒體ID未記，不能確認同ID，未新增視覺／執行驗證。",
+    "021": "Dec5已核對作者直接Prompt回覆2123580564272034300、12096字元及reply-to；互動實測仍缺。",
     "partial_embed_sources": {
       "003": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2FKubai087%2Fstatus%2F2115091203465290087&omit_script=1",
       "006": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2FKubai087%2Fstatus%2F2116198373040759107&omit_script=1"
     },
     "021_latest_retry": {
-      "checked_at_utc": "2026-12-03T17:13:54.535069+00:00",
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
       "attempts": 1,
-      "result": "Officialmainpostonly; no direct author Prompt reply returned; existinggapretained"
+      "result": "direct_author_Prompt_reply_recovered",
+      "new_visual_inspection": false
     },
     "003_latest_retry": {
       "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
@@ -4781,6 +4975,12 @@
       "status": "full_official_NoteTweet_recovered",
       "text_chars": 6743,
       "primary_text_gap_resolved": true,
+      "new_visual_inspection": false
+    },
+    "006_latest_retry": {
+      "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+      "attempts": 1,
+      "result": "full_official_NoteTweet_recovered",
       "new_visual_inspection": false
     }
   },
@@ -4838,19 +5038,19 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-04T17:13:26.979893+00:00",
-    "method": "official_profile_and_status_SSR; official_site; bounded14item_index; mediareview",
-    "status": "bounded_recent_sources_checked; historical003textrecovered",
+    "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+    "method": "official_profile/status_SSR, original_media_review, public_repository; boundedhistorical006/021",
+    "status": "recent_sources_checked; two_primary_text_gaps_recovered",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 156,
-    "collected_or_merged": 263,
-    "supporting_reference": 16,
+    "not_selected": 161,
+    "collected_or_merged": 267,
+    "supporting_reference": 19,
     "edit_history_alias": 2,
     "merged_update": 6,
     "collected_partial": 1,
-    "supporting_existing": 12,
+    "supporting_existing": 13,
     "repost_merged": 2,
     "pending_verification": 3
   },
@@ -5039,5 +5239,85 @@
     ],
     "reason": "Index membership had been mislabeled as canonical alias; originalsource IDs restored",
     "source_availability_unchanged_except_003": true
+  },
+  "discovery_index_audit_2026_12_05": {
+    "checked_at_utc": "2026-12-05T17:13:13.413698+00:00",
+    "index_advertised_total": 299,
+    "previous_total": 293,
+    "first_unique_items_checked": 12,
+    "unknown_ids_at_audit": 6,
+    "source_items": [
+      {
+        "item": "/items/wl6980y7gbniuaeo2sqxt869d",
+        "ids": [
+          "2129211911531323743"
+        ]
+      },
+      {
+        "item": "/items/mq56nfsgtitxq9cbfl9gkib84",
+        "ids": [
+          "2129230571385856364"
+        ]
+      },
+      {
+        "item": "/items/butfm0oubmd50jpim09vsu0ug",
+        "ids": [
+          "2129181447223460030"
+        ]
+      },
+      {
+        "item": "/items/b3pgkfbrg5up9fgq17k1ni3y2",
+        "ids": [
+          "2129100161754558595"
+        ]
+      },
+      {
+        "item": "/items/jnamdrus5q5gyf4zlhs763mfi",
+        "ids": [
+          "2129062989445873865"
+        ]
+      },
+      {
+        "item": "/items/ibjk70zlmjfjrk6l08udolky1",
+        "ids": [
+          "2128909601357836447"
+        ]
+      },
+      {
+        "item": "/items/x6lnqurtwk6awb5mgc1ib3tb5",
+        "ids": [
+          "2128828468033192320"
+        ]
+      },
+      {
+        "item": "/items/n0403l6lapea07d8n16az0npl",
+        "ids": [
+          "2128738513214685353"
+        ]
+      },
+      {
+        "item": "/items/b6z0xe2xkaudt8gegko1hfnvn",
+        "ids": [
+          "2128692284137120043"
+        ]
+      },
+      {
+        "item": "/items/utpx644m8fufwv7xfkruzrc1d",
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>"
+      },
+      {
+        "item": "/items/pbgjkhpyxhp6kqnin0aioxjd9",
+        "ids": [
+          "2128670482593685690"
+        ]
+      },
+      {
+        "item": "/items/tvx30ms6s1fhqxzdpcjpmitba",
+        "ids": [
+          "2128514979678843327"
+        ]
+      }
+    ],
+    "scope": "First12only; totalincrease6doesnotestablishfullcoverage"
   }
 }

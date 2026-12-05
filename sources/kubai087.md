@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **150 張卡片**：999 系列28張，其他設計參考 122 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **152 張卡片**：999 系列28張，其他設計參考 124 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-04（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-05（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -60,6 +60,8 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [Airband選單列工具：把總開關、裝置狀態與待機策略分層](../cases/airband-menubar-audio-state/case.md) | feedback, data-display, permissions |
+| [Juice：以任務類型提示輸入範圍，另呈現等待狀態](../cases/juice-prompt-starters-loading/case.md) | ai-chat, forms, feedback |
 | [Simple 3D 的曲線拉伸與文字貼花：在曲面上直接預覽調整](../cases/simple3d-extrusion-decals/case.md) | content-editing, visual, feedback |
 | [航班伴侶：用局部紅框修正，把同一視覺擴成三種場景](../cases/ian-flight-companion-visual-iteration/case.md) | visual, data-display, navigation |
 | [寄念電子賀卡：把雪花球、蓋章與發條心意串成送禮流程](../cases/gimi-jinian-snowglobe-greeting-ritual/case.md) | content-editing, visual, feedback |
@@ -185,9 +187,9 @@
 
 ## 素材與待補
 
-目前保存 771 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
+目前保存 775 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
 
-以下依當前卡片frontmatter更新；歷史段落保留當時快照。
+當前缺漏依卡片frontmatter更新；原文恢復不等於互動已測。
 
 | 卡片 | 待補內容 |
 | --- | --- |
@@ -209,13 +211,13 @@
 | [網頁基礎修整：先理字級與留白，再刪裝飾和換照片](../cases/kev-type-spacing-design-baselines/case.md) | implementation: 未取得可執行頁面或樣式檔，無法驗證精確字級、間距及字重；validation: 作者示範沒有可用性、轉換率或可及性成效資料 |
 | [ASCII 與 Dither：只調圖像質感，保留登入內容](../cases/kubai-999-003-dither-ascii/case.md) | verification: 已補核官方原帖完整長文；未操作濾鏡、測效能、字體相容性或驗證原圖回退 |
 | [遞進圓角與連續曲率：先理順嵌套，再修飾輪廓](../cases/kubai-999-004-nested-continuous-corners/case.md) | compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試 |
-| [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | primary-full-text: X 原帖完整長文仍不可讀；已補核官方網站正文，不能視為原帖逐字驗證 |
+| [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | verification: 原帖全文已恢復；未操作翻頁、中斷、鍵盤、觸控或測效能，舊證據未記媒體ID故未確認與當前素材同ID |
 | [999 小技巧 010：分層建立液態玻璃材質](../cases/kubai-999-010-liquid-glass/case.md) | prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt |
 | [枯白 012：讓訊息材質與對話動效使用同一套語言](../cases/kubai-999-012-message-bubble/case.md) | prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt |
 | [枯白 015：用共享元素連接操作前後的介面狀態](../cases/kubai-999-015-continuity/case.md) | Dec2 延伸文章：ZacharyZhang長文僅取得title／preview；官方article單次嘗試轉登入導引，未取得完整正文與文章內媒體 |
 | [枯白 019：讓捲動進度驅動五種卡片互動](../cases/kubai-999-019-scroll-driven-cards/case.md) | runtime: 僅核對官方文字與示範影片，未操作實際捲動、回捲、手機版或 Reduce motion；未測效能；product: 作者教學示範，未確認畫面中的 lowlight.fm 為已上線產品 |
 | [枯白 020：依生效時機、值與動作選擇控制項](../cases/kubai-999-020-choice-controls/case.md) | 實測：僅核對官方文章與示範影片，未測試真實儲存、通知權限或鍵盤操作 |
-| [枯白 021：環內流體漸層與環外景深卡片切換](../cases/kubai-999-021-ring-cards/case.md) | prompt: 原帖提及附帶 Prompt，但本次未取得作者直接回覆；保留待補；互動實測：僅檢視官方影片，未操作 Playground 或驗證行動端效能、鍵盤及減少動態偏好 |
+| [枯白 021：環內流體漸層與環外景深卡片切換](../cases/kubai-999-021-ring-cards/case.md) | 互動實測：僅檢視官方影片，未操作 Playground 或驗證行動端效能、鍵盤及減少動態偏好 |
 | [Kubai 022：依語意與空間選擇空狀態](../cases/kubai-999-022-empty-states/case.md) | production: 僅核對作者教學示範，未驗證真實上線產品或成效；interaction: 未操作可執行示範，無法驗證鍵盤、讀屏、窄版與 reduced-motion 行為 |
 | [枯白 023：點按、底欄、Safari 取色與 PWA 的行動網頁細節](../cases/kubai-999-023-mobile-web/case.md) | verification: 未測 iPhone Safari 的點按／取色、鍵盤焦點、PWA 安裝與離線；影片為作者前後比較示例 |
 | [999 小技巧 024：讓點陣等待連到圖片揭示](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) | verification: 未執行生成服務，未驗證解碼時序、低階裝置性能、失敗與減少動態降級；reply: 官網提供Prompt文章，X直接Prompt回覆未取得 |
@@ -279,6 +281,8 @@
 | [Dots Engine：用同規格預覽卡比較點陣載入效果](../cases/dots-engine-loader-gallery/case.md) | verification: 未安裝、未驗證整合、效能與無障礙；未逐一檢視全部 238 範例 |
 | [Simple 3D 的曲線拉伸與文字貼花：在曲面上直接預覽調整](../cases/simple3d-extrusion-decals/case.md) | availability: 僅見 Developer VM 示範，未驗證公開插件入口或安裝使用；verification: 矢量輸出為作者聲稱，未驗證輸出圖層結構；未連續播放影片，採全時段每兩秒抽樣 |
 | [航班伴侶：用局部紅框修正，把同一視覺擴成三種場景](../cases/ian-flight-companion-visual-iteration/case.md) | article-images: 11 張文內圖中的 2 張公開圖片回傳 HTTP 403；motion: 未播放嵌入影片、未操作原型，動效僅有作者敘述 |
+| [Airband選單列工具：把總開關、裝置狀態與待機策略分層](../cases/airband-menubar-audio-state/case.md) | runtime: 僅官方單張截圖與文字，未安裝、切換開關、量測音質／延遲、測試裝置相容或待機行為；version: 當前公開下載與更新說明不證明截圖對應版本；未取得診斷及更新偏好設定畫面 |
+| [Juice：以任務類型提示輸入範圍，另呈現等待狀態](../cases/juice-prompt-starters-loading/case.md) | 未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證 |
 
 ## 查找方式
 
@@ -554,3 +558,11 @@ rg -n -F '2119359092334743735' cases sources
 - Ian完整文章由官方status SSR取得，不是profile preview；兩張文內圖403、動效未驗證。003一次有界補查取得6743字元原始NoteTweet，解除全文缺口；媒體ID沿用既有影片，未新增視覺驗證。
 - 更正003追蹤檔誤把「被教程索引引用」寫成canonical別名的關係，保留舊記錄於verification_history；原status正確對應003卡。同型的006／017／013亦按既有卡片與官網期號映射恢復原status關係，只修索引關聯，不宣稱重新讀到全文或媒體。
 - 官方主頁與索引前14項已核對；索引293條不代表完整覆蓋。系列官網目前明示028，不據此斷言其他地方沒有新篇。全歷史仍false、邊界null，既有Niall／Zachary長文缺口保留。
+
+
+## 2026-12-05：背景狀態、輸入提示與歷史回覆
+
+- 新增Airband、Juice兩卡，共4張新素材。Airband只記單張選單狀態，音質／延遲／相容未測；Juice只收宣傳片中的類型提示與等待構圖，沒有生成結果，不採信模型benchmark。
+- 補充006與021兩張：006取得9873字元完整NoteTweet；021取得作者直接Prompt回覆2123580564272034300、12096字元並核對作者及reply-to。未保存完整Prompt、未新增影片實看。006舊證據無媒體ID，不能宣稱同ID已比對。
+- 排除四張VISUALOS諷刺插畫及概括風尚／創作感想；026製片方法僅詢問意向，沒有新增做法。
+- 官方主頁與索引前12項已核對，索引299條不代表完整歷史；系列官網目前明示028，全帳戶覆蓋仍false、邊界仍null。

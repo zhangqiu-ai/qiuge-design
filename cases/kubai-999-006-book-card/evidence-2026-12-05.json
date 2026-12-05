@@ -1,0 +1,54 @@
+{
+  "verification": "Official X public HTML; JS string hex escapes decoded locally; canonical rest_id and NoteTweet result confirmed. Website text was not used as X verbatim evidence.",
+  "full_prompt_retained": false,
+  "raw_video_added": false,
+  "new_visual_inspection": false,
+  "runtime_verification": "NOT_RUN; text and media metadata only; author requirements are not execution evidence",
+  "parser_validation": [
+    "Dec4 003 local response reproduces 6743 chars and recorded SHA256",
+    "synthetic JS hex string decoding PASS"
+  ],
+  "parser_path": "/tmp/dec05-history/parse.py",
+  "request": {
+    "requested_rest_id": "2116198373040759107",
+    "url": "https://x.com/Kubai087/status/2116198373040759107",
+    "checked_at_utc": "2026-12-05T17:03:36.484919+00:00",
+    "attempts": 1,
+    "method": "public GET, no cookies, no redirects, no retry",
+    "http_status": 200,
+    "response_sha256": "a94a7e16c9951d4fb44c30526bf06f7aff201f7f9e9e0a68ae0aabe77ebb9a58",
+    "response_bytes": 233720,
+    "response_path": "/tmp/dec05-history/2116198373040759107.html"
+  },
+  "main_post": {
+    "canonical_rest_id": "2116198373040759107",
+    "url": "https://x.com/Kubai087/status/2116198373040759107",
+    "author": "Kubai087",
+    "author_rest_id": "703796597335822336",
+    "published_at_utc": "2026-10-30T15:59:43+00:00",
+    "fullness": "full_official_NoteTweet",
+    "note_id": "Tm90ZVR3ZWV0OjIxMTYxOTgzNzIwOTI5MjM5MDQ=",
+    "text_chars": 9873,
+    "character_count_unit": "Unicode code points; exact decoded text; no normalization",
+    "text_sha256": "a758f8f21a5dbbba10357199764c23f50349c1daac9f666c83fce93acefbff76",
+    "hash_encoding": "UTF-8",
+    "media": [
+      {
+        "media_id": "2116198077908627456",
+        "type": "video",
+        "duration_ms": 27916,
+        "downloaded_this_run": false,
+        "visually_inspected_this_run": false
+      }
+    ],
+    "media_identity_comparison": {
+      "current_media_id": "2116198077908627456",
+      "prior_media_id": null,
+      "same_media_id": null,
+      "status": "prior evidence has no recorded media ID; same-ID comparison unverified; no new-media claim",
+      "existing_source": "01-source.mp4",
+      "existing_source_sha256": "681fa4d77df0b49963baadfa4d6db6465ada1997ae0275cc1e0bcbc99f44bef4"
+    }
+  },
+  "missing_resolved": "primary-full-text"
+}

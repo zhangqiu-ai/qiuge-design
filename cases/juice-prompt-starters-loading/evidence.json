@@ -1,0 +1,48 @@
+{
+  "canonical": "https://x.com/skirano/status/2128907172826288167",
+  "author": "Pietro Schirano (@skirano)",
+  "published_at_utc": "2026-12-04T17:39:57Z",
+  "discovery": "https://x.com/Kubai087/status/2129062989445873865",
+  "ssr_file": "/tmp/qiuge-dec05/2129062989445873865.json",
+  "ssr_sha256": "14680b28a3f54da583e0da9de68e7f6bd2e5f5f6985035ab483c36580f10406f",
+  "duration_seconds": 39.366,
+  "review": {
+    "whole_video": "20 samples using ffmpeg fps=1/2 across 0–39.366s, all visually inspected",
+    "detail": "9 samples using fps=1, selecting n=12..20; all visually inspected",
+    "timestamps": "Approximate resampled bin centres, not exact source frame PTS",
+    "not_verified": [
+      "live product",
+      "click causality",
+      "preset behavior",
+      "generation completion",
+      "benchmark claims"
+    ]
+  },
+  "frames": [
+    {
+      "file": "01-starters.jpg",
+      "approx_seconds": 12.5,
+      "sha256": "04d29dff08e3d96215366138f908cc63995b98d4aa99bb498d50a079120bc2e1"
+    },
+    {
+      "file": "02-input-focus.jpg",
+      "approx_seconds": 13.5,
+      "sha256": "05b5e71dcebab23319365fa1f5e0b778a5d58b52c9ec40ab6035d85c84c597a8"
+    },
+    {
+      "file": "03-loading.jpg",
+      "approx_seconds": 18.5,
+      "sha256": "eaf398ef3f040e19c0120487c32e505da9971fa8157c6fd08a1e8a61178bbb5e"
+    }
+  ],
+  "retention": "Three inspected frames only; no source video, full prompt, user profile or replies copied.",
+  "published_at": "2026-12-04T17:39:57Z",
+  "classification_review": {
+    "kind": "concept",
+    "basis": "Only model announcement and promotional UI footage confirmed in direct source; no official public service entry or public delivery of the depicted GUI confirmed. Provisional classification, not proof no product exists.",
+    "not_a_basis": "Lack of hands-on operation alone does not imply concept.",
+    "public_gui_delivery": "UNCONFIRMED",
+    "input_to_loading": "Edited sequence; shared-container transformation not established.",
+    "scope": "No further research after user scope constraint."
+  }
+}

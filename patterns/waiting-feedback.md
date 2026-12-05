@@ -1,8 +1,8 @@
 ---
 title: 等待與進度回饋：依任務長短與可預期性選擇等待呈現
 tags: [feedback, ai-chat, data-display, visual]
-cards: 17
-date: 2026-12-03
+cards: 18
+date: 2026-12-05
 ---
 ## 問題
 
@@ -39,7 +39,7 @@ date: 2026-12-03
 
 ## 反例與邊界
 
-- **證據強度偏低**：17 張中 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 與 [Captae](../cases/captae-download-queue-stage-inspector/case.md) 、[Mika](../cases/mika-learning-feedback-memory-controls/case.md) 與 [Dots Engine](../cases/dots-engine-loader-gallery/case.md) 為 `kind: product`；pi未執行擴充、Captae未安裝，Mika未驗證實際技能保存；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
+- **證據強度偏低**：18 張中 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 與 [Captae](../cases/captae-download-queue-stage-inspector/case.md) 、[Mika](../cases/mika-learning-feedback-memory-controls/case.md) 與 [Dots Engine](../cases/dots-engine-loader-gallery/case.md) 為 `kind: product`；pi未執行擴充、Captae未安裝，Mika未驗證實際技能保存；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
 - **裝飾動態 vs. 真實進度**：[粒子過渡](../cases/kubai-ian-prompt-to-card-morph/case.md) 是固定約 5 秒的動畫，未接真實串流；其推論認為 3–5 秒短等待顯示百分比往往不準。[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 則提醒不要把長動畫當成必要等待，短等待與減少動態應簡化過渡。推論：兩者不衝突，裝飾動態只適合時長短且不可量化的等待，不能拉長實際等待。
 - **時長上限**：粒子過渡明列不適合超過 10 秒的長任務；Beam／Orbs 不適合用無限旋轉掩蓋卡住或斷線；小鎮下載不適合進度不確定或需頻繁取消重試的任務。
 - **不該出現中間態的情境**：pi 不適合需要原子提交的交易確認；017 不適合把扣款、不可逆刪除做成樂觀更新。
@@ -48,6 +48,8 @@ date: 2026-12-03
 - **儲存不等於連線或已生效**：[Codexsplit](../cases/codexsplit-provider-setup-method-groups/case.md) 的抽樣畫面只支持待測試與已連線的結果狀態，未核對完整測試過程，也未實測後端或應用重啟。不能把結果標籤當作操作成功的獨立證據。
 
 - **效果庫的分類不是任務狀態證明**：[Dots Engine](../cases/dots-engine-loader-gallery/case.md)以相同卡片規格比較模式、排列及點形，並區分Loaders／Progress／Results；目前只看公開畫廊與靜態截圖，沒有證明每種效果能表達真實進度或全部範例已測。
+
+- **品牌等待語句不是進度證據**：[Juice](../cases/juice-prompt-starters-loading/case.md)宣傳片從任務類型提示與輸入列剪接到「Juicing your style」狀態塊，沒有生成結果、取消或錯誤。僅作入口／等待構圖參考，不推定點擊因果、處理時間或完整生成流程。
 
 ## 借鑑要點
 
@@ -85,3 +87,5 @@ date: 2026-12-03
 
 - [kubai-999-028-layout-shift](../cases/kubai-999-028-layout-shift/case.md)：載入、錯誤、數字與選中態先定占位；concept，含錯誤反例，未量測CLS或操作Demo。
 - [dots-engine-loader-gallery](../cases/dots-engine-loader-gallery/case.md)：固定卡片規格比較載入模式與變體；product，未安裝、逐項清點或驗證效能／可及性。
+
+- [juice-prompt-starters-loading](../cases/juice-prompt-starters-loading/case.md)：任務類型提示與獨立等待狀態的宣傳示範；concept，未確認GUI公開交付，沒有生成結果或恢復過程。

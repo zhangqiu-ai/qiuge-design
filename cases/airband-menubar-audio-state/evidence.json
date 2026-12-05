@@ -1,0 +1,54 @@
+{
+  "source": "https://x.com/kaeden_dev/status/2128662832321605728",
+  "published_at": "2026-12-04T01:29:02+00:00",
+  "quote": {
+    "url": "https://x.com/Kubai087/status/2129211911531323743",
+    "published_at": "2026-12-05T13:50:53+00:00"
+  },
+  "supporting_posts": [
+    {
+      "id": "2128662834024444015",
+      "role": "author_reply_repository_link"
+    },
+    {
+      "id": "2128954405034885478",
+      "published_at": "2026-12-04T20:47:38+00:00",
+      "role": "author_version_announcement"
+    }
+  ],
+  "public_availability": {
+    "url": "https://tangled.org/kaeden.codes/airband",
+    "http_status": 200,
+    "observed": "README and public release download label; no install",
+    "version_match_to_screenshot": false
+  },
+  "media": [
+    {
+      "file": "01-menu-status.png",
+      "source_url": "https://pbs.twimg.com/media/HYqGXTHawAAxnnX.png",
+      "original_dimensions": [
+        612,
+        596
+      ],
+      "crop_original_xyxy": [
+        24,
+        66,
+        600,
+        580
+      ],
+      "masked_original_xyxy": [
+        124,
+        202,
+        591,
+        234
+      ],
+      "sha256": "632fa501da3a742cb33bdea45134961f9814aff0376c6e9eb8540846973f18a0"
+    }
+  ],
+  "verification": "official original and quote text; author reply and release notice; single photo visually inspected",
+  "runtime_tested": false,
+  "limitations": [
+    "No audio, compatibility, latency or idle behavior test",
+    "No diagnostic/update preferences screenshots"
+  ]
+}

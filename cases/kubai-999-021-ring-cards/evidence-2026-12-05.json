@@ -1,0 +1,70 @@
+{
+  "verification": "Official X public HTML; JS string hex escapes decoded locally; canonical rest_id and NoteTweet result confirmed. Website text was not used as X verbatim evidence.",
+  "full_prompt_retained": false,
+  "raw_video_added": false,
+  "new_visual_inspection": false,
+  "runtime_verification": "NOT_RUN; text and media metadata only; author requirements are not execution evidence",
+  "parser_validation": [
+    "Dec4 003 local response reproduces 6743 chars and recorded SHA256",
+    "synthetic JS hex string decoding PASS"
+  ],
+  "parser_path": "/tmp/dec05-history/parse.py",
+  "request": {
+    "requested_rest_id": "2123579578098536608",
+    "url": "https://x.com/Kubai087/status/2123579578098536608",
+    "checked_at_utc": "2026-12-05T17:03:36.485326+00:00",
+    "attempts": 1,
+    "method": "public GET, no cookies, no redirects, no retry",
+    "http_status": 200,
+    "response_sha256": "8f28f56bd8c43d243e0969aa1835792d597683d8695d91f6c91460fccd5bc49b",
+    "response_bytes": 150996,
+    "response_path": "/tmp/dec05-history/2123579578098536608.html"
+  },
+  "main_post": {
+    "canonical_rest_id": "2123579578098536608",
+    "url": "https://x.com/Kubai087/status/2123579578098536608",
+    "author": "Kubai087",
+    "author_rest_id": "703796597335822336",
+    "published_at_utc": "2026-11-20T00:50:00+00:00",
+    "fullness": "full_official_NoteTweet",
+    "note_id": "Tm90ZVR3ZWV0OjIxMjM1Nzk1NzgwMzE0OTMxMjA=",
+    "text_chars": 465,
+    "character_count_unit": "Unicode code points; exact decoded text; no normalization",
+    "text_sha256": "1f7a63d66f6634baf667d7f4748fb44e5c353643cf3b4f33917184cb23fa893a",
+    "hash_encoding": "UTF-8",
+    "media": [
+      {
+        "media_id": "2123463986377326592",
+        "type": "video",
+        "duration_ms": 17066,
+        "downloaded_this_run": false,
+        "visually_inspected_this_run": false
+      }
+    ],
+    "media_identity_comparison": {
+      "prior_media_id": "2123463986377326592",
+      "same_media_id": true,
+      "basis": "existing evidence.json posts main media ID"
+    }
+  },
+  "missing_resolved": "prompt",
+  "direct_author_prompt_reply": {
+    "canonical_rest_id": "2123580564272034300",
+    "url": "https://x.com/Kubai087/status/2123580564272034300",
+    "author": "Kubai087",
+    "author_rest_id": "703796597335822336",
+    "published_at_utc": "2026-11-20T00:53:55+00:00",
+    "fullness": "full_official_NoteTweet",
+    "note_id": "Tm90ZVR3ZWV0OjIxMjM1ODA1NjMzMTU2NDY0NjQ=",
+    "text_chars": 12096,
+    "character_count_unit": "Unicode code points; exact decoded text; no normalization",
+    "text_sha256": "53cab4cf8a5220bdd10f99081f10fbbed1839f8f5d90e186a6374dc510e4f80f",
+    "hash_encoding": "UTF-8",
+    "media": [],
+    "in_reply_to_rest_id": "2123579578098536608",
+    "direct_author_reply_verified": true
+  },
+  "remaining_missing": [
+    "互動實測：僅檢視官方影片，未操作 Playground 或驗證行動端效能、鍵盤及減少動態偏好"
+  ]
+}

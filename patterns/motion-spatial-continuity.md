@@ -2,7 +2,7 @@
 title: 動效的空間連續：從觸發處出發，讓狀態變化有來處與去處
 tags: [visual, feedback, navigation]
 cards: 21
-date: 2026-12-02
+date: 2026-12-05
 ---
 
 ## 問題
@@ -14,7 +14,7 @@ date: 2026-12-02
 1. **從觸發處展開，沿原路收回。** 由按鈕叫出的浮層，縮放原點要設在靠近觸發處的那一角，不要用面板中心。Emil 的對照示範中，左欄寫 `transform-origin: center`，右欄寫 `top left`，兩邊完成態一樣，只有中間影格看得出差別（[emil-dropdown-trigger-transform-origin](../cases/emil-dropdown-trigger-transform-origin/case.md)）。Transitions.dev 的加號入口和展開後的選單用同一塊中央區域，收回時也回到按鈕（[transitions-dev-state-preserving-components](../cases/transitions-dev-state-preserving-components/case.md)）。Liquid Gooey 讓次要動作先黏在原按鈕上，再分離出去，原觸發位置換成關閉圖示（[liquid-gooey-detached-control-motion](../cases/liquid-gooey-detached-control-motion/case.md)）。枯白 015 的卡片圖片擴成頭圖，下拉時沿原路收回（[kubai-999-015-continuity](../cases/kubai-999-015-continuity/case.md)）。
 2. **用共享元素接起前後兩個狀態。** 枯白 015 的例子包括：列表行的標題變成頁面標題、迷你播放條的封面和按鈕移到完整播放頁、資料卡的小柱接成圖表柱、搜尋時匹配的結果上移而其餘淡出。卡片也提醒，每次只選一個主要錨點（[kubai-999-015-continuity](../cases/kubai-999-015-continuity/case.md)）。
 3. **結果留在操作的位置。** 慢放示範中，Publish、Publishing、Published 在同一個按鈕容器裡依序替換（[kubai-slowed-ui-microfeedback](../cases/kubai-slowed-ui-microfeedback/case.md)）。枯白 016 的 Progress Toast 完成後在原位置變形成結果和 Open 按鈕，Undo 之後也是原地變成「Task restored」（[kubai-999-016-toast-vs-notification](../cases/kubai-999-016-toast-vs-notification/case.md)）。
-4. **把離場和補位當成同一段過程。** 枯白 014 的卡片離場時會影響周圍元素，刪除後剩下的卡片再重新排列（[kubai-999-014-card-deletion](../cases/kubai-999-014-card-deletion/case.md)）。枯白 016 的 Notification 被移除時向右滑出，下方的卡片跟著補位（[kubai-999-016-toast-vs-notification](../cases/kubai-999-016-toast-vs-notification/case.md)）。書頁卡片只翻動卡片本身，鄰近卡片不動，離開時倒序合上（[kubai-999-006-book-card](../cases/kubai-999-006-book-card/case.md)；倒序合上已於12月1日補核作者官網正文，X原帖全文仍缺）。
+4. **把離場和補位當成同一段過程。** 枯白 014 的卡片離場時會影響周圍元素，刪除後剩下的卡片再重新排列（[kubai-999-014-card-deletion](../cases/kubai-999-014-card-deletion/case.md)）。枯白 016 的 Notification 被移除時向右滑出，下方的卡片跟著補位（[kubai-999-016-toast-vs-notification](../cases/kubai-999-016-toast-vs-notification/case.md)）。書頁卡片只翻動卡片本身，鄰近卡片不動，離開時倒序合上（[kubai-999-006-book-card](../cases/kubai-999-006-book-card/case.md)；12月5日已補核X原帖全文；未新增影片或互動驗證）。
 5. **用相對運動表達層級。** 側邊導覽收合時，選單留在下層不動，內容頁從上層滑過去遮住它，對照組則是兩者一起橫移（[batuhan-sidenav-page-overlay](../cases/batuhan-sidenav-page-overlay/case.md)）。
 6. **依意圖選曲線和時長，不要全站一條曲線。** 枯白 011 的建議是：入場用 ease-out，退場用 ease-in，畫面內兩點移動用 ease-in-out，持續進度用 linear；overshoot 只用在勾選、按讚這類小回饋，spring 用在鬆手歸位（[kubai-999-011-animation-easing](../cases/kubai-999-011-animation-easing/case.md)）。懸停浮層也照意圖調整等待時間：第一次顯示前先等，之後同組項目直接切換，移出時留緩衝；浮層越大等越久（[kubai-999-025-hover-timing](../cases/kubai-999-025-hover-timing/case.md)）。
 7. **手勢鬆開後延續原本的速度。** 拖曳、碰到邊界時的 rubber banding，以及鬆手後保留的動量，要放在同一次手勢裡處理，落點要事先定好（[gesture-sheet-momentum-rubberband](../cases/gesture-sheet-momentum-rubberband/case.md)）。
@@ -77,7 +77,7 @@ date: 2026-12-02
 - [transitions-dev-state-preserving-components](../cases/transitions-dev-state-preserving-components/case.md)：選單 morph 和手風琴保持入口與結果的空間關係；product，執行期行為未測。
 - [kubai-999-014-card-deletion](../cases/kubai-999-014-card-deletion/case.md)：離場效果、對周圍的影響和補位設計成同一段過程；concept。
 - [kubai-999-016-toast-vs-notification](../cases/kubai-999-016-toast-vs-notification/case.md)：原地變形、通知移除後補位，並給出時長、曲線和 reduced-motion 的預設值；concept。
-- [kubai-999-006-book-card](../cases/kubai-999-006-book-card/case.md)：翻開時鄰近卡片和占位不動，離開時倒序合上；concept，作者官網正文已補核，X原帖全文仍缺。
+- [kubai-999-006-book-card](../cases/kubai-999-006-book-card/case.md)：翻開時鄰近卡片和占位不動，離開時倒序合上；concept，官網與X原帖全文均已補核，互動仍未實測。
 - [kubai-slowed-ui-microfeedback](../cases/kubai-slowed-ui-microfeedback/case.md)：形變附著在原控件上，狀態依序在原地替換；concept，作者出處和行為未驗證。
 - [liquid-gooey-detached-control-motion](../cases/liquid-gooey-detached-control-motion/case.md)：用黏合到分離的過程交代動作從原按鈕延伸出來；concept。
 - [batuhan-sidenav-page-overlay](../cases/batuhan-sidenav-page-overlay/case.md)：側欄收合時下層不動、上層滑過，用來表達層級；concept，互動未驗證。

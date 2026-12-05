@@ -1,0 +1,111 @@
+{
+  "checked_at_utc": "2026-12-05T17:06:30.100462+00:00",
+  "source_id": "2128795192967020787",
+  "method": "official_x_ssr_full_text_and_all_attached_video_four_samples",
+  "observed_samples": 4,
+  "not_full_video_playback": true,
+  "raw_video_saved": false,
+  "full_prompt_saved": false,
+  "images": [
+    {
+      "file": "01-state.png",
+      "sha256": "0e55b1b7692a29b360fc055f10c4be4163240808c12bc8b05959f0884a5bc31a",
+      "sample_index": 1,
+      "crop": [
+        510,
+        155,
+        1640,
+        940
+      ],
+      "redacted": false,
+      "masks_retained_xyxy": [],
+      "mask_purposes": [],
+      "mask_color": null,
+      "coordinate_space": "Masks are in retained image coordinates, after the recorded crop"
+    },
+    {
+      "file": "02-state.png",
+      "sha256": "f3996f1d18e72da7bd173cc7c68ae84ed6cf572f1a075d0f7e7e3a714cc0ca84",
+      "sample_index": 2,
+      "crop": [
+        260,
+        75,
+        1660,
+        964
+      ],
+      "redacted": true,
+      "masks_retained_xyxy": [
+        [
+          990,
+          600,
+          1395,
+          745
+        ]
+      ],
+      "mask_purposes": [
+        "Hide lengthy style-specification text; not original blank space"
+      ],
+      "mask_color": "#eeeae4",
+      "coordinate_space": "Masks are in retained image coordinates, after the recorded crop"
+    },
+    {
+      "file": "03-state.png",
+      "sha256": "7937bdc56c253d31d4f61f492c7d27bc1d9120fabb759b62305bfe5e8c1b52ee",
+      "sample_index": 3,
+      "crop": [
+        114,
+        0,
+        1602,
+        924
+      ],
+      "redacted": true,
+      "masks_retained_xyxy": [
+        [
+          1060,
+          540,
+          1460,
+          753
+        ],
+        [
+          465,
+          248,
+          495,
+          280
+        ],
+        [
+          710,
+          248,
+          740,
+          280
+        ],
+        [
+          830,
+          424,
+          980,
+          457
+        ]
+      ],
+      "mask_purposes": [
+        "Hide lengthy style-specification text; not original blank space",
+        "Hide identifying sample text or icons",
+        "Hide identifying sample text or icons",
+        "Hide identifying sample text or icons"
+      ],
+      "mask_color": "#eeeae4",
+      "coordinate_space": "Masks are in retained image coordinates, after the recorded crop"
+    }
+  ],
+  "interaction_tested": false,
+  "source_url": "https://x.com/komako2026/status/2128795192967020787",
+  "author": "komako2026",
+  "published_at": "2026-12-04T10:14:59+00:00",
+  "classification_basis": "作者原帖明示免費開源且直接回覆公開風格庫／官方倉庫入口；直接網站本次TLS失敗",
+  "video_duration_seconds": 19.5,
+  "sample_fractions": [
+    0.08,
+    0.35,
+    0.62,
+    0.88
+  ],
+  "all_attached_media_accounted_for": true
+}

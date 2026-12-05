@@ -179,7 +179,6 @@
     "second_outcome": "200"
   },
   "missing": [
-    "prompt: 原帖提及附帶 Prompt，但本次未取得作者直接回覆；保留待補",
     "互動實測：僅檢視官方影片，未操作 Playground 或驗證行動端效能、鍵盤及減少動態偏好"
   ],
   "article_recheck": {
@@ -187,5 +186,11 @@
     "url": "https://vibedesign.tips/021-ring-cards/",
     "status": "public_article_text_recovered",
     "verification": "matching021title,inside860px,outside1500px,160pxglassrim; directXPromptreply remains unverified"
+  },
+  "historical_sidecar_2026_12_05": {
+    "evidence": "evidence-2026-12-05.json",
+    "direct_author_prompt_reply_id": "2123580564272034300",
+    "prompt_gap_resolved": true,
+    "runtime_verification": "NOT_RUN"
   }
 }
