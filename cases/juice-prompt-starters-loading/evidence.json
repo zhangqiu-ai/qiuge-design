@@ -44,5 +44,7 @@
     "public_gui_delivery": "UNCONFIRMED",
     "input_to_loading": "Edited sequence; shared-container transformation not established.",
     "scope": "No further research after user scope constraint."
-  }
+  },
+  "current_classification_evidence": "evidence-2026-12-06.json",
+  "historical_scope": "This file records Dec5 observation; classification and result-availability gaps superseded by the dated Dec6 evidence without changing the original promotional footage limits."
 }

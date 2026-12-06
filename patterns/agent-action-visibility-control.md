@@ -1,13 +1,13 @@
 ---
 title: Agent 動作的可見與可控：工具狀態、提問、批准與風險確認
 tags: [ai-chat, feedback, permissions]
-cards: 19
-date: 2026-12-04
+cards: 20
+date: 2026-12-06
 ---
 
 ## 問題
 
-Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改共用的工作物。使用者需要知道它正在做什麼、做完了哪些、哪裡需要自己決定，也要能在有外部後果的動作前喊停，同時不讓 Agent 搶走自己的前景工作。19 張卡片中有 9 張是 `kind: product`，其餘是概念稿、元件示範或文字建議，大多也沒有驗證過實際執行行為。
+Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改共用的工作物。使用者需要知道它正在做什麼、做完了哪些、哪裡需要自己決定，也要能在有外部後果的動作前喊停，同時不讓 Agent 搶走自己的前景工作。20 張卡片中有 10 張是 `kind: product`，其餘是概念稿、元件示範或文字建議，大多也沒有驗證過實際執行行為。
 
 ## 共通做法
 
@@ -22,6 +22,8 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 9. **離線通知依嚴重程度升級通道**：一般消息走 webhook 與應用內通知，P1 發簡訊，P0 打電話（[通知分級](../cases/agent-notification-severity-routing/case.md)）。
 
 [HeyPCB](../cases/heypcb-agent-step-ledger-canvas/case.md)把Running／Finished工具步驟留在工程畫布旁；[Editroom](../cases/editroom-agent-cursor-multitrack-context/case.md)在時間線上用具名游標標記執行者。兩者為公開提供的product，但本次僅觀察展示取樣：完成標籤不證明板層正確，游標不證明並行修改或衝突處理已驗證。
+
+[LoopX](../cases/loopx-global-attention-goal-task-context/case.md)將跨 Goal 的「需要你／執行中／觀察中／已安排」、單一 Goal 的任務看板、以及 Lark／Execution Session 詳情分成三個視圖。這是官方指南三張圖的可見分層，不是本次操作出的連續流程；詳情抽屜仍保留任務看板。總覽摘要和阻塞數的統計口徑不可自行視為相同。
 
 ## 變體
 
@@ -39,6 +41,7 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 | 選擇委派角色 | 名冊和選單並列職責、模型、工具及只讀標記 | [角色名冊](../cases/agent-role-roster-mention-picker/case.md) |
 | 從操作學習與持續記憶 | 整理中、學會確認、不同資料用途開關分開 | [Mika](../cases/mika-learning-feedback-memory-controls/case.md) |
 | 每日摘要與待處理事項 | 概覽總數、時間軸、待辦與批准狀態分區 | [OpenBot](../cases/openbot-daily-brief-action-summary/case.md) |
+| 跨多個目標回來檢查工作 | 先按是否需要人處理分欄，再看 Goal 任務與連線／Session 詳情 | [LoopX](../cases/loopx-global-attention-goal-task-context/case.md)三張官方指南圖；未操作、版本未明 |
 
 ## 反例與邊界
 
@@ -48,11 +51,13 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 - **背景隔離未經驗證**：Bridge 的作者自己說第二游標只是視覺表達，而且不是所有 App 都適用（[Bridge](../cases/bridge-background-agent-separate-cursor/case.md)）。Kaze 分開分頁也不代表帳戶、權限或資料隔離（[Kaze](../cases/kubai-kaze-nondisruptive-browser/case.md)）。
 - **通知分級可能造成騷擾**：原帖沒有定義分級規則和升級超時。不要把每次進度更新都升級成電話（[通知分級](../cases/agent-notification-severity-routing/case.md)）。
 - **不需要時別用**：單步即時回答不需要動作記錄；選項之間沒有實質差異時不要提問；只有一個簡單改動時不需要提案表。
-- **證據強度**：10 張是 `kind: concept`，AndroMeld、Palmier Pro、Dashi Taskboard、Kaze、Mika、Lumimax、OpenBot、HeyPCB 與 Editroom 是 `product`；Mika僅公開展示，未測記憶權限或刪除。[通知分級](../cases/agent-notification-severity-routing/case.md)與[修改方案比較表](../cases/codex-change-proposal-comparison-table/case.md)只有文字，沒有附圖。Beautiful UI、Peek UI、Codex 規劃提問、Codex 內嵌預覽、Bridge 與 Dashi 的 `missing` 都記著互動或執行行為未驗證。所有「降低不確定性」「更易掃讀」的說法都是卡片中的推論，沒有使用者研究或數據支持。
+- **證據強度**：10 張是 `kind: concept`，AndroMeld、Palmier Pro、Dashi Taskboard、Kaze、Mika、Lumimax、OpenBot、HeyPCB、Editroom 與 LoopX 是 `product`；Mika僅公開展示，未測記憶權限或刪除。[通知分級](../cases/agent-notification-severity-routing/case.md)與[修改方案比較表](../cases/codex-change-proposal-comparison-table/case.md)只有文字，沒有附圖。Beautiful UI、Peek UI、Codex 規劃提問、Codex 內嵌預覽、Bridge 與 Dashi 的 `missing` 都記著互動或執行行為未驗證。所有「降低不確定性」「更易掃讀」的說法都是卡片中的推論，沒有使用者研究或數據支持。
 
 - **標籤不等於權限或能力證明**：[角色名冊](../cases/agent-role-roster-mention-picker/case.md)的只讀標記尚未驗證實際限制；[Mika](../cases/mika-learning-feedback-memory-controls/case.md)的學會確認與記憶開關也不證明技能保存、讀寫範圍或資料已刪除。
 
 - **引用可見不等於來源已可追溯**：[Lumimax](../cases/lumimax-cross-document-citation-comparison/case.md)把來源位置、口徑與引用編號放回回答，但尚未測點開後是否定位正確，也未驗證文件內容或數值；不能用引用樣式代替結果正確性。
+
+- **分層不代表已打通執行。** [LoopX](../cases/loopx-global-attention-goal-task-context/case.md)的三圖分別支持注意事項總覽、任務看板與診斷抽屜；未測任務轉移、批准、通知送達或恢復，也不將原帖的立體宣傳片當實機流程。草稿／立即發送只是可見標記，尚未測點擊後果。
 
 ## 借鑑要點
 
@@ -91,3 +96,5 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 
 - [heypcb-agent-step-ledger-canvas](../cases/heypcb-agent-step-ledger-canvas/case.md)：工程畫布旁保留工具步驟狀態；product，不是同一塊板的連續生成驗收。
 - [editroom-agent-cursor-multitrack-context](../cases/editroom-agent-cursor-multitrack-context/case.md)：多軌素材上保留具名游標與預覽；product，未驗證每個游標的修改、並行或衝突處理。
+
+- [loopx-global-attention-goal-task-context](../cases/loopx-global-attention-goal-task-context/case.md)：跨 Goal 注意事項、Goal 任務與連線／Session 診斷分層；product，僅現行官方指南三圖，未確認拍攝版本或互動／執行結果。

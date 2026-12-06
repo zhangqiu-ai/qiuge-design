@@ -1,0 +1,74 @@
+{
+  "checked_at_utc": "2026-12-06T17:03:03.772426+00:00",
+  "source": "https://x.com/Kubai087/status/2129542699179204938",
+  "canonical_rest_id": "2129542699179204938",
+  "author": "Kubai087",
+  "published_at_utc": "2026-12-06T11:45:19+00:00",
+  "official_source_method": "Public official X profile SSR snapshot /tmp/qiuge-dec06/Kubai087.json",
+  "quote": {
+    "source": "https://x.com/wibus_wee/status/2129523986715512867",
+    "canonical_rest_id": "2129523986715512867",
+    "author": "wibus_wee",
+    "published_at_utc": "2026-12-06T10:30:57+00:00",
+    "relationship": "quoted_tweet_results in Kubai official SSR points to Wibus post; both Tweet objects present"
+  },
+  "classification": "Third-party public in-context use of existing product Kubai Icons; reference recording, not collector-operated product verification",
+  "media": {
+    "type": "video",
+    "duration_seconds": 6.121,
+    "dimensions": [
+      664,
+      734
+    ],
+    "source_url": "https://video.twimg.com/amplify_video/2129523814463852545/vid/avc1/664x734/NV2DiLE2Me8ppOYW.mp4?tag=29",
+    "raw_video_retained": false,
+    "frames": [
+      {
+        "file": "17-sidebar-frame-01.png",
+        "time_seconds": 0.4,
+        "sha256": "0619828a70d61802c565fc161018c77e81c45168f5fe8625207185be143618c9",
+        "dimensions": [
+          664,
+          734
+        ],
+        "observed": "0.4 秒：Guidelines 保持深灰選中底；游標在 Icons & Motion 淺灰懸停列下緣，圓形線性圖標兩側有短點線。",
+        "privacy_review": "Design sidebar only; no account, private UI, credentials, access tokens or full prompts visible."
+      },
+      {
+        "file": "17-sidebar-frame-02.png",
+        "time_seconds": 3.0,
+        "sha256": "1a3790c161c515e7a340461caa8b3e2a22882fe80284707a34ca4505919d2eea",
+        "dimensions": [
+          664,
+          734
+        ],
+        "observed": "3.0 秒：游標移至 Colors 列，該列顯示淺灰懸停底與調色盤線性圖標；Icons & Motion 回到無底色。",
+        "privacy_review": "Design sidebar only; no account, private UI, credentials, access tokens or full prompts visible."
+      },
+      {
+        "file": "17-sidebar-frame-03.png",
+        "time_seconds": 5.7,
+        "sha256": "73fb65ce0b63fc4ddd7841e89046eef7b227fac23d349db1a61b12ab6afe1602",
+        "dimensions": [
+          664,
+          734
+        ],
+        "observed": "5.7 秒：取樣時各 Foundations 列未顯示懸停底；Spacing & Radius 圖標呈上下分離的弧線與橫線，Icons & Motion 圖標姿態也與前幀不同。",
+        "privacy_review": "Design sidebar only; no account, private UI, credentials, access tokens or full prompts visible."
+      }
+    ]
+  },
+  "verified": [
+    "Official source IDs, authors, dates and quoted post relationship",
+    "Three extracted frames actually viewed",
+    "No account/private UI or full prompt visible in saved design-only frames",
+    "Frame file hashes checked after copy"
+  ],
+  "limitations": [
+    "No click/navigation outcome shown",
+    "No package install, runtime, version or licensing validation",
+    "Three sampled frames do not establish full animation causality or reduced-motion behavior"
+  ],
+  "merge_decision": "Same product and existing icon-use workflow; append to existing card, no separate card",
+  "tests": "Reference-only Markdown/JSON/image addition; file existence, image dimensions and SHA-256 validated; no executable functionality changed, Playwright not run"
+}

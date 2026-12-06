@@ -2,7 +2,7 @@
 title: 等待與進度回饋：依任務長短與可預期性選擇等待呈現
 tags: [feedback, ai-chat, data-display, visual]
 cards: 18
-date: 2026-12-05
+date: 2026-12-06
 ---
 ## 問題
 
@@ -88,4 +88,4 @@ date: 2026-12-05
 - [kubai-999-028-layout-shift](../cases/kubai-999-028-layout-shift/case.md)：載入、錯誤、數字與選中態先定占位；concept，含錯誤反例，未量測CLS或操作Demo。
 - [dots-engine-loader-gallery](../cases/dots-engine-loader-gallery/case.md)：固定卡片規格比較載入模式與變體；product，未安裝、逐項清點或驗證效能／可及性。
 
-- [juice-prompt-starters-loading](../cases/juice-prompt-starters-loading/case.md)：任務類型提示與獨立等待狀態的宣傳示範；concept，未確認GUI公開交付，沒有生成結果或恢復過程。
+- [juice-prompt-starters-loading](../cases/juice-prompt-starters-loading/case.md)：任務類型提示與獨立等待狀態的宣傳示範；product，12/6已核對公開研究預覽入口，另有試用成果片；入口／等待的原宣傳片仍未展示完整生成或恢復過程。

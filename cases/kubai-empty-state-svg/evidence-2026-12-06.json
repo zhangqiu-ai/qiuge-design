@@ -1,0 +1,47 @@
+{
+  "id": "Lumno-SVG",
+  "card": "kubai-empty-state-svg",
+  "url": "https://x.com/Kubai087/status/2113849121299894727",
+  "checked_at_utc": "2026-12-06T16:59:15.768229+00:00",
+  "attempts": 1,
+  "method": "public GET; no cookies, redirects or retries",
+  "full_prompt_retained": false,
+  "raw_video_added": false,
+  "new_visual_inspection": false,
+  "runtime_verification": "NOT_RUN",
+  "http_status": 200,
+  "response_bytes": 167167,
+  "response_sha256": "68f0e111fc181361ecba6eb0c27e2d1c3dc4c015436bd68408655dc26b7472e3",
+  "returned_tweet_ids": [
+    "2113849121299894727",
+    "2114282409147396267",
+    "2114357916698349755",
+    "2114618579475927082"
+  ],
+  "source": {
+    "canonical_rest_id": "2113849121299894727",
+    "author": "Kubai087",
+    "author_rest_id": "703796597335822336",
+    "in_reply_to_rest_id": null,
+    "note_id": "Tm90ZVR3ZWV0OjIxMTM4NDkxMjExMDcwMDk1MzY=",
+    "fullness": "full_official_NoteTweet",
+    "text_chars": 1377,
+    "text_sha256": "63b975c6412d6e8ea9218b3c1c70a3ff13ae0b2c8cdc69640116d594d355328f",
+    "hash_encoding": "UTF-8; exact decoded text; Unicode code points; no normalization"
+  },
+  "outcome": "source_full_text_recovered",
+  "remaining_gaps": [
+    "Runtime NOT_RUN: SVG generation, isolation, theme switching, contrast and reduced motion not tested; repository contents not inspected."
+  ],
+  "parser": {
+    "path": "/tmp/dec05-history/parse.py",
+    "reviewed_before_use": true,
+    "method": "HTML script JSON/JS strings; decode hex escapes; exact canonical Tweet and nested NoteTweet result",
+    "raw_response_retained": false,
+    "source_text_retained": false
+  },
+  "media_identity_comparison": "NOT_RUN; no new media claims",
+  "remaining_missing": [
+    "Runtime NOT_RUN: SVG generation, isolation, theme switching, contrast and reduced motion not tested; repository contents not inspected."
+  ]
+}

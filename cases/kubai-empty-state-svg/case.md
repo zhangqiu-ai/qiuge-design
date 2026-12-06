@@ -8,7 +8,7 @@ tags: [empty-states, feedback, visual]
 source: https://x.com/Kubai087/status/2113849121299894727
 date: 2026-11-11
 published_at: 2026-10-24T04:24:38.000Z
-missing: ["primary-full-text: SVG 長文原帖的官方全文未取得，以 FxTwitter 展開內容補充；開源說明已核對官方嵌入全文"]
+missing: ["verification: 官方 SVG 長文全文已恢復；未執行生成、驗證 SVG 隔離、深淺主題、對比與減少動態，未檢查開源倉庫內容"]
 ---
 
 ## 問題
@@ -20,7 +20,7 @@ missing: ["primary-full-text: SVG 長文原帖的官方全文未取得，以 FxT
 ![Lumno 功能關聯空狀態展示](01-source.jpg)
 *深淺兩組示例以縮小視窗、搜尋框與資料夾區分場景；無法預覽時另提供開新分頁按鈕。*
 
-Kubai 是原作者。SVG 長文的官方嵌入已核對作者、主題與媒體，完整設計約束由 FxTwitter 展開內容補充，不能視為已讀該篇官方全文。圖中以相同底板與線框語言呈現搜尋無結果、無分頁、空資料夾等狀態，操作提示依場景改變。補充長文提出占位條、單一操作強調色與深淺主題等約束；圖標歸屬 Remix Icon。後續開源說明的短帖全文已由官方嵌入核對，未檢查倉庫內容。
+Kubai 是原作者。2026-12-06 已由官方 X status SSR 取得 SVG 長文的完整 NoteTweet，核對作者及原帖 ID；先前借助 FxTwitter 的設計約束現已獲官方原文支持。圖中以相同底板與線框語言呈現搜尋無結果、無分頁、空資料夾等狀態，操作提示依場景改變。作者原文提出占位條、單一操作強調色與深淺主題等約束；圖標歸屬 Remix Icon。後續開源說明的短帖全文已由官方嵌入核對，未檢查倉庫內容。
 
 ## 為什麼有效（推論）
 
@@ -32,4 +32,10 @@ Kubai 是原作者。SVG 長文的官方嵌入已核對作者、主題與媒體�
 - **不適合**：需要長篇說明才能理解的複雜錯誤。
 - **移植時注意**：先定義狀態和可執行動作，再統一造型；另測 SVG 隔離與深色對比。
 
-原帖：[空狀態示例](https://x.com/Kubai087/status/2113849121299894727)、[資源開源說明](https://x.com/Kubai087/status/2114233252009664659)。SVG 長文補充來源為 FxTwitter。資源連結已在官方開源短帖的網址資料中核對：[Lumno Extension](https://github.com/kubai087/lumno-extension)、[Lumno Web](https://github.com/kubai087/lumno-web)。
+原帖：[空狀態示例](https://x.com/Kubai087/status/2113849121299894727)、[資源開源說明](https://x.com/Kubai087/status/2114233252009664659)。SVG 長文先前由 FxTwitter 補充，本輪已取得官方全文。資源連結已在官方開源短帖的網址資料中核對：[Lumno Extension](https://github.com/kubai087/lumno-extension)、[Lumno Web](https://github.com/kubai087/lumno-web)。
+
+## 2026-12-06 官方全文回補
+
+官方公開 SSR 返回原帖 `2113849121299894727`、作者 Kubai087（ID `703796597335822336`）及 1,377 字元完整 NoteTweet，解除 `primary-full-text` 缺口。原文要求以縮小版功能介面呈現空狀態、用占位條代替文字、只以單一強調色指出下一步；深淺色使用 SVG 內部變數與作用域隔離，動畫需遵守減少動態偏好。這些是作者規格，不代表生成結果已通過驗證。
+
+僅保存摘要及[長度／雜湊證據](evidence-2026-12-06.json)，未保存完整 Prompt，未下載或重新檢視媒體，未執行 SVG、檢查倉庫或測試互動。

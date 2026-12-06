@@ -1,0 +1,142 @@
+{
+  "source_records": {
+    "2129421770612695244": {
+      "source": "https://x.com/Kubai087/status/2129421770612695244",
+      "author": "Kubai087",
+      "published_at": "2026-12-06T03:44:47+00:00",
+      "canonical_id": "2129421770612695244",
+      "verification": "official_public_status_SSR; exact Tweet rest_id and author; quoted_tweet_results.rest_id points to 2129371972429865433",
+      "reason": "Quoted portfolio-navigation recommendation; supporting source only",
+      "text_chars": 74,
+      "text_sha256": "8416d13433528cc2d3c63152c4e676895573f10115607d48ff3231de3fafb809"
+    },
+    "2129371972429865433": {
+      "source": "https://x.com/duange6099/status/2129371972429865433",
+      "author": "duange6099",
+      "published_at": "2026-12-06T00:26:54+00:00",
+      "canonical_id": "2129371972429865433",
+      "verification": "official_public_status_SSR; exact Tweet rest_id and author; full NoteTweet and attached video inspected through bounded frame sampling",
+      "reason": "Original AI content/tools portfolio redesign; character hero plus conventional tool/Skill navigation",
+      "text_chars": 204,
+      "text_sha256": "1f1ec2e8c892b9a63815fff087d98cab03cc3de266ea4ada892216f9e2c8a099"
+    }
+  },
+  "requests": [
+    {
+      "url": "https://x.com/Kubai087/status/2129421770612695244",
+      "http_status": 200,
+      "checked_at_utc": "2026-12-06T17:03:03.032193+00:00",
+      "response_bytes": 132530,
+      "response_sha256": "c6bdb8aae23c79fd0a90c88e28ce6d820488690df1002c0f5837bcf16b326606"
+    },
+    {
+      "url": "https://x.com/duange6099/status/2129371972429865433",
+      "http_status": 200,
+      "checked_at_utc": "2026-12-06T17:03:13.137232+00:00",
+      "response_bytes": 160732,
+      "response_sha256": "d6af323c0ea9dd46bac584de0b77e2b2d5867607aa2528d54e1854e91f89e622"
+    }
+  ],
+  "quote_mapping": {
+    "field": "quoted_tweet_results.rest_id",
+    "value": "2129371972429865433",
+    "verified": true
+  },
+  "media": {
+    "id": "2129371497680814080",
+    "type": "video",
+    "duration_ms": 58627,
+    "download_http_status": 200,
+    "download_bytes": 5817523,
+    "download_sha256": "7d93774bf93e90831084b865e2b0427a5d63ce1c330a8b1142a3a1f299c3ec79",
+    "source_host": "video.twimg.com",
+    "original_dimensions": [
+      1280,
+      720
+    ],
+    "inspection": "contact sheet plus individual frames at 1,7,10,14,15,17,20,21,24,35,36,38,50,51 seconds; bounded sampling, not continuous playback",
+    "retained_frames": [
+      {
+        "file": "01-hero.png",
+        "timestamp_seconds": 1,
+        "crop_xyxy": [
+          280,
+          85,
+          1000,
+          590
+        ],
+        "width": 720,
+        "height": 505,
+        "sha256": "00011bc9c1a6ea759b7028cde14d0b4054a90efe1cc200dc26fc86462f5ed2c6",
+        "privacy_qa": "PASS; final PNG individually viewed; no account/avatar, real portrait, private data, browser chrome, access-bearing URL, notification or video subtitle. Public software/Skill names are content."
+      },
+      {
+        "file": "02-card-hover.png",
+        "timestamp_seconds": 7,
+        "crop_xyxy": [
+          280,
+          85,
+          1000,
+          590
+        ],
+        "width": 720,
+        "height": 505,
+        "sha256": "ff7869e0852c0704e35a34abf0f22187914cbcaed0ad190f46a64d9ba73a54a7",
+        "privacy_qa": "PASS; final PNG individually viewed; no account/avatar, real portrait, private data, browser chrome, access-bearing URL, notification or video subtitle. Public software/Skill names are content."
+      },
+      {
+        "file": "03-tool-grid.png",
+        "timestamp_seconds": 24,
+        "crop_xyxy": [
+          300,
+          80,
+          1000,
+          590
+        ],
+        "width": 700,
+        "height": 510,
+        "sha256": "b85edbdd6b3dca2614a1aa78a2e2f715dd5dfa0f4ccb83b9f98b111018549a8e",
+        "privacy_qa": "PASS; final PNG individually viewed; no account/avatar, real portrait, private data, browser chrome, access-bearing URL, notification or video subtitle. Public software/Skill names are content."
+      },
+      {
+        "file": "04-skill-grid.png",
+        "timestamp_seconds": 38,
+        "crop_xyxy": [
+          300,
+          80,
+          1000,
+          550
+        ],
+        "width": 700,
+        "height": 470,
+        "sha256": "e6b703fdebd554c4bf53c5e7619a8e175ab24ba81076d83502bd8098a7f8a6a1",
+        "privacy_qa": "PASS; final PNG individually viewed; no account/avatar, real portrait, private data, browser chrome, access-bearing URL, notification or video subtitle. Public software/Skill names are content."
+      }
+    ],
+    "raw_clip_removed": true,
+    "unretained_frames_and_contact_sheet_removed": true
+  },
+  "website_check": {
+    "url": "https://www.duange.heartstack.space",
+    "checked_at_utc": "2026-12-06T17:04:49.306422+00:00",
+    "attempts": 1,
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.duange.heartstack.space'. (_ssl.c:1016)>"
+  },
+  "release_evidence": "Author says deployed; original official NoteTweet includes http://www.duange.heartstack.space. Independent HTTPS GET failed hostname certificate verification; no bypass.",
+  "kind_basis": "product: author explicitly describes deployed personal site; deployment currently working is not independently confirmed.",
+  "runtime_verification": "NOT_RUN; no live clicks, card-to-destination mapping, keyboard, focus, touch, reduced-motion or link availability tested.",
+  "dedup": {
+    "queries": [
+      "2129371972429865433",
+      "duange6099",
+      "端哥",
+      "duange",
+      "heartstack"
+    ],
+    "scope": "existing cases before creation",
+    "result": "no same original/product card found"
+  },
+  "full_prompt_retained": false,
+  "private_browser_used": false,
+  "vision_tools": "glance inspected final 02-card-hover.png; orchestrator separately viewed all four final PNGs."
+}

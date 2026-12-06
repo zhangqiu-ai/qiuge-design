@@ -1,0 +1,82 @@
+{
+  "checked_at_utc": "2026-12-06T17:02:26.687929+00:00",
+  "source": "https://x.com/Kubai087/status/2129428932646879475",
+  "author": "Kubai087",
+  "published_at_utc": "2026-12-06T04:13:15+00:00",
+  "canonical_rest_id": "2129428932646879475",
+  "full_text_chars": 314,
+  "full_text_sha256": "4d8efcf660babcbd10f6f2d818eab30079b1385eae0077e7f8078c47d98aef6c",
+  "media_id": "2129426921763246080",
+  "duration_seconds": 38.65,
+  "review": "10 samples at fps=1/4 across official 38.650s screencast visually inspected, then three full-resolution samples inspected and cropped; approximate resampled bin centres, not exact PTS. No hands-on interaction.",
+  "frames": [
+    {
+      "file": "04-three-directions.jpg",
+      "approx_seconds": 38,
+      "source_frame_size": [
+        1464,
+        1080
+      ],
+      "crop_xyxy": [
+        196,
+        212,
+        1022,
+        660
+      ],
+      "sha256": "dbf7a1f58f7cfbb2d6dd42ecaba3a4e8d32cc9e237e749a5ec05caa550787be0",
+      "privacy_processing": "Crop excludes browser chrome, workspace sidebar, project URL, prompt strip and generated testimonial identities. Gallery intentionally retains upper sections only."
+    },
+    {
+      "file": "05-narrow-preview.jpg",
+      "approx_seconds": 18,
+      "source_frame_size": [
+        1464,
+        1080
+      ],
+      "crop_xyxy": [
+        700,
+        105,
+        1110,
+        820
+      ],
+      "sha256": "804ea54581a8f8293ecf30c311b8030b0ab14dc747df957621dc5a75eb0acd30",
+      "privacy_processing": "Crop excludes browser chrome, workspace sidebar, project URL, prompt strip and generated testimonial identities. Gallery intentionally retains upper sections only."
+    },
+    {
+      "file": "06-wide-preview.jpg",
+      "approx_seconds": 30,
+      "source_frame_size": [
+        1464,
+        1080
+      ],
+      "crop_xyxy": [
+        196,
+        100,
+        1402,
+        1020
+      ],
+      "sha256": "6f988ba6a2ad201ed4a1873855e760c249c9bab3fa430168ba7ef422d73bd648",
+      "privacy_processing": "Crop excludes browser chrome, workspace sidebar, project URL, prompt strip and generated testimonial identities. Gallery intentionally retains upper sections only."
+    }
+  ],
+  "classification_update": {
+    "from": "concept",
+    "to": "product",
+    "basis": "Official author direct reply announces publicly available research preview app with expanded tryjuice.ai link; normal public GET HTTP200 title Juice Playground; Kubai screencast shows tryjuice.ai editor with generated pages. These verify public delivery, not live operational acceptance.",
+    "author_reply": "https://x.com/skirano/status/2128907175087022383",
+    "reply_to": "2128907172826288167",
+    "official_entry": "https://tryjuice.ai/",
+    "site_html_sha256": "3027d6ffb91a3110503869e358d0e7b340257368bda89430bae005992730e94c"
+  },
+  "not_verified": [
+    "generation causality or repeatability",
+    "preset behavior",
+    "response accuracy",
+    "actual narrow-screen behavior",
+    "SEO",
+    "privacy or permission claims in generated pages",
+    "error and cancel flows",
+    "model benchmark"
+  ],
+  "retention": "Only three cropped frames; no raw video, full prompt, profile, project URL or browser chrome retained."
+}

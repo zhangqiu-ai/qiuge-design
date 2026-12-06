@@ -1,12 +1,22 @@
 # X 點讚與收藏：產品設計收錄
 
-已初篩 126 份歷史彙總、1026 個不同 status ID；台帳識別 344 則設計候選／上下文來源，共用來源以 status ID 查重。
+已初篩 127 份歷史彙總、1031 個不同 status ID；台帳識別 349 則設計候選／上下文及已核對排除來源，共用來源以 status ID 查重。
 
-候選處理：215 則對應 180 張卡片，107 則不收錄，22 則待核對。卡片亦可能保留缺漏，見下表。
+候選處理：216 則對應 181 張卡片，111 則不收錄，22 則待核對。卡片亦可能保留缺漏，見下表。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
 每日與枯白來源一同檢查：09:00（UTC+8）。機器追蹤與檔案 SHA-256 見 [x-saved-posts.json](x-saved-posts.json)。
+
+## 2026-12-06：saved-source 增量核對
+
+- 共用 [Juice 卡片](../cases/juice-prompt-starters-loading/case.md) 由 Kubai 來源補入三方向成果與寬窄預覽，並核對原作者公開研究預覽入口；改列 product，未實測生成、響應式或恢復。本次 X 新增 1 張，共用補充 1 張；不重建同產品卡片。
+
+- 唯讀重算127份來源SHA：僅新增 `X-2026-12-06.md`，原126份未變、無刪除；5個新增status ID，LoopX原始標記為「点赞、收藏」。live `read_thread` 找到真正automation x擷取turn `01a24a24-22bc-7641-aa64-8f47d54a277f`：5新增、1雙來源、likes33／bookmarks30，兩列表跨舊邊界且未達cap。較新的生成式UI問答不作掃描依據；仍不是完整X匯出。
+- 新增 [LoopX跨Goal注意事項與任務診斷](../cases/loopx-global-attention-goal-task-context/case.md)：官方全文、直接回覆、倉庫及指南已核對。原帖60秒影片實看四張取樣，為宣傳示意；另逐張實看三張官方指南介面圖並裁去側欄／帳戶區及輸入提示，保留三張素材。分類product依公開產品與文件，未操作；現行指南圖片拍攝版本不明，不推定與收藏時期完全相同。
+- 另4則不收錄：短片開場剪法圖解、AI原生SDLC工程文章解讀、PaddleOCR解析輸出對照、Cua Driver能力／接入介紹。前者18秒影片與PaddleOCR 13秒GIF各實看四張取樣；無可收錄的具體產品操作流程，不以原文效果宣稱當成驗證。
+- 與全部既有卡片及 Kubai 兩帳本查重；本日5則與新 Kubai／wibus ID無交集。歷史 pending 本次零重試，22則原有待核對來源保留；共用卡片的當前缺漏已同步。
+- 來源彙總、記憶及排程保持唯讀；收錄證據保存在卡片目錄，來源 SHA、決策、點讚／收藏標記與未完成隊列保存在 JSON 台帳。
 
 ## 2026-12-05：saved-source 增量與有界補查
 
@@ -357,7 +367,9 @@
 | [Siri AI 示範：在卡片網格上方顯示帶脈絡的回答](../cases/siri-contextual-card-editing/case.md) | release: 無官方產品版本證據，保守視為示範；interaction: 關鍵影格無法核實全局手勢與直接編輯的完整步驟 |
 | [Stringers：從風格卡瀏覽到四屏規範對照](../cases/stringers-style-gallery-specimen-copy/case.md) | interaction: 未安裝 Skill、操作多選或驗證複製與換膚；公開入口本次 TLS 連線失敗，發布證據來自作者原帖與直接入口回覆 |
 | [設計技能教學展示：分類、卡片與章節進度保持同一位置](../cases/design-skill-guide-category-progress-cards/case.md) | release: 原帖展示作者製作的技能介紹影片，未提供此教學介面的可操作發布證據；interaction: 未驗證卡片切換、分類導覽或鍵盤操作；不是 Google 產品操作驗收 |
-| [Juice：以任務類型提示輸入範圍，另呈現等待狀態](../cases/juice-prompt-starters-loading/case.md) | 未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證 |
+| [Juice：從任務提示到多方向成果與尺寸預覽](../cases/juice-prompt-starters-loading/case.md) | verification: 已核對公開研究預覽入口及作者試用成果影片；未操作類型按鈕、驗證生成重現性、響應式、SEO、錯誤與取消；生成頁隱私及權限文案未驗證 |
+| [LoopX：把跨 Goal 注意事項、任務與執行診斷分層](../cases/loopx-global-attention-goal-task-context/case.md) | interaction: 未安裝或操作產品，未驗證任務轉移、批准、通知送達與執行恢復；version: 官方現行指南圖未標示拍攝版本，不推定與收藏帖當時介面完全相同 |
+| [枯白 017：依任務選 Spinner、Skeleton、Progress 與樂觀更新](../cases/kubai-999-017-waiting-states/case.md) | verification: 官方直接作者 Prompt 全文已復核；未操作等待策略、離線回退、鍵盤、讀屏或減少動態行為 |
 
 ## 待核對來源
 

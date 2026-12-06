@@ -6,17 +6,17 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-05T17:09:28.116596+00:00",
+  "checked_at_utc": "2026-12-06T17:02:26.572687+00:00",
   "coverage": {
-    "archive_files": 126,
-    "distinct_archive_status_ids": 1026,
-    "design_candidates": 344,
+    "archive_files": 127,
+    "distinct_archive_status_ids": 1031,
+    "design_candidates": 349,
     "decision_counts": {
-      "collected_or_merged": 215,
-      "not_selected": 107,
+      "collected_or_merged": 216,
+      "not_selected": 111,
       "pending_verification": 22
     },
-    "cards_referenced": 180,
+    "cards_referenced": 181,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
@@ -24,10 +24,10 @@
     "upstream_additions_known": true,
     "upstream_gap": null,
     "upstream_recovery": {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "status": "incremental_scan_crossed_previous_success_boundary",
-      "turn_id": "01a24504-c7e0-75c3-a8cd-e5a22088b873",
-      "evidence": "live read_thread較舊automation x heartbeat final：12新增、4雙來源、likes49/bookmarks31；Chrome正常，兩頁跨上次成功邊界，無cap。最新ad-hoc問答不作掃描結果。"
+      "turn_id": "01a24a24-22bc-7641-aa64-8f47d54a277f",
+      "evidence": "live read_thread automation x heartbeat: 5新增、1雙來源、likes33/bookmarks30；Chrome正常，兩列表跨舊邊界、未達cap。最新01a24a3e問答不當作排程擷取。"
     }
   },
   "input_files": [
@@ -534,6 +534,10 @@
     {
       "filename": "X-2026-12-05.md",
       "sha256": "fb7add670557d41e47253f9686e2f33e102cb2bc2bffc089f5bc89ab5b346e48"
+    },
+    {
+      "filename": "X-2026-12-06.md",
+      "sha256": "39d257a4b7897dd908075148db0592a37eb4e710f6b02a7b1d8d9fcd3af773a3"
     }
   ],
   "processed_posts": {
@@ -8695,14 +8699,14 @@
       ],
       "verification": "official_ssr_full_text_plus_main_assigned_sidecar_visual_evidence",
       "missing": [
-        "未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證"
+        "verification: 已核對公開研究預覽入口及作者試用成果影片；未操作類型按鈕、驗證生成重現性、響應式、SEO、錯誤與取消；生成頁隱私及權限文案未驗證"
       ],
       "author": "dingyi",
       "published_at": "2026-12-04T17:54:04+00:00",
       "media_count": 0,
       "decision": "collected_or_merged",
       "related_context_id": "2128907172826288167",
-      "note": "依主線指定側線既有卡整合；原帖與Ding轉述合併同一canonical。只收錄可見輸入列、任務類型與等待layout，不採信模型benchmark，不推定點擊因果、上線或生成成功。",
+      "note": "原發布帖及Ding轉述共用Juice卡片；Dec6由Kubai試用片及官方研究預覽App入口補充成果比較與尺寸預覽。原宣傳片仍不證明點擊因果或完整生成；實作、響應式與恢復未驗證。",
       "media_verification": [],
       "verification_history": [
         {
@@ -8737,6 +8741,14 @@
             "note": "依用戶分工不新增或改寫Juice卡片；不可將metadata交接視為卡片完成。",
             "media_verification": []
           }
+        },
+        {
+          "recorded_at_utc": "2026-12-06T17:05:45.927776+00:00",
+          "previous_missing": [
+            "未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證"
+          ],
+          "previous_note": "依主線指定側線既有卡整合；原帖與Ding轉述合併同一canonical。只收錄可見輸入列、任務類型與等待layout，不採信模型benchmark，不推定點擊因果、上線或生成成功。",
+          "note": "Dec6 shared card supplemented via Kubai trial and official app-release reply; discovery provenance unchanged."
         }
       ],
       "canonical_url": "https://x.com/skirano/status/2128907172826288167",
@@ -8765,6 +8777,15 @@
         ],
         "method": "Direct remote ffmpeg decode; no source video file saved. fps=1/2 gives 20 samples over entire duration; fps=1 detail sampling gives 9 additional samples n=12..20. All samples visually inspected.",
         "new_fetch_performed": false
+      },
+      "shared_card_update": {
+        "checked_at_utc": "2026-12-06T17:05:45.927776+00:00",
+        "evidence": "cases/juice-prompt-starters-loading/evidence-2026-12-06.json",
+        "source_ids": [
+          "2129428932646879475",
+          "2128907175087022383"
+        ],
+        "kind": "product"
       }
     },
     "2128907172826288167": {
@@ -8788,14 +8809,14 @@
       ],
       "verification": "official_ssr_full_text_plus_main_assigned_sidecar_visual_evidence",
       "missing": [
-        "未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證"
+        "verification: 已核對公開研究預覽入口及作者試用成果影片；未操作類型按鈕、驗證生成重現性、響應式、SEO、錯誤與取消；生成頁隱私及權限文案未驗證"
       ],
       "author": "skirano",
       "published_at": "2026-12-04T17:39:57+00:00",
       "media_count": 1,
       "decision": "collected_or_merged",
       "related_context_id": null,
-      "note": "依主線指定側線既有卡整合；原帖與Ding轉述合併同一canonical。只收錄可見輸入列、任務類型與等待layout，不採信模型benchmark，不推定點擊因果、上線或生成成功。",
+      "note": "原發布帖及Ding轉述共用Juice卡片；Dec6由Kubai試用片及官方研究預覽App入口補充成果比較與尺寸預覽。原宣傳片仍不證明點擊因果或完整生成；實作、響應式與恢復未驗證。",
       "media_verification": [
         {
           "id": "2128907172826288167",
@@ -8851,6 +8872,14 @@
               }
             ]
           }
+        },
+        {
+          "recorded_at_utc": "2026-12-06T17:05:45.927776+00:00",
+          "previous_missing": [
+            "未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證"
+          ],
+          "previous_note": "依主線指定側線既有卡整合；原帖與Ding轉述合併同一canonical。只收錄可見輸入列、任務類型與等待layout，不採信模型benchmark，不推定點擊因果、上線或生成成功。",
+          "note": "Dec6 shared card supplemented via Kubai trial and official app-release reply; discovery provenance unchanged."
         }
       ],
       "canonical_url": "https://x.com/skirano/status/2128907172826288167",
@@ -8879,6 +8908,15 @@
         ],
         "method": "Direct remote ffmpeg decode; no source video file saved. fps=1/2 gives 20 samples over entire duration; fps=1 detail sampling gives 9 additional samples n=12..20. All samples visually inspected.",
         "new_fetch_performed": false
+      },
+      "shared_card_update": {
+        "checked_at_utc": "2026-12-06T17:05:45.927776+00:00",
+        "evidence": "cases/juice-prompt-starters-loading/evidence-2026-12-06.json",
+        "source_ids": [
+          "2129428932646879475",
+          "2128907175087022383"
+        ],
+        "kind": "product"
       }
     },
     "2128871993495994442": {
@@ -8969,6 +9007,159 @@
       ],
       "decision": "pending_verification",
       "note": "官方原文明示公開提供，官方superlogical.com/rex下載頁可讀；未取得介面影片，不把未實測誤分類concept。"
+    },
+    "2129212433227272247": {
+      "url": "https://x.com/meow2149/status/2129212433227272247",
+      "archive_files": [
+        "X-2026-12-06.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-06.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-12-06T17:02:26.572687+00:00",
+      "author": "meow2149",
+      "published_at": "2026-12-05T13:52:57+00:00",
+      "media_count": 1,
+      "verification": "official_ssr_full_text_and_current_official_guide_images_visually_checked",
+      "cards": [
+        "loopx-global-attention-goal-task-context"
+      ],
+      "missing": [
+        "interaction: 未操作產品，未驗證任務轉移、批准、通知與執行恢復",
+        "version: 現行指南圖拍攝版本未標明"
+      ],
+      "decision": "collected_or_merged",
+      "note": "原帖60秒影片四張取樣為宣傳示意；直接回覆連官方倉庫/官網，另讀官方使用指南及逐張實看三張工作區圖後收錄。當前指南圖版本未標明，不推定為收藏時期版本。",
+      "related_context_id": "2129212436163232061",
+      "canonical_url": "https://github.com/loopx-project/loopx/blob/main/docs/guides/personal-workspace-user-guide.md",
+      "card_evidence": "cases/loopx-global-attention-goal-task-context/evidence.json",
+      "media_verification": {
+        "id": "2129212433227272247",
+        "attempts": [],
+        "media_url": "https://video.twimg.com/amplify_video/2129209284131176448/vid/avc1/1280x720/LYjUirY06hkmF3xk.mp4?tag=29",
+        "duration": 60.12,
+        "viewed_sample_count": 4,
+        "method": "Four decoded temporal samples visually inspected; source video deleted."
+      }
+    },
+    "2129203726120554936": {
+      "url": "https://x.com/linlin454136/status/2129203726120554936",
+      "archive_files": [
+        "X-2026-12-06.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-06.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-06T17:02:26.572687+00:00",
+      "author": "linlin454136",
+      "published_at": "2026-12-05T13:18:21+00:00",
+      "media_count": 1,
+      "verification": "official_ssr_full_text",
+      "cards": [],
+      "missing": [],
+      "decision": "not_selected",
+      "note": "原帖完整文字與18秒影片四張時間取樣實看：是12種短片開頭剪法的圖解教學，無產品操作流程；不將留存率宣稱當成驗證。",
+      "media_verification": {
+        "id": "2129203726120554936",
+        "attempts": [],
+        "media_url": "https://video.twimg.com/amplify_video/2129203585401679872/vid/avc1/1080x1920/s4fqlnJU7Rbi3G4s.mp4?tag=29",
+        "duration": 18.0,
+        "viewed_sample_count": 4,
+        "method": "Four decoded temporal samples visually inspected; source video deleted."
+      }
+    },
+    "2129327785533444505": {
+      "url": "https://x.com/dotey/status/2129327785533444505",
+      "archive_files": [
+        "X-2026-12-06.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-06.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-06T17:02:26.572687+00:00",
+      "author": "dotey",
+      "published_at": "2026-12-05T21:31:19+00:00",
+      "media_count": 2,
+      "verification": "official_ssr_full_text",
+      "cards": [],
+      "missing": [],
+      "decision": "not_selected",
+      "note": "完整原文討論AI原生SDLC與工程治理，沒有附帶產品介面素材；不擴大成工程文章研究。"
+    },
+    "2129100959733411990": {
+      "url": "https://x.com/xqliu/status/2129100959733411990",
+      "archive_files": [
+        "X-2026-12-06.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-06.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-06T17:02:26.572687+00:00",
+      "author": "xqliu",
+      "published_at": "2026-12-05T06:30:00+00:00",
+      "media_count": 1,
+      "verification": "official_ssr_full_text",
+      "cards": [],
+      "missing": [],
+      "decision": "not_selected",
+      "note": "完整原文及13秒GIF四張取樣實看：掃描頁、解析區塊與結構化輸出的對照，沒有產品操作介面；不以語言數、下載或星數宣稱建設計卡。",
+      "media_verification": {
+        "id": "2129100959733411990",
+        "attempts": [],
+        "media_url": "https://video.twimg.com/tweet_video/HYuoJKLboAABxXi.mp4",
+        "duration": 13.0,
+        "viewed_sample_count": 4,
+        "method": "Four decoded temporal samples visually inspected; source video deleted."
+      }
+    },
+    "2128909838319297001": {
+      "url": "https://x.com/GaoShanZkk/status/2128909838319297001",
+      "archive_files": [
+        "X-2026-12-06.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-06.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-06T17:02:26.572687+00:00",
+      "author": "GaoShanZkk",
+      "published_at": "2026-12-04T17:50:33+00:00",
+      "media_count": 0,
+      "verification": "official_ssr_full_text",
+      "cards": [],
+      "missing": [],
+      "decision": "not_selected",
+      "note": "完整原文為Cua Driver能力與接入文件介紹，無附帶介面素材；未以宣稱推定後台隔離或執行成功。"
     }
   },
   "pending_source_ids": [
@@ -9388,7 +9579,14 @@
       "interaction: 未驗證卡片切換、分類導覽或鍵盤操作；不是 Google 產品操作驗收"
     ],
     "juice-prompt-starters-loading": [
-      "未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證"
+      "verification: 已核對公開研究預覽入口及作者試用成果影片；未操作類型按鈕、驗證生成重現性、響應式、SEO、錯誤與取消；生成頁隱私及權限文案未驗證"
+    ],
+    "loopx-global-attention-goal-task-context": [
+      "interaction: 未安裝或操作產品，未驗證任務轉移、批准、通知送達與執行恢復",
+      "version: 官方現行指南圖未標示拍攝版本，不推定與收藏帖當時介面完全相同"
+    ],
+    "kubai-999-017-waiting-states": [
+      "verification: 官方直接作者 Prompt 全文已復核；未操作等待策略、離線回退、鍵盤、讀屏或減少動態行為"
     ]
   },
   "next_run": [
@@ -9397,13 +9595,10 @@
     "共用K來源或同產品流程先交主線；本次未改Kledger與patterns。"
   ],
   "pending_retry_summary": {
-    "date": "2026-12-05",
-    "retried_ids": [
-      "2128430039532552672",
-      "2128338687045857426"
-    ],
+    "date": "2026-12-06",
+    "retried_ids": [],
     "resolved": 0,
-    "remaining_other_pending_not_retried": 16
+    "remaining_other_pending_not_retried": 22
   },
   "incremental_screening": [
     {
@@ -9901,6 +10096,32 @@
         "2128910723875287473"
       ],
       "shared_cards_integrated": 1
+    },
+    {
+      "date": "2026-12-06",
+      "checked_at_utc": "2026-12-06T17:02:26.572687+00:00",
+      "archive_files_hashed": 127,
+      "new_files": [
+        "X-2026-12-06.md"
+      ],
+      "changed_files": [],
+      "deleted_files": [],
+      "new_status_ids": [
+        "2129212433227272247",
+        "2129203726120554936",
+        "2129327785533444505",
+        "2129100959733411990",
+        "2128909838319297001"
+      ],
+      "posts_screened": 5,
+      "design_candidates": 1,
+      "screened_nonselected_records": 4,
+      "cards_created": 1,
+      "cards_merged": 0,
+      "historical_pending_retried": 0,
+      "shared_ids_deferred_to_main": [],
+      "shared_handoff_complete": true,
+      "basis": "5則增量原文核對；LoopX由官方指南三圖建卡，其宣傳影片不作實機證據。另4則工程/教學/OCR素材無產品操作流程不收錄。未修改Kubai/Juice；歷史pending本次未重試。"
     }
   ]
 }

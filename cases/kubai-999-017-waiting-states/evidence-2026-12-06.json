@@ -1,0 +1,58 @@
+{
+  "id": "017",
+  "card": "kubai-999-017-waiting-states",
+  "url": "https://x.com/Kubai087/status/2121449497171841362",
+  "checked_at_utc": "2026-12-06T16:59:15.767646+00:00",
+  "attempts": 1,
+  "method": "public GET; no cookies, redirects or retries",
+  "full_prompt_retained": false,
+  "raw_video_added": false,
+  "new_visual_inspection": false,
+  "runtime_verification": "NOT_RUN",
+  "http_status": 200,
+  "response_bytes": 243658,
+  "response_sha256": "c7eaf464a263ce780688e420572df2cda79754fd32189ef8c4ed87506c10b9e0",
+  "returned_tweet_ids": [
+    "2121449185014845794",
+    "2121449497171841362",
+    "2121504350174576752",
+    "2121508048015331351"
+  ],
+  "source": {
+    "canonical_rest_id": "2121449497171841362",
+    "author": "Kubai087",
+    "author_rest_id": "703796597335822336",
+    "in_reply_to_rest_id": "2121449185014845794",
+    "note_id": "Tm90ZVR3ZWV0OjIxMjE0NDk0OTY0NTQ1MDg1NDQ=",
+    "fullness": "full_official_NoteTweet",
+    "text_chars": 11955,
+    "text_sha256": "51726b300ad87288a0cbc097356a83aff6d0ee21aff9ab0799f77dda42533cbb",
+    "hash_encoding": "UTF-8; exact decoded text; Unicode code points; no normalization",
+    "direct_author_reply_verified": true
+  },
+  "outcome": "previous_recovery_revalidated_with_metadata",
+  "prior_recovery": "Card already records 2026-11-19 full NoteTweet recovery; not a newly resolved text gap.",
+  "relation_verification": {
+    "additional_public_gets": 1,
+    "reason": "details has no reply field; inspect reply_to_results schema",
+    "field": "reply_to_results.rest_id",
+    "value": "2121449185014845794",
+    "reply_to_user_rest_id": "703796597335822336",
+    "http_status": 200,
+    "raw_response_retained": false
+  },
+  "remaining_gaps": [
+    "Runtime NOT_RUN: waiting-state interactions, offline rollback, keyboard, assistive technology and reduced motion not tested."
+  ],
+  "parser": {
+    "path": "/tmp/dec05-history/parse.py",
+    "reviewed_before_use": true,
+    "method": "HTML script JSON/JS strings; decode hex escapes; exact canonical Tweet and nested NoteTweet result",
+    "raw_response_retained": false,
+    "source_text_retained": false
+  },
+  "media_identity_comparison": "NOT_RUN; no new media claims",
+  "remaining_missing": [
+    "Runtime NOT_RUN: waiting-state interactions, offline rollback, keyboard, assistive technology and reduced motion not tested."
+  ]
+}

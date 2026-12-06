@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **152 張卡片**：999 系列28張，其他設計參考 124 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **153 張卡片**：999 系列28張，其他設計參考 125 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-05（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-06（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -60,8 +60,9 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [AI 創作島：角色卡片首屏與常規工具分類並存](../cases/duange-ai-island-character-navigation/case.md) | navigation, data-display, visual |
 | [Airband選單列工具：把總開關、裝置狀態與待機策略分層](../cases/airband-menubar-audio-state/case.md) | feedback, data-display, permissions |
-| [Juice：以任務類型提示輸入範圍，另呈現等待狀態](../cases/juice-prompt-starters-loading/case.md) | ai-chat, forms, feedback |
+| [Juice：從任務提示到多方向成果與尺寸預覽](../cases/juice-prompt-starters-loading/case.md) | ai-chat, forms, feedback |
 | [Simple 3D 的曲線拉伸與文字貼花：在曲面上直接預覽調整](../cases/simple3d-extrusion-decals/case.md) | content-editing, visual, feedback |
 | [航班伴侶：用局部紅框修正，把同一視覺擴成三種場景](../cases/ian-flight-companion-visual-iteration/case.md) | visual, data-display, navigation |
 | [寄念電子賀卡：把雪花球、蓋章與發條心意串成送禮流程](../cases/gimi-jinian-snowglobe-greeting-ritual/case.md) | content-editing, visual, feedback |
@@ -187,9 +188,9 @@
 
 ## 素材與待補
 
-目前保存 775 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
+目前保存 785 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
 
-當前缺漏依卡片frontmatter更新；原文恢復不等於互動已測。
+當前缺漏依卡片 frontmatter 更新；原文恢復不等於互動已測。
 
 | 卡片 | 待補內容 |
 | --- | --- |
@@ -215,6 +216,7 @@
 | [999 小技巧 010：分層建立液態玻璃材質](../cases/kubai-999-010-liquid-glass/case.md) | prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt |
 | [枯白 012：讓訊息材質與對話動效使用同一套語言](../cases/kubai-999-012-message-bubble/case.md) | prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt |
 | [枯白 015：用共享元素連接操作前後的介面狀態](../cases/kubai-999-015-continuity/case.md) | Dec2 延伸文章：ZacharyZhang長文僅取得title／preview；官方article單次嘗試轉登入導引，未取得完整正文與文章內媒體 |
+| [枯白 017：依任務選 Spinner、Skeleton、Progress 與樂觀更新](../cases/kubai-999-017-waiting-states/case.md) | verification: 官方直接作者 Prompt 全文已復核；未操作等待策略、離線回退、鍵盤、讀屏或減少動態行為 |
 | [枯白 019：讓捲動進度驅動五種卡片互動](../cases/kubai-999-019-scroll-driven-cards/case.md) | runtime: 僅核對官方文字與示範影片，未操作實際捲動、回捲、手機版或 Reduce motion；未測效能；product: 作者教學示範，未確認畫面中的 lowlight.fm 為已上線產品 |
 | [枯白 020：依生效時機、值與動作選擇控制項](../cases/kubai-999-020-choice-controls/case.md) | 實測：僅核對官方文章與示範影片，未測試真實儲存、通知權限或鍵盤操作 |
 | [枯白 021：環內流體漸層與環外景深卡片切換](../cases/kubai-999-021-ring-cards/case.md) | 互動實測：僅檢視官方影片，未操作 Playground 或驗證行動端效能、鍵盤及減少動態偏好 |
@@ -227,7 +229,7 @@
 | [對話分支與可編輯筆觸：操作後保留原有結構](../cases/kubai-canvas-vector-interactions/case.md) | images: 日刊整頁截圖含範圍外內容，待接入純 UI 裁圖；references: 來源封包未附 Infinity／Rindraw 開發者與產品原始連結 |
 | [產品卡片的手繪油畫配圖與資源整理](../cases/kubai-card-illustration-resources/case.md) | assets: 已核對公開 Figma 連結，資源檔內容與使用授權尚未取得 |
 | [儀表盤卡片：總覽、時間篩選與單卡下鑽](../cases/kubai-dashboard-metric-drilldown/case.md) | attribution: 原帖未標示示範介面的原設計者或產品名稱；verification: 只觀察影片；未驗證資料正確性、篩選聯動範圍、鍵盤操作及正式上線狀態 |
-| [Lumno 的功能關聯空狀態 SVG](../cases/kubai-empty-state-svg/case.md) | primary-full-text: SVG 長文原帖的官方全文未取得，以 FxTwitter 展開內容補充；開源說明已核對官方嵌入全文 |
+| [Lumno 的功能關聯空狀態 SVG](../cases/kubai-empty-state-svg/case.md) | verification: 官方 SVG 長文全文已恢復；未執行生成、驗證 SVG 隔離、深淺主題、對比與減少動態，未檢查開源倉庫內容 |
 | [流光玻璃的控件示例與視覺參考規範](../cases/kubai-fluid-glass-reference/case.md) | assets: 未收錄完整視覺參考規範 |
 | [固定玻璃參數換背景：先檢查卡片下方的色塊](../cases/kubai-glass-background-comparison/case.md) | attribution: @davidhaz 靈感原始連結未附於來源封包 |
 | [懸停快捷鍵教學：先留回想空間，再顯示提示](../cases/kubai-hover-shortcut-teaching/case.md) | attribution: 影片介面原作者與產品名稱未附於來源封包 |
@@ -282,7 +284,8 @@
 | [Simple 3D 的曲線拉伸與文字貼花：在曲面上直接預覽調整](../cases/simple3d-extrusion-decals/case.md) | availability: 僅見 Developer VM 示範，未驗證公開插件入口或安裝使用；verification: 矢量輸出為作者聲稱，未驗證輸出圖層結構；未連續播放影片，採全時段每兩秒抽樣 |
 | [航班伴侶：用局部紅框修正，把同一視覺擴成三種場景](../cases/ian-flight-companion-visual-iteration/case.md) | article-images: 11 張文內圖中的 2 張公開圖片回傳 HTTP 403；motion: 未播放嵌入影片、未操作原型，動效僅有作者敘述 |
 | [Airband選單列工具：把總開關、裝置狀態與待機策略分層](../cases/airband-menubar-audio-state/case.md) | runtime: 僅官方單張截圖與文字，未安裝、切換開關、量測音質／延遲、測試裝置相容或待機行為；version: 當前公開下載與更新說明不證明截圖對應版本；未取得診斷及更新偏好設定畫面 |
-| [Juice：以任務類型提示輸入範圍，另呈現等待狀態](../cases/juice-prompt-starters-loading/case.md) | 未確認影片 GUI 對應的官方公開服務入口或 GUI 交付；類型按鈕行為、生成結果與錯誤恢復未驗證 |
+| [Juice：從任務提示到多方向成果與尺寸預覽](../cases/juice-prompt-starters-loading/case.md) | verification: 已核對公開研究預覽入口及作者試用成果影片；未操作類型按鈕、驗證生成重現性、響應式、SEO、錯誤與取消；生成頁隱私及權限文案未驗證 |
+| [AI 創作島：角色卡片首屏與常規工具分類並存](../cases/duange-ai-island-character-navigation/case.md) | deployment: 作者稱已部署；官網 HTTPS 查核因主機名稱憑證不符而失敗，未獨立確認當前可用性；runtime: 僅核對官方原文及影片取樣；未確認各角色對應目的地、實際連結、鍵盤焦點、觸控或減少動態行為 |
 
 ## 查找方式
 
@@ -566,3 +569,12 @@ rg -n -F '2119359092334743735' cases sources
 - 補充006與021兩張：006取得9873字元完整NoteTweet；021取得作者直接Prompt回覆2123580564272034300、12096字元並核對作者及reply-to。未保存完整Prompt、未新增影片實看。006舊證據無媒體ID，不能宣稱同ID已比對。
 - 排除四張VISUALOS諷刺插畫及概括風尚／創作感想；026製片方法僅詢問意向，沒有新增做法。
 - 官方主頁與索引前12項已核對，索引299條不代表完整歷史；系列官網目前明示028，全帳戶覆蓋仍false、邊界仍null。
+
+
+## 2026-12-06：成果比較、圖標上下文與歷史全文
+
+- Juice 合併三方向成果與寬窄預覽，新增三幀；作者直接公開入口及試用片支持改列 product，生成重現性、響應式與 SEO 未驗證。
+- 圖標工作流補第三方側欄的選中／懸停配置與三幀；不宣稱導航、安裝或可及性已驗證。
+- Lumno SVG 取得1377字元官方全文，解除全文缺口；017的11955字元作者直接回覆為既有恢復的證據復核，不重複計算首次恢復。均沒有新增互動實測。
+- 遊戲化首屏來源核對及卡片結果見新增索引；找貓照片與一般需求徵集不收錄。
+- 正常 GET 索引302條，僅核對前12個文章連結（9已知、3新），不採信網頁工具舊快取263條；官方系列索引目前明示028，全帳戶完整覆蓋仍false、全域邊界仍null。

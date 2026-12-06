@@ -1,0 +1,66 @@
+{
+  "checked_at_utc": "2026-12-06T17:01:37.667172+00:00",
+  "discovery_url": "https://x.com/meow2149/status/2129212433227272247",
+  "official_guide_url": "https://github.com/loopx-project/loopx/blob/main/docs/guides/personal-workspace-user-guide.md",
+  "guide_sha256": "c59ca6aa9a5655568fc58f8d2dfb1a4b7b5725d44c80e258666543ad10e73faf",
+  "original_post_text": "Full NoteTweet text read through official X SSR; direct reply links match official repository and site.",
+  "post_video": {
+    "duration_seconds": 60.12,
+    "viewed_sample_seconds": [
+      4.8096,
+      21.042,
+      37.2744,
+      52.9056
+    ],
+    "classification": "Promotional 3D illustration; not treated as executed app flow."
+  },
+  "retained_images": [
+    {
+      "file": "01-global-attention.png",
+      "source_url": "https://raw.githubusercontent.com/loopx-project/loopx/main/docs/assets/personal-workspace/guide_manager_overview.png",
+      "original_sha256": "cf207537073655a6b8018e6610c55e121833d357ca5be0f7aadd1ef6e7ea2e64",
+      "crop_box": [
+        560,
+        150,
+        3070,
+        1700
+      ],
+      "sha256": "2b8c340f6aca376a8ea8379a5184a8f3a218cecd78e789b18c4e16cd2e2ad873",
+      "privacy": "Cropped out account/workspace footer and unrelated sidebar; third image excludes entered prompt. Remaining codex/Codex labels identify agent type, not personal account."
+    },
+    {
+      "file": "02-goal-task-board.png",
+      "source_url": "https://raw.githubusercontent.com/loopx-project/loopx/main/docs/assets/personal-workspace/guide_goal_tasks_board.png",
+      "original_sha256": "aef7386b7d841b6d72b1be1598d4beac23415d0d6685f569f0001386c3dcf06e",
+      "crop_box": [
+        560,
+        0,
+        3070,
+        1700
+      ],
+      "sha256": "bfc97964c6612d1327692ba32a52da173709551e1ffa09919596df3898c73db2",
+      "privacy": "Cropped out account/workspace footer and unrelated sidebar; third image excludes entered prompt. Remaining codex/Codex labels identify agent type, not personal account."
+    },
+    {
+      "file": "03-goal-context.png",
+      "source_url": "https://raw.githubusercontent.com/loopx-project/loopx/main/docs/assets/personal-workspace/guide_goal_context_drawer.png",
+      "original_sha256": "39810a59a7e6695d35ed1b9272f55a3e2e090c09817d4bb02215cfbc2651f8a6",
+      "crop_box": [
+        500,
+        0,
+        3070,
+        1430
+      ],
+      "sha256": "c8d5636a0ea9d707b686913e6b3ae551bed5a6619fd0d75b9b8b48f72a41c796",
+      "privacy": "Cropped out account/workspace footer and unrelated sidebar; third image excludes entered prompt. Remaining codex/Codex labels identify agent type, not personal account."
+    }
+  ],
+  "verification_boundary": "All three official guide images viewed individually at original size. Current guide assets, unknown capture version; no product operation, notification or execution test. No claim of sequential interaction.",
+  "dedup": "No LoopX name or status ID in existing cases or Kubai ledgers at check; related Dashi/OpenBot flows remain separate.",
+  "source_video_retained": false,
+  "discovery_post_published_at": "2026-12-05T13:52:57Z",
+  "discovery_post_created_at_ms": 1796478777000,
+  "publication_date_scope": "Frontmatter published_at is the discovery X post timestamp from official SSR details.created_at_ms, not the official guide publication date.",
+  "official_guide_published_at": null,
+  "official_guide_date_boundary": "Guide publication date and image capture versions are not established."
+}
