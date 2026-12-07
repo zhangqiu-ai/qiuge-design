@@ -1,0 +1,89 @@
+{
+  "original_id": "2129847494255476982",
+  "repost_id": "2129851576680673733",
+  "author": "ianneo_ai",
+  "source_records": {
+    "2129847494255476982": {
+      "source": "https://x.com/ianneo_ai/status/2129847494255476982",
+      "author": "ianneo_ai",
+      "published_at": "2026-12-07T07:56:27+00:00",
+      "decision": "collected_or_merged",
+      "cards": [
+        "ian-letter-spacing-comparison"
+      ],
+      "reason": "原始影片提供固定卡片的預設／調整字距切換；建立聚焦字距比較的概念卡。",
+      "canonical_id": "2129847494255476982"
+    },
+    "2129851576680673733": {
+      "source": "https://x.com/Kubai087/status/2129851576680673733",
+      "author": "Kubai087",
+      "published_at": "2026-12-07T08:12:41+00:00",
+      "decision": "collected_or_merged",
+      "cards": [
+        "ian-letter-spacing-comparison"
+      ],
+      "reason": "轉貼Ian同一影片，合併原始卡，沒有新增方法。",
+      "canonical_id": "2129847494255476982"
+    }
+  },
+  "media": {
+    "type": "video",
+    "duration_seconds": 6.961,
+    "review": "1-second sampled overview plus individual cropped frame inspection; no live-site interaction",
+    "frames": [
+      {
+        "file": "01-adjusted.png",
+        "timestamp_seconds": 0.5,
+        "sha256": "882d2ad95cdd8da6e725733678bdaaf5da88d8aa00ab6ed7f5dea5d65a1d4daa",
+        "crop_xywh": [
+          430,
+          165,
+          820,
+          505
+        ],
+        "source_frame_dimensions": [
+          1394,
+          1080
+        ]
+      },
+      {
+        "file": "02-default.png",
+        "timestamp_seconds": 1.5,
+        "sha256": "6f7edc425dfd350e404ae83955c72c9ce121f64eefc1be395bfeacbc09a3d5f4",
+        "crop_xywh": [
+          430,
+          165,
+          820,
+          505
+        ],
+        "source_frame_dimensions": [
+          1394,
+          1080
+        ]
+      },
+      {
+        "file": "03-adjusted-annotation.png",
+        "timestamp_seconds": 3.5,
+        "sha256": "3fb3d8390f046e3dba5bd8ec0b5545b1adecbd52dab554ca5c1e55be174c30c4",
+        "crop_xywh": [
+          430,
+          165,
+          820,
+          505
+        ],
+        "source_frame_dimensions": [
+          1394,
+          1080
+        ]
+      }
+    ],
+    "privacy": "Cropped to demo preview only, excluding full instruction block and sidebar; no personal account chrome.",
+    "raw_video_retained": false,
+    "full_prompt_retained": false
+  },
+  "gaps": [
+    "No executable demo or CSS to verify applied font and values",
+    "No measured readability/accessibility outcomes"
+  ],
+  "annotation_caveat": "Adjusted +0.12em annotation appears above title; mapping relies on visible explanatory text and letter widths, not label placement alone."
+}

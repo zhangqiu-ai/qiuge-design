@@ -6,17 +6,17 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-06T17:02:26.572687+00:00",
+  "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
   "coverage": {
-    "archive_files": 127,
-    "distinct_archive_status_ids": 1031,
-    "design_candidates": 349,
+    "archive_files": 128,
+    "distinct_archive_status_ids": 1043,
+    "design_candidates": 361,
     "decision_counts": {
-      "collected_or_merged": 216,
-      "not_selected": 111,
-      "pending_verification": 22
+      "collected_or_merged": 220,
+      "not_selected": 118,
+      "pending_verification": 23
     },
-    "cards_referenced": 181,
+    "cards_referenced": 185,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
@@ -24,10 +24,10 @@
     "upstream_additions_known": true,
     "upstream_gap": null,
     "upstream_recovery": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "status": "incremental_scan_crossed_previous_success_boundary",
-      "turn_id": "01a24a24-22bc-7641-aa64-8f47d54a277f",
-      "evidence": "live read_thread automation x heartbeat: 5新增、1雙來源、likes33/bookmarks30；Chrome正常，兩列表跨舊邊界、未達cap。最新01a24a3e問答不當作排程擷取。"
+      "turn_id": "01a24f4b-322c-7da2-9a3b-b39b79bf9b73",
+      "evidence": "live read_thread automation x heartbeat: 12新增、4雙來源、likes38/bookmarks31；兩列表跨舊邊界、未達cap。Dec6 ad-hoc問答未用作擷取。"
     }
   },
   "input_files": [
@@ -538,6 +538,10 @@
     {
       "filename": "X-2026-12-06.md",
       "sha256": "39d257a4b7897dd908075148db0592a37eb4e710f6b02a7b1d8d9fcd3af773a3"
+    },
+    {
+      "filename": "X-2026-12-07.md",
+      "sha256": "d907089cecaafc4b7a1f86de32ff8135b1b80c11d0610548ea9e8c44b2e0a93b"
     }
   ],
   "processed_posts": {
@@ -9160,6 +9164,331 @@
       "missing": [],
       "decision": "not_selected",
       "note": "完整原文為Cua Driver能力與接入文件介紹，無附帶介面素材；未以宣稱推定後台隔離或執行成功。"
+    },
+    "2010751592346030461": {
+      "url": "https://x.com/thedankoe/status/2010751592346030461",
+      "archive_files": [
+        "X-2026-12-07.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-07.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "author": "thedankoe",
+      "cards": [],
+      "missing": [],
+      "verification": "official_ssr_article_title_preview_only_screened_out",
+      "media_count": 0,
+      "published_at": "2026-01-12T16:31:52+00:00",
+      "decision": "not_selected",
+      "note": "原帖為長文入口，ArticleEntity標題／預覽與KB初篩均指向身份／行動反思；無具體產品介面線索，不擴讀生活方法長文，不宣稱全文已核對。"
+    },
+    "2129758544127738081": {
+      "url": "https://x.com/bearliu/status/2129758544127738081",
+      "archive_files": [
+        "X-2026-12-07.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-07.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "author": "bearliu",
+      "cards": [],
+      "missing": [],
+      "verification": "official_ssr_full_text",
+      "media_count": 1,
+      "published_at": "2026-12-07T02:03:00+00:00",
+      "decision": "not_selected",
+      "note": "原帖完整短文為App市場定位及退款復盤，連至聚會分享影片；沒有具體介面設計做法。不擴看整場演講，沒有以用戶數或退款推導介面問題。"
+    },
+    "2129757716310892926": {
+      "url": "https://x.com/bojie_li/status/2129757716310892926",
+      "archive_files": [
+        "X-2026-12-07.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-07.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "author": "bojie_li",
+      "cards": [],
+      "missing": [],
+      "verification": "official_ssr_full_text",
+      "media_count": 0,
+      "published_at": "2026-12-07T01:59:43+00:00",
+      "decision": "not_selected",
+      "note": "完整原文討論全雙工模型架構、推理與工具調用，無本卡庫所需的可觀察介面流程；未查證benchmark／成本宣稱。"
+    },
+    "2129777767105618183": {
+      "url": "https://x.com/op7418/status/2129777767105618183",
+      "archive_files": [
+        "X-2026-12-07.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-07.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "author": "op7418",
+      "cards": [
+        "codepilot-promo-depth-focus"
+      ],
+      "missing": [
+        "motion: 僅實看36秒影片的四張時間取樣，未核對逐幀銜接或無縫循環",
+        "interaction: 宣傳合成畫面不證明批准、建置或檔案修改真的執行"
+      ],
+      "verification": "official_ssr_full_text",
+      "media_count": 1,
+      "published_at": "2026-12-07T03:19:23+00:00",
+      "decision": "collected_or_merged",
+      "note": "原帖與可讀官方媒體已核對；實際觀察、推論與未測行為分開記於新卡。",
+      "evidence": "cases/codepilot-promo-depth-focus/evidence.json"
+    },
+    "2129492592379453764": {
+      "url": "https://x.com/CoderDaMing/status/2129492592379453764",
+      "archive_files": [
+        "X-2026-12-07.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-07.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "author": "CoderDaMing",
+      "cards": [],
+      "missing": [],
+      "verification": "official_ssr_full_text",
+      "media_count": 1,
+      "published_at": "2026-12-06T08:26:12+00:00",
+      "decision": "not_selected",
+      "note": "完整原文為13個動畫與視頻工具的資源清單，沒有一個具體產品介面案例；不按工具清單建立卡片。"
+    },
+    "2129151461267562726": {
+      "url": "https://x.com/taziku_co/status/2129151461267562726",
+      "archive_files": [
+        "X-2026-12-07.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-07.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "author": "taziku_co",
+      "cards": [
+        "paper-task-shaped-epaper-pages"
+      ],
+      "missing": [
+        "interaction: 未操作實體裝置、語音生成或MCP連線；僅宣傳影片四張取樣與官網",
+        "availability: 官網提供購買與未來出貨文案，未驗證實際出貨或硬體刷新表現"
+      ],
+      "verification": "official_ssr_full_text",
+      "media_count": 1,
+      "published_at": "2026-12-05T09:50:40+00:00",
+      "decision": "collected_or_merged",
+      "note": "原帖與可讀官方媒體已核對；實際觀察、推論與未測行為分開記於新卡。",
+      "evidence": "cases/paper-task-shaped-epaper-pages/evidence.json"
+    },
+    "2129539097207394742": {
+      "url": "https://x.com/huang_chao4969/status/2129539097207394742",
+      "archive_files": [
+        "X-2026-12-07.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-07.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "author": "huang_chao4969",
+      "cards": [
+        "game-anything-sorting-cost-feedback"
+      ],
+      "missing": [
+        "interaction: 僅官方README GIF四張影格取樣，未實際遊玩、驗算比較次數或驗證學習成效",
+        "version: 現行main素材與收藏帖截圖可能不同版本；不將GIF當成同一回合的完整錄影"
+      ],
+      "verification": "official_ssr_full_text",
+      "media_count": 1,
+      "published_at": "2026-12-06T11:31:00+00:00",
+      "decision": "collected_or_merged",
+      "note": "原帖與可讀官方媒體已核對；實際觀察、推論與未測行為分開記於新卡。",
+      "evidence": "cases/game-anything-sorting-cost-feedback/evidence.json"
+    },
+    "2129560642000720222": {
+      "url": "https://x.com/leaf_sanren/status/2129560642000720222",
+      "archive_files": [
+        "X-2026-12-07.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-07.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "author": "leaf_sanren",
+      "cards": [],
+      "missing": [],
+      "verification": "official_ssr_full_text",
+      "media_count": 1,
+      "published_at": "2026-12-06T12:56:37+00:00",
+      "decision": "not_selected",
+      "note": "完整原文是自然場景影片生成經驗與提示詞，非產品介面流程；未保存完整提示詞、不驗證點數或超分效果。"
+    },
+    "2129430645055353257": {
+      "url": "https://x.com/goan999999/status/2129430645055353257",
+      "archive_files": [
+        "X-2026-12-07.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-07.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "author": "goan999999",
+      "cards": [],
+      "missing": [],
+      "verification": "official_ssr_full_text",
+      "media_count": 2,
+      "published_at": "2026-12-06T04:20:03+00:00",
+      "decision": "not_selected",
+      "note": "完整原文為視頻生產工具鏈與安裝提示詞，沒有可觀察產品介面；不執行或保留安裝提示詞。"
+    },
+    "2129514987857281113": {
+      "url": "https://x.com/JasperDai999/status/2129514987857281113",
+      "archive_files": [
+        "X-2026-12-07.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-07.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "author": "JasperDai999",
+      "cards": [],
+      "missing": [],
+      "verification": "official_ssr_full_text",
+      "media_count": 1,
+      "published_at": "2026-12-06T09:55:12+00:00",
+      "decision": "not_selected",
+      "note": "完整原文為開源工程技能／工作流推薦，無具體介面設計；星數與效果均不當成驗證。"
+    },
+    "2129547055110754653": {
+      "url": "https://x.com/vikingmute/status/2129547055110754653",
+      "archive_files": [
+        "X-2026-12-07.md"
+      ],
+      "saved_via": [
+        "点赞"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-07.md",
+          "value": "点赞"
+        }
+      ],
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "author": "vikingmute",
+      "cards": [
+        "extract-taste-evidence-specimen-canvas"
+      ],
+      "missing": [
+        "interaction: 僅作者14.805秒示範四張取樣，未執行skill或驗證畫布元件互動",
+        "motion: 畫布標註幀率與剪接節奏不等於本次量測，未逐幀驗證還原精度"
+      ],
+      "verification": "official_ssr_full_text",
+      "media_count": 0,
+      "published_at": "2026-12-06T12:02:37+00:00",
+      "decision": "collected_or_merged",
+      "note": "Viking轉述經獨立Ibelick原帖與官方倉庫索引核對，使用原作者影片；未執行skill。",
+      "evidence": "cases/extract-taste-evidence-specimen-canvas/evidence.json",
+      "related_context_id": "2129174397495747053",
+      "canonical_source_id": "2129174397495747053",
+      "canonical_url": "https://x.com/Ibelick/status/2129174397495747053",
+      "original_published_at": "2026-12-05T11:21:49+00:00"
+    },
+    "2129450720747466978": {
+      "url": "https://x.com/VaneAILab/status/2129450720747466978",
+      "archive_files": [
+        "X-2026-12-07.md"
+      ],
+      "saved_via": [
+        "点赞",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-07.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "author": "VaneAILab",
+      "cards": [],
+      "missing": [
+        "primary_article_text: ArticleEntity僅標題／預覽，直接文章入口HTTP200轉登入頁",
+        "primary_media: 文章內素材未取得，未以cover或KB摘要替代"
+      ],
+      "verification": "official_ssr_article_title_preview_only",
+      "media_count": 0,
+      "published_at": "2026-12-06T05:39:49+00:00",
+      "decision": "pending_verification",
+      "article_id": "2128894890968846336",
+      "article_full_text": false,
+      "note": "Dinggao有具體設計線索，保留pending；未登入或繞過驗證，不建立推測卡。"
     }
   },
   "pending_source_ids": [
@@ -9184,7 +9513,8 @@
     "2128546860163879229",
     "2128688426455343424",
     "2128871993495994442",
-    "2128542537535365125"
+    "2128542537535365125",
+    "2129450720747466978"
   ],
   "open_card_gaps": {
     "app-shell-stable-sidebar-toggle": [
@@ -9427,7 +9757,7 @@
       "accuracy: 教學精度未核驗，作者亦明說僅前兩個模型完成"
     ],
     "kubai-999-010-liquid-glass": [
-      "prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt"
+      "verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看"
     ],
     "mika-learning-feedback-memory-controls": [
       "media: 同帖兩張靜態宣傳圖回應403，未保留；六段影片已各檢視四張取樣",
@@ -9456,7 +9786,7 @@
       "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
     ],
     "kubai-999-012-message-bubble": [
-      "prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt"
+      "verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看"
     ],
     "webcam-glider-body-input-feedback": [
       "互動驗證：未實際測試姿勢控制、延遲或替代輸入"
@@ -9587,6 +9917,22 @@
     ],
     "kubai-999-017-waiting-states": [
       "verification: 官方直接作者 Prompt 全文已復核；未操作等待策略、離線回退、鍵盤、讀屏或減少動態行為"
+    ],
+    "codepilot-promo-depth-focus": [
+      "motion: 僅實看36秒影片的四張時間取樣，未核對逐幀銜接或無縫循環",
+      "interaction: 宣傳合成畫面不證明批准、建置或檔案修改真的執行"
+    ],
+    "paper-task-shaped-epaper-pages": [
+      "interaction: 未操作實體裝置、語音生成或MCP連線；僅宣傳影片四張取樣與官網",
+      "availability: 官網提供購買與未來出貨文案，未驗證實際出貨或硬體刷新表現"
+    ],
+    "game-anything-sorting-cost-feedback": [
+      "interaction: 僅官方README GIF四張影格取樣，未實際遊玩、驗算比較次數或驗證學習成效",
+      "version: 現行main素材與收藏帖截圖可能不同版本；不將GIF當成同一回合的完整錄影"
+    ],
+    "extract-taste-evidence-specimen-canvas": [
+      "interaction: 僅作者14.805秒示範四張取樣，未執行skill或驗證畫布元件互動",
+      "motion: 畫布標註幀率與剪接節奏不等於本次量測，未逐幀驗證還原精度"
     ]
   },
   "next_run": [
@@ -9595,10 +9941,12 @@
     "共用K來源或同產品流程先交主線；本次未改Kledger與patterns。"
   ],
   "pending_retry_summary": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "retried_ids": [],
     "resolved": 0,
-    "remaining_other_pending_not_retried": 22
+    "remaining_other_pending_not_retried": 22,
+    "new_pending": 1,
+    "basis": "本輪優先完成12則增量及四組新媒體驗證；未見歷史失敗條件改變，未重複探測已知403／登入阻擋。"
   },
   "incremental_screening": [
     {
@@ -10122,6 +10470,41 @@
       "shared_ids_deferred_to_main": [],
       "shared_handoff_complete": true,
       "basis": "5則增量原文核對；LoopX由官方指南三圖建卡，其宣傳影片不作實機證據。另4則工程/教學/OCR素材無產品操作流程不收錄。未修改Kubai/Juice；歷史pending本次未重試。"
+    },
+    {
+      "date": "2026-12-07",
+      "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+      "archive_files_hashed": 128,
+      "new_files": [
+        "X-2026-12-07.md"
+      ],
+      "changed_files": [],
+      "deleted_files": [],
+      "new_status_ids": [
+        "2010751592346030461",
+        "2129758544127738081",
+        "2129757716310892926",
+        "2129777767105618183",
+        "2129492592379453764",
+        "2129151461267562726",
+        "2129539097207394742",
+        "2129560642000720222",
+        "2129430645055353257",
+        "2129514987857281113",
+        "2129547055110754653",
+        "2129450720747466978"
+      ],
+      "posts_screened": 12,
+      "design_candidates": 5,
+      "cards_created": 4,
+      "cards_merged": 0,
+      "not_selected": 7,
+      "pending_verification": 1,
+      "reserved_k_ids_overlap": [],
+      "original_context_ids": [
+        "2129174397495747053"
+      ],
+      "basis": "原文初篩與五則設計候選分開；四張新卡實看影片／GIF各四張取樣，保留12張裁圖；Dinggao文章轉登入保留pending。未修改既有卡、K兩帳或patterns。"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-06T17:06:56.913340+00:00",
+  "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 153,
+    "case_count": 155,
     "series_cards": 28,
-    "other_cards": 125,
+    "other_cards": 127,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -81,14 +81,14 @@
     },
     "note": "999 is the series name, not a claim that 999 posts have been published.",
     "last_check": {
-      "checked_at_utc": "2026-12-06T17:06:56.913340+00:00",
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
       "official_mapping_url": "https://vibedesign.tips/",
       "maximum_explicit_issue": "028",
       "scope": "Current official index only; does not prove no higher issue elsewhere"
     }
   },
   "media": {
-    "images": 785,
+    "images": 789,
     "videos": 58,
     "retained": "Historical source videos plus sampled frames; episodes 017/018 and carousel variants retain selected frames only."
   },
@@ -4211,16 +4211,143 @@
         "duange-ai-island-character-navigation"
       ],
       "checked_at_utc": "2026-12-06T17:06:56.913340+00:00"
+    },
+    "2129825786463133802": {
+      "decision": "collected_or_merged",
+      "reason": "九項App圖標審稿方法；一張實看拼貼，作者建議與觀察分開，不採信200%或點擊效果。",
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+      "source": "https://x.com/Kubai087/status/2129825786463133802",
+      "author": "Kubai087",
+      "published_at": "2026-12-07T06:30:12+00:00",
+      "verification": "official_SSR_full_text; source media inspected where relevant",
+      "cards": [
+        "kubai-app-icon-composition-review"
+      ]
+    },
+    "2129910716257951820": {
+      "decision": "supporting_reference",
+      "reason": "補充品牌感受與六觸點檢查；拼貼不代表六處實際應用，合併圖標審稿卡，不另建卡。",
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+      "source": "https://x.com/Kubai087/status/2129910716257951820",
+      "author": "Kubai087",
+      "published_at": "2026-12-07T12:07:41+00:00",
+      "verification": "official_SSR_full_text; source media inspected where relevant",
+      "cards": [
+        "kubai-app-icon-composition-review"
+      ],
+      "canonical_id": "2129908795404939562"
+    },
+    "2129908795404939562": {
+      "decision": "supporting_reference",
+      "reason": "補充品牌感受與六觸點檢查；拼貼不代表六處實際應用，合併圖標審稿卡，不另建卡。",
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+      "source": "https://x.com/yahyavision/status/2129908795404939562",
+      "author": "yahyavision",
+      "published_at": "2026-12-07T12:00:03+00:00",
+      "verification": "official_SSR_full_text; source media inspected where relevant",
+      "cards": [
+        "kubai-app-icon-composition-review"
+      ]
+    },
+    "2129895473175724541": {
+      "decision": "not_selected",
+      "reason": "Hugeicons套件公告單張海報已實看；僅局部圖庫預覽，無可讀分類或操作對照，不依60k／10風格／59分類等宣稱建介面卡。",
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+      "source": "https://x.com/Kubai087/status/2129895473175724541",
+      "author": "Kubai087",
+      "published_at": "2026-12-07T11:07:07+00:00",
+      "verification": "official_SSR_full_text; source media inspected where relevant",
+      "canonical_id": "2129853412221288632"
+    },
+    "2129853412221288632": {
+      "decision": "not_selected",
+      "reason": "Hugeicons套件公告單張海報已實看；僅局部圖庫預覽，無可讀分類或操作對照，不依60k／10風格／59分類等宣稱建介面卡。",
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+      "source": "https://x.com/huge_icons/status/2129853412221288632",
+      "author": "huge_icons",
+      "published_at": "2026-12-07T08:19:58+00:00",
+      "verification": "official_SSR_full_text; source media inspected where relevant"
+    },
+    "2129969807521149350": {
+      "decision": "not_selected",
+      "reason": "設計判斷及跨畫面影響的概括觀點，沒有可操作方法或具體介面例子。",
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+      "source": "https://x.com/Kubai087/status/2129969807521149350",
+      "author": "Kubai087",
+      "published_at": "2026-12-07T16:02:29+00:00",
+      "verification": "official_SSR_full_text; source media inspected where relevant"
+    },
+    "2129957299426934848": {
+      "decision": "not_selected",
+      "reason": "設計判斷及跨畫面影響的概括觀點，沒有可操作方法或具體介面例子。",
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+      "source": "https://x.com/DannPetty/status/2129957299426934848",
+      "author": "DannPetty",
+      "published_at": "2026-12-07T15:12:47+00:00",
+      "verification": "official_SSR_full_text; source media inspected where relevant"
+    },
+    "2129847494255476982": {
+      "source": "https://x.com/ianneo_ai/status/2129847494255476982",
+      "author": "ianneo_ai",
+      "published_at": "2026-12-07T07:56:27+00:00",
+      "decision": "collected_or_merged",
+      "cards": [
+        "ian-letter-spacing-comparison"
+      ],
+      "reason": "原始影片提供固定卡片的預設／調整字距切換；建立聚焦字距比較的概念卡。",
+      "canonical_id": "2129847494255476982",
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00"
+    },
+    "2129851576680673733": {
+      "source": "https://x.com/Kubai087/status/2129851576680673733",
+      "author": "Kubai087",
+      "published_at": "2026-12-07T08:12:41+00:00",
+      "decision": "collected_or_merged",
+      "cards": [
+        "ian-letter-spacing-comparison"
+      ],
+      "reason": "轉貼Ian同一影片，合併原始卡，沒有新增方法。",
+      "canonical_id": "2129847494255476982",
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00"
+    },
+    "2117782337698324846": {
+      "decision": "supporting_reference",
+      "source": "https://x.com/Kubai087/status/2117782337698324846",
+      "author": "Kubai087",
+      "published_at": "2026-11-04T00:53:50+00:00",
+      "cards": [
+        "kubai-999-010-liquid-glass"
+      ],
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+      "verification": "official_full_NoteTweet; direct_same_author_reply_verified; no_new_visual_or_runtime_test",
+      "reply_to": "2117782193108082923",
+      "text_chars": 6972,
+      "evidence": "cases/kubai-999-010-liquid-glass/evidence-2026-12-07.json"
+    },
+    "2118508837796037053": {
+      "decision": "supporting_reference",
+      "source": "https://x.com/Kubai087/status/2118508837796037053",
+      "author": "Kubai087",
+      "published_at": "2026-11-06T01:00:41+00:00",
+      "cards": [
+        "kubai-999-012-message-bubble"
+      ],
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+      "verification": "official_full_NoteTweet; direct_same_author_reply_verified; no_new_visual_or_runtime_test",
+      "reply_to": "2118508433704169726",
+      "text_chars": 16523,
+      "evidence": "cases/kubai-999-012-message-bubble/evidence-2026-12-07.json"
     }
   },
   "public_profile_snapshot_ids": [
     "2117840330712334480",
-    "2129589744019619864",
-    "2129542699179204938",
-    "2129523986715512867",
-    "2129494935221293149",
-    "2129428932646879475",
-    "2128907172826288167"
+    "2129969807521149350",
+    "2129957299426934848",
+    "2129910716257951820",
+    "2129908795404939562",
+    "2129895473175724541",
+    "2129853412221288632",
+    "2129825786463133802"
   ],
   "repost_aliases": {
     "2120215002594587073": {
@@ -4523,6 +4650,10 @@
     "2128909601357836447": {
       "original_id": "2128847374390894713",
       "original_author": "VigoCreativeAI"
+    },
+    "2129851576680673733": {
+      "original_id": "2129847494255476982",
+      "original_author": "ianneo_ai"
     }
   },
   "author_prompt_replies": {
@@ -4568,6 +4699,12 @@
     ],
     "021": [
       "2123580564272034300"
+    ],
+    "010": [
+      "2117782337698324846"
+    ],
+    "012": [
+      "2118508837796037053"
     ]
   },
   "open_card_gaps": {
@@ -4639,10 +4776,10 @@
       "verification: 原帖全文已恢復；未操作翻頁、中斷、鍵盤、觸控或測效能，舊證據未記媒體ID故未確認與當前素材同ID"
     ],
     "kubai-999-010-liquid-glass": [
-      "prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt"
+      "verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看"
     ],
     "kubai-999-012-message-bubble": [
-      "prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt"
+      "verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看"
     ],
     "kubai-999-015-continuity": [
       "Dec2 延伸文章：ZacharyZhang長文僅取得title／preview；官方article單次嘗試轉登入導引，未取得完整正文與文章內媒體"
@@ -4905,6 +5042,14 @@
     "duange-ai-island-character-navigation": [
       "deployment: 作者稱已部署；官網 HTTPS 查核因主機名稱憑證不符而失敗，未獨立確認當前可用性",
       "runtime: 僅核對官方原文及影片取樣；未確認各角色對應目的地、實際連結、鍵盤焦點、觸控或減少動態行為"
+    ],
+    "kubai-app-icon-composition-review": [
+      "attribution: 原帖附圖未逐張列出圖標作者、版本或再使用授權，不視為全由發文者設計",
+      "verification: 未取得分層原檔、操作 Icon Composer 或測試小尺寸辨識、外觀模式與點擊成效"
+    ],
+    "ian-letter-spacing-comparison": [
+      "implementation: 未取得可操作示範或樣式檔，無法驗證字體與實際套用值",
+      "validation: 未提供閱讀速度或可及性測試"
     ]
   },
   "next_run": [
@@ -4930,7 +5075,7 @@
       "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
     }
   },
-  "latest_discovery_index_total": 302,
+  "latest_discovery_index_total": 307,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -5084,12 +5229,14 @@
     "ian-flight-companion-visual-iteration",
     "airband-menubar-audio-state",
     "juice-prompt-starters-loading",
-    "duange-ai-island-character-navigation"
+    "duange-ai-island-character-navigation",
+    "kubai-app-icon-composition-review",
+    "ian-letter-spacing-comparison"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-06T17:06:56.913340+00:00",
+    "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
     "status": "success_recent_sample_only",
-    "details": "Official profile 7 Tweet objects; latest discovery first12 articles; no complete timeline traversal"
+    "details": "8 Tweet objects in official profile; first12discoveryarticles 8known4unknown; complete timeline not traversed"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -5130,6 +5277,18 @@
       "checked_at_utc": "2026-12-06T17:06:56.913340+00:00",
       "result": "full_official_NoteTweet_recovered",
       "text_chars": 1377,
+      "new_visual_inspection": false
+    },
+    "010_latest_retry": {
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+      "result": "full_official_direct_author_Prompt_recovered",
+      "text_chars": 6972,
+      "new_visual_inspection": false
+    },
+    "012_latest_retry": {
+      "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+      "result": "full_official_direct_author_Prompt_recovered",
+      "text_chars": 16523,
       "new_visual_inspection": false
     }
   },
@@ -5187,15 +5346,15 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-06T17:06:56.913340+00:00",
-    "method": "official profile/status SSR, direct-author release reply, public website, inspected media; bounded historical017/Lumno",
-    "status": "recent_sources_checked; one_primary_text_gap_recovered",
+    "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+    "method": "official profile/status SSR, visually inspected source media, Apple public documentation; bounded historical010/012",
+    "status": "recent_sources_checked; two_primary_Prompt_gaps_recovered",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 163,
-    "collected_or_merged": 271,
-    "supporting_reference": 21,
+    "not_selected": 167,
+    "collected_or_merged": 274,
+    "supporting_reference": 25,
     "edit_history_alias": 2,
     "merged_update": 6,
     "collected_partial": 1,
@@ -5618,5 +5777,195 @@
     "coverage_limit": "Bounded latest sample only; does not establish full account/history coverage or total remaining posts.",
     "checked_at_utc": "2026-12-06T17:06:56.913340+00:00",
     "previous_total": 299
+  },
+  "discovery_index_audit_2026_12_07": {
+    "checked_at_utc": "2026-12-07T17:08:30.966549+00:00",
+    "index_advertised_total": 307,
+    "previous_total": 302,
+    "first_unique_items_checked": 12,
+    "unknown_ids_at_audit": 4,
+    "source_items": [
+      {
+        "position": 1,
+        "article_url": "https://tech.sinsc.com/items/mmm0j81xtknken8dqzarg3u3r",
+        "discovery_date": "2026-12-07T12:50:25.660Z",
+        "title": "设计师谈 AI 生成 icon 工作流：kubai icons 开源项目与 Hugeicons 的启发",
+        "canonical_ids": [
+          "2129895473175724541"
+        ],
+        "ledger_matches": {
+          "2129895473175724541": false
+        },
+        "decision": "not_selected",
+        "official_verification": {
+          "status": "verified_official_x_ssr",
+          "author": "Kubai087",
+          "created_at_utc": "2026-12-07T11:07:07+00:00",
+          "evidence_file": "/tmp/qiuge-dec07/2129895473175724541.json"
+        }
+      },
+      {
+        "position": 2,
+        "article_url": "https://tech.sinsc.com/items/r9jkm1idohlzjnhe082bco26w",
+        "discovery_date": "2026-12-07T12:50:25.635Z",
+        "title": "品牌不只是 logo：6 个用户真正看见你的视觉触点",
+        "canonical_ids": [
+          "2129910716257951820"
+        ],
+        "ledger_matches": {
+          "2129910716257951820": false
+        },
+        "decision": "collected_or_merged",
+        "official_verification": {
+          "status": "verified_official_x_ssr",
+          "author": "Kubai087",
+          "created_at_utc": "2026-12-07T12:07:41+00:00",
+          "evidence_file": "/tmp/qiuge-dec07/2129910716257951820.json"
+        }
+      },
+      {
+        "position": 3,
+        "article_url": "https://tech.sinsc.com/items/ziirz77ka1pwd9en6nl4up0j2",
+        "discovery_date": "2026-12-07T09:40:34.019Z",
+        "title": "一个容易被忽略的字体细节：字距",
+        "canonical_ids": [
+          "2129851576680673733"
+        ],
+        "ledger_matches": {
+          "2129851576680673733": false
+        },
+        "decision": "collected_or_merged",
+        "official_verification": {
+          "status": "verified_official_x_ssr",
+          "author": "Kubai087",
+          "created_at_utc": "2026-12-07T08:12:41+00:00",
+          "evidence_file": "/tmp/qiuge-dec07/2129851576680673733.json"
+        }
+      },
+      {
+        "position": 4,
+        "article_url": "https://tech.sinsc.com/items/yv4uj0bxob2v1lxhtwy3e1hbp",
+        "discovery_date": "2026-12-07T06:31:24.417Z",
+        "title": "设计师总结 App 图标设计的 9 个常见误区，并推荐用 Apple 的 icon composer 提升质感",
+        "canonical_ids": [
+          "2129825786463133802"
+        ],
+        "ledger_matches": {
+          "2129825786463133802": false
+        },
+        "decision": "collected_or_merged",
+        "official_verification": {
+          "status": "verified_official_x_ssr",
+          "author": "Kubai087",
+          "created_at_utc": "2026-12-07T06:30:12+00:00",
+          "evidence_file": "/tmp/qiuge-dec07/2129825786463133802.json"
+        }
+      },
+      {
+        "position": 5,
+        "article_url": "https://tech.sinsc.com/items/eo55j7nm2l6rbody2gizt34y2",
+        "discovery_date": "2026-12-06T17:53:29.014Z",
+        "title": "设计工具领域还有哪些未被满足的需求？Kubai 征集新产品创意",
+        "canonical_ids": [
+          "2129589744019619864"
+        ],
+        "ledger_matches": {
+          "2129589744019619864": true
+        },
+        "decision": "not_selected"
+      },
+      {
+        "position": 6,
+        "article_url": "https://tech.sinsc.com/items/qjuvfzt9kgdfzygmdcx7xmo7v",
+        "discovery_date": "2026-12-06T14:45:16.690Z",
+        "title": "Kubai Icons 线性图标库获设计者推荐",
+        "canonical_ids": [
+          "2129542699179204938"
+        ],
+        "ledger_matches": {
+          "2129542699179204938": true
+        },
+        "decision": "collected_or_merged"
+      },
+      {
+        "position": 7,
+        "article_url": "https://tech.sinsc.com/items/ffhp2cday2geo9kfjwhbzxvw8",
+        "discovery_date": "2026-12-06T05:18:26.891Z",
+        "title": "程序员“端哥”改版个人内容/工具集合站：游戏化首屏把入口变成卡牌角色",
+        "canonical_ids": [
+          "2129421770612695244"
+        ],
+        "ledger_matches": {
+          "2129421770612695244": true
+        },
+        "decision": "collected_or_merged"
+      },
+      {
+        "position": 8,
+        "article_url": "https://tech.sinsc.com/items/d3jh3dvvadt5mvfgthhro96ji",
+        "discovery_date": "2026-12-06T05:18:26.881Z",
+        "title": "Juice-1 Oneshot 试用：设计品味模型落地页初体验",
+        "canonical_ids": [
+          "2129428932646879475"
+        ],
+        "ledger_matches": {
+          "2129428932646879475": true
+        },
+        "decision": "collected_or_merged"
+      },
+      {
+        "position": 9,
+        "article_url": "https://tech.sinsc.com/items/wl6980y7gbniuaeo2sqxt869d",
+        "discovery_date": "2026-12-05T16:45:14.381Z",
+        "title": "开发者推出 Mac 小工具，解决 AirPods 开麦后音质下降的上古问题",
+        "canonical_ids": [
+          "2129211911531323743"
+        ],
+        "ledger_matches": {
+          "2129211911531323743": true
+        },
+        "decision": "collected_or_merged"
+      },
+      {
+        "position": 10,
+        "article_url": "https://tech.sinsc.com/items/mq56nfsgtitxq9cbfl9gkib84",
+        "discovery_date": "2026-12-05T16:45:14.373Z",
+        "title": "UI 风尚猜测：扁平化与拟物化轮替或源于开发成本与硬件性能",
+        "canonical_ids": [
+          "2129230571385856364"
+        ],
+        "ledger_matches": {
+          "2129230571385856364": true
+        },
+        "decision": "not_selected"
+      },
+      {
+        "position": 11,
+        "article_url": "https://tech.sinsc.com/items/butfm0oubmd50jpim09vsu0ug",
+        "discovery_date": "2026-12-05T13:36:13.181Z",
+        "title": "Kubai 讲解 AI 生成界面的浮层避让细节，考虑开源相关 Prompt/Skill",
+        "canonical_ids": [
+          "2129181447223460030"
+        ],
+        "ledger_matches": {
+          "2129181447223460030": true
+        },
+        "decision": "supporting_existing"
+      },
+      {
+        "position": 12,
+        "article_url": "https://tech.sinsc.com/items/b3pgkfbrg5up9fgq17k1ni3y2",
+        "discovery_date": "2026-12-05T07:19:13.904Z",
+        "title": "做设计与做自媒体的路径相悖：AI 时代的创作幻灭思辨",
+        "canonical_ids": [
+          "2129100161754558595"
+        ],
+        "ledger_matches": {
+          "2129100161754558595": true
+        },
+        "decision": "not_selected"
+      }
+    ],
+    "scope": "First12only; ingestiondatesnotpublicationdates; incompletefullhistory"
   }
 }

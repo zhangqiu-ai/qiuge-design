@@ -1,0 +1,71 @@
+{
+  "checked_at_utc": "2026-12-07T17:06:44.180980+00:00",
+  "discovery_url": "https://x.com/op7418/status/2129777767105618183",
+  "published_at": "2026-12-07T03:19:23+00:00",
+  "media": {
+    "type": "video",
+    "attempts": [
+      {
+        "url": "https://video.twimg.com/amplify_video/2129777447239602176/vid/avc1/1920x1200/E3vEuN9GNOIOELrS.mp4?tag=29",
+        "error": null
+      }
+    ],
+    "duration": 36.0,
+    "viewed_sample_times_seconds": [
+      0.5,
+      11.52,
+      23.04,
+      35.4
+    ],
+    "viewed_sample_count": 4,
+    "sample_scope": "Four temporal samples inspected; not continuous playback or frame-by-frame motion verification.",
+    "post_id": "2129777767105618183",
+    "media_id": "2129777447239602176"
+  },
+  "retained_images": [
+    {
+      "file": "01-approval-focus.png",
+      "source_sample": "2129777767105618183-01.png",
+      "crop_box": [
+        80,
+        80,
+        1840,
+        1120
+      ],
+      "source_sample_sha256": "37608ebb6dd177aed31bb5fe4a2c3f014e7ae320fc7f02677d22e3f2ebc03904",
+      "sha256": "8752004152a8dec2af871c67840fbb05bff86f2ca9dedce7acf563e340d61041"
+    },
+    {
+      "file": "02-result-focus.png",
+      "source_sample": "2129777767105618183-02.png",
+      "crop_box": [
+        80,
+        80,
+        1840,
+        1120
+      ],
+      "source_sample_sha256": "4a73e212747f6ce24d8a84a0357c6f404603d6bb027434f1b731601df2a8f808",
+      "sha256": "7dd583198b104cc3f076de5b0515da074cf3390432a1287911de8ecbfce787d6"
+    },
+    {
+      "file": "03-file-focus.png",
+      "source_sample": "2129777767105618183-03.png",
+      "crop_box": [
+        80,
+        80,
+        1840,
+        1120
+      ],
+      "source_sample_sha256": "0a97c7666710ff0c3740fe67aa6939c137d9d8f3a44101eadf7bcc3f3ad8baae",
+      "sha256": "11ebbbff4349eb3273fc2356bb2ebcbdf36a60bca3a11122a7d0a559f6b36736"
+    }
+  ],
+  "privacy": "Design regions only; no account/avatar/notifications/credentials or full prompts retained.",
+  "verification_boundary": [
+    "motion: 僅實看36秒影片的四張時間取樣，未核對逐幀銜接或無縫循環",
+    "interaction: 宣傳合成畫面不證明批准、建置或檔案修改真的執行"
+  ],
+  "source_video_retained": false,
+  "full_prompts_retained": false,
+  "dedup": "Checked all cases and both Kubai ledgers by IDs and product/flow names; no same flow found. User reserved Dec7 K/quote IDs disjoint."
+}

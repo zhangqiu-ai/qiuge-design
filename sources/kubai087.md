@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **153 張卡片**：999 系列28張，其他設計參考 125 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **155 張卡片**：999 系列28張，其他設計參考 127 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-06（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-07（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -60,6 +60,8 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [App 圖標審稿：分開看品牌、構圖與外觀模式](../cases/kubai-app-icon-composition-review/case.md) | visual, accessibility |
+| [字距對照：固定卡片，分開調整大標題與小型大寫標籤](../cases/ian-letter-spacing-comparison/case.md) | visual, data-display |
 | [AI 創作島：角色卡片首屏與常規工具分類並存](../cases/duange-ai-island-character-navigation/case.md) | navigation, data-display, visual |
 | [Airband選單列工具：把總開關、裝置狀態與待機策略分層](../cases/airband-menubar-audio-state/case.md) | feedback, data-display, permissions |
 | [Juice：從任務提示到多方向成果與尺寸預覽](../cases/juice-prompt-starters-loading/case.md) | ai-chat, forms, feedback |
@@ -188,7 +190,7 @@
 
 ## 素材與待補
 
-目前保存 785 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
+目前保存 789 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
 
 當前缺漏依卡片 frontmatter 更新；原文恢復不等於互動已測。
 
@@ -213,8 +215,8 @@
 | [ASCII 與 Dither：只調圖像質感，保留登入內容](../cases/kubai-999-003-dither-ascii/case.md) | verification: 已補核官方原帖完整長文；未操作濾鏡、測效能、字體相容性或驗證原圖回退 |
 | [遞進圓角與連續曲率：先理順嵌套，再修飾輪廓](../cases/kubai-999-004-nested-continuous-corners/case.md) | compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試 |
 | [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | verification: 原帖全文已恢復；未操作翻頁、中斷、鍵盤、觸控或測效能，舊證據未記媒體ID故未確認與當前素材同ID |
-| [999 小技巧 010：分層建立液態玻璃材質](../cases/kubai-999-010-liquid-glass/case.md) | prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt |
-| [枯白 012：讓訊息材質與對話動效使用同一套語言](../cases/kubai-999-012-message-bubble/case.md) | prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt |
+| [999 小技巧 010：分層建立液態玻璃材質](../cases/kubai-999-010-liquid-glass/case.md) | verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看 |
+| [枯白 012：讓訊息材質與對話動效使用同一套語言](../cases/kubai-999-012-message-bubble/case.md) | verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看 |
 | [枯白 015：用共享元素連接操作前後的介面狀態](../cases/kubai-999-015-continuity/case.md) | Dec2 延伸文章：ZacharyZhang長文僅取得title／preview；官方article單次嘗試轉登入導引，未取得完整正文與文章內媒體 |
 | [枯白 017：依任務選 Spinner、Skeleton、Progress 與樂觀更新](../cases/kubai-999-017-waiting-states/case.md) | verification: 官方直接作者 Prompt 全文已復核；未操作等待策略、離線回退、鍵盤、讀屏或減少動態行為 |
 | [枯白 019：讓捲動進度驅動五種卡片互動](../cases/kubai-999-019-scroll-driven-cards/case.md) | runtime: 僅核對官方文字與示範影片，未操作實際捲動、回捲、手機版或 Reduce motion；未測效能；product: 作者教學示範，未確認畫面中的 lowlight.fm 為已上線產品 |
@@ -286,6 +288,8 @@
 | [Airband選單列工具：把總開關、裝置狀態與待機策略分層](../cases/airband-menubar-audio-state/case.md) | runtime: 僅官方單張截圖與文字，未安裝、切換開關、量測音質／延遲、測試裝置相容或待機行為；version: 當前公開下載與更新說明不證明截圖對應版本；未取得診斷及更新偏好設定畫面 |
 | [Juice：從任務提示到多方向成果與尺寸預覽](../cases/juice-prompt-starters-loading/case.md) | verification: 已核對公開研究預覽入口及作者試用成果影片；未操作類型按鈕、驗證生成重現性、響應式、SEO、錯誤與取消；生成頁隱私及權限文案未驗證 |
 | [AI 創作島：角色卡片首屏與常規工具分類並存](../cases/duange-ai-island-character-navigation/case.md) | deployment: 作者稱已部署；官網 HTTPS 查核因主機名稱憑證不符而失敗，未獨立確認當前可用性；runtime: 僅核對官方原文及影片取樣；未確認各角色對應目的地、實際連結、鍵盤焦點、觸控或減少動態行為 |
+| [App 圖標審稿：分開看品牌、構圖與外觀模式](../cases/kubai-app-icon-composition-review/case.md) | attribution: 原帖附圖未逐張列出圖標作者、版本或再使用授權，不視為全由發文者設計；verification: 未取得分層原檔、操作 Icon Composer 或測試小尺寸辨識、外觀模式與點擊成效 |
+| [字距對照：固定卡片，分開調整大標題與小型大寫標籤](../cases/ian-letter-spacing-comparison/case.md) | implementation: 未取得可操作示範或樣式檔，無法驗證字體與實際套用值；validation: 未提供閱讀速度或可及性測試 |
 
 ## 查找方式
 
@@ -578,3 +582,11 @@ rg -n -F '2119359092334743735' cases sources
 - Lumno SVG 取得1377字元官方全文，解除全文缺口；017的11955字元作者直接回覆為既有恢復的證據復核，不重複計算首次恢復。均沒有新增互動實測。
 - 遊戲化首屏來源核對及卡片結果見新增索引；找貓照片與一般需求徵集不收錄。
 - 正常 GET 索引302條，僅核對前12個文章連結（9已知、3新），不採信網頁工具舊快取263條；官方系列索引目前明示028，全帳戶完整覆蓋仍false、全域邊界仍null。
+
+
+## 2026-12-07：App 圖標審稿與字距來源
+
+- 新增 App 圖標審稿方法卡，原帖九項建議與圖例拼貼分開記錄；補六個品牌觸點作檢查清單。附圖未逐張列作者與版本，不採信效果百分比。
+- 字距轉發追溯原作者後收錄，按原 status ID 查重，核對結果見卡片。Hugeicons公告海報與設計判斷短評未提供足夠具體的介面做法，保留排除理由。
+- 010與012分別取得6972與16523字元的官方直接作者 Prompt，解除兩個全文缺口；未保存完整Prompt、未重新觀看既有影片或進行互動實測。
+- 索引307條，僅檢查前12篇（8已知、4新）與官方主頁樣本；官網明示系列028，不代表完整帳戶匯出，全歷史覆蓋false、邊界null保持。

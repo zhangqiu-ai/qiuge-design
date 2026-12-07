@@ -1,0 +1,75 @@
+{
+  "checked_at_utc": "2026-12-07T17:06:44.180980+00:00",
+  "discovery_url": "https://x.com/huang_chao4969/status/2129539097207394742",
+  "published_at": "2026-12-06T11:31:00+00:00",
+  "media": {
+    "type": "photo",
+    "attempts": [
+      {
+        "url": "https://pbs.twimg.com/media/HY2kWsmagAAIusp.jpg?name=orig",
+        "error": null
+      }
+    ],
+    "post_id": "2129539097207394742"
+  },
+  "retained_images": [
+    {
+      "file": "01-strategy-cards.png",
+      "source_sample": "sorter-01.png",
+      "crop_box": [
+        0,
+        0,
+        640,
+        400
+      ],
+      "source_sample_sha256": "80418560cebe93dcad5e4ff92d75789ca48a13d03021923ebecb92bdec321145",
+      "sha256": "80418560cebe93dcad5e4ff92d75789ca48a13d03021923ebecb92bdec321145"
+    },
+    {
+      "file": "02-comparison-cost.png",
+      "source_sample": "sorter-02.png",
+      "crop_box": [
+        0,
+        0,
+        640,
+        400
+      ],
+      "source_sample_sha256": "7470c34661e5b96a25523104d5c11f195ca07d1a2683aef31911012ca65823a8",
+      "sha256": "7470c34661e5b96a25523104d5c11f195ca07d1a2683aef31911012ca65823a8"
+    },
+    {
+      "file": "03-result-explanation.png",
+      "source_sample": "sorter-04.png",
+      "crop_box": [
+        0,
+        0,
+        640,
+        400
+      ],
+      "source_sample_sha256": "51a9eb0af3a4b948d2ba5e161f35366d32b0429a30a3f973e63aeb72fedde453",
+      "sha256": "51a9eb0af3a4b948d2ba5e161f35366d32b0429a30a3f973e63aeb72fedde453"
+    }
+  ],
+  "privacy": "Design regions only; no account/avatar/notifications/credentials or full prompts retained.",
+  "verification_boundary": [
+    "interaction: 僅官方README GIF四張影格取樣，未實際遊玩、驗算比較次數或驗證學習成效",
+    "version: 現行main素材與收藏帖截圖可能不同版本；不將GIF當成同一回合的完整錄影"
+  ],
+  "source_video_retained": false,
+  "full_prompts_retained": false,
+  "dedup": "Checked all cases and both Kubai ledgers by IDs and product/flow names; no same flow found. User reserved Dec7 K/quote IDs disjoint.",
+  "official_url": "https://github.com/HKUDS/Game-Anything",
+  "sample_source_url": "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/games/sorter/store/play.gif",
+  "sampled_gif_frame_indices": [
+    0,
+    13,
+    26,
+    38
+  ],
+  "retained_gif_frame_indices": [
+    0,
+    13,
+    38
+  ],
+  "readme_sha256": "4bcd0dd6fb97af77b15b5dd639fd628864a537c02049c0735243e18c631e5ff2"
+}

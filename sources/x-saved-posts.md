@@ -1,12 +1,25 @@
 # X 點讚與收藏：產品設計收錄
 
-已初篩 127 份歷史彙總、1031 個不同 status ID；台帳識別 349 則設計候選／上下文及已核對排除來源，共用來源以 status ID 查重。
+已初篩 128 份歷史彙總、1043 個不同 status ID；台帳識別 361 則設計候選／上下文及已核對排除來源，共用來源以 status ID 查重。
 
-候選處理：216 則對應 181 張卡片，111 則不收錄，22 則待核對。卡片亦可能保留缺漏，見下表。
+候選處理：220 則對應 185 張卡片，118 則不收錄，23 則待核對。卡片亦可能保留缺漏，見下表。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
 每日與枯白來源一同檢查：09:00（UTC+8）。機器追蹤與檔案 SHA-256 見 [x-saved-posts.json](x-saved-posts.json)。
+
+## 2026-12-07：saved-source 增量核對
+
+- 唯讀重算128份來源SHA-256：僅新增 `X-2026-12-07.md`，原127份未變、無刪除；12個新status ID，4則原始標記為「点赞、收藏」。live `read_thread` 核對真正automation x turn `01a24f4b-322c-7da2-9a3b-b39b79bf9b73`：12新增、likes38／bookmarks31，均跨舊邊界且未達cap；前一日臨時生成式UI問答不作擷取依據。仍不是完整帳戶匯出。
+- 新增4張卡、12張裁圖：
+  - [Codepilot 宣傳動效：用景深把注意力移到當前狀態](../cases/codepilot-promo-depth-focus/case.md)。
+  - [Paper：用任務決定電子紙頁面的資訊層級](../cases/paper-task-shaped-epaper-pages/case.md)。
+  - [Game-Anything：把排序策略、資源消耗與原因放進同一遊戲畫面](../cases/game-anything-sorting-cost-feedback/case.md)。
+  - [extract-taste 示範：把來源、設計規格與新場景放在同一畫布](../cases/extract-taste-evidence-specimen-canvas/case.md)。
+- Codepilot為宣傳景深／運鏡concept；不以批准／建置畫面當執行證據。Paper為有官方購買入口的實體product，但未驗證出貨；裁掉行程人名與命名區，未建立字幕和畫面間的生成因果。Game-Anything另讀官方README並實看sorter GIF，不以取樣聲稱同回合、演算法正確或學習有效。extract-taste另核對Ibelick原帖 `2129174397495747053` 與官方倉庫索引，未執行skill。三段影片與一段GIF各看四張取樣，沒有逐幀驗證。
+- Dinggao `2129450720747466978` 原帖只有ArticleEntity標題／預覽；直接article轉登入，保留全文與內文素材pending。其餘7則為生活反思、市場復盤、模型架構、資源清單或工程／影片工作流，未見具體產品介面，不擴展研究或建立卡片；Dan Koe長文亦未宣稱全文可讀。
+- 與全部卡片及 Kubai 兩帳查重，無同產品同流程或 ID 碰撞；Ibelick 原作 ID 另記於 Viking 來源的 canonical_source_id。歷史 pending 本次零重試，22則保留，加本日1則為23。
+- 新卡 evidence 記原始媒體 URL、取樣、裁切與 SHA；來源彙總、上游與記憶保持唯讀。原片與完整提示詞不保留；原文／素材缺口與未完成隊列留在 JSON 台帳。
 
 ## 2026-12-06：saved-source 增量核對
 
@@ -94,6 +107,10 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [Codepilot 宣傳動效：用景深把注意力移到當前狀態](../cases/codepilot-promo-depth-focus/case.md) | visual, feedback |
+| [Paper：用任務決定電子紙頁面的資訊層級](../cases/paper-task-shaped-epaper-pages/case.md) | data-display, ai-chat |
+| [Game-Anything：把排序策略、資源消耗與原因放進同一遊戲畫面](../cases/game-anything-sorting-cost-feedback/case.md) | feedback, data-display |
+| [extract-taste 示範：把來源、設計規格與新場景放在同一畫布](../cases/extract-taste-evidence-specimen-canvas/case.md) | content-editing, visual |
 | [Matteo流體訊息氣泡](../cases/matteo-fluid-expandable-message-bubbles/case.md) | visual, data-display, feedback |
 | [026浮層避讓](../cases/kubai-999-026-overlay-collision-avoidance/case.md) | navigation, feedback, accessibility |
 | [預約付款概念：在同一卡片展開排程、日期與重複設定](../cases/kubai-scheduled-payment-accordion-continuity/case.md) | forms, visual, feedback |
@@ -321,7 +338,7 @@
 | [Ramka：大圖與縮圖列共用目前圖片脈絡](../cases/ramka-lightbox-image-context/case.md) | 互動驗證：未安裝元件、測試虛擬列表規模、焦點回復、鍵盤、縮放或減少動態 |
 | [HeroUI 主題示範：以固定元件樣本對照風格與明暗](../cases/heroui-theme-shared-specimen-light-dark/case.md) | verification: 未安裝 Skill、未驗證樣式生成與可及性；僅觀察示範 |
 | [細胞結構原型：模型、細胞器說明與比較入口分區](../cases/cell-architecture-model-exploration/case.md) | accuracy: 教學精度未核驗，作者亦明說僅前兩個模型完成 |
-| [999 小技巧 010：分層建立液態玻璃材質](../cases/kubai-999-010-liquid-glass/case.md) | prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt |
+| [999 小技巧 010：分層建立液態玻璃材質](../cases/kubai-999-010-liquid-glass/case.md) | verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看 |
 | [Mika：把技能整理、學會確認與記憶開關分開](../cases/mika-learning-feedback-memory-controls/case.md) | media: 同帖兩張靜態宣傳圖回應403，未保留；六段影片已各檢視四張取樣；runtime: 未驗證實機操作、記憶權限與資料刪除 |
 | [Forma 展示：語意選擇器、模型與匯出結果對照](../cases/forma-semantic-selector-model-preview/case.md) | runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
 | [Agent 通知需求：依嚴重程度升級觸達方式](../cases/agent-notification-severity-routing/case.md) | images: 原帖沒有附帶介面圖片或影片，本文保留文字方法或需求觀察 |
@@ -330,7 +347,7 @@
 | [Lumina 概念：用模式切換與剖面滑桿探索生物構造](../cases/lumina-creature-anatomy-cross-section/case.md) | accuracy: 生成的幻想生物未經解剖或教材精度核驗 |
 | [稜鏡式顏色選擇器：讓操作幾何、色碼與數值同步](../cases/prism-color-picker-variants/case.md) | 互動驗證：僅核對三段公開示範，未操作元件、測試鍵盤或核對光學模型；未確認正式發布 |
 | [Hindsight 更新展示：以章節進度串接功能示例](../cases/hindsight-release-chapter-visual-examples/case.md) | runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
-| [枯白 012：讓訊息材質與對話動效使用同一套語言](../cases/kubai-999-012-message-bubble/case.md) | prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt |
+| [枯白 012：讓訊息材質與對話動效使用同一套語言](../cases/kubai-999-012-message-bubble/case.md) | verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看 |
 | [Webcam 滑翔示範：把身體輸入映射到場景中的飛行方向](../cases/webcam-glider-body-input-feedback/case.md) | 互動驗證：未實際測試姿勢控制、延遲或替代輸入 |
 | [麥田：把單期表現、平台趨勢與發布日曆分層呈現](../cases/maitian-cross-platform-dashboard-calendar/case.md) | media: 原始高畫質影片下載不完整，改用官方 606×360 版本；裁圖小字辨識有限；verification: 未安裝麥田或發布助手，未驗證平台資料、轉化計算與實際發布行為 |
 | [ChunUI：用元件示例與能力表交代主題和狀態](../cases/chunui-component-demo-catalog/case.md) | device: 未安裝 Demo 或驗證真機及訂閱流程 |
@@ -370,8 +387,14 @@
 | [Juice：從任務提示到多方向成果與尺寸預覽](../cases/juice-prompt-starters-loading/case.md) | verification: 已核對公開研究預覽入口及作者試用成果影片；未操作類型按鈕、驗證生成重現性、響應式、SEO、錯誤與取消；生成頁隱私及權限文案未驗證 |
 | [LoopX：把跨 Goal 注意事項、任務與執行診斷分層](../cases/loopx-global-attention-goal-task-context/case.md) | interaction: 未安裝或操作產品，未驗證任務轉移、批准、通知送達與執行恢復；version: 官方現行指南圖未標示拍攝版本，不推定與收藏帖當時介面完全相同 |
 | [枯白 017：依任務選 Spinner、Skeleton、Progress 與樂觀更新](../cases/kubai-999-017-waiting-states/case.md) | verification: 官方直接作者 Prompt 全文已復核；未操作等待策略、離線回退、鍵盤、讀屏或減少動態行為 |
+| [Codepilot 宣傳動效：用景深把注意力移到當前狀態](../cases/codepilot-promo-depth-focus/case.md) | motion: 僅實看36秒影片的四張時間取樣，未核對逐幀銜接或無縫循環；interaction: 宣傳合成畫面不證明批准、建置或檔案修改真的執行 |
+| [Paper：用任務決定電子紙頁面的資訊層級](../cases/paper-task-shaped-epaper-pages/case.md) | interaction: 未操作實體裝置、語音生成或MCP連線；僅宣傳影片四張取樣與官網；availability: 官網提供購買與未來出貨文案，未驗證實際出貨或硬體刷新表現 |
+| [Game-Anything：把排序策略、資源消耗與原因放進同一遊戲畫面](../cases/game-anything-sorting-cost-feedback/case.md) | interaction: 僅官方README GIF四張影格取樣，未實際遊玩、驗算比較次數或驗證學習成效；version: 現行main素材與收藏帖截圖可能不同版本；不將GIF當成同一回合的完整錄影 |
+| [extract-taste 示範：把來源、設計規格與新場景放在同一畫布](../cases/extract-taste-evidence-specimen-canvas/case.md) | interaction: 僅作者14.805秒示範四張取樣，未執行skill或驗證畫布元件互動；motion: 畫布標註幀率與剪接節奏不等於本次量測，未逐幀驗證還原精度 |
 
 ## 待核對來源
+
+- [Dinggao 原帖](https://x.com/VaneAILab/status/2129450720747466978)：文章入口轉登入；全文與內文素材待補，未用彙總摘要建立卡片。
 
 | 原帖 | 來源彙總 | 原因 |
 | --- | --- | --- |

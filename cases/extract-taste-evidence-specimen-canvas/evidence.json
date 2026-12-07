@@ -1,0 +1,79 @@
+{
+  "checked_at_utc": "2026-12-07T17:06:44.180980+00:00",
+  "discovery_url": "https://x.com/vikingmute/status/2129547055110754653",
+  "published_at": "2026-12-05T11:21:49+00:00",
+  "media": {
+    "type": "video",
+    "attempts": [
+      {
+        "url": "https://video.twimg.com/amplify_video/2129174112056606720/vid/avc1/1920x1080/N0mebPCD10FE7BnP.mp4?tag=29",
+        "error": null
+      }
+    ],
+    "duration": 14.805,
+    "viewed_sample_times_seconds": [
+      0.5,
+      4.7376,
+      9.4752,
+      14.205
+    ],
+    "viewed_sample_count": 4,
+    "sample_scope": "Four temporal samples inspected; not continuous playback or frame-by-frame motion verification.",
+    "discovery_status_id": "2129547055110754653",
+    "post_id": "2129174397495747053",
+    "media_id": "2129174112056606720"
+  },
+  "retained_images": [
+    {
+      "file": "01-source-palette-type.png",
+      "source_sample": "2129547055110754653-04.png",
+      "crop_box": [
+        310,
+        105,
+        1400,
+        570
+      ],
+      "source_sample_sha256": "654c26d2fbfa0030e0d2d81efe125b3faa74dc4f39de238d06d8ffa600cffadf",
+      "sha256": "522802193368a73f52c47fd6b46dd32435c63f2df3aa52ffa9968f6a1f0e6b05"
+    },
+    {
+      "file": "02-signature-detail.png",
+      "source_sample": "2129547055110754653-03.png",
+      "crop_box": [
+        365,
+        190,
+        1470,
+        880
+      ],
+      "source_sample_sha256": "35f538001bfdbcb1e99c78cf26223c74519f456ed0689c212abcb481887d8867",
+      "sha256": "02888dcc2486a3b14b10813061d93d9a907840d5c292057759b9e6f5bea774c8"
+    },
+    {
+      "file": "03-transfer-application.png",
+      "source_sample": "2129547055110754653-04.png",
+      "crop_box": [
+        315,
+        860,
+        610,
+        1045
+      ],
+      "source_sample_sha256": "654c26d2fbfa0030e0d2d81efe125b3faa74dc4f39de238d06d8ffa600cffadf",
+      "sha256": "66b108d5feffc7ce9b18551baea545cbf8cf556cdda783072b65ce1921a7adfc"
+    }
+  ],
+  "privacy": "Design regions only; no account/avatar/notifications/credentials or full prompts retained.",
+  "verification_boundary": [
+    "interaction: 僅作者14.805秒示範四張取樣，未執行skill或驗證畫布元件互動",
+    "motion: 畫布標註幀率與剪接節奏不等於本次量測，未逐幀驗證還原精度"
+  ],
+  "source_video_retained": false,
+  "full_prompts_retained": false,
+  "dedup": "Checked all cases and both Kubai ledgers by IDs and product/flow names; no same flow found. User reserved Dec7 K/quote IDs disjoint.",
+  "original_url": "https://x.com/Ibelick/status/2129174397495747053",
+  "official_index_url": "https://github.com/ibelick/skills",
+  "original_post_verified_separately": true,
+  "discovery_published_at": "2026-12-06T12:02:37+00:00",
+  "canonical_url": "https://x.com/Ibelick/status/2129174397495747053",
+  "canonical_source_id": "2129174397495747053",
+  "quote_relationship": "Viking quoted_tweet_results.result.rest_id points to 2129174397495747053; original video media identifier2129174112056606720 matches"
+}

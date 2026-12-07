@@ -1,0 +1,73 @@
+{
+  "checked_at_utc": "2026-12-07T17:06:44.180980+00:00",
+  "discovery_url": "https://x.com/taziku_co/status/2129151461267562726",
+  "published_at": "2026-12-05T09:50:40+00:00",
+  "media": {
+    "type": "video",
+    "attempts": [
+      {
+        "url": "https://video.twimg.com/amplify_video/2128855197715935232/vid/avc1/1920x1080/3OZYKwMpHY62231r.mp4?tag=29",
+        "error": null
+      }
+    ],
+    "duration": 27.413,
+    "viewed_sample_times_seconds": [
+      0.5,
+      8.77216,
+      17.54432,
+      26.813
+    ],
+    "viewed_sample_count": 4,
+    "sample_scope": "Four temporal samples inspected; not continuous playback or frame-by-frame motion verification.",
+    "post_id": "2129151461267562726",
+    "media_id": "2128855197715935232"
+  },
+  "retained_images": [
+    {
+      "file": "01-weather.png",
+      "source_sample": "2129151461267562726-01.png",
+      "crop_box": [
+        690,
+        400,
+        1230,
+        635
+      ],
+      "source_sample_sha256": "19135363bde2330173ee9e467d5bfe62f7eec63cdd4bdc162b5eaf8d1d0eb95c",
+      "sha256": "8d430e13b48009e1d3259fabd7021d92c71f3e5f9edbf485c40c5f539d2109ce"
+    },
+    {
+      "file": "02-current-task.png",
+      "source_sample": "2129151461267562726-02.png",
+      "crop_box": [
+        690,
+        455,
+        940,
+        705
+      ],
+      "source_sample_sha256": "5e4c12c12fe21e1935bc4d6c23cd606e3ca2b62a1d409392bba46a489c3f5604",
+      "sha256": "1ba744ded2204b3a6b689c6152037af432f44b9f6e30552d5145fa55653ace00"
+    },
+    {
+      "file": "03-language-page.png",
+      "source_sample": "2129151461267562726-04.png",
+      "crop_box": [
+        630,
+        315,
+        1160,
+        665
+      ],
+      "source_sample_sha256": "4ebe0a4998b071e889e295c36d74870d908f9f6dfccdfb5cd250fcff7d4f0004",
+      "sha256": "5e5d9d09c731a95abf5b668f63865db31ca5e2e134fbad6eb1b83b8661f18c9d"
+    }
+  ],
+  "privacy": "Design regions only; no account/avatar/notifications/credentials. Paper schedule right column with personal names and weather named-footer removed. No full prompts retained.",
+  "verification_boundary": [
+    "interaction: 未操作實體裝置、語音生成或MCP連線；僅宣傳影片四張取樣與官網",
+    "availability: 官網提供購買與未來出貨文案，未驗證實際出貨或硬體刷新表現"
+  ],
+  "source_video_retained": false,
+  "full_prompts_retained": false,
+  "dedup": "Checked all cases and both Kubai ledgers by IDs and product/flow names; no same flow found. User reserved Dec7 K/quote IDs disjoint.",
+  "official_url": "https://www.autonomous.ai/paper",
+  "official_page_sha256": "94fca1bb95fbed0c76b79292cb7569e59cdb1ded78b738d6ba4bbda2bd05673c"
+}

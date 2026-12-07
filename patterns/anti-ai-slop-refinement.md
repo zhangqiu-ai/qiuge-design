@@ -1,8 +1,8 @@
 ---
 title: 減少 AI Slop 感：先收斂系統與結構，再做視覺減法
 tags: [visual, content-editing, data-display]
-cards: 20
-date: 2026-12-04
+cards: 23
+date: 2026-12-07
 ---
 
 ## 問題
@@ -28,6 +28,10 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 
 [航班伴侶](../cases/ian-flight-companion-visual-iteration/case.md)先固定模擬資料比較三版構圖，再以局部紅框指定修正，最後把選定風格延伸到航路與客艙；這是概念稿與作者文章，不代表動效或航務資料已驗證。
 
+[字距對照](../cases/ian-letter-spacing-comparison/case.md)固定同一卡片、內容和正文，比較大標題收緊與小型大寫標籤放鬆。這是 concept 教學片，數值及紅色標註不是已核對的 CSS；移植時先固定字體再試值，不能把負字距套用到所有文字。
+
+[extract-taste 示範](../cases/extract-taste-evidence-specimen-canvas/case.md)將來源接觸表、色板、字級、辨識細節與轉用樣例並列，補充把視覺規則變成可檢查對照的方式；concept 片段，不證明擷取或生成精度，也不作他人品牌的再使用授權。
+
 ## 變體
 
 | 情境 | 做法 | 例子卡片 |
@@ -45,13 +49,15 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 
 ## 反例與邊界
 
+- **減法不能變成圖標必須扁平的規則。** [App 圖標審稿](../cases/kubai-app-icon-composition-review/case.md)把主體、細節量、偏角裁切、陰影色相與外觀模式分開比較；參考拼貼同時含角色、抽象與擬物形式。這是 concept 方法卡，作者建議與靜態例圖不證明辨識或點擊成效，也沒有逐張作者／版本資訊。
+
 - **刪多少，各卡說法不一**：layout-before-helper-copy 主張先把提示全部刪掉；agent-ui-copy-essential-information 則把權限、付款、刪除與錯誤恢復說明排除在外；kubai-anti-slop-review 明確反對把清單當成禁用表，只刪「確認無助理解」的裝飾。kev-type-spacing-design-baselines 也提醒，刪標籤前要確認它不是必要的狀態資訊。
 - **收進 tooltip 的代價**：kubai-anti-slop-product-directives 本身就指出，tooltip 會降低觸控與鍵盤使用者的可發現性，關鍵資訊不能只放在 hover 裡。
 - **數值不一致**：間距起點，kubai-anti-slop-product-directives 用 4 的倍數，ui-visual-refinement-sequence 用 8 的倍數；字級 12／14／16px 與字重 400／500 都只是作者示例。kubai-anti-slop-product-directives 也提到，密集資料介面可能需要 2px 級的微調。
 - **系統的完整度**：kubai-layered-design-system 的作者說完整系統不是必要前提；kubai-anti-slop-product-directives 認為一次性原型先建 token 未必划算。
 - **減色不能減掉語義**：ember-dashboard-visual-subtraction 與 component-theme-propagation-review 都提醒，警示、成功與資料系列的顏色不應一律淡化或換成品牌色。
 - **不適合的情境**：品牌官網與敘事型頁面需要的文案量和表現力，與文案減法相反（kubai-anti-slop-product-directives）。不要拿這套流程硬套「高級風」（ui-visual-refinement-sequence）。
-- **證據強度**：20 張卡中 astryx-theme-component-contract、Ian 詞彙對照與 Chrome 擴充管理列表為 `kind: product`；分別未驗證元件可及性、詞彙示範互動及實際列表操作；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）。
+- **證據強度**：23 張卡中 astryx-theme-component-contract、Ian 詞彙對照與 Chrome 擴充管理列表為 `kind: product`；分別未驗證元件可及性、詞彙示範互動及實際列表操作；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）。
 
 - **比較頁不等於效果驗收**：[Ian 詞彙對照](../cases/ian-design-terminology-comparison/case.md) 的大彩色標籤、錯位按鈕可能是刻意保留的反例；不能因詞條建議減法就把示範目前狀態寫成改善結果。必要狀態仍需文字，密鑰遮罩也不代替存取控制；卡片為 product、公開部署不代表已操作儲存與複製。
 
@@ -97,3 +103,9 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - [ian-interactive-table-demo](../cases/ian-interactive-table-demo/case.md)：固定訂單資料比較篩選與操作配置，就地註解解釋當前規範；concept，未取得可執行Demo或規範原始出處。
 
 - [ian-flight-companion-visual-iteration](../cases/ian-flight-companion-visual-iteration/case.md)：固定資料比較構圖、局部紅框修正並擴展場景；concept，兩張文內圖403、動效未驗證。
+
+- [kubai-app-icon-composition-review](../cases/kubai-app-icon-composition-review/case.md)：把品牌、構圖與外觀模式分開審查；concept 方法卡，避免將裝飾減法泛化成所有圖標都應扁平，作者／版本與實測邊界見卡片。
+
+- [ian-letter-spacing-comparison](../cases/ian-letter-spacing-comparison/case.md)：固定卡片比較標題與小型大寫標籤字距；concept，無可操作示範與CSS，紅標位置存在歧義，未測閱讀成效。
+
+- [extract-taste-evidence-specimen-canvas](../cases/extract-taste-evidence-specimen-canvas/case.md)：來源、風格規格與新場景對照；concept，未執行skill或驗證還原精度。

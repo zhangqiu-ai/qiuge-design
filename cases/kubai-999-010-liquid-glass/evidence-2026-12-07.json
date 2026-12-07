@@ -1,0 +1,57 @@
+{
+  "checked_at_utc": "2026-12-07T17:03:41.122484+00:00",
+  "request": {
+    "requested_rest_id": "2117782193108082923",
+    "url": "https://x.com/Kubai087/status/2117782193108082923",
+    "checked_at_utc": "2026-12-07T17:03:41.122484+00:00",
+    "attempts": 1,
+    "method": "public GET, no cookies, no redirects, no retry",
+    "http_status": 200,
+    "response_sha256": "9339692c5ad05224318de2c5de2b5ad793c0e4e932e666e68fbba79382915f43",
+    "response_bytes": 147690,
+    "response_path": "/tmp/dec07-history/2117782193108082923.html"
+  },
+  "main_post": {
+    "sourceID": "2117782193108082923",
+    "author": "Kubai087",
+    "author_rest_id": "703796597335822336",
+    "published_at_utc": "2026-11-04T00:53:15+00:00",
+    "fullness": "official_full_NoteTweet",
+    "note_id": "Tm90ZVR3ZWV0OjIxMTc3ODIxOTMwMjQyMjkzNzY=",
+    "text_chars": 588,
+    "text_sha256": "b9efa71633d38f5c7ddc6405fe0c17cd943458fef2689281a6c1431aaeebdc79",
+    "character_count_unit": "Unicode code points, unnormalized UTF-8",
+    "media_count": 1
+  },
+  "direct_author_prompt_reply": {
+    "sourceID": "2117782337698324846",
+    "author": "Kubai087",
+    "author_rest_id": "703796597335822336",
+    "published_at_utc": "2026-11-04T00:53:50+00:00",
+    "fullness": "official_full_NoteTweet",
+    "note_id": "Tm90ZVR3ZWV0OjIxMTc3ODIzMzY5NTE3NTQ3NTI=",
+    "text_chars": 6972,
+    "text_sha256": "2f3512e99257f10607b2b4f6e376715c3d166222cc81eb7f8362f42a79d3d126",
+    "character_count_unit": "Unicode code points, unnormalized UTF-8",
+    "media_count": 0,
+    "in_reply_to_rest_id": "2117782193108082923",
+    "direct_author_reply_verified": true
+  },
+  "prior_gap": "missing: [\"prompt: 原帖稱隨附 Prompt，本次可讀正文未包含完整獨立 Prompt\"]",
+  "outcome": "new_primary_full_text_recovered",
+  "remaininggap": [
+    "verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看"
+  ],
+  "new_fulltext_support_summary_zh_Hant": [
+    "作者將材質限定為既有表面的替換，沿用排版、圓角、字體、圖示與文案；先盤點覆在圖片或複雜背景上的表面，以共用 token 套用，純色背景上的表面維持原狀。",
+    "背景採樣具體為 5×3 網格，去掉最暗與最亮各兩點再取平均；亮度門檻附近保留 ±0.05 遲滯區，同列表面共用文字明暗決策。這補足主帖只說「低於 0.5 切換為淺色」的歧義：直接回覆明確寫淺色模式遇到暗背景時改用亮色文字，深色模式固定亮字。",
+    "無法讀取的影片或跨來源背景改依主題選字色並使用較濃著色；折射貼圖須先完成解碼、濾鏡 ID 各自唯一，小於 32px 或有獨立合成層的表面跳過鏡片。瀏覽器支援及合成層限制是作者當時的實作說明，本輪未驗證。",
+    "作者另要求用最複雜與最暗背景檢查文字對比，不足時增加材質濃度；降低透明度偏好與強制色彩模式改用不透明表面，焦點環、停用與錯誤色保留。"
+  ],
+  "new_media_inspected": false,
+  "existing_media_unchanged": true,
+  "runtime": "NOT_RUN",
+  "full_prompt_retained": false,
+  "raw_clip_added": false,
+  "parser": "/tmp/dec05-history/parse.py (reviewed; HTML script / JS string escape decode; exact rest_id selection)"
+}

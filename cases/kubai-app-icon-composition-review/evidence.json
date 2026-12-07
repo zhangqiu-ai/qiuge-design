@@ -1,0 +1,47 @@
+{
+  "checked_at_utc": "2026-12-07T17:04:33.370452+00:00",
+  "source": "https://x.com/Kubai087/status/2129825786463133802",
+  "author": "Kubai087",
+  "published_at_utc": "2026-12-07T06:30:12+00:00",
+  "canonical_rest_id": "2129825786463133802",
+  "full_text_chars": 715,
+  "full_text_sha256": "eb4a5b869a05d6226e035daf8696fa51b9a314f47afc837897e25bbdfb5b4dd0",
+  "media_id": "2129825779685163008",
+  "image_review": "Full original 1886x2120 JPEG visually inspected; icon collage only; no account/private UI; partial last row belongs to source image. No design authorship or version inference.",
+  "images": [
+    {
+      "file": "01-icon-reference-grid.jpg",
+      "source_url": "https://pbs.twimg.com/media/HY6pQyeagAAMSSv.jpg?name=orig",
+      "sha256": "f22bdb9c7864cbe01d0a8a2ee644786779e960e9ccd3d5106a37aa896d38760b",
+      "dimensions": [
+        1886,
+        2120
+      ],
+      "crop": null,
+      "privacy": "No profile/account/private UI or access-bearing URLs visible. Illustration ticket digits are part of a public icon, not asserted personal data."
+    }
+  ],
+  "secondary_primary_reference": {
+    "url": "https://developer.apple.com/icon-composer/",
+    "checked_at_utc": "2026-12-07T17:04:33.370737+00:00",
+    "supports": [
+      "layered artwork",
+      "material adjustments",
+      "Default Dark Mono appearances"
+    ],
+    "not_verified": [
+      "installed app",
+      "export or Xcode integration",
+      "current OS compatibility of original assets"
+    ]
+  },
+  "classification": "Concept method/reference card; no single shipped-product redesign is represented.",
+  "retention": "One original reference collage; no full Prompt or source video.",
+  "related_brand_sources": {
+    "quote": "https://x.com/Kubai087/status/2129910716257951820",
+    "original": "https://x.com/yahyavision/status/2129908795404939562",
+    "review": "Official profile SSR complete short text and quoted relationship; original photo collage visually inspected; no six-channel application comparison shown.",
+    "reference_photo_sha256": "0d7e69d1ec22cb254603a6ccf6d81325e63c1d34ca0210f2ecfb532c97d95e1b",
+    "reference_photo_retained": false
+  }
+}

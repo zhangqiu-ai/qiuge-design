@@ -1,0 +1,57 @@
+{
+  "checked_at_utc": "2026-12-07T17:03:41.123026+00:00",
+  "request": {
+    "requested_rest_id": "2118508433704169726",
+    "url": "https://x.com/Kubai087/status/2118508433704169726",
+    "checked_at_utc": "2026-12-07T17:03:41.123026+00:00",
+    "attempts": 1,
+    "method": "public GET, no cookies, no redirects, no retry",
+    "http_status": 200,
+    "response_sha256": "74b1fa3424cc1a5037a2adcf2e222fa5e23deaa5b53f69809522cf55f059326d",
+    "response_bytes": 152441,
+    "response_path": "/tmp/dec07-history/2118508433704169726.html"
+  },
+  "main_post": {
+    "sourceID": "2118508433704169726",
+    "author": "Kubai087",
+    "author_rest_id": "703796597335822336",
+    "published_at_utc": "2026-11-06T00:59:05+00:00",
+    "fullness": "official_full_NoteTweet",
+    "note_id": "Tm90ZVR3ZWV0OjIxMTg1MDg0MzM2NDU0MTY0NDg=",
+    "text_chars": 388,
+    "text_sha256": "57c3acdf334efb71d4f5407744b2df9645b18039c3eb102481023c7ec4568dc3",
+    "character_count_unit": "Unicode code points, unnormalized UTF-8",
+    "media_count": 1
+  },
+  "direct_author_prompt_reply": {
+    "sourceID": "2118508837796037053",
+    "author": "Kubai087",
+    "author_rest_id": "703796597335822336",
+    "published_at_utc": "2026-11-06T01:00:41+00:00",
+    "fullness": "official_full_NoteTweet",
+    "note_id": "Tm90ZVR3ZWV0OjIxMTg1MDg4MzYwNzIwOTU3NDQ=",
+    "text_chars": 16523,
+    "text_sha256": "9ae9a05e67fcd5c52e945c6870bcdbde2446c9175cfbad993c8efcb2676cda18",
+    "character_count_unit": "Unicode code points, unnormalized UTF-8",
+    "media_count": 0,
+    "in_reply_to_rest_id": "2118508433704169726",
+    "direct_author_reply_verified": true
+  },
+  "prior_gap": "missing: [\"prompt: 原帖稱隨附 Prompt，公開主帖及回覆資料暫未取得獨立 Prompt\"]",
+  "outcome": "new_primary_full_text_recovered",
+  "remaininggap": [
+    "verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看"
+  ],
+  "new_fulltext_support_summary_zh_Hant": [
+    "直接回覆分開獨立比較示範與既有聊天改造；改造預設只替換氣泡材質與動效，沿用訊息資料、元件介面及載入方式，輸入框、訊息選單、等待指示另行決定。",
+    "同一發送者連續訊息按單則、首則、中段、末則分組；組內距離 4px、組間 16px，增刪時調整群組接角。這是示範尺寸，移植時需配合既有密度。",
+    "長回覆文字先按最終寬度排版，再以裁切展開氣泡，避免動畫中反覆換行；整串位置以 transform 或 FLIP 銜接，新動作由當前位置打斷，無須等動畫結束。刪除中段訊息時先移出佈局，上方訊息填補空隙，下方保持原位，必要時重新合併群組。",
+    "Gradient 依每幀氣泡在對話中的高度取共用漸變切片；Pixel 用 canvas 畫格狀材質，但文字保留於 DOM。減少動態模式保留淡入淡出，移除位移、縮放與模糊，等待點陣改為靜止；只有使用者未向上捲動時，新增訊息才保持貼底。"
+  ],
+  "new_media_inspected": false,
+  "existing_media_unchanged": true,
+  "runtime": "NOT_RUN",
+  "full_prompt_retained": false,
+  "raw_clip_added": false,
+  "parser": "/tmp/dec05-history/parse.py (reviewed; HTML script / JS string escape decode; exact rest_id selection)"
+}
