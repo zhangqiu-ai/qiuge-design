@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **155 張卡片**：999 系列28張，其他設計參考 127 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **161 張卡片**：999 系列29張，其他設計參考 132 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-07（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-08（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -23,7 +23,7 @@
 
 ## 999 小技巧系列
 
-已確認篇號為 001–028。013 已由作者官網期號與 X 原帖回鏈確認；999 是系列名稱，不代表已發布 999 篇。
+已確認篇號為 001–029。013 已由作者官網期號與 X 原帖回鏈確認；999 是系列名稱，不代表已發布 999 篇。
 
 | 篇號 | 卡片 | 原帖 |
 | --- | --- | --- |
@@ -55,11 +55,17 @@
 | 026 | [枯白 026：浮層先避邊、再限高，保留內容與操作入口](../cases/kubai-999-026-overlay-collision-avoidance/case.md) | [X](https://x.com/Kubai087/status/2127034023092605166) |
 | 027 | [枯白027：分開入場的方向、表面、內容與背景節奏](../cases/kubai-999-027-refined-entrances/case.md) | [X](https://x.com/Kubai087/status/2127553264422129781) |
 | 028 | [枯白 028：先預留狀態空間，避免操作目標在游標下跳動](../cases/kubai-999-028-layout-shift/case.md) | [X](https://x.com/Kubai087/status/2128290620401697210) |
+| 029 | [029：空間不足時先保留差異，再決定截斷與完整值入口](../cases/kubai-999-029-content-overflow/case.md) | [X](https://x.com/Kubai087/status/2130102559582933352) |
 
 ## 其他設計卡片
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [zadriel 用粒子回饋呈現 Effort 滑桿強度](../cases/zadriel-particle-effort-slider/case.md) | feedback, forms, visual |
+| [Bklit 用 Dither 密度漸變填充圖表，保留明確數值通道](../cases/bklit-dither-chart-density/case.md) | data-display, visual, accessibility |
+| [Soundscapes 圖標研究：以層疊材質和單色輪廓共用斜向母題](../cases/soundscapes-layered-icon-symbol/case.md) | visual |
+| [Google AI 視覺語言：依任務使用能量提示，以主色與輪廓區分工具](../cases/google-ai-energy-visual-language/case.md) | visual, feedback, navigation, ai-chat |
+| [Ian 粗原型工作法：先定標準、點通方向，再把結論帶進正式程式](../cases/ian-rough-prototype-before-production/case.md) | content-editing, feedback |
 | [App 圖標審稿：分開看品牌、構圖與外觀模式](../cases/kubai-app-icon-composition-review/case.md) | visual, accessibility |
 | [字距對照：固定卡片，分開調整大標題與小型大寫標籤](../cases/ian-letter-spacing-comparison/case.md) | visual, data-display |
 | [AI 創作島：角色卡片首屏與常規工具分類並存](../cases/duange-ai-island-character-navigation/case.md) | navigation, data-display, visual |
@@ -190,7 +196,7 @@
 
 ## 素材與待補
 
-目前保存 789 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
+目前保存 807 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
 
 當前缺漏依卡片 frontmatter 更新；原文恢復不等於互動已測。
 
@@ -224,7 +230,7 @@
 | [枯白 021：環內流體漸層與環外景深卡片切換](../cases/kubai-999-021-ring-cards/case.md) | 互動實測：僅檢視官方影片，未操作 Playground 或驗證行動端效能、鍵盤及減少動態偏好 |
 | [Kubai 022：依語意與空間選擇空狀態](../cases/kubai-999-022-empty-states/case.md) | production: 僅核對作者教學示範，未驗證真實上線產品或成效；interaction: 未操作可執行示範，無法驗證鍵盤、讀屏、窄版與 reduced-motion 行為 |
 | [枯白 023：點按、底欄、Safari 取色與 PWA 的行動網頁細節](../cases/kubai-999-023-mobile-web/case.md) | verification: 未測 iPhone Safari 的點按／取色、鍵盤焦點、PWA 安裝與離線；影片為作者前後比較示例 |
-| [999 小技巧 024：讓點陣等待連到圖片揭示](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) | verification: 未執行生成服務，未驗證解碼時序、低階裝置性能、失敗與減少動態降級；reply: 官網提供Prompt文章，X直接Prompt回覆未取得 |
+| [999 小技巧 024：讓點陣等待連到圖片揭示](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) | verification: 未執行生成服務，未驗證解碼時序、低階裝置性能、失敗與減少動態降級 |
 | [999 小技巧 025：依意圖調整懸停與切換延時](../cases/kubai-999-025-hover-timing/case.md) | verification: 僅觀察作者比較影片，未操作互動示例、量測實際延時或驗證鍵盤／觸控／減少動態行為 |
 | [AI 圖標減法：收斂光影，再保留可調圖層](../cases/kubai-ai-icon-refinement/case.md) | attribution: 原始圖標案例僅致謝 @H_Stepania_，未附原帖連結 |
 | [Lody AI 登入示範的 ASCII 圖像與表單分區](../cases/kubai-ascii-login-reference/case.md) | source: 產品正式網址、上線狀態與設計署名待確認 |
@@ -290,6 +296,12 @@
 | [AI 創作島：角色卡片首屏與常規工具分類並存](../cases/duange-ai-island-character-navigation/case.md) | deployment: 作者稱已部署；官網 HTTPS 查核因主機名稱憑證不符而失敗，未獨立確認當前可用性；runtime: 僅核對官方原文及影片取樣；未確認各角色對應目的地、實際連結、鍵盤焦點、觸控或減少動態行為 |
 | [App 圖標審稿：分開看品牌、構圖與外觀模式](../cases/kubai-app-icon-composition-review/case.md) | attribution: 原帖附圖未逐張列出圖標作者、版本或再使用授權，不視為全由發文者設計；verification: 未取得分層原檔、操作 Icon Composer 或測試小尺寸辨識、外觀模式與點擊成效 |
 | [字距對照：固定卡片，分開調整大標題與小型大寫標籤](../cases/ian-letter-spacing-comparison/case.md) | implementation: 未取得可操作示範或樣式檔，無法驗證字體與實際套用值；validation: 未提供閱讀速度或可及性測試 |
+| [029：空間不足時先保留差異，再決定截斷與完整值入口](../cases/kubai-999-029-content-overflow/case.md) | runtime: 僅官方影片18張時間取樣與完整作者Prompt；未操作示範、量測Tooltip時序、測鍵盤／觸控／讀屏或多語言；precision: 窄版摘要金額以k縮寫，影片未展示精確值的完整讀取／複製入口；不視為財務核對方案 |
+| [zadriel 用粒子回饋呈現 Effort 滑桿強度](../cases/zadriel-particle-effort-slider/case.md) | interaction: 僅觀察作者影片，未操作可執行原型；未驗證鍵盤、減少動態效果及實際參數綁定 |
+| [Bklit 用 Dither 密度漸變填充圖表，保留明確數值通道](../cases/bklit-dither-chart-density/case.md) | images: 文件 HTML 與範例程式碼已讀；瀏覽器連線兩次逾時，尚未取得完成渲染的範例截圖 |
+| [Soundscapes 圖標研究：以層疊材質和單色輪廓共用斜向母題](../cases/soundscapes-layered-icon-symbol/case.md) | release: 發布者稱取自iOS 27.3 RC，未核對官方發布或實際搭載；本卡僅收錄圖標研究；behavior: 只有兩張靜態圖，未驗證動態材質、明暗模式、小尺寸辨識或SF Symbol套件內容 |
+| [Google AI 視覺語言：依任務使用能量提示，以主色與輪廓區分工具](../cases/google-ai-energy-visual-language/case.md) | release: 官方描述跨產品視覺演進，未逐一核對發布版本與平台覆蓋；motion: 已讀官方文章及四張靜態配圖，未觀看X附帶50.016秒影片或操作產品；未驗證狀態動效、讀屏、對比與減少動態 |
+| [Ian 粗原型工作法：先定標準、點通方向，再把結論帶進正式程式](../cases/ian-rough-prototype-before-production/case.md) | article: 原帖全文與公開文章截圖已讀，denotes.dev只取得公開課程首頁，未取得第10篇完整課文或直接文章網址；runtime: 作者工作方法與靜態示意，沒有可操作粗原型；未實測比較方向、移交結論或開發成效 |
 
 ## 查找方式
 
@@ -590,3 +602,11 @@ rg -n -F '2119359092334743735' cases sources
 - 字距轉發追溯原作者後收錄，按原 status ID 查重，核對結果見卡片。Hugeicons公告海報與設計判斷短評未提供足夠具體的介面做法，保留排除理由。
 - 010與012分別取得6972與16523字元的官方直接作者 Prompt，解除兩個全文缺口；未保存完整Prompt、未重新觀看既有影片或進行互動實測。
 - 索引307條，僅檢查前12篇（8已知、4新）與官方主頁樣本；官網明示系列028，不代表完整帳戶匯出，全歷史覆蓋false、邊界null保持。
+
+
+## 2026-12-08：029 空間策略與新增來源
+
+- 新增029內容空間策略；完整主文及9240字元直接作者Prompt已核對，18張時間取樣保留6張。頁首帳戶及銀行帳號已去識別，縮寫金額不作精確值核對證明；Tooltip時序與跨裝置行為未測。
+- 粒子Effort滑桿追溯zadriel原作，是軟體概念而非實體解壓玩具；其他新增／補充及待核對來源見本次卡片和JSON決策。海報與個人收益不建卡。
+- 024補回15223字元X直接作者Prompt，官網既有規格不重算首次恢復；流光玻璃僅補材質取用流程，完整自訂規範仍缺。兩者未重新看舊影片或操作。
+- 索引315條，僅檢查前12篇與官方主頁樣本；29篇系列由原帖與官網確認，不代表全帳戶歷史完整。全歷史覆蓋false、全域邊界null保持。收藏來源上游Dec8擷取失敗，不能當作沒有更新。

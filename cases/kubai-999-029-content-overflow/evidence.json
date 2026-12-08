@@ -1,0 +1,194 @@
+{
+  "checked_at_utc": "2026-12-08T17:00:36.426434+00:00",
+  "canonical_source": "https://x.com/Kubai087/status/2130102559582933352",
+  "post_id": "2130102559582933352",
+  "author": "Kubai087",
+  "published_at_utc": "2026-12-08T00:50:00+00:00",
+  "main_full_text_chars": 407,
+  "main_full_text_sha256": "11ff51854fda8f7d5aad1abb38aa494ece2d14269dd4873b1072bd2c85d49487",
+  "author_reply": {
+    "post_id": "2130106349631815799",
+    "url": "https://x.com/Kubai087/status/2130106349631815799",
+    "published_at_utc": "2026-12-08T01:05:03+00:00",
+    "reply_to": "2130102559582933352",
+    "author_rest_id": "703796597335822336",
+    "text_chars": 9240,
+    "text_sha256": "4ae10a5c2b3bb3b2aeb59c0fa93b8b5aa6b9219849cad0b17789ca3372174e28",
+    "full_text_retained": false
+  },
+  "media": {
+    "media_id": "2129979895950553089",
+    "source_url": "https://video.twimg.com/amplify_video/2129979895950553089/vid/avc1/720x960/8_Ry2Yj4XLOeBmwF.mp4?tag=29",
+    "duration_seconds": 72.683,
+    "sample_count": 18,
+    "review": "18 samples at fps=1/4 all visually inspected; retained six sampled UI states. Approximate bin-centre seconds, not exact PTS. No continuous-playback or runtime timing acceptance.",
+    "frames": [
+      {
+        "file": "01-clipped-versions.png",
+        "approx_seconds": 2,
+        "source_sample": "029-01.png",
+        "source_dimensions": [
+          720,
+          960
+        ],
+        "crop_xyxy": [
+          25,
+          72,
+          700,
+          672
+        ],
+        "mask_xyxy_before_crop": [
+          [
+            328,
+            315,
+            500,
+            339
+          ]
+        ],
+        "mask_color": "#ffffff",
+        "mask_purpose": "Remove example bank account number; do not interpret masked white area as original design.",
+        "sha256": "2887359f0a98e358c8c06d5d301e7ac1f7edc71c4af393ea2dbfeddc0b0e1723"
+      },
+      {
+        "file": "02-distinguishable-versions.png",
+        "approx_seconds": 10,
+        "source_sample": "029-03.png",
+        "source_dimensions": [
+          720,
+          960
+        ],
+        "crop_xyxy": [
+          25,
+          72,
+          700,
+          672
+        ],
+        "mask_xyxy_before_crop": [
+          [
+            328,
+            315,
+            500,
+            339
+          ]
+        ],
+        "mask_color": "#ffffff",
+        "mask_purpose": "Remove example bank account number; do not interpret masked white area as original design.",
+        "sha256": "41b2958575f18b25efbc712879a0826af234e9fcc4a0bc7a4643e90519a2c7d1"
+      },
+      {
+        "file": "03-edge-fade.png",
+        "approx_seconds": 30,
+        "source_sample": "029-08.png",
+        "source_dimensions": [
+          720,
+          960
+        ],
+        "crop_xyxy": [
+          25,
+          72,
+          700,
+          672
+        ],
+        "mask_xyxy_before_crop": [
+          [
+            234,
+            315,
+            400,
+            339
+          ]
+        ],
+        "mask_color": "#ffffff",
+        "mask_purpose": "Remove example bank account number; do not interpret masked white area as original design.",
+        "sha256": "8e759428adf2525f1ce6d0ae5ea4ca63d8c90841155a21075238a54e7b87f70a"
+      },
+      {
+        "file": "04-truncated-tooltip.png",
+        "approx_seconds": 50,
+        "source_sample": "029-13.png",
+        "source_dimensions": [
+          720,
+          960
+        ],
+        "crop_xyxy": [
+          25,
+          72,
+          700,
+          672
+        ],
+        "mask_xyxy_before_crop": [
+          [
+            234,
+            315,
+            400,
+            339
+          ]
+        ],
+        "mask_color": "#ffffff",
+        "mask_purpose": "Remove example bank account number; do not interpret masked white area as original design.",
+        "sha256": "576e1659adfdf16f0d9d109de7e64abf55414710956a9439d0d77ed1e605c13f"
+      },
+      {
+        "file": "05-narrow-clipped.png",
+        "approx_seconds": 58,
+        "source_sample": "029-15.png",
+        "source_dimensions": [
+          720,
+          960
+        ],
+        "crop_xyxy": [
+          25,
+          72,
+          700,
+          672
+        ],
+        "mask_xyxy_before_crop": [
+          [
+            214,
+            315,
+            341,
+            339
+          ]
+        ],
+        "mask_color": "#ffffff",
+        "mask_purpose": "Remove example bank account number; do not interpret masked white area as original design.",
+        "sha256": "fccccefc186d97b8ed9d6b7a0282501db39ffc8cdbd0f4f792c8ca0b92e88b32"
+      },
+      {
+        "file": "06-narrow-fit.png",
+        "approx_seconds": 66,
+        "source_sample": "029-17.png",
+        "source_dimensions": [
+          720,
+          960
+        ],
+        "crop_xyxy": [
+          25,
+          72,
+          700,
+          672
+        ],
+        "mask_xyxy_before_crop": [
+          [
+            214,
+            342,
+            341,
+            363
+          ]
+        ],
+        "mask_color": "#ffffff",
+        "mask_purpose": "Remove example bank account number; do not interpret masked white area as original design.",
+        "sha256": "dae18c7f297224a6214c9a14da94ab0663cb3611b953f82c6affd4678e2a585c"
+      }
+    ]
+  },
+  "privacy": "Crop removes entire account/workspace header, controls and creator footer. Each bank-account line masked in original coordinates before crop; company names and invoices are source demo data necessary for the comparison, not asserted real customer data.",
+  "not_verified": [
+    "tooltip latency",
+    "click causality",
+    "actual responsive breakpoints",
+    "exact-value retrieval",
+    "keyboard/touch/screenreader/RTL",
+    "current code/browser compatibility"
+  ],
+  "source_video_retained": false
+}

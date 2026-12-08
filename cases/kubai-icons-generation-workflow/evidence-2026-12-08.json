@@ -1,0 +1,53 @@
+{
+  "checked_at_utc": "2026-12-08T17:05:24.690806+00:00",
+  "post_id": "2130195734901473347",
+  "canonical_source": "https://x.com/Kubai087/status/2130195734901473347",
+  "published_at": "2026-12-08T07:00:14+00:00",
+  "discovery_date": "2026-12-08",
+  "official_local_text": "/tmp/qiuge-dec08/sidecar-post-2130195734901473347.json",
+  "media": {
+    "post_id": "2130195734901473347",
+    "media_id": "2130195710410952704",
+    "duration_seconds": 7.9,
+    "source_url": "https://video.twimg.com/amplify_video/2130195710410952704/vid/avc1/1080x570/xlEYzUodwQs5olZc.mp4?tag=29",
+    "viewed_sample_seconds": [
+      0.4,
+      2.4,
+      4.4,
+      6.8
+    ],
+    "continuous_playback": false,
+    "frames": [
+      {
+        "file": "18-beauty-frame-01.png",
+        "sha256": "7ea6ccaf53eaf273fe6e81b05ed426e99dedf2930d63541520d98aed7acd2378",
+        "visually_reviewed": true,
+        "seconds": 2.4,
+        "crop": null
+      },
+      {
+        "file": "18-beauty-frame-02.png",
+        "sha256": "ec049a9f52d7e7dd34ece1dfb515cfb91640ac44c8173a5b530bd83465a579f6",
+        "visually_reviewed": true,
+        "seconds": 4.4,
+        "crop": null
+      },
+      {
+        "file": "18-beauty-frame-03.png",
+        "sha256": "a48c1e83025802ae1ae01cd763fae7b684bfbb0da190c84ad16c40673e1272b3",
+        "visually_reviewed": true,
+        "seconds": 6.8,
+        "crop": null
+      }
+    ]
+  },
+  "privacy": "Design-only video; no account chrome or private data; no crop needed.",
+  "not_verified": [
+    "hover trigger",
+    "runtime package",
+    "reduced motion",
+    "license revision"
+  ],
+  "raw_video_retained": false,
+  "full_prompt_retained": false
+}

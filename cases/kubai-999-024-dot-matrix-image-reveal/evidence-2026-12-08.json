@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-08",
+  "chosenID": "2125220063301271808",
+  "card": "cases/kubai-999-024-dot-matrix-image-reveal/case.md",
+  "requests": [
+    {
+      "url": "https://x.com/Kubai087/status/2125220063301271808",
+      "requested_rest_id": "2125220063301271808",
+      "checked_at_utc": "2026-12-08T16:58:17.648530+00:00",
+      "attempts": 1,
+      "method": "public GET; no cookies; no redirect; no retry",
+      "http_status": 200,
+      "response_bytes": 163876,
+      "response_sha256": "620dd504eba60faa1cb4a5ea521d25e2599552419a3f31d0ee22d466d214ac9f"
+    },
+    {
+      "url": "https://x.com/Kubai087/status/2125220063301271808",
+      "requested_rest_id": "2125220063301271808",
+      "checked_at_utc": "2026-12-08T16:58:42.549331+00:00",
+      "attempts": 2,
+      "retry_reason": "first-pass metadata serializer omitted reply_to_results; raw response deliberately not retained",
+      "method": "public GET; no cookies; no redirect; one diagnosed retry",
+      "http_status": 200,
+      "response_bytes": 163877,
+      "response_sha256": "d05d8f2008765a43ad794403f958e285c64f3e96a0625901ccfb03dca970a070"
+    }
+  ],
+  "metadata": [
+    {
+      "id": "2125220063301271808",
+      "author": "Kubai087",
+      "author_rest_id": "703796597335822336",
+      "published_at_utc": "2026-11-24T13:28:42+00:00",
+      "note_id": "Tm90ZVR3ZWV0OjIxMjUyMjAwNjMyNDY3MTI4MzI=",
+      "chars": 184,
+      "text_sha256": "dc530b3206f1aa0b0b8a7b2d091993b4a2d8915f42bbafa422d9fa6571d65aed",
+      "reply_to_results": null,
+      "media_metadata_only": [
+        {
+          "id": "2125219065249816578",
+          "type": "video",
+          "duration_millis": 51116
+        }
+      ]
+    },
+    {
+      "id": "2125220175591145682",
+      "author": "Kubai087",
+      "author_rest_id": "703796597335822336",
+      "published_at_utc": "2026-11-24T13:29:09+00:00",
+      "note_id": "Tm90ZVR3ZWV0OjIxMjUyMjAxNzM3NDU2NzYyODg=",
+      "chars": 15223,
+      "text_sha256": "867b880417c6d85347f5fea67d236f87a27bf6327e1e11dde77f988e1d656531",
+      "reply_to_results": {
+        "__typename": "TweetResults",
+        "id": "VHdlZXRSZXN1bHRzOjIxMjUyMjAwNjMzMDEyNzE4MDg=",
+        "rest_id": "2125220063301271808"
+      },
+      "media_metadata_only": []
+    }
+  ],
+  "prior_source_failures_history": [
+    "既有卡片記錄：官網已有文章與 Prompt，X 直接 Prompt 回覆未取得；舊 evidence.json 未記 HTTP 錯誤或失敗日期，不追補臆測。"
+  ],
+  "outcome": "new_X_direct_author_fulltext_recovered",
+  "remaining_gaps": [
+    "verification: 未執行生成服務，未驗證解碼時序、低階裝置性能、失敗與減少動態降級"
+  ],
+  "new_primary_summary_zh_Hant": [
+    "九種等待與九種揭示可配對，面板調整示範預設值。",
+    "解碼完成才揭示，預設1400ms；300ms內就緒跳過點陣。",
+    "失敗停止點陣並重試，多圖錯開抵達；深淺主題光暈不同。"
+  ],
+  "new_media": [],
+  "new_media_inspected": false,
+  "runtime": "NOT_RUN",
+  "full_prompt_retained": false,
+  "raw_html_retained": false,
+  "raw_video_added": false,
+  "existing_media_unchanged": true,
+  "parser": "/tmp/dec05-history/parse.py reviewed; exact rest_id filtering",
+  "before_case_sha256": "0a734afbce15c6f9dede5c6b1450f4e9b4a9096155379a9db3b9357925820859",
+  "resolved_source_notes": [
+    "reply: X 直接作者 Prompt 已恢復並核對回覆關係；官網既有內容不重算新增恢復"
+  ]
+}

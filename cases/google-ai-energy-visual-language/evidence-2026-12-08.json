@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-08",
+  "source_record": {
+    "source": "https://x.com/GoogleDesign/status/2130086786558992666",
+    "author": "GoogleDesign",
+    "published_at": "2026-12-07T23:47:19+00:00",
+    "decision": "collected",
+    "cards": [
+      "google-ai-energy-visual-language"
+    ],
+    "canonical_id": "2130086786558992666",
+    "reason": "官方全文連到完整一手文章，具體方法及靜態圖可收錄。",
+    "verification": {
+      "request": {
+        "url": "https://x.com/GoogleDesign/status/2130086786558992666",
+        "checked_at_utc": "2026-12-08T17:03:25.757152+00:00",
+        "attempts": 1,
+        "http_status": 200,
+        "final_url": "https://x.com/GoogleDesign/status/2130086786558992666",
+        "response_bytes": 136273,
+        "response_sha256": "ee9be4a462a490dc7d9a7baaf07673c6cf2e3189800743fe5a3ea03174cf85a1"
+      },
+      "text_chars": 367,
+      "text_sha256": "7779ea8925a8c4598e5e2d84b84ab1bc6c595ff48d86565fb35dd6590bc705b3",
+      "note_id": "Tm90ZVR3ZWV0OjIxMzAwODY3ODY0NDU4MjgwOTY=",
+      "media_ids": [
+        "2130086669948989440"
+      ],
+      "media_inspected": "four official article stills; X video not viewed",
+      "primary_article": {
+        "url": "https://goo.gle/4AvUoCU",
+        "final_url": "https://design.google/library/google-ai-era-visual-identity",
+        "http_status": 200,
+        "sha256": "7694f9d171215e2732aad2286cf803c7bd3951981799195a9f744a088a6f1ddb"
+      },
+      "hands_on": "NOT_RUN"
+    }
+  },
+  "media": [
+    {
+      "path": "01-color-pairs.webp",
+      "sha256": "1af181c002acdc79f481483cfdc59b5d951fd0ba4db52864743a27d746b7ac0a",
+      "viewed": true
+    },
+    {
+      "path": "02-dominant-icons.webp",
+      "sha256": "8792f81e4071d573421a9caeb68496d84a7b7837c10ffd69a3a2010f0e228518",
+      "viewed": true
+    },
+    {
+      "path": "03-overlap-color.webp",
+      "sha256": "dfb8c1f604678cc16b22f7e7b819f86dfd3b022dcaad4320d4c736137c4b76ca",
+      "viewed": true
+    }
+  ],
+  "raw_video_retained": false,
+  "full_prompt_retained": false,
+  "runtime": "NOT_RUN",
+  "official_image_sources": [
+    "https://storage.googleapis.com/gd-prod/images/9c941f97-1329-4a25-9297-4d034baf818c.799a99c1196c2fd4.webp",
+    "https://storage.googleapis.com/gd-prod/images/a04c5f28-35b6-4f5d-afc9-5e671f60aba1.799a99c1196c2fd4.webp",
+    "https://storage.googleapis.com/gd-prod/images/2b1d621e-af8f-403c-9b8c-1d8b6bb3ddb3.799a99c1196c2fd4.webp",
+    "https://storage.googleapis.com/gd-prod/images/b3ae5e14-88b2-4141-b044-23b5664efb93.799a99c1196c2fd4.webp"
+  ],
+  "article_date": "not verified; published_at uses original X post",
+  "classification_basis": "official Google product design account; per-product release coverage unverified"
+}

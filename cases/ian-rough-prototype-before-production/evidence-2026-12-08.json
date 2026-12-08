@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-08",
+  "source_record": {
+    "source": "https://x.com/ianneo_ai/status/2130174514042745184",
+    "author": "ianneo_ai",
+    "published_at": "2026-12-08T05:35:55+00:00",
+    "decision": "collected",
+    "cards": [
+      "ian-rough-prototype-before-production"
+    ],
+    "canonical_id": "2130174514042745184",
+    "reason": "原帖完整正文與配圖支持四階段方法；完整課文另留pending。",
+    "verification": {
+      "request": {
+        "url": "https://x.com/ianneo_ai/status/2130174514042745184",
+        "checked_at_utc": "2026-12-08T17:03:25.757709+00:00",
+        "attempts": 1,
+        "http_status": 200,
+        "final_url": "https://x.com/ianneo_ai/status/2130174514042745184",
+        "response_bytes": 94072,
+        "response_sha256": "43b7ccfcff287d3e4a0ce26be18b3d42d591c9f67bd0ae085fbdcefaa75b6388"
+      },
+      "text_chars": 183,
+      "text_sha256": "5a85c8f01ce19c3051a75caa2f6c6b7be8f9e77fae8c6bae5ad0289fba90a806",
+      "note_id": null,
+      "media_ids": [
+        "2130174422724329472"
+      ],
+      "media_inspected": "one original photo",
+      "primary_article": {
+        "url": "https://denotes.dev",
+        "final_url": "https://denotes.dev",
+        "http_status": 200,
+        "sha256": "ff85744a70a5a2eff3fefddba1ca7176389c9a3604fd0694c6fbbbbaaa7d25e3"
+      },
+      "hands_on": "NOT_RUN"
+    }
+  },
+  "media": [
+    {
+      "path": "01-workflow.jpg",
+      "sha256": "c58d03a77c02e1cdb7e9680d8cb4b341ff097a779a966cafdbd014672a779d68",
+      "viewed": true
+    }
+  ],
+  "raw_video_retained": false,
+  "full_prompt_retained": false,
+  "runtime": "NOT_RUN",
+  "original_image_url": "https://pbs.twimg.com/media/HY_mWfAbQAAQn8Y.jpg",
+  "crop_pixels": [
+    360,
+    97,
+    840,
+    700
+  ],
+  "full_article": "pending; public course homepage only"
+}

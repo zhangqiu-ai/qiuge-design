@@ -1,0 +1,61 @@
+{
+  "checked_at_utc": "2026-12-08T17:05:24.690806+00:00",
+  "post_id": "2130016832786694178",
+  "canonical_source": "https://x.com/avstorm/status/2130016832786694178",
+  "author": "avstorm",
+  "published_at": "2026-12-07T19:09:21+00:00",
+  "discovery_date": "2026-12-08",
+  "quoted_by": {
+    "post_id": "2130119142300922164",
+    "author": "Kubai087",
+    "published_at": "2026-12-08T01:55:53+00:00"
+  },
+  "official_local_text": "/tmp/qiuge-dec08/sidecar-post-2130016832786694178.json",
+  "release_claim": "iOS 27.3 RC, author claim only; not independently verified",
+  "kind_basis": "visual icon study without verified shipping evidence; not classified by absence of hands-on testing",
+  "images": [
+    {
+      "file": "01-layered-icon.jpg",
+      "sha256": "48aae0828b38ba488e4c9ff98d97dacb772e2b14ad09932096eef54f59e20806",
+      "visually_reviewed": true,
+      "post_id": "2130016832786694178",
+      "media_id": null,
+      "asset_key": "HY9TqZ3XEAAms2t",
+      "source_url": "https://pbs.twimg.com/media/HY9TqZ3XEAAms2t?format=jpg&name=orig",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "crop": null
+    },
+    {
+      "file": "02-monochrome-symbol.png",
+      "sha256": "fe03866906ce3b1c7897e0b89709e16c94440b092214de0b00c5ad2824f88a63",
+      "visually_reviewed": true,
+      "post_id": "2130016832786694178",
+      "media_id": null,
+      "asset_key": "HY9TqzYXkAAtFTg",
+      "source_url": "https://pbs.twimg.com/media/HY9TqzYXkAAtFTg?format=png&name=orig",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "crop": null
+    }
+  ],
+  "media_id_note": "Official local photo entries do not expose numeric media IDs; asset keys are not post IDs.",
+  "access_history": [
+    "Initial first-photo .jpg URL HTTP403; canonical format/name=orig request recovered HTTP200; second photo same canonical format request HTTP200."
+  ],
+  "privacy": "Both images individually viewed: design-only on black canvas; no account/private data; no cropping needed.",
+  "not_verified": [
+    "shipping",
+    "OS version",
+    "designer attribution",
+    "dynamic material behavior",
+    "small-size legibility",
+    "actual SF Symbol package"
+  ],
+  "full_prompt_retained": false,
+  "raw_video_retained": false
+}

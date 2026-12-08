@@ -1,0 +1,37 @@
+{
+  "canonical_source": "https://bklit.com/docs/utility/dither",
+  "source_type": "official documentation",
+  "discovery": {
+    "post_id": "2130118576447381899",
+    "author": "Kubai087",
+    "published_at": "2026-12-08T01:53:38+00:00",
+    "source": "https://x.com/Kubai087/status/2130118576447381899"
+  },
+  "documentation_published_at": null,
+  "verification": {
+    "http_get": "success via curl",
+    "html_sha256": "a63ae37ce8ca8bbfec05c274d08a352a57921c3cfa6ed16f5b038cd1f8a7fde2",
+    "read_sections": [
+      "Usage",
+      "Props",
+      "Stacked area",
+      "Stacked bars",
+      "Horizontal bars",
+      "Pie",
+      "Donut",
+      "Rings",
+      "Flat tones",
+      "Accessibility and performance"
+    ],
+    "concrete_method_supported": true,
+    "rendered_examples_viewed": false,
+    "rendered_example_gap": "Browser create-tab and inventory calls both timed out; SSR SVG contains initially empty animated fill paths and cannot establish final display.",
+    "hands_on_required_for_collection": false,
+    "claims_basis": "Official text and code examples; no live display or performance claims"
+  },
+  "privacy": {
+    "private_ui_retained": false,
+    "full_prompt_retained": false,
+    "raw_video_retained": false
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "canonical_original": {
+    "post_id": "2130272239559782532",
+    "url": "https://x.com/UXzadriel/status/2130272239559782532",
+    "author": "UXzadriel",
+    "published_at": "2026-12-08T12:04:15Z"
+  },
+  "discovery_alias": {
+    "post_id": "2130342987075027189",
+    "url": "https://x.com/Kubai087/status/2130342987075027189",
+    "published_at": "2026-12-08T16:45:22Z"
+  },
+  "media_post_id": "2130272239559782532",
+  "media_id": "2130272093103161344",
+  "media_url": "https://x.com/UXzadriel/status/2130272239559782532/video/1",
+  "duration_ms": 2603,
+  "frames": [
+    {
+      "file": "01-minimal.jpg",
+      "timestamp_seconds": 0.2603,
+      "sha256": "9b40a281ddc620f88a9a6364a1c8a725c9d42d65f5983cac00a65cd1de3d3a0e",
+      "reviewed": true
+    },
+    {
+      "file": "02-max.jpg",
+      "timestamp_seconds": 1.3015,
+      "sha256": "62c4ec5f7b6ef239dca5683acb50693f03cbf0b4a551db965b5b0b7fe0a8a86f",
+      "reviewed": true
+    },
+    {
+      "file": "03-return-minimal.jpg",
+      "timestamp_seconds": 2.3427,
+      "sha256": "7e405845f62f449ddd43816b0eb3cc4966eaa1390cb95914f2cea0b0e8c0137d",
+      "reviewed": true
+    }
+  ],
+  "review": {
+    "method": "Visually inspected three ffmpeg sampled frames, contact sheet and enlarged middle still",
+    "observation": "Software concept: readable Minimal then Max; third retained frame shows particles gathered left again but level text blurred. Do not assert third-frame label is readable Minimal. Not physical stress-toy footage.",
+    "classification": "concept",
+    "limits": "Video observation, not live operation; no claim of production ChatGPT functionality or verified parameter binding."
+  },
+  "privacy": {
+    "crop": [
+      70,
+      140,
+      480,
+      380
+    ],
+    "private_ui_present": false,
+    "description": "Cropped to design control and surrounding particle feedback; no account chrome, private notifications or credentials.",
+    "full_prompt_retained": false,
+    "raw_video_retained": false
+  }
+}

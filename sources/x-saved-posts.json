@@ -6,9 +6,9 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-07T17:08:18.027060+00:00",
+  "checked_at_utc": "2026-12-08T16:59:29.474199+00:00",
   "coverage": {
-    "archive_files": 128,
+    "archive_files": 129,
     "distinct_archive_status_ids": 1043,
     "design_candidates": 361,
     "decision_counts": {
@@ -21,13 +21,24 @@
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
     "upstream_complete": false,
-    "upstream_additions_known": true,
-    "upstream_gap": null,
+    "upstream_additions_known": false,
+    "upstream_gap": "2026-12-08: Chrome extension timeouts; likes/bookmarks scans incomplete; 0 appended posts, additions UNKNOWN; retain Dec7 successful boundary.",
     "upstream_recovery": {
       "date": "2026-12-07",
       "status": "incremental_scan_crossed_previous_success_boundary",
       "turn_id": "01a24f4b-322c-7da2-9a3b-b39b79bf9b73",
       "evidence": "live read_thread automation x heartbeat: 12新增、4雙來源、likes38/bookmarks31；兩列表跨舊邊界、未達cap。Dec6 ad-hoc問答未用作擷取。"
+    },
+    "latest_upstream_attempt": {
+      "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
+      "host_id": "local",
+      "turn_id": "01a25472-b8c8-7f23-a44c-32fdb8a9e3f8",
+      "trigger_at_utc": "2026-12-08T06:58:54.277+00:00",
+      "status": "failed_chrome_extension_timeouts",
+      "posts_appended": 0,
+      "additions": "UNKNOWN",
+      "last_successful_boundary": "2026-12-07",
+      "evidence": "live read_thread: actual automation x completed turn; createBrowserTab/listTabs/getTab timed out; Chrome displayed bookmarks but extension could not read; likes and bookmarks scans incomplete; final heartbeat says additions unknown, previous Dec7 boundary retained."
     }
   },
   "input_files": [
@@ -542,6 +553,10 @@
     {
       "filename": "X-2026-12-07.md",
       "sha256": "d907089cecaafc4b7a1f86de32ff8135b1b80c11d0610548ea9e8c44b2e0a93b"
+    },
+    {
+      "filename": "X-2026-12-08.md",
+      "sha256": "2bd8d5efe11d4086bb667fc1b5b71ffdf83ea453f4f6d37522c373fe3964d58b"
     }
   ],
   "processed_posts": {
@@ -9941,12 +9956,12 @@
     "共用K來源或同產品流程先交主線；本次未改Kledger與patterns。"
   ],
   "pending_retry_summary": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "retried_ids": [],
     "resolved": 0,
-    "remaining_other_pending_not_retried": 22,
-    "new_pending": 1,
-    "basis": "本輪優先完成12則增量及四組新媒體驗證；未見歷史失敗條件改變，未重複探測已知403／登入阻擋。"
+    "remaining_other_pending_not_retried": 23,
+    "new_pending": 0,
+    "basis": "未見歷史403／登入／刪帖障礙條件改變；有界上限2，實際0，不重複探測。"
   },
   "incremental_screening": [
     {
@@ -10505,6 +10520,26 @@
         "2129174397495747053"
       ],
       "basis": "原文初篩與五則設計候選分開；四張新卡實看影片／GIF各四張取樣，保留12張裁圖；Dinggao文章轉登入保留pending。未修改既有卡、K兩帳或patterns。"
+    },
+    {
+      "date": "2026-12-08",
+      "checked_at_utc": "2026-12-08T16:59:29.474199+00:00",
+      "archive_files_hashed": 129,
+      "new_files": [
+        "X-2026-12-08.md"
+      ],
+      "changed_files": [],
+      "deleted_files": [],
+      "new_status_ids": [],
+      "posts_screened": 0,
+      "design_candidates": 0,
+      "cards_created": 0,
+      "cards_merged": 0,
+      "historical_pending_retried": 0,
+      "reserved_k_ids_overlap": [],
+      "upstream_additions": "UNKNOWN",
+      "upstream_turn_id": "01a25472-b8c8-7f23-a44c-32fdb8a9e3f8",
+      "basis": "新增檔案只有擷取中斷說明，不代表沒有新收藏；原128份SHA未變。保留Dec7成功邊界及23則pending。"
     }
   ]
 }

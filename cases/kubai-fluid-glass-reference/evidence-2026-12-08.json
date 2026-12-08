@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-08",
+  "chosenID": "2112907849743691984",
+  "card": "cases/kubai-fluid-glass-reference/case.md",
+  "requests": [
+    {
+      "url": "https://x.com/eze_is_1/status/2112907849743691984",
+      "requested_rest_id": "2112907849743691984",
+      "checked_at_utc": "2026-12-08T16:58:21.890807+00:00",
+      "attempts": 1,
+      "method": "public GET; no cookies; no redirect; no retry",
+      "http_status": 200,
+      "response_bytes": 151184,
+      "response_sha256": "f3e55c84eb37781215d1927af9caf6f67a5bd35f610b9f696467642b24897f26"
+    },
+    {
+      "url": "https://x.com/eze_is_1/status/2112907849743691984",
+      "requested_rest_id": "2112907849743691984",
+      "checked_at_utc": "2026-12-08T16:58:45.479624+00:00",
+      "attempts": 2,
+      "retry_reason": "first-pass metadata serializer omitted reply_to_results; raw response deliberately not retained",
+      "method": "public GET; no cookies; no redirect; one diagnosed retry",
+      "http_status": 200,
+      "response_bytes": 151184,
+      "response_sha256": "f261697168329b0ff1b063caacaa5897e45814a4d6677a635f772c9e110b9d9c"
+    }
+  ],
+  "metadata": [
+    {
+      "id": "2112907849743691984",
+      "author": "eze_is_1",
+      "author_rest_id": "1810991009230376960",
+      "published_at_utc": "2026-10-21T14:04:21+00:00",
+      "note_id": null,
+      "chars": 154,
+      "text_sha256": "ffa3d5b9e7afdd5089f15f8060047d0e5a78c425b7a35049b35acba696c27604",
+      "reply_to_results": null,
+      "media_metadata_only": [
+        {
+          "id": "2112906284966318080",
+          "type": "video",
+          "duration_millis": 18000
+        }
+      ]
+    },
+    {
+      "id": "2112910008023494749",
+      "author": "eze_is_1",
+      "author_rest_id": "1810991009230376960",
+      "published_at_utc": "2026-10-21T14:12:56+00:00",
+      "note_id": null,
+      "chars": 145,
+      "text_sha256": "46465a7a691af739ff9d168d3f6623ef11cf322d5073f6305fd4083ce3b0edcf",
+      "reply_to_results": {
+        "__typename": "TweetResults",
+        "id": "VHdlZXRSZXN1bHRzOjIxMTI5MDc4NDk3NDM2OTE5ODQ=",
+        "rest_id": "2112907849743691984"
+      },
+      "media_metadata_only": []
+    },
+    {
+      "id": "2112911734986121545",
+      "author": "eze_is_1",
+      "author_rest_id": "1810991009230376960",
+      "published_at_utc": "2026-10-21T14:19:48+00:00",
+      "note_id": "Tm90ZVR3ZWV0OjIxMTI5MTE3MzQ5Mjc0Nzg3ODQ=",
+      "chars": 261,
+      "text_sha256": "75e19c8143bf565b64d04c2f7152d106605d9dd7a6dcead867452ad7e0ffe335",
+      "reply_to_results": {
+        "__typename": "TweetResults",
+        "id": "VHdlZXRSZXN1bHRzOjIxMTI5MTAwMDgwMjM0OTQ3NDk=",
+        "rest_id": "2112910008023494749"
+      },
+      "media_metadata_only": [
+        {
+          "id": "2112910116161028097",
+          "type": "photo",
+          "duration_millis": null
+        },
+        {
+          "id": "2112910530579144704",
+          "type": "photo",
+          "duration_millis": null
+        },
+        {
+          "id": "2112910780429697024",
+          "type": "photo",
+          "duration_millis": null
+        }
+      ]
+    }
+  ],
+  "prior_source_failures_history": [
+    "既有卡片記錄：來源封包未含完整視覺規範或材質參數；未記先前 HTTP 錯誤與嘗試日期，不將素材不足改寫為網路失敗。"
+  ],
+  "outcome": "partial_primary_workflow_recovered_full_spec_still_missing",
+  "remaining_gaps": [
+    "assets: 未收錄完整視覺參考規範"
+  ],
+  "new_primary_summary_zh_Hant": [
+    "從 Apple Figma 設計副本的 Material 頁挑選材質，複製 all-layer CSS 供 Coding Agent 參考。",
+    "補回手動取用流程；完整自訂規範、材質參數及三張圖仍未取得或檢視。"
+  ],
+  "new_media": [],
+  "new_media_inspected": false,
+  "runtime": "NOT_RUN",
+  "full_prompt_retained": false,
+  "raw_html_retained": false,
+  "raw_video_added": false,
+  "existing_media_unchanged": true,
+  "parser": "/tmp/dec05-history/parse.py reviewed; exact rest_id filtering",
+  "before_case_sha256": "7912d4fc42170f3177083960c4feb89134b293c160646310b0f6b53094f2f27d"
+}

@@ -1,8 +1,8 @@
 ---
 title: 等待與進度回饋：依任務長短與可預期性選擇等待呈現
 tags: [feedback, ai-chat, data-display, visual]
-cards: 18
-date: 2026-12-06
+cards: 19
+date: 2026-12-08
 ---
 ## 問題
 
@@ -39,7 +39,9 @@ date: 2026-12-06
 
 ## 反例與邊界
 
-- **證據強度偏低**：18 張中 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 與 [Captae](../cases/captae-download-queue-stage-inspector/case.md) 、[Mika](../cases/mika-learning-feedback-memory-controls/case.md) 與 [Dots Engine](../cases/dots-engine-loader-gallery/case.md) 為 `kind: product`；pi未執行擴充、Captae未安裝，Mika未驗證實際技能保存；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
+- **能量意象不等於真實進度。** [Google AI 視覺語言](../cases/google-ai-energy-visual-language/case.md)的官方文章按語音與處理階段描述脈動、聚集與退去；本卡只讀文字與靜態圖，沒有看片量測時序。可借鑑按任務調整提示強度，不能據此推定處理百分比或發布覆蓋。
+
+- **證據強度偏低**：19 張中 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 與 [Captae](../cases/captae-download-queue-stage-inspector/case.md) 、[Mika](../cases/mika-learning-feedback-memory-controls/case.md) 與 [Dots Engine](../cases/dots-engine-loader-gallery/case.md)，以及 [Juice](../cases/juice-prompt-starters-loading/case.md) 與 [Google AI 視覺語言](../cases/google-ai-energy-visual-language/case.md) 為 `kind: product`；pi未執行擴充、Captae未安裝，Mika未驗證實際技能保存，Juice未操作生成與恢復，Google未逐一核對版本或動效；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
 - **裝飾動態 vs. 真實進度**：[粒子過渡](../cases/kubai-ian-prompt-to-card-morph/case.md) 是固定約 5 秒的動畫，未接真實串流；其推論認為 3–5 秒短等待顯示百分比往往不準。[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 則提醒不要把長動畫當成必要等待，短等待與減少動態應簡化過渡。推論：兩者不衝突，裝飾動態只適合時長短且不可量化的等待，不能拉長實際等待。
 - **時長上限**：粒子過渡明列不適合超過 10 秒的長任務；Beam／Orbs 不適合用無限旋轉掩蓋卡住或斷線；小鎮下載不適合進度不確定或需頻繁取消重試的任務。
 - **不該出現中間態的情境**：pi 不適合需要原子提交的交易確認；017 不適合把扣款、不可逆刪除做成樂觀更新。
@@ -89,3 +91,5 @@ date: 2026-12-06
 - [dots-engine-loader-gallery](../cases/dots-engine-loader-gallery/case.md)：固定卡片規格比較載入模式與變體；product，未安裝、逐項清點或驗證效能／可及性。
 
 - [juice-prompt-starters-loading](../cases/juice-prompt-starters-loading/case.md)：任務類型提示與獨立等待狀態的宣傳示範；product，12/6已核對公開研究預覽入口，另有試用成果片；入口／等待的原宣傳片仍未展示完整生成或恢復過程。
+
+- [google-ai-energy-visual-language](../cases/google-ai-energy-visual-language/case.md)：官方文章描述按任務呈現AI能量與語音狀態；product，靜態配圖與文字規格，動效及版本覆蓋未驗證。
