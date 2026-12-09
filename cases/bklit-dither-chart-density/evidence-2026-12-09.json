@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-09",
+  "card": "cases/bklit-dither-chart-density/case.md",
+  "sourceIDs": [
+    "2130118576447381899"
+  ],
+  "canonical_source": "https://bklit.com/docs/utility/dither",
+  "metadata": {
+    "discovery_author": "Kubai087",
+    "discovery_published_at": "2026-12-08T01:53:38+00:00",
+    "documentation_published_at": null,
+    "reply_relation": null,
+    "reply_relation_status": "not checked; official documentation is primary for this card"
+  },
+  "requests": [
+    {
+      "url": "https://bklit.com/docs/utility/dither",
+      "checked_at_utc": "2026-12-09T17:05:47.052553+00:00",
+      "method": "public GET; no cookies; timeout 25s; no automatic retry",
+      "http_status": 200,
+      "final_url": "https://bklit.com/docs/utility/dither",
+      "response_bytes": 975844,
+      "response_sha256": "84a0c493fbf876db5f76762b7a9e8f8b9449087dbc519c3e69271d7b3872686d"
+    },
+    {
+      "url": "https://bklit.com/og-images/v9/docs/dither.png",
+      "checked_at_utc": "2026-12-09T17:06:06.633986+00:00",
+      "attempt": 1,
+      "method": "public GET; no cookies; no retry",
+      "http_status": 200,
+      "content_type": "image/png",
+      "response_bytes": 533394,
+      "response_sha256": "85ee79cb6e85ac12bb92bc9f5c7750a6fb3bc31c05ed8ecee6c9e386f8f46abb",
+      "file": "01-official-dither-og.png",
+      "inspected": true,
+      "role": "Official documentation OG/share illustration; static area-chart visual reference only; not a live rendered example screenshot",
+      "private_ui_present": false
+    }
+  ],
+  "browser_attempt": {
+    "attempt": 1,
+    "tool": "mcp__cua_repl.js",
+    "operation": "cua.createBrowserTab(iab, official Dither URL, visible=false)",
+    "outcome": "Browser is not available: iab",
+    "diagnosis": {
+      "tool": "mcp__cua_repl.js",
+      "operation": "cua.listBrowsers()",
+      "result": []
+    },
+    "rendered_examples_viewed": false,
+    "further_browser_retries": 0
+  },
+  "outcome": "partial_official_static_media_recovered_live_render_gap_remains",
+  "remaining_gaps": [
+    "完成渲染的官方文件範例截圖仍缺；本次無可用瀏覽器",
+    "未操作 tooltip、切換或測量可讀性／效能"
+  ],
+  "new_media": [
+    {
+      "url": "https://bklit.com/og-images/v9/docs/dither.png",
+      "checked_at_utc": "2026-12-09T17:06:06.633986+00:00",
+      "attempt": 1,
+      "method": "public GET; no cookies; no retry",
+      "http_status": 200,
+      "content_type": "image/png",
+      "response_bytes": 533394,
+      "response_sha256": "85ee79cb6e85ac12bb92bc9f5c7750a6fb3bc31c05ed8ecee6c9e386f8f46abb",
+      "file": "01-official-dither-og.png",
+      "inspected": true,
+      "role": "Official documentation OG/share illustration; static area-chart visual reference only; not a live rendered example screenshot",
+      "private_ui_present": false
+    }
+  ],
+  "full_prompt_retained": false,
+  "raw_html_retained": false,
+  "raw_video_added": false,
+  "before_case_sha256": "002936a09e3295580304694918896bdad3beef9d6e9598211fe2f4cc6a933948",
+  "retained_images": [
+    {
+      "file": "01-official-dither-og.png",
+      "sha256": "85ee79cb6e85ac12bb92bc9f5c7750a6fb3bc31c05ed8ecee6c9e386f8f46abb",
+      "role": "Official static OG/share image; not a live rendered documentation example."
+    }
+  ]
+}

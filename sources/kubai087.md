@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **161 張卡片**：999 系列29張，其他設計參考 132 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **167 張卡片**：999 系列29張，其他設計參考 138 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-08（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-09（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -61,6 +61,12 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [Cromma Code 圖標：固定連接母題，比較材質、單色與變體](../cases/cromma-code-icon-identity-variants/case.md) | visual |
+| [點陣等待視窗：用亮暗與可見點陣變化維持輪廓](../cases/gemini-dither-waiting-window/case.md) | feedback, visual, ai-chat |
+| [Rounded Drawer：讓網頁抽屜延伸至 Safari 工具列下方](../cases/rounded-drawer-safari-toolbar/case.md) | visual, feedback, navigation |
+| [Lody GenUI：在對話裡操作狀態，再用表單把下一步送回會話](../cases/lody-genui-session-actions/case.md) | ai-chat, content-editing, feedback |
+| [Bible 2460 的引導：先說閱讀阻力，再示範一節經文的用途](../cases/bible2460-onboarding-value-sequence/case.md) | onboarding, visual |
+| [Viewport audit：用實際寬度、隱藏狀態與前後證據審查響應式布局](../cases/viewport-audit-breakpoint-evidence/case.md) | data-display, accessibility, visual |
 | [zadriel 用粒子回饋呈現 Effort 滑桿強度](../cases/zadriel-particle-effort-slider/case.md) | feedback, forms, visual |
 | [Bklit 用 Dither 密度漸變填充圖表，保留明確數值通道](../cases/bklit-dither-chart-density/case.md) | data-display, visual, accessibility |
 | [Soundscapes 圖標研究：以層疊材質和單色輪廓共用斜向母題](../cases/soundscapes-layered-icon-symbol/case.md) | visual |
@@ -196,9 +202,9 @@
 
 ## 素材與待補
 
-目前保存 807 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
+目前保存 832 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
 
-當前缺漏依卡片 frontmatter 更新；原文恢復不等於互動已測。
+當前缺漏依卡片 frontmatter 更新；補圖與來源讀取不等於互動已測。
 
 | 卡片 | 待補內容 |
 | --- | --- |
@@ -298,10 +304,16 @@
 | [字距對照：固定卡片，分開調整大標題與小型大寫標籤](../cases/ian-letter-spacing-comparison/case.md) | implementation: 未取得可操作示範或樣式檔，無法驗證字體與實際套用值；validation: 未提供閱讀速度或可及性測試 |
 | [029：空間不足時先保留差異，再決定截斷與完整值入口](../cases/kubai-999-029-content-overflow/case.md) | runtime: 僅官方影片18張時間取樣與完整作者Prompt；未操作示範、量測Tooltip時序、測鍵盤／觸控／讀屏或多語言；precision: 窄版摘要金額以k縮寫，影片未展示精確值的完整讀取／複製入口；不視為財務核對方案 |
 | [zadriel 用粒子回饋呈現 Effort 滑桿強度](../cases/zadriel-particle-effort-slider/case.md) | interaction: 僅觀察作者影片，未操作可執行原型；未驗證鍵盤、減少動態效果及實際參數綁定 |
-| [Bklit 用 Dither 密度漸變填充圖表，保留明確數值通道](../cases/bklit-dither-chart-density/case.md) | images: 文件 HTML 與範例程式碼已讀；瀏覽器連線兩次逾時，尚未取得完成渲染的範例截圖 |
+| [Bklit 用 Dither 密度漸變填充圖表，保留明確數值通道](../cases/bklit-dither-chart-density/case.md) | images: 文件 HTML 與範例程式碼已讀；Dec8 瀏覽器連線兩次逾時；Dec9 iab 不可用且瀏覽器清單為空。已補官方靜態分享圖，尚未取得完成渲染的範例截圖 |
 | [Soundscapes 圖標研究：以層疊材質和單色輪廓共用斜向母題](../cases/soundscapes-layered-icon-symbol/case.md) | release: 發布者稱取自iOS 27.3 RC，未核對官方發布或實際搭載；本卡僅收錄圖標研究；behavior: 只有兩張靜態圖，未驗證動態材質、明暗模式、小尺寸辨識或SF Symbol套件內容 |
 | [Google AI 視覺語言：依任務使用能量提示，以主色與輪廓區分工具](../cases/google-ai-energy-visual-language/case.md) | release: 官方描述跨產品視覺演進，未逐一核對發布版本與平台覆蓋；motion: 已讀官方文章及四張靜態配圖，未觀看X附帶50.016秒影片或操作產品；未驗證狀態動效、讀屏、對比與減少動態 |
 | [Ian 粗原型工作法：先定標準、點通方向，再把結論帶進正式程式](../cases/ian-rough-prototype-before-production/case.md) | article: 原帖全文與公開文章截圖已讀，denotes.dev只取得公開課程首頁，未取得第10篇完整課文或直接文章網址；runtime: 作者工作方法與靜態示意，沒有可操作粗原型；未實測比較方向、移交結論或開發成效 |
+| [Cromma Code 圖標：固定連接母題，比較材質、單色與變體](../cases/cromma-code-icon-identity-variants/case.md) | release: 設計者已公開作品；未確認圖標在各平台的實際搭載版本或邀請解鎖流程；implementation: 未取得分層檔，未測實際小尺寸、單色與深淺模式；平台欄僅記手機模型的展示脈絡，不代表已支援iOS |
+| [點陣等待視窗：用亮暗與可見點陣變化維持輪廓](../cases/gemini-dither-waiting-window/case.md) | attribution: 發布者稱為Gemini生圖UI，未取得官方發布、版本或完整流程，原始介面製作者未核明；runtime: 僅6.049秒片段六張取樣，未驗證載入觸發、真實進度、完成、取消、錯誤及減少動態 |
+| [Rounded Drawer：讓網頁抽屜延伸至 Safari 工具列下方](../cases/rounded-drawer-safari-toolbar/case.md) | runtime: 未操作元件或在 iPhone Safari 真機驗證；機型覆蓋、圓角精度、iPhone Duo 與六種 pose 均只是作者聲稱；interaction: 原帖為五張靜態圖，未驗證開關、拖曳、鍵盤、焦點、讀屏及減少動態；media_id: 公開SSR未回傳五圖的數字媒體ID，證據使用原始media檔名識別，不以貼文ID代替 |
+| [Lody GenUI：在對話裡操作狀態，再用表單把下一步送回會話](../cases/lody-genui-session-actions/case.md) | runtime: 僅核對官方發布與示範影片，未操作產品、驗證版本覆蓋、狀態持久性或API；motion: 72.330秒影片以12秒間距抽樣六圖，未逐幀驗證事件順序與所有互動；未測鍵盤、讀屏與錯誤恢復 |
+| [Bible 2460 的引導：先說閱讀阻力，再示範一節經文的用途](../cases/bible2460-onboarding-value-sequence/case.md) | coverage: 影片12張時間取樣未見paywall；付費牆順序僅由作者文字方法支持，未核對價格、試用或關閉流程；runtime: 未安裝或操作；未驗證跳過、返回、付款、減少動態及無障礙；85%以上完成率為作者自述，缺樣本與統計口徑；release: 影片Widget標籤可見Bible 2460；未獨立核對商店版本與發布範圍 |
+| [Viewport audit：用實際寬度、隱藏狀態與前後證據審查響應式布局](../cases/viewport-audit-breakpoint-evidence/case.md) | images: 僅讀官方頁與連結的完整主文件，沒有取得或觀察實際審查前後截圖；不把HTML展示或文字示例冒充執行證據；runtime: 未安裝或執行skill，未在任何App運行寬度掃描或修復；輔助文件與依賴skill未逐一審核 |
 
 ## 查找方式
 
@@ -610,3 +622,11 @@ rg -n -F '2119359092334743735' cases sources
 - 粒子Effort滑桿追溯zadriel原作，是軟體概念而非實體解壓玩具；其他新增／補充及待核對來源見本次卡片和JSON決策。海報與個人收益不建卡。
 - 024補回15223字元X直接作者Prompt，官網既有規格不重算首次恢復；流光玻璃僅補材質取用流程，完整自訂規範仍缺。兩者未重新看舊影片或操作。
 - 索引315條，僅檢查前12篇與官方主頁樣本；29篇系列由原帖與官網確認，不代表全帳戶歷史完整。全歷史覆蓋false、全域邊界null保持。收藏來源上游Dec8擷取失敗，不能當作沒有更新。
+
+
+## 2026-12-09：整列回饋、圖標變體與新介面參考
+
+- Cromma圖標以四張原圖比較材質變體與單色輪廓；同文RT合併，不把手機模型或邀請活動說法當作已發布流程。Icons auto更新以同控件兩欄示範及官方文件補充整列命中、焦點及禁用語意，未執行套件。
+- 點陣等待視窗只見六秒圖樣變化，Gemini歸屬按發布者說法，沒有輸入、結果、取消或錯誤證據；其他新增原作者卡片見索引及JSON決策。
+- Bklit補官方靜態分享圖，完成渲染範例仍缺；015延伸文章再次轉登入，未讀全文，不重算恢復。
+- 索引324條，僅核對前12篇與官方主頁樣本；官網明示029，不代表完整帳戶歷史。全歷史覆蓋false、全域邊界null保持。收藏上游連續兩日擷取逾時，新增未知，保留Dec7成功邊界。

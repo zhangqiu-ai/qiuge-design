@@ -1,0 +1,48 @@
+{
+  "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
+  "source": "https://x.com/TommyLin777/status/2128430039532552672",
+  "post_id": "2128430039532552672",
+  "published_at": "2026-12-03T10:04:00+00:00",
+  "media_id": null,
+  "media_id_note": "numeric media ID unavailable in parsed source; do not substitute post ID",
+  "official_media_requests": [
+    {
+      "url": "https://pbs.twimg.com/media/HYlXPtebAAEICVX.jpg?format=jpg&name=small",
+      "checked_at_utc": "2026-12-09T17:21:43.303993+00:00",
+      "attempts": 1,
+      "http_status": 200,
+      "final_url": "https://pbs.twimg.com/media/HYlXPtebAAEICVX.jpg?format=jpg&name=small",
+      "bytes": 36911,
+      "sha256": "6b629f8f78b1f11701113e7b5563cd8998e07ad83dfa68de27bf8f62686f8b11"
+    },
+    {
+      "url": "https://pbs.twimg.com/media/HYlXPs0bAAAvVl2.jpg?format=jpg&name=small",
+      "checked_at_utc": "2026-12-09T17:21:45.434234+00:00",
+      "attempts": 1,
+      "http_status": 200,
+      "final_url": "https://pbs.twimg.com/media/HYlXPs0bAAAvVl2.jpg?format=jpg&name=small",
+      "bytes": 52896,
+      "sha256": "b1259066a4b8ecad595c343a8b6e0cda2bea2c4a06ac71eeda3acc4484f25c41"
+    }
+  ],
+  "retained_images": [
+    {
+      "file": "01-model-preview.png",
+      "dimensions": [
+        348,
+        275
+      ],
+      "sha256": "4e35d8e074771af68cb7dd9bb0484f22b1ec586875f7c4402eed029fa3b0fdf5",
+      "source_media_index": 1,
+      "crop_xyxy": [
+        305,
+        0,
+        653,
+        275
+      ]
+    }
+  ],
+  "privacy": "Actual crop viewed: only model tree, toolbar and geometry; chat, full Prompt, account area and diagnostics excluded.",
+  "raw_video_retained": false,
+  "runtime_verified": false
+}

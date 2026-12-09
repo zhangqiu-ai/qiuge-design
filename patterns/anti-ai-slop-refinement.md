@@ -1,8 +1,8 @@
 ---
 title: 減少 AI Slop 感：先收斂系統與結構，再做視覺減法
 tags: [visual, content-editing, data-display]
-cards: 26
-date: 2026-12-08
+cards: 29
+date: 2026-12-09
 ---
 
 ## 問題
@@ -36,6 +36,8 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 
 [extract-taste 示範](../cases/extract-taste-evidence-specimen-canvas/case.md)將來源接觸表、色板、字級、辨識細節與轉用樣例並列，補充把視覺規則變成可檢查對照的方式；concept 片段，不證明擷取或生成精度，也不作他人品牌的再使用授權。
 
+[007的行長對照](../cases/kubai-999-007-typography/case.md)用同一句標題比較末行孤字與重新分行，正文保持原樣；concept示範不證明實際CSS或閱讀效果。[Viewport audit方法](../cases/viewport-audit-breakpoint-evidence/case.md)則把路由、狀態、寬度及before／after證據連起來；只讀官方規格，未執行審查。兩者補充固定參照與驗收範圍，不能把演示或工具規格當作已通過測試。
+
 ## 變體
 
 | 情境 | 做法 | 例子卡片 |
@@ -53,6 +55,8 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 
 ## 反例與邊界
 
+- **不同材質可以共享輪廓，不必每版重做識別。** [Cromma Code 圖標](../cases/cromma-code-icon-identity-variants/case.md)的12種材質及單色圖保留連接母題；屬設計者作品的concept研究，未驗證各平台搭載、活動取得或辨識成效。
+
 - **材質與單色識別各有用途。** [Soundscapes 圖標研究](../cases/soundscapes-layered-icon-symbol/case.md)以兩張圖對照斜向層疊母題的材質版與單色輪廓；不應將去裝飾簡化成所有位置都只用同一種形式。這是 concept 視覺研究，發布者的OS版本說法與實際搭載未驗證。
 
 - **減法不能變成圖標必須扁平的規則。** [App 圖標審稿](../cases/kubai-app-icon-composition-review/case.md)把主體、細節量、偏角裁切、陰影色相與外觀模式分開比較；參考拼貼同時含角色、抽象與擬物形式。這是 concept 方法卡，作者建議與靜態例圖不證明辨識或點擊成效，也沒有逐張作者／版本資訊。
@@ -63,7 +67,7 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - **系統的完整度**：kubai-layered-design-system 的作者說完整系統不是必要前提；kubai-anti-slop-product-directives 認為一次性原型先建 token 未必划算。
 - **減色不能減掉語義**：ember-dashboard-visual-subtraction 與 component-theme-propagation-review 都提醒，警示、成功與資料系列的顏色不應一律淡化或換成品牌色。
 - **不適合的情境**：品牌官網與敘事型頁面需要的文案量和表現力，與文案減法相反（kubai-anti-slop-product-directives）。不要拿這套流程硬套「高級風」（ui-visual-refinement-sequence）。
-- **證據強度**：26 張卡中 Google AI 視覺語言、astryx-theme-component-contract、Ian 詞彙對照與 Chrome 擴充管理列表為 `kind: product`；其中 Google 未逐一核對發布版本或狀態動效，其餘分別未驗證元件可及性、詞彙示範互動及實際列表操作；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）。
+- **證據強度**：29 張卡中 Google AI 視覺語言、astryx-theme-component-contract、Ian 詞彙對照與 Chrome 擴充管理列表為 `kind: product`；其中 Google 未逐一核對發布版本或狀態動效，其餘分別未驗證元件可及性、詞彙示範互動及實際列表操作；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）。
 
 - **比較頁不等於效果驗收**：[Ian 詞彙對照](../cases/ian-design-terminology-comparison/case.md) 的大彩色標籤、錯位按鈕可能是刻意保留的反例；不能因詞條建議減法就把示範目前狀態寫成改善結果。必要狀態仍需文字，密鑰遮罩也不代替存取控制；卡片為 product、公開部署不代表已操作儲存與複製。
 
@@ -120,3 +124,8 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 
 - [google-ai-energy-visual-language](../cases/google-ai-energy-visual-language/case.md)：主色、輪廓、手選配色token及按任務呈現AI提示；product，官方說明與靜態圖，未逐項驗證發布與動效。
 - [ian-rough-prototype-before-production](../cases/ian-rough-prototype-before-production/case.md)：用粗原型先排除方向，再帶流程結論進正式程式；concept 方法，完整課文與實測仍缺。
+
+- [cromma-code-icon-identity-variants](../cases/cromma-code-icon-identity-variants/case.md)：固定連接母題比較材質與單色輪廓；concept研究，平台搭載與活動流程未確認。
+
+- [kubai-999-007-typography](../cases/kubai-999-007-typography/case.md)：相同標題的行長比較，正文策略另看；concept，未測程式與相容性。
+- [viewport-audit-breakpoint-evidence](../cases/viewport-audit-breakpoint-evidence/case.md)：實際斷點、隱藏狀態及前後證據的審查方法；concept文件研究，未執行工具或取得實際審查圖。

@@ -1,0 +1,54 @@
+{
+  "checked_at_utc": "2026-12-09T17:07:52.734740+00:00",
+  "source": "https://x.com/Kubai087/status/2130541169348403295",
+  "post_id": "2130541169348403295",
+  "published_at": "2026-12-09T05:52:52+00:00",
+  "retained_images": [
+    {
+      "file": "01-primary.jpg",
+      "approx_seconds": null,
+      "dimensions": [
+        1820,
+        2048
+      ],
+      "sha256": "6323a46e13e8d486b89759e15467b6ce4f109ee91ef3ee8f80890c2858bebaac"
+    },
+    {
+      "file": "02-variants.jpg",
+      "approx_seconds": null,
+      "dimensions": [
+        1820,
+        2048
+      ],
+      "sha256": "d58951d9545ab72a4397538c47cb2fa75ae53e3c6c5d80ebfbdb69c58a7d9ab1"
+    },
+    {
+      "file": "03-launcher-mockup.jpg",
+      "approx_seconds": null,
+      "dimensions": [
+        1820,
+        2048
+      ],
+      "sha256": "69142b787f4054a749284d78d362d66747320f369bc9adafdad71c013f681da1"
+    },
+    {
+      "file": "04-monochrome.jpg",
+      "approx_seconds": null,
+      "dimensions": [
+        1820,
+        2048
+      ],
+      "sha256": "1541761c952fc68213aeb7ca7eca3962b19f0194d184c41539e239ef9f86df5f"
+    }
+  ],
+  "privacy": "All retained design-only source frames/images viewed. No account/private UI, credentials or access-bearing URL visible. No artificial visual reconstruction.",
+  "raw_video_retained": false,
+  "media_ids": [
+    "2130541145063370752",
+    "2130541145063395328",
+    "2130541145101053952",
+    "2130541145080107009"
+  ],
+  "review": "All4 full original photos visually inspected; no per-iconuser accountorprofile.",
+  "scope": "Visual identity study of designer commission; no shippingorinvitation-flowacceptance."
+}

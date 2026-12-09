@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-09",
+  "checked_at_utc": "2026-12-09T17:15:52.587426+00:00",
+  "card": "cases/viewport-audit-breakpoint-evidence/case.md",
+  "metadata": [
+    {
+      "id": "2130356290421719552",
+      "author": "Kubai087",
+      "author_rest_id": "703796597335822336",
+      "published_at": "2026-12-08T17:38:14+00:00",
+      "chars": 39,
+      "text_sha256": "82bbb52a6ca509ac72beeecfd6d667eb8e6931f59935d9a7d2414aa07713bcdb",
+      "note_id": null,
+      "quoted_id": "2130348809188196370",
+      "reply_to_results": null,
+      "cache_file": "/tmp/qiuge-dec09/k-sidecar/2130356290421719552.json",
+      "cache_sha256": "bf2e5ada41265bbca4219b2201da2720373ed7378e72e9a99d609c2e4f1e7251",
+      "fulltext_read": true
+    },
+    {
+      "id": "2130348809188196370",
+      "author": "jakubkrehel",
+      "author_rest_id": "203512808",
+      "published_at": "2026-12-08T17:08:30+00:00",
+      "chars": 270,
+      "text_sha256": "2a6bf1d06e853ccff4655e3fc60e68ba482a8f1de3c7bb9a113b6f4ceab20560",
+      "note_id": null,
+      "quoted_id": null,
+      "reply_to_results": null,
+      "cache_file": "/tmp/qiuge-dec09/k-sidecar/original-2130348809188196370.json",
+      "cache_sha256": "e927bfda4266e9c811cd0183265936c839d125ce69706dfe5fef554cb4df7952",
+      "fulltext_read": true
+    }
+  ],
+  "relation": "Kubai quote -> exact original rest_id; both cached primary texts read",
+  "requests": [
+    {
+      "url": "https://interfaces.dev/magazine/skills/viewport-audit",
+      "checked_at_utc": "2026-12-09T17:10:56.651958+00:00",
+      "attempt": 1,
+      "status": 200,
+      "final_url": "https://interfaces.dev/magazine/skills/viewport-audit",
+      "bytes": 291308,
+      "sha256": "f9ac6937c9d4bfd94dc443c5348545cab5c8487c16d780b377274bc5a94a946a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/viewport-audit/SKILL.md",
+      "checked_at_utc": "2026-12-09T17:11:26.797690+00:00",
+      "attempt": 1,
+      "purpose": "read as source data only; not installed or executed",
+      "status": 200,
+      "bytes": 12606,
+      "sha256": "27f49c47bf0e6520ab5b9476c01e1d3f67524629aa8589f1732ce99372f17e77"
+    }
+  ],
+  "retained_images": [],
+  "runtime": "NOT_RUN",
+  "skill_installed": false,
+  "skill_executed": false,
+  "full_prompt_retained": false,
+  "raw_video_retained": false,
+  "original_cached_sources_unchanged": true,
+  "docs_read": [
+    "official landing page text and examples",
+    "linked repository SKILL.md full text as reference data only"
+  ],
+  "docs_not_read": [
+    "browsers.md",
+    "checks.md",
+    "reporting.md",
+    "regression-test.md",
+    "no-browser.md",
+    "other owner skills"
+  ],
+  "rendered_demo_viewed": false,
+  "outcome": "collected_primary_documented_audit_method_not_execution",
+  "remaining_gaps": [
+    "no actual rendered audit screenshots or execution results",
+    "supporting files and owner skills not reviewed"
+  ]
+}

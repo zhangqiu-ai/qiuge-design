@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-12-09T17:11:34.464373+00:00",
+  "post_id": "2130653129641500858",
+  "author": "skywt2003",
+  "published_at": "2026-12-09T13:17:46+00:00",
+  "quote_post_id": "2130660137551741208",
+  "quote_target_verified": "2130653129641500858",
+  "kind_basis": "Author-released software component with public implementation and usage docs; no hardware or compatibility acceptance implied",
+  "media": [
+    {
+      "post_id": "2130653129641500858",
+      "media_id": null,
+      "media_key": "HZGZuJ4aUAEV4OL",
+      "url": "https://pbs.twimg.com/media/HZGZuJ4aUAEV4OL.jpg",
+      "viewed": true,
+      "downloaded_size": [
+        598,
+        1200
+      ],
+      "saved_crop": "01-compact-toolbar.jpg",
+      "crop_box": [
+        48,
+        505,
+        550,
+        1157
+      ],
+      "file": "01-compact-toolbar.jpg",
+      "sha256": "fcda7cebfa24871fca22cd955ae36eae52cf68f59362ec0d918f7be23b5ae33b"
+    },
+    {
+      "post_id": "2130653129641500858",
+      "media_id": null,
+      "media_key": "HZGZuJ_aEAAkHtu",
+      "url": "https://pbs.twimg.com/media/HZGZuJ_aEAAkHtu.jpg",
+      "viewed": true,
+      "downloaded_size": [
+        598,
+        1200
+      ],
+      "saved_crop": "02-expanded-toolbar.jpg",
+      "crop_box": [
+        48,
+        505,
+        550,
+        1157
+      ],
+      "file": "02-expanded-toolbar.jpg",
+      "sha256": "350e8d864dfecffd82a780a492faf0969d67b592e1b38bc52559ab2128ca576b"
+    },
+    {
+      "post_id": "2130653129641500858",
+      "media_id": null,
+      "media_key": "HZGZuPPbAAIpxrA",
+      "url": "https://pbs.twimg.com/media/HZGZuPPbAAIpxrA.jpg",
+      "viewed": true,
+      "downloaded_size": [
+        598,
+        1200
+      ],
+      "saved_crop": "03-top-address-bar.jpg",
+      "crop_box": [
+        48,
+        505,
+        550,
+        1157
+      ],
+      "file": "03-top-address-bar.jpg",
+      "sha256": "50d80476cfdf92c5bb18197646b77d6a117bc1ba618f7293b44abc1c1fc9de7d"
+    },
+    {
+      "post_id": "2130653129641500858",
+      "media_id": null,
+      "media_key": "HZGZuKDbkAAPDdw",
+      "url": "https://pbs.twimg.com/media/HZGZuKDbkAAPDdw.jpg",
+      "viewed": true,
+      "downloaded_size": [
+        846,
+        1200
+      ],
+      "saved_crop": null,
+      "crop_box": null
+    },
+    {
+      "post_id": "2130653129641500858",
+      "media_id": null,
+      "media_key": "HZGZuKfaQAEaefm",
+      "url": "https://pbs.twimg.com/media/HZGZuKfaQAEaefm.jpg",
+      "viewed": true,
+      "downloaded_size": [
+        1200,
+        846
+      ],
+      "saved_crop": null,
+      "crop_box": null
+    }
+  ],
+  "docs": [
+    {
+      "url": "https://github.com/Skywt2003/rounded-drawer",
+      "read": true
+    },
+    {
+      "url": "https://github.com/Skywt2003/rounded-drawer/blob/main/packages/rounded-drawer/README.md",
+      "sha256": "989070f293c844c9c7399fb378e923123793d12a6b9b7b54021dfcdf257a7347",
+      "read": true
+    }
+  ],
+  "limits": [
+    "No device/browser runtime tests",
+    "All iPhones, iPhone Duo hardware, six poses and matching accuracy remain author claims",
+    "Author explicitly reports Split View side detection limitation"
+  ],
+  "retained_media": "3 cropped static photos; no raw video or prompts"
+}

@@ -1,13 +1,13 @@
 ---
 title: Agent 動作的可見與可控：工具狀態、提問、批准與風險確認
 tags: [ai-chat, feedback, permissions]
-cards: 20
-date: 2026-12-06
+cards: 21
+date: 2026-12-09
 ---
 
 ## 問題
 
-Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改共用的工作物。使用者需要知道它正在做什麼、做完了哪些、哪裡需要自己決定，也要能在有外部後果的動作前喊停，同時不讓 Agent 搶走自己的前景工作。20 張卡片中有 10 張是 `kind: product`，其餘是概念稿、元件示範或文字建議，大多也沒有驗證過實際執行行為。
+Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改共用的工作物。使用者需要知道它正在做什麼、做完了哪些、哪裡需要自己決定，也要能在有外部後果的動作前喊停，同時不讓 Agent 搶走自己的前景工作。21 張卡片中有 11 張是 `kind: product`，其餘是概念稿、元件示範或文字建議，大多也沒有驗證過實際執行行為。
 
 ## 共通做法
 
@@ -24,6 +24,8 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 [HeyPCB](../cases/heypcb-agent-step-ledger-canvas/case.md)把Running／Finished工具步驟留在工程畫布旁；[Editroom](../cases/editroom-agent-cursor-multitrack-context/case.md)在時間線上用具名游標標記執行者。兩者為公開提供的product，但本次僅觀察展示取樣：完成標籤不證明板層正確，游標不證明並行修改或衝突處理已驗證。
 
 [LoopX](../cases/loopx-global-attention-goal-task-context/case.md)將跨 Goal 的「需要你／執行中／觀察中／已安排」、單一 Goal 的任務看板、以及 Lark／Execution Session 詳情分成三個視圖。這是官方指南三張圖的可見分層，不是本次操作出的連續流程；詳情抽屜仍保留任務看板。總覽摘要和阻塞數的統計口徑不可自行視為相同。
+
+[Lody GenUI](../cases/lody-genui-session-actions/case.md)讓圖形控件先留在結果卡中，較大的後續生成則透過Launcher明確送回會話。這是產品官方示範意圖與取樣，不表示控件狀態、送出因果、取消與錯誤均已驗證。
 
 ## 變體
 
@@ -98,3 +100,5 @@ Agent 會連續讀檔、執行命令、操作瀏覽器或裝置，還會修改�
 - [editroom-agent-cursor-multitrack-context](../cases/editroom-agent-cursor-multitrack-context/case.md)：多軌素材上保留具名游標與預覽；product，未驗證每個游標的修改、並行或衝突處理。
 
 - [loopx-global-attention-goal-task-context](../cases/loopx-global-attention-goal-task-context/case.md)：跨 Goal 注意事項、Goal 任務與連線／Session 診斷分層；product，僅現行官方指南三圖，未確認拍攝版本或互動／執行結果。
+
+- [lody-genui-session-actions](../cases/lody-genui-session-actions/case.md)：將卡片內狀態調整與送回會話的新生成分開；product，未測API、持久性與完整事件。

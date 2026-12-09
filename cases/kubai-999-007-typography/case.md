@@ -49,3 +49,17 @@ missing: []
 以下為已核對直接回覆關係的作者 Prompt，保留原連結供參考，不在本庫整段轉載。
 
 - [Prompt 1](https://x.com/Kubai087/status/2116555520274493582)
+
+## 2026-12-09 補充：同句標題的行長對照
+
+[Kubai的新引用](https://x.com/Kubai087/status/2130527252203147716)實際指向[Eli Rousso原帖](https://x.com/elirousso/status/2130377159176814675)，並直接連回本卡007原帖。本次已讀完整原文，檢視12.309秒影片六張時間取樣；此補充是heading balance對照，不是另一條onboarding方法來源。
+
+![標題末行只剩place](02-heading-balance-before.png)
+*約2.5秒：同一句英文標題分成三行，第二行較長、末行只剩「place」，各行旁以紅色數字標註長度。*
+
+![重新分配標題行長](03-heading-balance-after.png)
+*約6.5秒：相同標題改成「Plan the whole／week in one／calm place」三行，各行標註轉藍；下方正文仍保持原有換行。*
+
+新增的具體支持是同文案對照：標題維持三行，透過重分配單字避免末行只剩一字；圖中數字是示範標註，不是本次量測值。影片沒有可核對的CSS面板，不據此證明其實作用了哪個屬性；本卡既有`text-wrap: balance`配置來自007原示範。
+
+Eli原文表達個人偏好：均衡標題，段落保留原樣。這不是禁止正文使用pretty，也不能把balance和pretty當成相同策略。取樣未涵蓋可操作程式、中文或不同viewport；瀏覽器相容性、閱讀成效與Rams審查功能未驗證。[Dec9證據](evidence-2026-12-09.json)記錄來源、quote／直接連結、日期、首次媒體403及單次重試成功；沒有保留原片。

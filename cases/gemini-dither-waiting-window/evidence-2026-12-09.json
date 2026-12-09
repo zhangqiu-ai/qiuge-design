@@ -1,0 +1,49 @@
+{
+  "checked_at_utc": "2026-12-09T17:07:52.734740+00:00",
+  "source": "https://x.com/Inmerson/status/2130181329262150112",
+  "post_id": "2130181329262150112",
+  "published_at": "2026-12-08T06:03:00+00:00",
+  "retained_images": [
+    {
+      "file": "01-waiting.png",
+      "approx_seconds": 0.5,
+      "dimensions": [
+        720,
+        732
+      ],
+      "sha256": "d13d04e387a74df81df466732a692defd6364177a710520026abb39e4e9990e6"
+    },
+    {
+      "file": "02-waiting.png",
+      "approx_seconds": 2.5,
+      "dimensions": [
+        720,
+        732
+      ],
+      "sha256": "0ae4ce89c51d623cd027708700826765477b1d61931377af4d14394e9f28e96d"
+    },
+    {
+      "file": "03-waiting.png",
+      "approx_seconds": 4.5,
+      "dimensions": [
+        720,
+        732
+      ],
+      "sha256": "38852355575bc0cbfd556d7f0194cf4393c2b7374c1fe205e19ec63ca0f6224c"
+    }
+  ],
+  "privacy": "All retained design-only source frames/images viewed. No account/private UI, credentials or access-bearing URL visible. No artificial visual reconstruction.",
+  "raw_video_retained": false,
+  "media_id": "2130181311734194176",
+  "duration_seconds": 6.049,
+  "discovery": "https://x.com/Kubai087/status/2130567578720629174",
+  "review": "All6 fps1 samples visually inspected; selected3. Fullcliponlyanimatedsquare,notacompletegenerationflow.",
+  "not_verified": [
+    "official Gemini shipping/version",
+    "actual inputorresult",
+    "determinacy/progress",
+    "loadingcausality",
+    "pixelalgorithm",
+    "accessibility"
+  ]
+}

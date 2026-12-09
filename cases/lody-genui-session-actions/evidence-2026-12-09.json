@@ -1,0 +1,58 @@
+{
+  "post_id": "2130559798714470749",
+  "media_id": "2130558914408370176",
+  "discovery_post_id": "2130567215229653126",
+  "author": "lody_ai",
+  "published_at": "2026-12-09T07:06:54+00:00",
+  "source": "https://x.com/lody_ai/status/2130559798714470749",
+  "duration_ms": 72330,
+  "viewed_samples_seconds": [
+    6,
+    18,
+    30,
+    42,
+    54,
+    66
+  ],
+  "sampling": "ffmpeg fps=1/12, 6 output frames; frames represent intervals, not exact input event times",
+  "source_variant": "720x742 MP4 from official embedded original media payload",
+  "media_metadata_source": "Kubai RT embedded original with matching original post and media thumbnail",
+  "saved_crops": [
+    {
+      "file": "01-inline-grid.png",
+      "sample_seconds": 18,
+      "crop_box": [
+        92,
+        242,
+        500,
+        527
+      ],
+      "sha256": "49a6c000c21a645c3dedd57165ecb35f98edcf564879eb12a31410763d58de89"
+    },
+    {
+      "file": "02-session-launcher.png",
+      "sample_seconds": 30,
+      "crop_box": [
+        92,
+        173,
+        500,
+        505
+      ],
+      "sha256": "9416d6b9a35c80a0b0e4749e41bfb7e1013e598eb3a199dce50d3e31931cafee"
+    },
+    {
+      "file": "03-stateful-flower.png",
+      "sample_seconds": 66,
+      "crop_box": [
+        92,
+        24,
+        500,
+        533
+      ],
+      "sha256": "4d13987d6aa848344d59e17f5053c0b2e1777e1a258bc42608d68ec88a380ee9"
+    }
+  ],
+  "runtime_tested": false,
+  "privacy": "Only work areas retained; raw video and six raw frames removed; no full prompts or account UI retained",
+  "verification": "Official original fetched independently; full official announcement read; six media samples viewed; three privacy crops viewed"
+}

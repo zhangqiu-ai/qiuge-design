@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-09",
+  "checked_at_utc": "2026-12-09T17:15:52.584700+00:00",
+  "card": "cases/bible2460-onboarding-value-sequence/case.md",
+  "metadata": [
+    {
+      "id": "2130508470671864095",
+      "author": "Kubai087",
+      "author_rest_id": "703796597335822336",
+      "published_at": "2026-12-09T03:42:56+00:00",
+      "chars": 55,
+      "text_sha256": "1f770bb526fb7cba5ff294f6c4da15c349c04f1f7d073bf38385d1b915c04ff7",
+      "note_id": null,
+      "quoted_id": "2130489736171032843",
+      "reply_to_results": null,
+      "cache_file": "/tmp/qiuge-dec09/k-sidecar/2130508470671864095.json",
+      "cache_sha256": "567ddddd5320da5507d5c435ac7496d8e5d91648389dca7b09ccb041827203d9",
+      "fulltext_read": true
+    },
+    {
+      "id": "2130489736171032843",
+      "author": "83dwn",
+      "author_rest_id": "617241920",
+      "published_at": "2026-12-09T02:28:30+00:00",
+      "chars": 558,
+      "text_sha256": "848a8df53f921ea945f4e4dedb7dbe7711c77d1a6986f636fe930accacc88b0e",
+      "note_id": "Tm90ZVR3ZWV0OjIxMzA0ODk3MzYwNDEwMjE0NDA=",
+      "quoted_id": null,
+      "reply_to_results": null,
+      "cache_file": "/tmp/qiuge-dec09/k-sidecar/original-2130489736171032843.json",
+      "cache_sha256": "7c180dd3be73de9a9175d111888841d22325f73aba06a8293fc6a18f1571b171",
+      "fulltext_read": true
+    }
+  ],
+  "relation": "Kubai quote -> exact original rest_id; both cached primary texts read",
+  "requests": [
+    {
+      "url": "https://cdn.syndication.twimg.com/tweet-result?id=2130489736171032843&lang=en&token=0",
+      "checked_at_utc": "2026-12-09T17:10:56.651240+00:00",
+      "attempt": 1,
+      "status": 200,
+      "final_url": "https://cdn.syndication.twimg.com/tweet-result?id=2130489736171032843&lang=en&token=0",
+      "bytes": 3747,
+      "sha256": "96bf56130ca4308e2fb854524bc87a61c866356a6a2470f3b7b3c455915f4896"
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2130484266874101760/vid/avc1/720x1558/DPeiqApsNbM6B1iG.mp4",
+      "checked_at_utc": "2026-12-09T17:11:22.863181+00:00",
+      "attempt": 1,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2130484266874101760/vid/avc1/480x1038/y_1kLtko5tWoVvzE.mp4",
+      "checked_at_utc": "2026-12-09T17:11:47.403444+00:00",
+      "attempt": 2,
+      "retry_reason": "Advertised highest selected rendition returned HTTP 403; retry one smaller advertised public MP4 with browser User-Agent",
+      "status": 200,
+      "bytes": 2820318,
+      "sha256": "36d25f763d555bdf4ca3660102cfc4a2b14e2eeb22783f58b915225b89576dae",
+      "raw_video_retained": false,
+      "sample_times": [
+        0.5,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        57
+      ]
+    }
+  ],
+  "retained_images": [
+    {
+      "file": "01-pain-point.png",
+      "approx_seconds": 15,
+      "sha256": "aa3df23a7cc04cccba3fdfb1ee29be31cd2835db5dfa70952cc80a44dd152e7d",
+      "inspected": true
+    },
+    {
+      "file": "02-reading-barrier.png",
+      "approx_seconds": 20,
+      "sha256": "5e5b7e05fcd1db214a36eee87d95ccd3510ea9f6bcefc86946d3279774757d83",
+      "inspected": true
+    },
+    {
+      "file": "03-one-verse.png",
+      "approx_seconds": 25,
+      "sha256": "00b2ec44f0b8547f007099b2455fe67e7f5c19ac54679ae2a9fc5c53c950f3a9",
+      "inspected": true
+    },
+    {
+      "file": "04-core-feature.png",
+      "approx_seconds": 30,
+      "sha256": "27b9d28b96c95616aaef49ee33b5372752ac09e6faecbacbed7c31fec64e537c",
+      "inspected": true
+    },
+    {
+      "file": "05-reflection.png",
+      "approx_seconds": 40,
+      "sha256": "193ffd1f41059a8a77e9dedbf9366a8d9efce42c8aa62c661753c8c461237aaa",
+      "inspected": true
+    },
+    {
+      "file": "06-widget.png",
+      "approx_seconds": 50,
+      "sha256": "652bba873701e8a8f718dfcfd5b5d166e3dc968bb079375bd10f8a51430c7e1b",
+      "inspected": true
+    }
+  ],
+  "runtime": "NOT_RUN",
+  "skill_installed": false,
+  "skill_executed": false,
+  "full_prompt_retained": false,
+  "raw_video_retained": false,
+  "original_cached_sources_unchanged": true,
+  "media_id": "2130484266874101760",
+  "duration_seconds": 58.495,
+  "samples_viewed": [
+    0.5,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    57
+  ],
+  "review": "All time samples viewed in contact sheet; retained frames also viewed individually. No account/private UI or credentials visible.",
+  "outcome": "collected_primary_method_and_sampled_product_flow",
+  "remaining_gaps": [
+    "paywall not visible in twelve sampled frames; author text supports ordering only",
+    "85% completion is author self-report without methodology",
+    "runtime and shipping version not independently verified"
+  ]
+}

@@ -8,7 +8,7 @@ tags: [data-display, visual, accessibility]
 source: https://bklit.com/docs/utility/dither
 date: 2026-12-08
 published_at: 2026-12-08T01:53:38Z
-missing: ["images: 文件 HTML 與範例程式碼已讀；瀏覽器連線兩次逾時，尚未取得完成渲染的範例截圖"]
+missing: ["images: 文件 HTML 與範例程式碼已讀；Dec8 瀏覽器連線兩次逾時；Dec9 iab 不可用且瀏覽器清單為空。已補官方靜態分享圖，尚未取得完成渲染的範例截圖"]
 ---
 
 ## 問題
@@ -38,3 +38,12 @@ missing: ["images: 文件 HTML 與範例程式碼已讀；瀏覽器連線兩次�
 - **適合**：希望加入像素質感、同時仍提供座標與明確數值的分析面板。
 - **不適合**：只能靠填色讀值、密度很低又缺乏邊界，或縮得太小無法辨認格子的圖表。
 - **移植時注意**：先保留形狀、標籤與 tooltip，再調密度。依圖表方向選 linear／radial／angular；檢查低密度區的對比。官方建議大圖 `cell >= 2`，但本次沒有實測效能，不把該建議寫成測試結果。
+
+## 2026-12-09 補證：官方靜態分享圖
+
+![官方 Dither 面積圖分享圖](01-official-dither-og.png)
+*官方文件的分享圖：深色斜視圖表中，紫色面積曲線下以方格填色，曲線附近較密、向下較疏，另可見虛線格線與日期標籤。*
+
+此圖來自[官方靜態圖片](https://bklit.com/og-images/v9/docs/dither.png)，可作為像素密度填色的視覺參考；分享圖的透視與明暗處理不代表實際文件範例狀態，也不足以驗證 tooltip、長條圖方向、各項參數效果或可讀性。
+
+本次官方文件 HTTP 200；browser 建立頁面回報 `Browser is not available: iab`，診斷瀏覽器清單為空，因此沒有取得完成渲染的範例截圖。不將 SSR 的 SVG 結構或靜態分享圖冒充實際渲染驗收。請見 [Dec9 證據紀錄](evidence-2026-12-09.json)；保留 Dec8 的原始失敗紀錄。

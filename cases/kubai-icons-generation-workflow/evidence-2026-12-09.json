@@ -1,0 +1,53 @@
+{
+  "checked_at_utc": "2026-12-09T17:07:52.734740+00:00",
+  "source": "https://x.com/Kubai087/status/2130586595229417939",
+  "post_id": "2130586595229417939",
+  "published_at": "2026-12-09T08:53:23+00:00",
+  "retained_images": [
+    {
+      "file": "19-auto-trigger-01.png",
+      "approx_seconds": 1.5,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "cf974f4a6341e569db378812ce99ce313a4a8699a0be3adb3be3eb184a00539f"
+    },
+    {
+      "file": "19-auto-trigger-02.png",
+      "approx_seconds": 6.5,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "81b3d63e7c440ff43b4154549c2aa2f08bd4d63cf052710a9f86a29ecfaf2db6"
+    },
+    {
+      "file": "19-auto-trigger-03.png",
+      "approx_seconds": 9.5,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "baf1cf54f848ec28398fa6ee4547e4fb7f5487bc08654c2d6fa4136dcfd312dd"
+    }
+  ],
+  "privacy": "All retained design-only source frames/images viewed. No account/private UI, credentials or access-bearing URL visible. No artificial visual reconstruction.",
+  "raw_video_retained": false,
+  "media_id": "2130586564002754560",
+  "duration_seconds": 11.733,
+  "review": "All12 samples at fps1 visually inspected, retainedthree. No executedcomponentorDOMeventtest.",
+  "not_verified": [
+    "nearest ancestor discovery",
+    "disabled exclusions",
+    "actual hover timing",
+    "keyboard focus",
+    "touch/reduced motion",
+    "current release/version and licenses"
+  ],
+  "official_configuration_reference": {
+    "url": "https://icons.kubai.design/docs/guides/button-hover/#auto",
+    "html_sha256": "2677b9530a48e50114dc72c78f742d8a51e1c4dfd8b9cd8aadc9fffefcb952e6",
+    "scope": "Read official text forauto nearestcontrol,keyboardfocus,disabled,touchandtoggle; no packageexecution."
+  }
+}

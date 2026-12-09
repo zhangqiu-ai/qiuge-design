@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-09",
+  "checked_at_utc": "2026-12-09T17:15:52.586597+00:00",
+  "card": "cases/kubai-999-007-typography/case.md",
+  "metadata": [
+    {
+      "id": "2130527252203147716",
+      "author": "Kubai087",
+      "author_rest_id": "703796597335822336",
+      "published_at": "2026-12-09T04:57:34+00:00",
+      "chars": 40,
+      "text_sha256": "2315801bd423e6b72ed64e6fa66c091dec111afd6a7d8dd2426a4703c8feda2d",
+      "note_id": null,
+      "quoted_id": "2130377159176814675",
+      "reply_to_results": null,
+      "cache_file": "/tmp/qiuge-dec09/k-sidecar/2130527252203147716.json",
+      "cache_sha256": "027b1151aae287ba2bdd9af677363e8e8e88b0b4526c3d3f4104d48338acbac1",
+      "fulltext_read": true
+    },
+    {
+      "id": "2130377159176814675",
+      "author": "elirousso",
+      "author_rest_id": "14298904",
+      "published_at": "2026-12-08T19:01:09+00:00",
+      "chars": 225,
+      "text_sha256": "838f2abc98a8e783c985e2f045ac6a6308fa88df7dcc193545194f35ef6b3f9b",
+      "note_id": null,
+      "quoted_id": null,
+      "reply_to_results": null,
+      "cache_file": "/tmp/qiuge-dec09/k-sidecar/original-2130377159176814675.json",
+      "cache_sha256": "63a3fce0709d66339f37ee168319b477960fd47ba5f87d37f3d693138ffb1a55",
+      "fulltext_read": true
+    }
+  ],
+  "relation": "Kubai quote -> exact original rest_id; both cached primary texts read",
+  "requests": [
+    {
+      "url": "https://cdn.syndication.twimg.com/tweet-result?id=2130377159176814675&lang=en&token=0",
+      "checked_at_utc": "2026-12-09T17:10:56.651816+00:00",
+      "attempt": 1,
+      "status": 200,
+      "final_url": "https://cdn.syndication.twimg.com/tweet-result?id=2130377159176814675&lang=en&token=0",
+      "bytes": 3257,
+      "sha256": "0932b24f12a45ae54cfe82bb125eeacd74930a8173b9cdab18a023bb7582882c"
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2130377138830254080/vid/avc1/1280x720/T2jMr5DC22ZlNEQu.mp4?tag=14",
+      "checked_at_utc": "2026-12-09T17:11:22.863753+00:00",
+      "attempt": 1,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://video.twimg.com/amplify_video/2130377138830254080/vid/avc1/640x360/2xnNIyEWS0MjvYCY.mp4?tag=14",
+      "checked_at_utc": "2026-12-09T17:11:53.689731+00:00",
+      "attempt": 2,
+      "retry_reason": "Advertised highest selected rendition returned HTTP 403; retry one smaller advertised public MP4 with browser User-Agent",
+      "status": 200,
+      "bytes": 318865,
+      "sha256": "22efa8b15fef7b0ec5de271f31072169a4e7376c83d55f31e833d640bccb86fa",
+      "raw_video_retained": false,
+      "sample_times": [
+        0.5,
+        2.5,
+        4.5,
+        6.5,
+        8.5,
+        10.5
+      ]
+    }
+  ],
+  "retained_images": [
+    {
+      "file": "02-heading-balance-before.png",
+      "approx_seconds": 2.5,
+      "sha256": "3dc27d79c0c194d8832760bd33f72c76056b6f50e6e5bda35531b40cf476f50a",
+      "inspected": true
+    },
+    {
+      "file": "03-heading-balance-after.png",
+      "approx_seconds": 6.5,
+      "sha256": "54f259a4c27396357807216aa71912bc3b40902e9993c066a4b9255ca32277c0",
+      "inspected": true
+    }
+  ],
+  "runtime": "NOT_RUN",
+  "skill_installed": false,
+  "skill_executed": false,
+  "full_prompt_retained": false,
+  "raw_video_retained": false,
+  "original_cached_sources_unchanged": true,
+  "before_case_sha256": "24ae687c1393c512a9ce5f12c355ffc866143e02c038801ebbb7d7f487f1fb1b",
+  "direct_link_to_007": "2116555064227811412",
+  "direct_link_basis": "Kubai url_entities expanded_url canonicalized by dropping tracking query",
+  "media_id": "2130377138830254080",
+  "duration_seconds": 12.309,
+  "samples_viewed": [
+    0.5,
+    2.5,
+    4.5,
+    6.5,
+    8.5,
+    10.5
+  ],
+  "review": "All time samples viewed in contact sheet; retained frames also viewed individually. No account/private UI or credentials visible.",
+  "outcome": "merged_concrete_same_copy_before_after_into_007",
+  "remaining_gaps": [
+    "no CSS implementation or compatibility/runtime verification",
+    "Rams agent/PR/CI claims not verified"
+  ]
+}
