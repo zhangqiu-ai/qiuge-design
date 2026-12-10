@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **167 張卡片**：999 系列29張，其他設計參考 138 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **170 張卡片**：999 系列29張，其他設計參考 141 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-09（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-10（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -61,6 +61,9 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [Demo Soundtrack：先標記互動事件，再分配音效語意](../cases/demo-soundtrack-semantic-cues/case.md) | feedback, visual |
+| [Anorha：以種子包裹建立 App Icon 與角色延伸](../cases/anorha-seed-parcel-app-icon/case.md) | visual |
+| [Jog 概念首頁：用燈塔光束串聯肌理漸變與 ASCII 掃描](../cases/jog-lighthouse-ascii-hero/case.md) | visual, data-display |
 | [Cromma Code 圖標：固定連接母題，比較材質、單色與變體](../cases/cromma-code-icon-identity-variants/case.md) | visual |
 | [點陣等待視窗：用亮暗與可見點陣變化維持輪廓](../cases/gemini-dither-waiting-window/case.md) | feedback, visual, ai-chat |
 | [Rounded Drawer：讓網頁抽屜延伸至 Safari 工具列下方](../cases/rounded-drawer-safari-toolbar/case.md) | visual, feedback, navigation |
@@ -202,9 +205,9 @@
 
 ## 素材與待補
 
-目前保存 832 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
+目前保存 846 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
 
-當前缺漏依卡片 frontmatter 更新；補圖與來源讀取不等於互動已測。
+當前缺漏依卡片 frontmatter 更新；來源與圖像核對不等於互動已測。
 
 | 卡片 | 待補內容 |
 | --- | --- |
@@ -314,6 +317,9 @@
 | [Lody GenUI：在對話裡操作狀態，再用表單把下一步送回會話](../cases/lody-genui-session-actions/case.md) | runtime: 僅核對官方發布與示範影片，未操作產品、驗證版本覆蓋、狀態持久性或API；motion: 72.330秒影片以12秒間距抽樣六圖，未逐幀驗證事件順序與所有互動；未測鍵盤、讀屏與錯誤恢復 |
 | [Bible 2460 的引導：先說閱讀阻力，再示範一節經文的用途](../cases/bible2460-onboarding-value-sequence/case.md) | coverage: 影片12張時間取樣未見paywall；付費牆順序僅由作者文字方法支持，未核對價格、試用或關閉流程；runtime: 未安裝或操作；未驗證跳過、返回、付款、減少動態及無障礙；85%以上完成率為作者自述，缺樣本與統計口徑；release: 影片Widget標籤可見Bible 2460；未獨立核對商店版本與發布範圍 |
 | [Viewport audit：用實際寬度、隱藏狀態與前後證據審查響應式布局](../cases/viewport-audit-breakpoint-evidence/case.md) | images: 僅讀官方頁與連結的完整主文件，沒有取得或觀察實際審查前後截圖；不把HTML展示或文字示例冒充執行證據；runtime: 未安裝或執行skill，未在任何App運行寬度掃描或修復；輔助文件與依賴skill未逐一審核 |
+| [Demo Soundtrack：先標記互動事件，再分配音效語意](../cases/demo-soundtrack-semantic-cues/case.md) | audio: 本輪未試聽，音色、音量與同步僅依官方文件說明，未驗證聽感；runtime: 僅檢視示範六張時間取樣與README，未執行合成、任務App或驗證事件因果、幀同步及無障礙；不把演示App當上線產品 |
+| [Anorha：以種子包裹建立 App Icon 與角色延伸](../cases/anorha-seed-parcel-app-icon/case.md) | runtime: 未安裝或核實商店頁；上架與 Figma 製作僅為作者說法；resolution: 原尺寸請求 403，取得 1066×1200 公開圖片 |
+| [Jog 概念首頁：用燈塔光束串聯肌理漸變與 ASCII 掃描](../cases/jog-lighthouse-ascii-hero/case.md) | runtime: 僅檢視展示影片，未驗證觸發、實作、效能與減少動態設定；context-media: 前篇的三支其他探索影片未納入本卡與檢視 |
 
 ## 查找方式
 
@@ -630,3 +636,12 @@ rg -n -F '2119359092334743735' cases sources
 - 點陣等待視窗只見六秒圖樣變化，Gemini歸屬按發布者說法，沒有輸入、結果、取消或錯誤證據；其他新增原作者卡片見索引及JSON決策。
 - Bklit補官方靜態分享圖，完成渲染範例仍缺；015延伸文章再次轉登入，未讀全文，不重算恢復。
 - 索引324條，僅核對前12篇與官方主頁樣本；官網明示029，不代表完整帳戶歷史。全歷史覆蓋false、全域邊界null保持。收藏上游連續兩日擷取逾時，新增未知，保留Dec7成功邊界。
+
+
+## 2026-12-10：品牌圖示、敘事光束與音效語意
+
+- 新增三張概念／方法卡：Anorha用包裹與葉片建立同一輪廓和角色延伸；Jog燈塔光束局部改變文字與程式區肌理，未驗證網頁觸發；Demo Soundtrack先標記事件再分配音效，未試聽或執行。共保存14張圖／影格，沒有保存原片。
+- 官網目前明示029，沒有宣稱未索引篇章不存在。公開發現索引331條，本次核對前7篇與官方主頁樣本；全歷史覆蓋false、全域增量邊界null保持。
+- 已看冬季插畫、音樂生成播放圖及Codrops入選頁，沒有新的具體產品流程方法，不另建卡。年度回顧索引已恢復195筆，限定一個產品查證後仍缺個別截圖原始出處，維持pending。
+- 收藏來源131份已核對；上游Dec8–10擷取逾時，實際新增未知、保留Dec7成功邊界及18則待核對。
+- 排程檔已核對：Asia/Shanghai每日09:00；本次實際觸發較晚，原因未確認，沒有修改設定。

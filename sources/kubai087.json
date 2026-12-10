@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-09T17:17:12.834341+00:00",
+  "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 167,
+    "case_count": 170,
     "series_cards": 29,
-    "other_cards": 138,
+    "other_cards": 141,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -82,14 +82,14 @@
     },
     "note": "999 is the series name, not a claim that 999 posts have been published.",
     "last_check": {
-      "checked_at_utc": "2026-12-09T17:17:12.834341+00:00",
+      "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
       "official_mapping_url": "https://vibedesign.tips/",
       "maximum_explicit_issue": "029",
-      "scope": "Currentofficialindexonly,notproofnootherunindexedissue"
+      "scope": "current official index only; not complete account coverage"
     }
   },
   "media": {
-    "images": 832,
+    "images": 846,
     "videos": 58,
     "retained": "Historical source videos plus sampled frames; episodes 017/018 and carousel variants retain selected frames only."
   },
@@ -4686,7 +4686,12 @@
       "canonical_id": "2130196791819977208",
       "reason": "Annual recap index is a design lead, not excluded",
       "verification": "Official RT and original read; public index HTML GET read; client-side content not rendered and source image not viewed",
-      "checked_at_utc": "2026-12-09T17:17:12.834341+00:00"
+      "checked_at_utc": "2026-12-09T17:17:12.834341+00:00",
+      "last_bounded_check": {
+        "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+        "outcome": "gallery_index_recovered_individual_screenshot_provenance_pending",
+        "source": "https://inspo-design.pages.dev/?tab=app-recap"
+      }
     },
     "2130219583361667456": {
       "source": "https://x.com/Kubai087/status/2130219583361667456",
@@ -4735,7 +4740,12 @@
       "canonical_id": "2130196791819977208",
       "reason": "Annual recap index is a design lead, not excluded",
       "verification": "Official RT and original read; public index HTML GET read; client-side content not rendered and source image not viewed",
-      "checked_at_utc": "2026-12-09T17:17:12.834341+00:00"
+      "checked_at_utc": "2026-12-09T17:17:12.834341+00:00",
+      "last_bounded_check": {
+        "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+        "outcome": "gallery_index_recovered_individual_screenshot_provenance_pending",
+        "source": "https://inspo-design.pages.dev/?tab=app-recap"
+      }
     },
     "2125220175591145682": {
       "decision": "supporting_reference",
@@ -5070,16 +5080,217 @@
         "supporting files and owner skills not reviewed"
       ],
       "checked_at_utc": "2026-12-09T17:17:12.834341+00:00"
+    },
+    "2130926447623827784": {
+      "decision": "collected_or_merged",
+      "reason": "依官方示範六幀與README整理互動事件／音效語意，保留四張裁圖；未試聽或執行。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/Kubai087/status/2130926447623827784",
+      "author": "Kubai087",
+      "published_at": "2026-12-10T07:23:50+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "cards": [
+        "demo-soundtrack-semantic-cues"
+      ],
+      "official_payload_sha256": "77c3be83575603ac265a5932f7bd75e0cac97966c594e9e32138803f99f12d30"
+    },
+    "2131016734165623009": {
+      "decision": "collected_or_merged",
+      "reason": "依官方示範六幀與README整理互動事件／音效語意，保留四張裁圖；未試聽或執行。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/Kubai087/status/2131016734165623009",
+      "author": "Kubai087",
+      "published_at": "2026-12-10T13:22:36+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "cards": [
+        "demo-soundtrack-semantic-cues"
+      ],
+      "canonical_id": "2130926447623827784",
+      "official_payload_sha256": "5a8a43f58c7e9de1a4017f3c31d5662bdce99303e055d82951778451b63bc610"
+    },
+    "2130926503944991111": {
+      "decision": "supporting_reference",
+      "reason": "作者直接回覆連到demo-soundtrack官方倉庫。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/Kubai087/status/2130926503944991111",
+      "author": "Kubai087",
+      "published_at": "2026-12-10T07:24:03+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "cards": [
+        "demo-soundtrack-semantic-cues"
+      ],
+      "canonical_id": "2130926447623827784",
+      "official_payload_sha256": "b80c61f10433c7469e1f797b08bf7c0e76815dec8cc38add55b354298c8cd3b1"
+    },
+    "2130914561876496586": {
+      "decision": "not_selected",
+      "reason": "AI寫作／表達觀點，沒有產品介面或具體設計方法。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/Kubai087/status/2130914561876496586",
+      "author": "Kubai087",
+      "published_at": "2026-12-10T06:36:36+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "official_payload_sha256": "5971b0d84f556f7f27479463c853d9e0ad9d8be1b1976beb06ef4fe50e0bb2d4"
+    },
+    "2130623284568089003": {
+      "decision": "not_selected",
+      "reason": "AI寫作／表達觀點，沒有產品介面或具體設計方法。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/rwayne/status/2130623284568089003",
+      "author": "rwayne",
+      "published_at": "2026-12-09T11:19:10+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "official_payload_sha256": "e69cb12db17a67ff582f76d90dc082946ffd73f8dac7d3bb5b1bf69a701fe435"
+    },
+    "2130909006726348851": {
+      "decision": "not_selected",
+      "reason": "對生成設計／Dribbble時代的短評，無具體介面方法。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/Kubai087/status/2130909006726348851",
+      "author": "Kubai087",
+      "published_at": "2026-12-10T06:14:32+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "official_payload_sha256": "c57c7522825e9d0cb4cfa6a42e3196023d9309b2d316ab001b38f1eb41674770"
+    },
+    "2130859961861415034": {
+      "decision": "not_selected",
+      "reason": "AI讀歌單並生成氛圍音樂的發布／轉發；已看原始播放介面圖，未提供具體介面方法或操作變化，不以一般音樂生成建卡。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/Kubai087/status/2130859961861415034",
+      "author": "Kubai087",
+      "published_at": "2026-12-10T02:59:39+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "canonical_id": "2130846202065502396",
+      "official_payload_sha256": "72a1b1a6adad1d1ec7dedb087c5a364de15d62f604227f467cdf786fd77a6495"
+    },
+    "2130846202065502396": {
+      "decision": "not_selected",
+      "reason": "AI讀歌單並生成氛圍音樂的發布／轉發；已看原始播放介面圖，未提供具體介面方法或操作變化，不以一般音樂生成建卡。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/icodesign_me/status/2130846202065502396",
+      "author": "icodesign_me",
+      "published_at": "2026-12-10T02:04:58+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "official_payload_sha256": "3e2dfd36ead8bff047f8a70c635e29feee45dcd0ce25dad5c6402cad93396702"
+    },
+    "2129911142130868287": {
+      "decision": "not_selected",
+      "reason": "AI讀歌單並生成氛圍音樂的發布／轉發；已看原始播放介面圖，未提供具體介面方法或操作變化，不以一般音樂生成建卡。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/icodesign_me/status/2129911142130868287",
+      "author": "icodesign_me",
+      "published_at": "2026-12-07T12:09:22+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "official_payload_sha256": "4e1ae69923cc7e7ef3090766cc112ca7831b584406f5aec0c66db839125a3cd5"
+    },
+    "2130689400472543304": {
+      "decision": "not_selected",
+      "reason": "四張冬季小確幸插畫均已檢視；屬插畫提示詞，未涉及產品介面或互動方法。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/Kubai087/status/2130689400472543304",
+      "author": "Kubai087",
+      "published_at": "2026-12-09T15:41:54+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "canonical_id": "2130656360027062313",
+      "official_payload_sha256": "0c1f9125750a28ae3499b7d9420660d01422bcfc72c97a41190dc110c5dd5a15"
+    },
+    "2130656360027062313": {
+      "decision": "not_selected",
+      "reason": "四張冬季小確幸插畫均已檢視；屬插畫提示詞，未涉及產品介面或互動方法。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/VigoCreativeAI/status/2130656360027062313",
+      "author": "VigoCreativeAI",
+      "published_at": "2026-12-09T13:30:36+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "official_payload_sha256": "da4a3f3e3db36a027a10b1f34f56f3482f924c490a4588c237df6239897ec1a3"
+    },
+    "2131061762875351099": {
+      "decision": "not_selected",
+      "reason": "Codrops Discover發布／Kubai Icons入選感謝；已看入選頁截圖，未提供超出既有Icons卡的新互動方法，記資源線索不另建卡。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/Kubai087/status/2131061762875351099",
+      "author": "Kubai087",
+      "published_at": "2026-12-10T16:21:32+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "official_payload_sha256": "d7a951ed9ff82992c1f976629c0053bea2a6e99ea654eaed8be875663215002d"
+    },
+    "2130997986456936906": {
+      "decision": "not_selected",
+      "reason": "Codrops Discover發布／Kubai Icons入選感謝；已看入選頁截圖，未提供超出既有Icons卡的新互動方法，記資源線索不另建卡。",
+      "checked_at_utc": "2026-12-10T17:05:54.610014+00:00",
+      "source": "https://x.com/codrops/status/2130997986456936906",
+      "author": "codrops",
+      "published_at": "2026-12-10T12:08:06+00:00",
+      "verification": "official_public_SSR_text; relevant original photos or sampled video viewed",
+      "official_payload_sha256": "0b9a35af8d70e12d717e1ddd49cf4092f35431f920be896e9708a09b21d4e449"
+    },
+    "2130822306545201487": {
+      "decision": "collected_or_merged",
+      "reason": "已核對原作者圖示作品／燈塔ASCII展示；依同作品媒體合併Kubai推薦，不推定正式上線或互動觸發。",
+      "source": "https://x.com/Kubai087/status/2130822306545201487",
+      "cards": [
+        "anorha-seed-parcel-app-icon"
+      ],
+      "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+      "canonical_id": "2130822306545201487",
+      "evidence": "cases/anorha-seed-parcel-app-icon/evidence.json",
+      "verification": "official_SSR_full_text; four photos or six sampled frames inspected",
+      "author": "Kubai087",
+      "published_at": "2026-12-10T00:30:01+00:00",
+      "official_payload_sha256": "41f5396d94003c3f9b37c95a2c90294fbd5fe19ce92113253ac2c16eabd9bdd9"
+    },
+    "2130847735213641825": {
+      "decision": "collected_or_merged",
+      "reason": "已核對原作者圖示作品／燈塔ASCII展示；依同作品媒體合併Kubai推薦，不推定正式上線或互動觸發。",
+      "source": "https://x.com/nickch/status/2130847735213641825",
+      "cards": [
+        "jog-lighthouse-ascii-hero"
+      ],
+      "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+      "canonical_id": "2130847735213641825",
+      "evidence": "cases/jog-lighthouse-ascii-hero/evidence.json",
+      "verification": "official_SSR_full_text; four photos or six sampled frames inspected",
+      "author": "nickch",
+      "published_at": "2026-12-10T02:11:03+00:00",
+      "official_payload_sha256": "d5caf180a2781ac9ed5dd0faf1e218fb855077769bd22674e297cbe2ca0e964c"
+    },
+    "2130860282201411669": {
+      "decision": "collected_or_merged",
+      "reason": "已核對原作者圖示作品／燈塔ASCII展示；依同作品媒體合併Kubai推薦，不推定正式上線或互動觸發。",
+      "source": "https://x.com/Kubai087/status/2130860282201411669",
+      "cards": [
+        "jog-lighthouse-ascii-hero"
+      ],
+      "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+      "canonical_id": "2130847735213641825",
+      "evidence": "cases/jog-lighthouse-ascii-hero/evidence.json",
+      "verification": "official_SSR_full_text; four photos or six sampled frames inspected",
+      "author": "Kubai087",
+      "published_at": "2026-12-10T03:00:55+00:00",
+      "official_payload_sha256": "fc1ef7cb2af786a66386ae0a7124dfb4889f96853aacd2e7f93acdf6db941cb8"
+    },
+    "2130705280988061976": {
+      "decision": "supporting_reference",
+      "reason": "前篇正文將作品稱為非委託改稿；只用來判斷concept，其他三支探索影片未檢視，不宣稱收錄。",
+      "source": "https://x.com/nickch/status/2130705280988061976",
+      "author": "nickch",
+      "published_at": "2026-12-09T16:45:00+00:00",
+      "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+      "official_payload_sha256": "f5f00e644efc261b5e50ea5b0d0e844b947283d457a1965379f17adcdb1870d0",
+      "verification": "official_text_only; media_uninspected",
+      "cards": [
+        "jog-lighthouse-ascii-hero"
+      ]
     }
   },
   "public_profile_snapshot_ids": [
     "2117840330712334480",
-    "2130660137551741208",
-    "2130653129641500858",
-    "2130586595229417939",
-    "2130567578720629174",
-    "2130181329262150112",
-    "2130541169348403295"
+    "2131061762875351099",
+    "2130997986456936906",
+    "2130926447623827784",
+    "2130914561876496586",
+    "2130623284568089003",
+    "2130909006726348851"
   ],
   "repost_aliases": {
     "2120215002594587073": {
@@ -5391,6 +5602,26 @@
       "original_id": "2130541169348403295",
       "original_author": "Kubai087",
       "verification": "RT attribution and matching text; not independent retweet-target field proof"
+    },
+    "2131016734165623009": {
+      "original_id": "2130926447623827784",
+      "original_author": "Kubai087",
+      "verification": "official RT attribution plus matching nested original"
+    },
+    "2130859961861415034": {
+      "original_id": "2130846202065502396",
+      "original_author": "icodesign_me",
+      "verification": "official RT attribution plus nested original"
+    },
+    "2130689400472543304": {
+      "original_id": "2130656360027062313",
+      "original_author": "VigoCreativeAI",
+      "verification": "official RT attribution plus nested original"
+    },
+    "2130860282201411669": {
+      "original_id": "2130847735213641825",
+      "original_author": "nickch",
+      "verification": "same original video source status; attributed sharing, not claimed retweet target"
     }
   },
   "author_prompt_replies": {
@@ -5840,6 +6071,18 @@
     "viewport-audit-breakpoint-evidence": [
       "images: 僅讀官方頁與連結的完整主文件，沒有取得或觀察實際審查前後截圖；不把HTML展示或文字示例冒充執行證據",
       "runtime: 未安裝或執行skill，未在任何App運行寬度掃描或修復；輔助文件與依賴skill未逐一審核"
+    ],
+    "demo-soundtrack-semantic-cues": [
+      "audio: 本輪未試聽，音色、音量與同步僅依官方文件說明，未驗證聽感",
+      "runtime: 僅檢視示範六張時間取樣與README，未執行合成、任務App或驗證事件因果、幀同步及無障礙；不把演示App當上線產品"
+    ],
+    "anorha-seed-parcel-app-icon": [
+      "runtime: 未安裝或核實商店頁；上架與 Figma 製作僅為作者說法",
+      "resolution: 原尺寸請求 403，取得 1066×1200 公開圖片"
+    ],
+    "jog-lighthouse-ascii-hero": [
+      "runtime: 僅檢視展示影片，未驗證觸發、實作、效能與減少動態設定",
+      "context-media: 前篇的三支其他探索影片未納入本卡與檢視"
     ]
   },
   "next_run": [
@@ -5878,14 +6121,148 @@
     },
     "2130196791819977208": {
       "source": "https://inspo-design.pages.dev/?tab=app-recap",
-      "reason": "已讀原作者全文及合集封面；URL回應200但HTML只含索引殼層與JS資料模組。未展開年度目錄、未檢視串內個別產品截圖，不能據索引宣稱具體UX方法；保留待深入而非排除。",
-      "checked_at_utc": "2026-12-08T17:07:36.591474+00:00"
+      "reason": "原作者合集公告及195筆公開索引已讀；限定Duolingo2026查得10張、實看1張，個別截圖原始出處未核明。官方文章確認功能但沒有匹配UI圖；維持待核對。",
+      "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+      "last_bounded_check": {
+        "checked_at_utc": "2026-12-10T17:04:21.203247+00:00",
+        "status": "pending_original_product_media_provenance",
+        "original_url": "https://x.com/Heylaosan/status/2130196791819977208",
+        "gallery_url": "https://inspo-design.pages.dev/?tab=app-recap",
+        "counts": {
+          "index_items": 195,
+          "detail_files_fetched": 1,
+          "candidate_images_listed": 10,
+          "candidate_image_download_attempts": 2,
+          "candidate_images_downloaded": 1,
+          "candidate_images_visually_inspected": 1,
+          "official_article_img_elements": 9,
+          "official_recap_ui_screenshots_found": 0,
+          "tweet_requests": 2,
+          "tweet_identities_verified": 1,
+          "cards_created": 0,
+          "cards_modified": 0,
+          "repository_files_written": 0,
+          "commits": 0
+        },
+        "gaps": [
+          "Original gallery announcement recovered and points to requested gallery, but does not identify the original capturer or primary source for individual Duolingo screenshots.",
+          "Gallery original-image is a local data label, not verified primary provenance; sourceFile is a local filename and no per-image original URL is supplied.",
+          "Official 2026 article confirms personalized Year in Review, but its 9 img elements comprise 7 populated non-recap images and 2 empty placeholders; no matching product UI screenshots found.",
+          "Quote request returned the original tweet ID rather than requested quote ID; quote text/author/date not verified. Snowflake-derived timestamp is labeled inference.",
+          "One XP screenshot download failed with curl exit 35; did not retry or download remaining gallery.",
+          "Static inspected screen does not establish motion, navigation, share output, or live app acceptance."
+        ],
+        "evidence": [
+          {
+            "url": "https://inspo-design.pages.dev/?tab=app-recap",
+            "sha256": "1a21684665b1bd4ea862f2b28d0811b83b9eb0f0061e7b398b0a787430d9a15d",
+            "visually_inspected": false
+          },
+          {
+            "url": "https://inspo-design.pages.dev/data/app-recap-index.js?v=20261208-youtube-new48",
+            "sha256": "d733a7f0e0c8c4ee3d48e3dd9e2128210aa73ce2fbf698ed320837c7456a7352",
+            "visually_inspected": false
+          },
+          {
+            "url": "https://inspo-design.pages.dev/data/app-recap-media.js?v=20261023-recap-archive",
+            "sha256": "be239e6c2ea314d7cd04aa8139435236524f74f46569195544cb899f9119a838",
+            "visually_inspected": false
+          },
+          {
+            "url": "https://inspo-design.pages.dev/app-recap-products.js?v=20261102-recap-marquee-v2",
+            "sha256": "f6093a8198dd836e094f877ea197a670a50f02cded72eccf92df0393dc4e26b5",
+            "visually_inspected": false
+          },
+          {
+            "url": "https://inspo-design.pages.dev/data/app-recap-details/app-recap-2026-app-b9f60ea5c2.json",
+            "sha256": "e0545a0c49c5d11c0dfb98c8093a7161297f83836569c73fd69833e77ca0028c",
+            "visually_inspected": false
+          },
+          {
+            "url": "https://blog.duolingo.com/2026-year-in-review/",
+            "sha256": "04ff947cae954c692e4b94d1f576ebbb6a67bc2a4966b8d84936105f3f1f2d7d",
+            "visually_inspected": false
+          },
+          {
+            "url": "https://inspo-design.pages.dev/assets/app-recap-archive/2026/app-b9f60ea5c2/811061af96a876cb1725.webp",
+            "sha256": "af7be51e1081622a98f9617cd18ddb14aabbe3e37222c0ed5f3e143b2140e2c9",
+            "visually_inspected": true
+          }
+        ]
+      }
     },
     "2130225187971121432": {
       "canonical_id": "2130196791819977208",
       "source": "https://inspo-design.pages.dev/?tab=app-recap",
-      "checked_at_utc": "2026-12-09T17:17:12.834341+00:00",
-      "reason": "Collection index leads not visually inspected; no specific recap workflow verified"
+      "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+      "reason": "原作者合集公告及195筆公開索引已讀；限定Duolingo2026查得10張、實看1張，個別截圖原始出處未核明。官方文章確認功能但沒有匹配UI圖；維持待核對。",
+      "last_bounded_check": {
+        "checked_at_utc": "2026-12-10T17:04:21.203247+00:00",
+        "status": "pending_original_product_media_provenance",
+        "original_url": "https://x.com/Heylaosan/status/2130196791819977208",
+        "gallery_url": "https://inspo-design.pages.dev/?tab=app-recap",
+        "counts": {
+          "index_items": 195,
+          "detail_files_fetched": 1,
+          "candidate_images_listed": 10,
+          "candidate_image_download_attempts": 2,
+          "candidate_images_downloaded": 1,
+          "candidate_images_visually_inspected": 1,
+          "official_article_img_elements": 9,
+          "official_recap_ui_screenshots_found": 0,
+          "tweet_requests": 2,
+          "tweet_identities_verified": 1,
+          "cards_created": 0,
+          "cards_modified": 0,
+          "repository_files_written": 0,
+          "commits": 0
+        },
+        "gaps": [
+          "Original gallery announcement recovered and points to requested gallery, but does not identify the original capturer or primary source for individual Duolingo screenshots.",
+          "Gallery original-image is a local data label, not verified primary provenance; sourceFile is a local filename and no per-image original URL is supplied.",
+          "Official 2026 article confirms personalized Year in Review, but its 9 img elements comprise 7 populated non-recap images and 2 empty placeholders; no matching product UI screenshots found.",
+          "Quote request returned the original tweet ID rather than requested quote ID; quote text/author/date not verified. Snowflake-derived timestamp is labeled inference.",
+          "One XP screenshot download failed with curl exit 35; did not retry or download remaining gallery.",
+          "Static inspected screen does not establish motion, navigation, share output, or live app acceptance."
+        ],
+        "evidence": [
+          {
+            "url": "https://inspo-design.pages.dev/?tab=app-recap",
+            "sha256": "1a21684665b1bd4ea862f2b28d0811b83b9eb0f0061e7b398b0a787430d9a15d",
+            "visually_inspected": false
+          },
+          {
+            "url": "https://inspo-design.pages.dev/data/app-recap-index.js?v=20261208-youtube-new48",
+            "sha256": "d733a7f0e0c8c4ee3d48e3dd9e2128210aa73ce2fbf698ed320837c7456a7352",
+            "visually_inspected": false
+          },
+          {
+            "url": "https://inspo-design.pages.dev/data/app-recap-media.js?v=20261023-recap-archive",
+            "sha256": "be239e6c2ea314d7cd04aa8139435236524f74f46569195544cb899f9119a838",
+            "visually_inspected": false
+          },
+          {
+            "url": "https://inspo-design.pages.dev/app-recap-products.js?v=20261102-recap-marquee-v2",
+            "sha256": "f6093a8198dd836e094f877ea197a670a50f02cded72eccf92df0393dc4e26b5",
+            "visually_inspected": false
+          },
+          {
+            "url": "https://inspo-design.pages.dev/data/app-recap-details/app-recap-2026-app-b9f60ea5c2.json",
+            "sha256": "e0545a0c49c5d11c0dfb98c8093a7161297f83836569c73fd69833e77ca0028c",
+            "visually_inspected": false
+          },
+          {
+            "url": "https://blog.duolingo.com/2026-year-in-review/",
+            "sha256": "04ff947cae954c692e4b94d1f576ebbb6a67bc2a4966b8d84936105f3f1f2d7d",
+            "visually_inspected": false
+          },
+          {
+            "url": "https://inspo-design.pages.dev/assets/app-recap-archive/2026/app-b9f60ea5c2/811061af96a876cb1725.webp",
+            "sha256": "af7be51e1081622a98f9617cd18ddb14aabbe3e37222c0ed5f3e143b2140e2c9",
+            "visually_inspected": true
+          }
+        ]
+      }
     },
     "2130489736171032843": {
       "source": "https://x.com/83dwn/status/2130489736171032843",
@@ -5895,7 +6272,7 @@
       "checked_at_utc": "2026-12-09T17:17:12.834341+00:00"
     }
   },
-  "latest_discovery_index_total": 324,
+  "latest_discovery_index_total": 331,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -6063,12 +6440,15 @@
     "rounded-drawer-safari-toolbar",
     "lody-genui-session-actions",
     "bible2460-onboarding-value-sequence",
-    "viewport-audit-breakpoint-evidence"
+    "viewport-audit-breakpoint-evidence",
+    "demo-soundtrack-semantic-cues",
+    "anorha-seed-parcel-app-icon",
+    "jog-lighthouse-ascii-hero"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-09T17:17:12.834341+00:00",
+    "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
     "status": "success_recent_sample_only",
-    "details": "7officialprofileTweetobjects plusfirst12discoveryarticles; index324notcompletehistory"
+    "details": "7 official profile Tweet objects; first7 discovery items plus exact original/reply references; not complete timeline"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -6188,15 +6568,15 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-09T17:17:12.834341+00:00",
-    "method": "officialprofile/status SSR, official linked docs, image/video inspection; boundedhistoricalBklit/015",
-    "status": "newreferenceschecked; XsavedDec8-Dec9upstreamfailedseparately",
+    "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+    "method": "official public SSR and linked README; original media inspection; bounded annual-recap provenance check",
+    "status": "three_new_cards; saved upstream Dec8-Dec10 additions UNKNOWN",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 173,
-    "collected_or_merged": 300,
-    "supporting_reference": 32,
+    "not_selected": 183,
+    "collected_or_merged": 305,
+    "supporting_reference": 34,
     "edit_history_alias": 2,
     "merged_update": 6,
     "collected_partial": 1,
@@ -7256,5 +7636,57 @@
       }
     ],
     "scope": "Actualfinaldecisionsinadditional_processed_posts; incompletechecksremainpending; notcompleteaccountcoverage"
+  },
+  "discovery_index_audit_2026_12_10": {
+    "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+    "index_advertised_total": 331,
+    "previous_total": 324,
+    "first_unique_items_checked": 7,
+    "source_items": [
+      {
+        "discovery_item_id": "va5ciz2ryr8l11ohbbythyg8n",
+        "post_ids": [
+          "2131016734165623009"
+        ]
+      },
+      {
+        "discovery_item_id": "jlctrc4zo9cayggjawva43u1a",
+        "post_ids": [
+          "2130909006726348851"
+        ]
+      },
+      {
+        "discovery_item_id": "qudam0hvcjx9xz09ed1ryuusc",
+        "post_ids": [
+          "2130914561876496586"
+        ]
+      },
+      {
+        "discovery_item_id": "n0lq0xtycty7p3xpmu9dyvw0m",
+        "post_ids": [
+          "2130859961861415034"
+        ]
+      },
+      {
+        "discovery_item_id": "j8tuchyblk61kaboar9xdaoat",
+        "post_ids": [
+          "2130860282201411669"
+        ]
+      },
+      {
+        "discovery_item_id": "flu0wiew1dse1v7pjn3qyk40t",
+        "post_ids": [
+          "2130822306545201487"
+        ]
+      },
+      {
+        "discovery_item_id": "hxriux6x07qcbyg39tmipifq0",
+        "post_ids": [
+          "2130689400472543304"
+        ]
+      }
+    ],
+    "scope": "first7 new index leads verified plus official profile sample; no complete history claim",
+    "initial_item_fetch": "403 without user agent; one diagnosed standard browser user-agent retry recovered source links"
   }
 }

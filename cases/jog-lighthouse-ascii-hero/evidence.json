@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-10",
+  "checked_at_utc": "2026-12-10T17:06:32.294385+00:00",
+  "source": "https://x.com/nickch/status/2130847735213641825",
+  "canonical_id": "2130847735213641825",
+  "aliases": [
+    "https://twitter.com/nickch/status/2130847735213641825",
+    "https://x.com/Kubai087/status/2130860282201411669",
+    "https://twitter.com/Kubai087/status/2130860282201411669"
+  ],
+  "alias_ids": [
+    "2130847735213641825",
+    "2130860282201411669"
+  ],
+  "posts": [
+    {
+      "id": "2130847735213641825",
+      "url": "https://x.com/nickch/status/2130847735213641825",
+      "author": "nickch",
+      "published_at_utc": "2026-12-10T02:11:03+00:00",
+      "full_text_read": true,
+      "full_text_field": "details.full_text",
+      "media_count": 1,
+      "official_fetch_file": "/tmp/qiuge-dec10/2130847735213641825.json",
+      "official_fetch_sha256": "d5caf180a2781ac9ed5dd0faf1e218fb855077769bd22674e297cbe2ca0e964c"
+    },
+    {
+      "id": "2130860282201411669",
+      "url": "https://x.com/Kubai087/status/2130860282201411669",
+      "author": "Kubai087",
+      "published_at_utc": "2026-12-10T03:00:55+00:00",
+      "full_text_read": true,
+      "full_text_field": "details.full_text",
+      "media_count": 1,
+      "official_fetch_file": "/tmp/qiuge-dec10/2130860282201411669.json",
+      "official_fetch_sha256": "fc1ef7cb2af786a66386ae0a7124dfb4889f96853aacd2e7f93acdf6db941cb8"
+    },
+    {
+      "id": "2130705280988061976",
+      "url": "https://x.com/nickch/status/2130705280988061976",
+      "author": "nickch",
+      "published_at_utc": "2026-12-09T16:45:00+00:00",
+      "full_text_read": true,
+      "full_text_field": "details.full_text",
+      "media_count": 3,
+      "official_fetch_file": "/tmp/qiuge-dec10/2130705280988061976.json",
+      "official_fetch_sha256": "f5f00e644efc261b5e50ea5b0d0e844b947283d457a1965379f17adcdb1870d0"
+    }
+  ],
+  "media": [
+    {
+      "file": "01-frame-00s.jpg",
+      "sha256": "bdec1c4ccf2dea77b4bcf1eb88dfd0188f3ad10d27e24490598b7d54532c2327",
+      "dimensions": [
+        720,
+        1018
+      ],
+      "visually_inspected": true,
+      "privacy": "Design-only author media, no account UI, avatars or private identifiers visible.",
+      "timestamp_seconds": 0,
+      "source_media_id": "2130847693941637120"
+    },
+    {
+      "file": "02-frame-02s.jpg",
+      "sha256": "b49286221977eddc875fdcce45a8ebc4155f6ea55fb5a1b80d00c6befd8f2fbc",
+      "dimensions": [
+        720,
+        1018
+      ],
+      "visually_inspected": true,
+      "privacy": "Design-only author media, no account UI, avatars or private identifiers visible.",
+      "timestamp_seconds": 2,
+      "source_media_id": "2130847693941637120"
+    },
+    {
+      "file": "03-frame-04s.jpg",
+      "sha256": "b390b8a954133e1c073add756d7cb26c64cde5aa821aaff18d4aa4714c80da54",
+      "dimensions": [
+        720,
+        1018
+      ],
+      "visually_inspected": true,
+      "privacy": "Design-only author media, no account UI, avatars or private identifiers visible.",
+      "timestamp_seconds": 4,
+      "source_media_id": "2130847693941637120"
+    },
+    {
+      "file": "04-frame-06s.jpg",
+      "sha256": "99071986b961fc0aa2662a4587314bdcbf007c2700d14589e2c06376c8c943de",
+      "dimensions": [
+        720,
+        1018
+      ],
+      "visually_inspected": true,
+      "privacy": "Design-only author media, no account UI, avatars or private identifiers visible.",
+      "timestamp_seconds": 6,
+      "source_media_id": "2130847693941637120"
+    },
+    {
+      "file": "05-frame-08s.jpg",
+      "sha256": "e0d9720a2cba175829ff4649675fbfe4cd592bacdbfd28f5ac54023e40161091",
+      "dimensions": [
+        720,
+        1018
+      ],
+      "visually_inspected": true,
+      "privacy": "Design-only author media, no account UI, avatars or private identifiers visible.",
+      "timestamp_seconds": 8,
+      "source_media_id": "2130847693941637120"
+    },
+    {
+      "file": "06-frame-10s.jpg",
+      "sha256": "35ccaf44de0caa3761f6e3a5610527b50b3ad65d8b895a23a62e075056d59bae",
+      "dimensions": [
+        720,
+        1018
+      ],
+      "visually_inspected": true,
+      "privacy": "Design-only author media, no account UI, avatars or private identifiers visible.",
+      "timestamp_seconds": 10,
+      "source_media_id": "2130847693941637120"
+    }
+  ],
+  "missing": [
+    "runtime: 僅觀察作者展示影片，未取得網頁實作、觸發方式、效能或減少動態設定",
+    "context-media: 前篇 2130705280988061976 的三支其他探索影片未納入本卡與檢視；本卡只描述 lighthouse version 的六個影格"
+  ],
+  "kind_rationale": "Designer-published artwork/exploration; no shipping verification.",
+  "runtime_tested": false,
+  "new_raw_video_saved": false,
+  "full_prompts_saved": false,
+  "inspection_method": "All four photos / all six lighthouse video samples visually reviewed using local montage.",
+  "official_fetch_method": "Normal public HTTPS GET; extraction helper imported from /tmp/qiuge-dec09/fetch.py; outputs isolated under /tmp/qiuge-dec10. Discovery summaries not used as evidence.",
+  "dedup": "No exact product/flow or canonical ID match in all cases and sources/k* at inspection time.",
+  "qa_status": "Media decode and SHA256 checks passed; final card links checked.",
+  "relation": "Kubai attribution/reused video → nickch lighthouse original → quoted nickch prior unsolicited Jog redesign explorations",
+  "context_ids": [
+    "2130705280988061976"
+  ],
+  "video_duration_seconds": 12,
+  "video_source": "https://video.twimg.com/amplify_video/2130847693941637120/vid/avc1/720x1018/gLaKdJ99nmrcc9u3.mp4?tag=29",
+  "sampling_method": "ffmpeg HTTP stream input at 0,2,4,6,8,10 seconds; no raw video file created; screenshots are 720×1018.",
+  "quote_relation_verified": "Official Kubai media source_status_id_str and expanded_url point to nickch canonical; original official page embeds quoted_tweet_results for prior exploration.",
+  "card_file_sha256": "af1407ffaaa1fffa787f8ed3883d986ad155d82a9ed0a874dd2ae588ec9e2390"
+}

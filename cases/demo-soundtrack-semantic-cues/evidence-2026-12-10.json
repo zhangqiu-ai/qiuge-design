@@ -1,0 +1,65 @@
+{
+  "checked_at_utc": "2026-12-10T17:04:46.696090+00:00",
+  "canonical_status_id": "2130926447623827784",
+  "canonical_source": "https://x.com/Kubai087/status/2130926447623827784",
+  "repost_alias": "2131016734165623009",
+  "direct_author_reply": "2130926503944991111",
+  "published_at": "2026-12-10T07:23:50+00:00",
+  "media_id": "2130924224751833088",
+  "media_url": "https://video.twimg.com/amplify_video/2130924224751833088/vid/avc1/720x960/HgniCvjhZFlTemUT.mp4?tag=29",
+  "duration_ms": 55233,
+  "source_video_sha256": "6485143dea2635f5bd34e4da0bd0afd1bcbb5011f7af583b0d1756c5a9937ca9",
+  "inspection": "6 frames at 5,15,25,35,45,55 seconds viewed; four crops retained; no audio audition, runtime, execution or frame-sync validation",
+  "retained_images": [
+    {
+      "file": "01-validation-error.png",
+      "sha256": "9993def96c4a8a69bfbc3adf4ee6972cd295edf0c60fb3ce81c15a2331144ad6",
+      "sample_time_seconds": 5,
+      "crop_xyxy": [
+        80,
+        60,
+        690,
+        555
+      ]
+    },
+    {
+      "file": "02-share-panel.png",
+      "sha256": "ed95c418ef0a04ecbfc9f302faee02c603576f4afe8d0a28d01c538b660a170f",
+      "sample_time_seconds": 15,
+      "crop_xyxy": [
+        80,
+        60,
+        640,
+        500
+      ]
+    },
+    {
+      "file": "03-priority-step.png",
+      "sha256": "9551efe5dd2e95178789b23dc9a819657750cfb0d6c47c8c7c9af3aa32b51373",
+      "sample_time_seconds": 35,
+      "crop_xyxy": [
+        80,
+        60,
+        690,
+        480
+      ]
+    },
+    {
+      "file": "04-cue-monitor.png",
+      "sha256": "39432cab14bd873fdf24dab91255ad236d9152c0ce7bfc447b83dd45f7b69e33",
+      "sample_time_seconds": 45,
+      "crop_xyxy": [
+        35,
+        640,
+        685,
+        900
+      ]
+    }
+  ],
+  "official_document": {
+    "url": "https://github.com/kubai087/demo-soundtrack/blob/main/README.md",
+    "sha256": "d2a1f3cb0f6975c0ef3efae8802b407f0f51f35171c91f34999d816df5da7f41",
+    "scope": "README method and interaction-sound table; not installed or run"
+  },
+  "privacy": "Cropped cursor author-name labels, footer handle and unrelated surroundings; task names are authored demo content"
+}

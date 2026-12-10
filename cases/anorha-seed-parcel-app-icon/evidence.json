@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-10",
+  "checked_at_utc": "2026-12-10T17:06:32.294385+00:00",
+  "source": "https://x.com/Kubai087/status/2130822306545201487",
+  "canonical_id": "2130822306545201487",
+  "aliases": [
+    "https://twitter.com/Kubai087/status/2130822306545201487"
+  ],
+  "alias_ids": [
+    "2130822306545201487"
+  ],
+  "posts": [
+    {
+      "id": "2130822306545201487",
+      "url": "https://x.com/Kubai087/status/2130822306545201487",
+      "author": "Kubai087",
+      "published_at_utc": "2026-12-10T00:30:01+00:00",
+      "full_text_read": true,
+      "full_text_field": "details.full_text",
+      "media_count": 4,
+      "official_fetch_file": "/tmp/qiuge-dec10/2130822306545201487.json",
+      "official_fetch_sha256": "41f5396d94003c3f9b37c95a2c90294fbd5fe19ce92113253ac2c16eabd9bdd9"
+    }
+  ],
+  "media": [
+    {
+      "file": "01-parcel-seed.jpg",
+      "sha256": "58938c4bd22e280212a329b7549ce53fea4f9389e6137ca55db36f39301822ad",
+      "dimensions": [
+        1066,
+        1200
+      ],
+      "visually_inspected": true,
+      "privacy": "Design-only author media, no account UI, avatars or private identifiers visible.",
+      "source_media_index": 1,
+      "downloaded_source_sha256": "58938c4bd22e280212a329b7549ce53fea4f9389e6137ca55db36f39301822ad"
+    },
+    {
+      "file": "02-character-extension.jpg",
+      "sha256": "c3d2d86a3cab41a7ae5197a19e9d3faa03a6101bc638c0c74a3f7bbbd89b8c6d",
+      "dimensions": [
+        1066,
+        1200
+      ],
+      "visually_inspected": true,
+      "privacy": "Design-only author media, no account UI, avatars or private identifiers visible.",
+      "source_media_index": 2,
+      "downloaded_source_sha256": "c3d2d86a3cab41a7ae5197a19e9d3faa03a6101bc638c0c74a3f7bbbd89b8c6d"
+    },
+    {
+      "file": "03-icon-variants.jpg",
+      "sha256": "dd0f3513b9e053811b8b8c7aa25c80fc37b8e9db61a63ec4c3636cc3437d555b",
+      "dimensions": [
+        1066,
+        1200
+      ],
+      "visually_inspected": true,
+      "privacy": "Design-only author media, no account UI, avatars or private identifiers visible.",
+      "source_media_index": 3,
+      "downloaded_source_sha256": "dd0f3513b9e053811b8b8c7aa25c80fc37b8e9db61a63ec4c3636cc3437d555b"
+    },
+    {
+      "file": "04-homescreen-mockup.jpg",
+      "sha256": "3d4a6678a3e44c894b5ea3871d5cbb9d4ecbdd77d16d3935440c0b12d43623cc",
+      "dimensions": [
+        1066,
+        1200
+      ],
+      "visually_inspected": true,
+      "privacy": "Design-only author media, no account UI, avatars or private identifiers visible.",
+      "source_media_index": 4,
+      "downloaded_source_sha256": "3d4a6678a3e44c894b5ea3871d5cbb9d4ecbdd77d16d3935440c0b12d43623cc"
+    }
+  ],
+  "missing": [
+    "runtime: 未安裝 Anorha 或核實 App Store 頁面；上架及全程 Figma 製作僅為作者說法",
+    "resolution: 原尺寸請求回傳 403，保留可公開取得的 1066×1200 圖片，未取得 3640×4096 原圖"
+  ],
+  "kind_rationale": "Designer-published artwork/exploration; no shipping verification.",
+  "runtime_tested": false,
+  "new_raw_video_saved": false,
+  "full_prompts_saved": false,
+  "inspection_method": "All four photos / all six lighthouse video samples visually reviewed using local montage.",
+  "official_fetch_method": "Normal public HTTPS GET; extraction helper imported from /tmp/qiuge-dec09/fetch.py; outputs isolated under /tmp/qiuge-dec10. Discovery summaries not used as evidence.",
+  "dedup": "No exact product/flow or canonical ID match in all cases and sources/k* at inspection time.",
+  "qa_status": "Media decode and SHA256 checks passed; final card links checked.",
+  "card_file_sha256": "dc99933aadd988d8d449655f5c6ac63636a6bfc959fdbbd159ca4449010ada99"
+}
