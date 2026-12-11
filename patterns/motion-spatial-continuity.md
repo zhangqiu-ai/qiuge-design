@@ -1,8 +1,8 @@
 ---
 title: 動效的空間連續：從觸發處出發，讓狀態變化有來處與去處
 tags: [visual, feedback, navigation]
-cards: 21
-date: 2026-12-05
+cards: 22
+date: 2026-12-11
 ---
 
 ## 問題
@@ -23,6 +23,8 @@ date: 2026-12-05
 9. **把表面、內容與背景分開排節奏。** [枯白027](../cases/kubai-999-027-refined-entrances/case.md)要求透明度先完成，工具列容器先延展、內容再跟上；前景可回彈，背景只退後與模糊。橫向子選單壓縮寬度，向下選單壓縮高度；這些是作者規格與影片觀察，未驗證實際參數。
 
 推論：這些做法的共同前提是，每個移動的元素都要回答兩件事：它從哪裡來（觸發處或舊狀態），要到哪裡去（新位置、原路收回，或由鄰居補位）。答不出來的動畫，多半只是裝飾。
+
+[Ayoub四款SwiftUI示範](../cases/ayoub-four-swiftui-motion-demos/case.md)以杯子姿態、整車轉向把手、箱體揭曉獎卡、圖表與讀值並存，補充「操作物件留在前後狀態」的做法。作者描述觸發，影片僅支持畫面變化；不是實機姿態、解鎖或量測資料的驗收（concept）。
 
 ## 變體
 
@@ -100,3 +102,5 @@ date: 2026-12-05
 - [ramka-lightbox-image-context](../cases/ramka-lightbox-image-context/case.md)：大圖與縮圖目前狀態同步，作為脈絡連續的邊界補充；product，未驗證鍵盤、焦點、虛擬列表效能或轉場。
 
 - [kubai-real-world-metaphor-project-index](../cases/kubai-real-world-metaphor-project-index/case.md)：固定列表與預覽框，局部水平分片換圖；concept，原設計者、事件綁定與執行行為未確認。
+
+- [ayoub-four-swiftui-motion-demos](../cases/ayoub-four-swiftui-motion-demos/case.md)：物件姿態、視角與揭曉保持狀態關聯；concept，四段分區影格，不證明手勢因果、實機與領取成功。

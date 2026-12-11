@@ -1,8 +1,8 @@
 ---
 title: 等待與進度回饋：依任務長短與可預期性選擇等待呈現
 tags: [feedback, ai-chat, data-display, visual]
-cards: 20
-date: 2026-12-09
+cards: 21
+date: 2026-12-11
 ---
 ## 問題
 
@@ -20,6 +20,8 @@ date: 2026-12-09
 8. **失敗與恢復是等待設計的一部分**：樂觀變更失敗後原列顯示 Couldn’t save 與 Retry（[017](../cases/kubai-999-017-waiting-states/case.md)）；錯誤卡、重試入口與重試中狀態分開畫（[詞典](../cases/vibe-coding-dictionary-state-motion-examples/case.md)）。幾乎每張卡的「移植時注意」都要求補逾時、取消、失敗、重試與減少動態版本。
 
 [028](../cases/kubai-999-028-layout-shift/case.md)進一步區分：等待時鎖住按鈕當前尺寸、只換載入圖示，結果確定後再平滑改寬；表單提示／錯誤共用預留行，數字另處理位數增加。這些是作者規格與影片對照，未量測CLS或執行期行為。
+
+[Grok Bot手錶示範](../cases/grok-bot-watch-voice-session/case.md)把Calling...文字、角色與紅色電話圖示放在同一小螢幕；內容出現後角色縮到角落，底部控制仍保留。這支持連線狀態與會話識別的配置，不證明聲音、取消、辨識或工具執行成功（product，僅實拍取樣）。
 
 ## 變體
 
@@ -43,7 +45,7 @@ date: 2026-12-09
 
 - **能量意象不等於真實進度。** [Google AI 視覺語言](../cases/google-ai-energy-visual-language/case.md)的官方文章按語音與處理階段描述脈動、聚集與退去；本卡只讀文字與靜態圖，沒有看片量測時序。可借鑑按任務調整提示強度，不能據此推定處理百分比或發布覆蓋。
 
-- **證據強度偏低**：20 張中 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 與 [Captae](../cases/captae-download-queue-stage-inspector/case.md) 、[Mika](../cases/mika-learning-feedback-memory-controls/case.md) 與 [Dots Engine](../cases/dots-engine-loader-gallery/case.md)，以及 [Juice](../cases/juice-prompt-starters-loading/case.md) 與 [Google AI 視覺語言](../cases/google-ai-energy-visual-language/case.md) 為 `kind: product`；pi未執行擴充、Captae未安裝，Mika未驗證實際技能保存，Juice未操作生成與恢復，Google未逐一核對版本或動效；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
+- **證據強度偏低**：21 張中 [pi](../cases/pi-generative-ui-progressive-widget-render/case.md) 與 [Captae](../cases/captae-download-queue-stage-inspector/case.md) 、[Mika](../cases/mika-learning-feedback-memory-controls/case.md) 與 [Dots Engine](../cases/dots-engine-loader-gallery/case.md)，以及 [Juice](../cases/juice-prompt-starters-loading/case.md) 與 [Google AI 視覺語言](../cases/google-ai-energy-visual-language/case.md) 為 `kind: product`；pi未執行擴充、Captae未安裝，Mika未驗證實際技能保存，Juice未操作生成與恢復，Google未逐一核對版本或動效；另有[Grok Bot手錶示範](../cases/grok-bot-watch-voice-session/case.md)為product，僅實拍取樣、未操作或驗證發行版本；其餘皆為 `kind: concept`。[Beam／Orbs](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) 未呈現觸發、取消、完成與失敗；[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 未驗證解碼時序與降級；[浮望](../cases/fuwang-chat-growing-response-scroll/case.md) 無法確認是自動跟隨還是手動捲動；[OMNICAD](../cases/omnicad-geometry-replay-progress/case.md) 是重播展示，不證明即時狀態；[Live Activity](../cases/live-activity-stable-micro-status/case.md) 未確認系統實作。所有「減少重找、降低不確定」的效果都只是各卡的推論。
 - **裝飾動態 vs. 真實進度**：[粒子過渡](../cases/kubai-ian-prompt-to-card-morph/case.md) 是固定約 5 秒的動畫，未接真實串流；其推論認為 3–5 秒短等待顯示百分比往往不準。[024](../cases/kubai-999-024-dot-matrix-image-reveal/case.md) 則提醒不要把長動畫當成必要等待，短等待與減少動態應簡化過渡。推論：兩者不衝突，裝飾動態只適合時長短且不可量化的等待，不能拉長實際等待。
 - **時長上限**：粒子過渡明列不適合超過 10 秒的長任務；Beam／Orbs 不適合用無限旋轉掩蓋卡住或斷線；小鎮下載不適合進度不確定或需頻繁取消重試的任務。
 - **不該出現中間態的情境**：pi 不適合需要原子提交的交易確認；017 不適合把扣款、不可逆刪除做成樂觀更新。
@@ -97,3 +99,5 @@ date: 2026-12-09
 - [google-ai-energy-visual-language](../cases/google-ai-energy-visual-language/case.md)：官方文章描述按任務呈現AI能量與語音狀態；product，靜態配圖與文字規格，動效及版本覆蓋未驗證。
 
 - [gemini-dither-waiting-window](../cases/gemini-dither-waiting-window/case.md)：固定點陣視窗內亮暗變化；concept片段研究，發布歸屬、完整生成與恢復未驗證。
+
+- [grok-bot-watch-voice-session](../cases/grok-bot-watch-voice-session/case.md)：連線文字配角色、逐字稿出現後讓出閱讀區；product，未操作裝置或驗證連線與工具執行。

@@ -1,0 +1,301 @@
+{
+  "source_records": [
+    {
+      "id": "2131069774570332606",
+      "url": "https://x.com/Ayoubka_/status/2131069774570332606",
+      "author": "Ayoubka_",
+      "published_at": "2026-12-10T16:53:22Z",
+      "role": "canonical",
+      "canonical_id": "2131069774570332606",
+      "card": "cases/ayoub-four-swiftui-motion-demos/case.md"
+    },
+    {
+      "id": "2131242338542604659",
+      "url": "https://x.com/Kubai087/status/2131242338542604659",
+      "author": "Kubai087",
+      "published_at": "2026-12-11T04:19:04Z",
+      "role": "quote",
+      "canonical_id": "2131069774570332606",
+      "card": "cases/ayoub-four-swiftui-motion-demos/case.md"
+    }
+  ],
+  "kind": "concept",
+  "relation": "Kubai quote → Ayoub kada canonical four-app showcase",
+  "media": {
+    "id": "2131062976480153600",
+    "url": "https://video.twimg.com/amplify_video/2131062976480153600/vid/avc1/1080x1080/rWgCmLa5zQ82cjSe.mp4?tag=29",
+    "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131062976480153600/img/ChfnXREvzbk2vQCN.jpg",
+    "duration_seconds": 7,
+    "width": 1080,
+    "height": 1080,
+    "fps": 60,
+    "original_dimensions": [
+      1920,
+      1920
+    ],
+    "raw_video_retained": false
+  },
+  "sampling": {
+    "overview": "28 samples at 4 fps inspected as contact sheet; retained precise seek frames listed below",
+    "sample_times_are_event_times": false,
+    "crop_coordinates_relative_to": [
+      1080,
+      1080
+    ]
+  },
+  "frames": [
+    {
+      "flow": "coffee",
+      "sample_time_seconds": 0,
+      "file": "cases/ayoub-four-swiftui-motion-demos/coffee-01.png",
+      "crop_xywh": [
+        166,
+        50,
+        210,
+        440
+      ],
+      "sha256": "68cc98e24171e2f64f7b93eb16ae8565e7256ddd80a000b9cd97d5fb54b4094f"
+    },
+    {
+      "flow": "coffee",
+      "sample_time_seconds": 0.5,
+      "file": "cases/ayoub-four-swiftui-motion-demos/coffee-02.png",
+      "crop_xywh": [
+        166,
+        50,
+        210,
+        440
+      ],
+      "sha256": "5120fbc3210c5d4188711f59f3bd5391285de442ea7ffacafb5d987106a98789"
+    },
+    {
+      "flow": "coffee",
+      "sample_time_seconds": 2,
+      "file": "cases/ayoub-four-swiftui-motion-demos/coffee-03.png",
+      "crop_xywh": [
+        166,
+        50,
+        210,
+        440
+      ],
+      "sha256": "ec4b207c8d71d31baef8671d58d0d47bab7ff73c1e7d6f12df1281f47166845c"
+    },
+    {
+      "flow": "coffee",
+      "sample_time_seconds": 6,
+      "file": "cases/ayoub-four-swiftui-motion-demos/coffee-04.png",
+      "crop_xywh": [
+        166,
+        50,
+        210,
+        440
+      ],
+      "sha256": "90aed678a623c56b0aaa08ba652b711e5e51b4b90f453ebb2b860110078e0856"
+    },
+    {
+      "flow": "bike",
+      "sample_time_seconds": 0,
+      "file": "cases/ayoub-four-swiftui-motion-demos/bike-01.png",
+      "crop_xywh": [
+        706,
+        50,
+        210,
+        440
+      ],
+      "sha256": "b733741f2c0b8526117e0011b7ef3c5f97cb7561df25533141b2c8ba22c4209e",
+      "post_crop_xyxy": [
+        0,
+        72,
+        210,
+        440
+      ],
+      "post_crop_reason": "Remove header account avatar/name, even in authored demo"
+    },
+    {
+      "flow": "bike",
+      "sample_time_seconds": 2.25,
+      "file": "cases/ayoub-four-swiftui-motion-demos/bike-02.png",
+      "crop_xywh": [
+        706,
+        50,
+        210,
+        440
+      ],
+      "sha256": "3c91aa5069b35fc135b27fab1e841544a08f2caf38c2ea42437d58937b5d3ec7",
+      "post_crop_xyxy": [
+        0,
+        72,
+        210,
+        440
+      ],
+      "post_crop_reason": "Remove header account avatar/name, even in authored demo"
+    },
+    {
+      "flow": "bike",
+      "sample_time_seconds": 3,
+      "file": "cases/ayoub-four-swiftui-motion-demos/bike-03.png",
+      "crop_xywh": [
+        706,
+        50,
+        210,
+        440
+      ],
+      "sha256": "be7b502488053b5c37e5a6e38c2290e26cb7ce9968c4d0db21dad81db78ded1e",
+      "post_crop_xyxy": [
+        0,
+        72,
+        210,
+        440
+      ],
+      "post_crop_reason": "Remove header account avatar/name, even in authored demo"
+    },
+    {
+      "flow": "bike",
+      "sample_time_seconds": 6,
+      "file": "cases/ayoub-four-swiftui-motion-demos/bike-04.png",
+      "crop_xywh": [
+        706,
+        50,
+        210,
+        440
+      ],
+      "sha256": "9fb3d84e3bbfba0031a96cda6b86c065371b34fef61cecb5e577efc179a587d9",
+      "post_crop_xyxy": [
+        0,
+        72,
+        210,
+        440
+      ],
+      "post_crop_reason": "Remove header account avatar/name, even in authored demo"
+    },
+    {
+      "flow": "chest",
+      "sample_time_seconds": 0,
+      "file": "cases/ayoub-four-swiftui-motion-demos/chest-01.png",
+      "crop_xywh": [
+        166,
+        590,
+        210,
+        440
+      ],
+      "sha256": "4c7978df76b12dca3137fcec875f83f4ed1a56134e1e099ddd4a103c19bc39c8"
+    },
+    {
+      "flow": "chest",
+      "sample_time_seconds": 1.5,
+      "file": "cases/ayoub-four-swiftui-motion-demos/chest-02.png",
+      "crop_xywh": [
+        166,
+        590,
+        210,
+        440
+      ],
+      "sha256": "03975fd8d66fdb751556857479b5fb47c578d3e4ce248e740931d32d604c64d5"
+    },
+    {
+      "flow": "chest",
+      "sample_time_seconds": 2.25,
+      "file": "cases/ayoub-four-swiftui-motion-demos/chest-03.png",
+      "crop_xywh": [
+        166,
+        590,
+        210,
+        440
+      ],
+      "sha256": "82bd4108a3c97c98f9478c470f8846a64e71594d524ae1de11f59f65f32e639b"
+    },
+    {
+      "flow": "chest",
+      "sample_time_seconds": 3,
+      "file": "cases/ayoub-four-swiftui-motion-demos/chest-04.png",
+      "crop_xywh": [
+        166,
+        590,
+        210,
+        440
+      ],
+      "sha256": "b9f67b4fad3b2166df240a12d73fdc64a412e3263606775f98f3ed4d7af3d1fb"
+    },
+    {
+      "flow": "chest",
+      "sample_time_seconds": 4,
+      "file": "cases/ayoub-four-swiftui-motion-demos/chest-05.png",
+      "crop_xywh": [
+        166,
+        590,
+        210,
+        440
+      ],
+      "sha256": "9912a95576aab27d905e6f94fedb472813ad21133701a78f3b9e3effdbcb9607"
+    },
+    {
+      "flow": "heart",
+      "sample_time_seconds": 0,
+      "file": "cases/ayoub-four-swiftui-motion-demos/heart-01.png",
+      "crop_xywh": [
+        706,
+        590,
+        210,
+        440
+      ],
+      "sha256": "c255584ba078e31cac0bbc28195d13aeace9d67cb9d16dc24945bc60695e2b86",
+      "post_crop_xyxy": [
+        0,
+        72,
+        210,
+        440
+      ],
+      "post_crop_reason": "Remove header account avatar/name, even in authored demo"
+    },
+    {
+      "flow": "heart",
+      "sample_time_seconds": 1,
+      "file": "cases/ayoub-four-swiftui-motion-demos/heart-02.png",
+      "crop_xywh": [
+        706,
+        590,
+        210,
+        440
+      ],
+      "sha256": "8ca7a1d558b7dbfdec6d984111b38bd6468b05660d0e11e0974961bb66bd8ac6"
+    },
+    {
+      "flow": "heart",
+      "sample_time_seconds": 2.25,
+      "file": "cases/ayoub-four-swiftui-motion-demos/heart-03.png",
+      "crop_xywh": [
+        706,
+        590,
+        210,
+        440
+      ],
+      "sha256": "900d08c81d634896ae0c27e7e3943d946f4dff0a6be3969759b1d5732c9f9858"
+    },
+    {
+      "flow": "heart",
+      "sample_time_seconds": 6.5,
+      "file": "cases/ayoub-four-swiftui-motion-demos/heart-04.png",
+      "crop_xywh": [
+        706,
+        590,
+        210,
+        440
+      ],
+      "sha256": "29c19834f9cbdb6469ca6ba65faa5e8305530c34e0606760653caad79b80ff98"
+    }
+  ],
+  "gaps": [
+    "未操作 SwiftUI build；上架與正式產品狀態未確認",
+    "實際手指、裝置姿態與感測因果未直接展示；觸發方式依作者說明",
+    "取消、失敗、reduced-motion 與無障礙替代未驗證"
+  ],
+  "verification": {
+    "official_ssr_full_note_read": true,
+    "quote_relation_verified": true,
+    "original_page_read": true,
+    "dedup": "All cases searched by canonical/quote/media IDs and author; no existing hit before creation",
+    "runtime_tested": false,
+    "scope": "New card only; sources, patterns and Git unchanged"
+  },
+  "privacy": "Removed bicycle/health header avatars and name via additional top crop; remaining data are illustrative demo values, not verified health or navigation data."
+}

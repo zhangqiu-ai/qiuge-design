@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-11",
+  "source_record": {
+    "source": "https://x.com/NiallxYoung/status/2126904588364333381",
+    "canonical_id": "2126904588364333381",
+    "article_id": "2126898298791559168",
+    "author": "NiallxYoung",
+    "published_at": "2026-11-29T05:02:24+00:00",
+    "decision": "collected",
+    "cards": [
+      "niall-reference-skeleton-visual-copy"
+    ],
+    "verification": "official_public_SSR_fulltext_and_content_state; exact_source_ids_validated; one_image_inspected",
+    "actual_gaps": [
+      "2 selected original images HTTP 403",
+      "21 other article media not requested or inspected",
+      "runtime NOT_RUN"
+    ]
+  },
+  "exact_source_validation": {
+    "post_rest_id": "2126904588364333381",
+    "decoded_tweet_id": "Tweet:2126904588364333381",
+    "decoded_article_id": "ArticleEntity:2126898298791559168",
+    "article_matches_recovered_cache": true,
+    "payload_path": "data.tweet_result_by_rest_id.result.article.article_results.result"
+  },
+  "requests": [
+    {
+      "name": "ian",
+      "url": "https://denotes.dev",
+      "checked_at_utc": "2026-12-11T17:04:01.094404+00:00",
+      "attempt": 1,
+      "http_status": 200,
+      "final_url": "https://denotes.dev",
+      "bytes": 131452,
+      "sha256": "5e324776c193b56cf664cc9c39d6ed8613edbc1b4da37ad192e853df84a48a6d"
+    },
+    {
+      "name": "niall-article",
+      "url": "https://x.com/i/article/2126898298791559168",
+      "checked_at_utc": "2026-12-11T17:04:04.672533+00:00",
+      "attempt": 1,
+      "http_status": 200,
+      "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2126898298791559168&mode=login",
+      "bytes": 32712,
+      "sha256": "47df8a9ab9f6ffdb1871948281f608fc83934bb3f03970cbcb1b654d6555a1d1"
+    },
+    {
+      "name": "niall-post",
+      "url": "https://x.com/NiallxYoung/status/2126904588364333381",
+      "checked_at_utc": "2026-12-11T17:04:09.947096+00:00",
+      "attempt": 1,
+      "http_status": 200,
+      "final_url": "https://x.com/NiallxYoung/status/2126904588364333381",
+      "bytes": 381183,
+      "sha256": "2b68ec59d29dd7a023ae4933ab55f996fc677a9f362e70b2361bea3b3829bbcc"
+    }
+  ],
+  "fulltext_chars": 5567,
+  "fulltext_sha256": "29f2e26ebd7731e26a16bc9b821ab8fb60c65c9eede139d00d0c24002ef72dab",
+  "article_payload_sha256": "8024496dfb1f4ed54131f8c38613027aaf56c9d762be34e5391cbb2eb4ad7e33",
+  "article_metadata": {
+    "created_at_secs": 1795927044,
+    "first_published_at_secs": 1795928544,
+    "modified_at_secs": 1795928430
+  },
+  "media": [
+    {
+      "media_id": "2126902759207374848",
+      "url": "https://pbs.twimg.com/media/HYRGympakAA9-gv.jpg",
+      "attempt": 1,
+      "checked_at_utc": "2026-12-11T17:04:42.606466+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "media_id": "2126899090994978816",
+      "url": "https://pbs.twimg.com/media/HYRDdFfbYAAa3Ke.jpg",
+      "attempt": 1,
+      "checked_at_utc": "2026-12-11T17:04:53.031501+00:00",
+      "status": 200,
+      "sha256": "8e9cba259747fd088a0a42b157030175a3bb7e0b626aa57eadd656b6f2c3b7fe",
+      "bytes": 35961,
+      "path": "01-asky-long-page.jpg",
+      "inspected": true
+    },
+    {
+      "media_id": "2126903729077235712",
+      "url": "https://pbs.twimg.com/media/HYRHrDsaMAAmWyj.jpg",
+      "attempt": 1,
+      "checked_at_utc": "2026-12-11T17:05:15.524700+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "media_total": 24,
+  "runtime": "NOT_RUN",
+  "full_article_or_prompts_copied_to_repo": false,
+  "dedup": {
+    "checked_topics": [
+      "AI 官網分階段生成",
+      "Asky/Canvasight/GhostCook",
+      "視覺基調、骨架、視覺與文案"
+    ],
+    "related_cards": [
+      "portfolio-monochrome-product-proof-layout",
+      "figma-ui-output-summary-and-details"
+    ],
+    "conclusion": "Related cards cover portfolio layout and UI-to-Figma output, not this four-stage website method; no same product/flow card found."
+  }
+}

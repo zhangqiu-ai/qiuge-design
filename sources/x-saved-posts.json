@@ -6,9 +6,9 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-10T17:02:23.773950+00:00",
+  "checked_at_utc": "2026-12-11T17:04:24.821823+00:00",
   "coverage": {
-    "archive_files": 131,
+    "archive_files": 132,
     "distinct_archive_status_ids": 1043,
     "design_candidates": 361,
     "decision_counts": {
@@ -22,7 +22,7 @@
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
     "upstream_complete": false,
     "upstream_additions_known": false,
-    "upstream_gap": "2026-12-08 至 2026-12-10：Chrome 擴充連接逾時；點讚／收藏掃描未完成，實際新增 UNKNOWN；保留 Dec7 成功邊界。",
+    "upstream_gap": "2026-12-08 至 2026-12-11：Chrome 擴充連接逾時；點讚／收藏掃描未完成，實際新增 UNKNOWN；保留 Dec7 成功邊界。",
     "upstream_recovery": {
       "date": "2026-12-07",
       "status": "incremental_scan_crossed_previous_success_boundary",
@@ -32,21 +32,21 @@
     "latest_upstream_attempt": {
       "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
       "host_id": "local",
-      "turn_id": "01a25ec1-a329-7fe2-9721-717a048eb3b2",
-      "trigger_at_utc": "2026-12-10T07:01:18.245+00:00",
-      "completed_at_utc": "2026-12-10T07:03:48+00:00",
-      "checked_at_utc": "2026-12-10T17:02:23.773950+00:00",
+      "turn_id": "01a263e8-b588-7071-acb3-f3478d09b104",
+      "trigger_at_utc": "2026-12-11T07:02:04.933+00:00",
+      "completed_at_utc": "2026-12-11T07:03:45+00:00",
+      "checked_at_utc": "2026-12-11T17:04:24.821823+00:00",
       "status": "failed_chrome_extension_timeouts",
       "posts_appended": 0,
       "additions": "UNKNOWN",
       "last_successful_boundary": "2026-12-07",
-      "evidence": "本輪兩次 live read_thread；最新實際排程完成，收藏 createBrowserTab 與 listTabs 逾時。擴充可見但未能讀分頁，X 登入／驗證狀態未核實。最終 heartbeat 保留 Dec7 兩組各500 URL；Dec8–10 實際新增未知，未達cap。",
+      "evidence": "live read_thread 最新已完成 turn：feature 擴充可見但兩次開啟收藏頁失敗／逾時；點讚與收藏均未掃描，登入／驗證狀態未核實。final heartbeat 明記 Dec8–11 實際新增未知，保留 Dec7 各500 URL；未達cap。",
+      "archive_file": "X-2026-12-11.md",
+      "archive_sha256": "f91ced0c3ba0c31d478db248d9581024663707da7a61dd16f9890c19e2d040eb",
       "source_urls": [
         "https://x.com/i/bookmarks",
         "https://x.com/future_ai_free/likes"
-      ],
-      "archive_file": "X-2026-12-10.md",
-      "archive_sha256": "a91e6235ebd5d167fe67ffb93785d00341bfe8e18851de4ec68998337b367566"
+      ]
     },
     "upstream_attempt_history": [
       {
@@ -59,6 +59,25 @@
         "additions": "UNKNOWN",
         "last_successful_boundary": "2026-12-07",
         "evidence": "live read_thread latest actual automation x completed turn: createBrowserTab bookmarks and likes plus listTabs timed out; Chrome showed logged-in X, no login/verification prompt observed. Final heartbeat: Dec8–9 additions unknown; Dec7 successful URL sets retained, 500 per list. No recovery verified."
+      },
+      {
+        "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
+        "host_id": "local",
+        "turn_id": "01a25ec1-a329-7fe2-9721-717a048eb3b2",
+        "trigger_at_utc": "2026-12-10T07:01:18.245+00:00",
+        "completed_at_utc": "2026-12-10T07:03:48+00:00",
+        "checked_at_utc": "2026-12-10T17:02:23.773950+00:00",
+        "status": "failed_chrome_extension_timeouts",
+        "posts_appended": 0,
+        "additions": "UNKNOWN",
+        "last_successful_boundary": "2026-12-07",
+        "evidence": "本輪兩次 live read_thread；最新實際排程完成，收藏 createBrowserTab 與 listTabs 逾時。擴充可見但未能讀分頁，X 登入／驗證狀態未核實。最終 heartbeat 保留 Dec7 兩組各500 URL；Dec8–10 實際新增未知，未達cap。",
+        "source_urls": [
+          "https://x.com/i/bookmarks",
+          "https://x.com/future_ai_free/likes"
+        ],
+        "archive_file": "X-2026-12-10.md",
+        "archive_sha256": "a91e6235ebd5d167fe67ffb93785d00341bfe8e18851de4ec68998337b367566"
       }
     ]
   },
@@ -586,6 +605,10 @@
     {
       "filename": "X-2026-12-10.md",
       "sha256": "a91e6235ebd5d167fe67ffb93785d00341bfe8e18851de4ec68998337b367566"
+    },
+    {
+      "filename": "X-2026-12-11.md",
+      "sha256": "f91ced0c3ba0c31d478db248d9581024663707da7a61dd16f9890c19e2d040eb"
     }
   ],
   "processed_posts": {
@@ -12515,6 +12538,26 @@
       "upstream_additions": "UNKNOWN",
       "upstream_turn_id": "01a25ec1-a329-7fe2-9721-717a048eb3b2",
       "basis": "今日僅中斷紀錄；原130份SHA未變，1043個ID未變。昨日23則重試解除5則，18則缺漏保留；沒有恢復線索，不重試刪帖／停權或相同文章障礙。全cases與K帳唯讀檢查，新增候選集合為空。"
+    },
+    {
+      "date": "2026-12-11",
+      "checked_at_utc": "2026-12-11T17:04:24.821823+00:00",
+      "archive_files_hashed": 132,
+      "new_files": [
+        "X-2026-12-11.md"
+      ],
+      "changed_files": [],
+      "deleted_files": [],
+      "new_status_ids": [],
+      "posts_screened": 0,
+      "design_candidates": 0,
+      "cards_created": 0,
+      "cards_merged": 0,
+      "historical_pending_retried": 0,
+      "historical_pending_remaining": 18,
+      "upstream_additions": "UNKNOWN",
+      "upstream_turn_id": "01a263e8-b588-7071-acb3-f3478d09b104",
+      "basis": "132份唯讀SHA核對，僅今日中斷紀錄新增；131舊檔未變、無刪除，1043個canonical ID未變。全cases與K帳唯讀掃描，新增候選為空。18則歷史缺漏沒有已知條件變化，不盲試刪帖／停權、相同文章登入或截斷障礙。SSR helper已讀，未重用或發送請求。"
     }
   ]
 }

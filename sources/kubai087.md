@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **170 張卡片**：999 系列29張，其他設計參考 141 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **174 張卡片**：999 系列29張，其他設計參考 145 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-10（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-11（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -61,6 +61,10 @@
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [Grok Bot 手錶示範：從錶面入口接到語音狀態與逐字稿](../cases/grok-bot-watch-voice-session/case.md) | ai-chat, feedback, navigation |
+| [Ayoub 四款 SwiftUI 示範：把動效接到操作與物件狀態](../cases/ayoub-four-swiftui-motion-demos/case.md) | visual, feedback, data-display |
+| [Niall 官網工作法：定基調、拼骨架，再補視覺與文案](../cases/niall-reference-skeleton-visual-copy/case.md) | visual, content-editing |
+| [智慧家居首稿：先分構圖、拆卡片框，再用紅框修材質](../cases/ian-smart-home-first-draft-method/case.md) | visual, data-display, forms |
 | [Demo Soundtrack：先標記互動事件，再分配音效語意](../cases/demo-soundtrack-semantic-cues/case.md) | feedback, visual |
 | [Anorha：以種子包裹建立 App Icon 與角色延伸](../cases/anorha-seed-parcel-app-icon/case.md) | visual |
 | [Jog 概念首頁：用燈塔光束串聯肌理漸變與 ASCII 掃描](../cases/jog-lighthouse-ascii-hero/case.md) | visual, data-display |
@@ -205,9 +209,9 @@
 
 ## 素材與待補
 
-目前保存 846 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
+目前保存 873 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
 
-當前缺漏依卡片 frontmatter 更新；來源與圖像核對不等於互動已測。
+當前缺漏依卡片frontmatter更新；原文或素材核對不等於互動已測。
 
 | 卡片 | 待補內容 |
 | --- | --- |
@@ -320,6 +324,10 @@
 | [Demo Soundtrack：先標記互動事件，再分配音效語意](../cases/demo-soundtrack-semantic-cues/case.md) | audio: 本輪未試聽，音色、音量與同步僅依官方文件說明，未驗證聽感；runtime: 僅檢視示範六張時間取樣與README，未執行合成、任務App或驗證事件因果、幀同步及無障礙；不把演示App當上線產品 |
 | [Anorha：以種子包裹建立 App Icon 與角色延伸](../cases/anorha-seed-parcel-app-icon/case.md) | runtime: 未安裝或核實商店頁；上架與 Figma 製作僅為作者說法；resolution: 原尺寸請求 403，取得 1066×1200 公開圖片 |
 | [Jog 概念首頁：用燈塔光束串聯肌理漸變與 ASCII 掃描](../cases/jog-lighthouse-ascii-hero/case.md) | runtime: 僅檢視展示影片，未驗證觸發、實作、效能與減少動態設定；context-media: 前篇的三支其他探索影片未納入本卡與檢視 |
+| [Grok Bot 手錶示範：從錶面入口接到語音狀態與逐字稿](../cases/grok-bot-watch-voice-session/case.md) | release: 依作者在Apple Watch上的使用示範分類product；未核對開發者、商店、版本、官方歸屬或地區可用性，platforms留空避免把watchOS誤填為iOS；runtime: 未操作裝置或試聽；未驗證錶面安裝、連線、語音辨識、權限、更多選單、結束、逾時與恢復；七張時間取樣不能證明完整事件因果或工具執行 |
+| [Ayoub 四款 SwiftUI 示範：把動效接到操作與物件狀態](../cases/ayoub-four-swiftui-motion-demos/case.md) | 未操作 SwiftUI build；上架與正式產品狀態未確認；影片未呈現手指與裝置姿態，觸發方式依作者說明；取消、失敗與減少動態效果未展示 |
+| [Niall 官網工作法：定基調、拼骨架，再補視覺與文案](../cases/niall-reference-skeleton-visual-copy/case.md) | images: 已檢視 1/24 個文章媒體；另兩張原圖 HYRGympakAA9-gv、HYRHrDsaMAAmWyj 返回 HTTP 403，其餘 21 個未請求或檢視；runtime: 未操作示例網站、Figma 或生成流程；未驗證動畫、響應式、可及性與性能 |
+| [智慧家居首稿：先分構圖、拆卡片框，再用紅框修材質](../cases/ian-smart-home-first-draft-method/case.md) | article-images: 10 張文內圖選看並保存 5 張，其餘 5 張未下載／未實看；interaction: 未執行原型，拖動、折射變化與後續多屏動效未驗證 |
 
 ## 查找方式
 
@@ -645,3 +653,12 @@ rg -n -F '2119359092334743735' cases sources
 - 已看冬季插畫、音樂生成播放圖及Codrops入選頁，沒有新的具體產品流程方法，不另建卡。年度回顧索引已恢復195筆，限定一個產品查證後仍缺個別截圖原始出處，維持pending。
 - 收藏來源131份已核對；上游Dec8–10擷取逾時，實際新增未知、保留Dec7成功邊界及18則待核對。
 - 排程檔已核對：Asia/Shanghai每日09:00；本次實際觸發較晚，原因未確認，沒有修改設定。
+
+
+## 2026-12-11：小螢幕會話、操作物件與歷史方法補查
+
+- 新增Grok Bot手錶示範與Ayoub四介面動效卡；前者記Calling文字、角色與逐字稿，後者分開作者描述的觸發與可見狀態。未驗證裝置、語音、感測、解鎖、健康資料或領取結果。
+- Niall歷史官方原帖恢復5,567字元／97區塊全文，新增基調、骨架、視覺、文案方法卡；僅一張文章圖已檢視，兩張403、其餘21未檢視。全文缺漏已解除，素材缺漏保留。Ian第10篇仍只有公開首頁，未取得課文。
+- Ian智慧家居首稿文章經保留同ID的全部ArticleEntity版本後恢復全文；不再把後出的簡略版本覆蓋全文。Zachary3D像素管線、kalasoo像素風原則仍無正文，保留pending，沒有從封面反推原則。具體canonical及素材核對見JSON與卡片。
+- 本次保留的圖片／影格見上方實算總數與各卡證據；沒有新增原片。等待、動效連續與視覺精修模式已補支持卡片與證據邊界。
+- 公開發現索引338條，僅核對前7篇與官方主頁樣本；官網明示029。全歷史覆蓋false、全域邊界null不變。收藏132份來源核對，上游Dec8–11擷取失敗，新增未知、Dec7邊界與18則pending保留。

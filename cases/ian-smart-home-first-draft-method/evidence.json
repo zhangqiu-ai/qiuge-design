@@ -1,0 +1,280 @@
+{
+  "canonical_url": "https://x.com/i/article/2131331401488404480",
+  "canonical_status_url": "https://x.com/ianneo_ai/status/2131337752050639230",
+  "canonical_id": "2131337752050639230",
+  "discovery_url": "https://x.com/Kubai087/status/2131339830814740628",
+  "discovery_id": "2131339830814740628",
+  "published_at_utc": "2026-12-11T10:38:13+00:00",
+  "discovery_published_at_utc": "2026-12-11T10:46:28+00:00",
+  "checked_at_utc": "2026-12-11T17:13:05.769564+00:00",
+  "full_article_verified": true,
+  "article_blocks": 157,
+  "article_plain_text_chars": 5538,
+  "source_response": {
+    "url": "https://x.com/ianneo_ai/status/2131337752050639230",
+    "status_id": "2131337752050639230",
+    "article_id": "2131331401488404480",
+    "author": "ianneo_ai",
+    "attempts": 1,
+    "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+    "checked_at_utc": "2026-12-11T17:08:22.603172+00:00",
+    "http_status": 200,
+    "final_url": "https://x.com/ianneo_ai/status/2131337752050639230",
+    "bytes": 439594,
+    "sha256": "65cd4eeefab8a5e6d6b1f797da96e1534ad7614968a68d720297773fd7027606",
+    "script_count": 30,
+    "all_article_candidates": 5,
+    "matching_article_candidates": 4,
+    "matching_tweet_versions": 3,
+    "matching_tweet_paths": [
+      "script/6/literal/80/decoded/data/tweet_result_by_rest_id/result",
+      "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+      "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result"
+    ],
+    "article_versions": [
+      {
+        "path": "script/6/literal/80/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+        "keys": [
+          "__isArticleResult",
+          "__typename",
+          "cover_media_results",
+          "id",
+          "media_entities_results",
+          "preview_text",
+          "rest_id",
+          "title"
+        ],
+        "content_state_blocks": 0,
+        "plain_text_chars": 0
+      },
+      {
+        "path": "script/6/literal/85/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+        "keys": [
+          "__typename",
+          "content_state",
+          "cover_media_results",
+          "id",
+          "media_entities",
+          "metadata",
+          "plain_text",
+          "preview_text",
+          "title"
+        ],
+        "content_state_blocks": 157,
+        "plain_text_chars": 5538
+      },
+      {
+        "path": "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+        "keys": [
+          "__isArticleResult",
+          "__typename",
+          "cover_media_results",
+          "id",
+          "media_entities_results",
+          "preview_text",
+          "rest_id",
+          "title"
+        ],
+        "content_state_blocks": 0,
+        "plain_text_chars": 0
+      },
+      {
+        "path": "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+        "keys": [
+          "__typename",
+          "cover_media_results",
+          "id",
+          "preview_text",
+          "title"
+        ],
+        "content_state_blocks": 0,
+        "plain_text_chars": 0
+      }
+    ],
+    "walked_nodes": 3973,
+    "selected_path": "script/6/literal/85/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+    "selected_counts": {
+      "content_state_blocks": 157,
+      "plain_text_chars": 5538
+    },
+    "title": "别再直接把参考图丢给 AI 了，怎么用 Gemini 4 Neon 从 0 到 1 磨出高质量第一稿？",
+    "full_article_recovered": true,
+    "sanitized_article_path": "/tmp/dec11-articles-evidence/2131337752050639230-richest-article.json",
+    "raw_html_retained": false
+  },
+  "sanitized_article_sha256": "9d74d9debea81490ef1cc059034c7ce40c45e93d236121e6ab01e9c5db3e105d",
+  "counts": {
+    "article_image_entities": 10,
+    "article_images_selected": 5,
+    "article_image_download_attempts": 10,
+    "initial_403": 5,
+    "diagnosed_image_retries": 5,
+    "article_images_downloaded": 5,
+    "article_images_individually_inspected": 5,
+    "article_images_retained": 5,
+    "article_images_uninspected": 5,
+    "current_selected_image_access_failures": 0,
+    "embedded_videos_downloaded_or_played": 0,
+    "raw_videos_retained": 0,
+    "full_prompts_retained": 0
+  },
+  "media_retained": [
+    {
+      "media_id": "2131333339802148865",
+      "source_url": "https://pbs.twimg.com/media/HZQEYVjaoAEdcS1.jpg",
+      "attempts": 1,
+      "error": "HTTP Error 403: Forbidden",
+      "retry": {
+        "url": "https://pbs.twimg.com/media/HZQEYVjaoAEdcS1?format=jpg&name=large",
+        "reason": "Bare .jpg returned 403; try explicit public image format/size with standard browser UA once.",
+        "http_status": 200
+      },
+      "source_sha256": "37e68476c94fd3606df06b7f2647f16167b6fd158b42d3896c04df525a7d94c6",
+      "retrieved_url": "https://pbs.twimg.com/media/HZQEYVjaoAEdcS1?format=jpg&name=large",
+      "file": "01-layout-reset.jpg",
+      "visually_inspected": true,
+      "observation": "舊版重複滑條與開關、含橘藍裝飾；新版三種構圖獨立重排。",
+      "retained_sha256": "37e68476c94fd3606df06b7f2647f16167b6fd158b42d3896c04df525a7d94c6",
+      "redactions_needed": false,
+      "privacy_review": "Concept UI and author comparison labels only; no personal/account data, credentials or full prompts visible.",
+      "sha256": "37e68476c94fd3606df06b7f2647f16167b6fd158b42d3896c04df525a7d94c6"
+    },
+    {
+      "media_id": "2131333601048596480",
+      "source_url": "https://pbs.twimg.com/media/HZQEnixbEAAx-bK.jpg",
+      "attempts": 1,
+      "error": "HTTP Error 403: Forbidden",
+      "retry": {
+        "url": "https://pbs.twimg.com/media/HZQEnixbEAAx-bK?format=jpg&name=large",
+        "reason": "Bare .jpg returned 403; try explicit public image format/size with standard browser UA once.",
+        "http_status": 200
+      },
+      "source_sha256": "73101eb41fe80bb50db0c9ffd1e05a835b6c4a3292ed032349b9a2342d6204df",
+      "retrieved_url": "https://pbs.twimg.com/media/HZQEnixbEAAx-bK?format=jpg&name=large",
+      "file": "02-scene-layout.jpg",
+      "visually_inspected": true,
+      "observation": "拆除客廳／戶型硬框，改竪向調光、空間錨點與吊燈弧形控制；補齊底部。",
+      "retained_sha256": "73101eb41fe80bb50db0c9ffd1e05a835b6c4a3292ed032349b9a2342d6204df",
+      "redactions_needed": false,
+      "privacy_review": "Concept UI and author comparison labels only; no personal/account data, credentials or full prompts visible.",
+      "sha256": "73101eb41fe80bb50db0c9ffd1e05a835b6c4a3292ed032349b9a2342d6204df"
+    },
+    {
+      "media_id": "2131333705591672832",
+      "source_url": "https://pbs.twimg.com/media/HZQEtoOb0AAXqqq.jpg",
+      "attempts": 1,
+      "error": "HTTP Error 403: Forbidden",
+      "retry": {
+        "url": "https://pbs.twimg.com/media/HZQEtoOb0AAXqqq?format=jpg&name=large",
+        "reason": "Bare .jpg returned 403; try explicit public image format/size with standard browser UA once.",
+        "http_status": 200
+      },
+      "source_sha256": "9d8737c3488c8e560a28d27ba4aaf899c2aa2c8980491ec3c10abe8cc595681d",
+      "retrieved_url": "https://pbs.twimg.com/media/HZQEtoOb0AAXqqq?format=jpg&name=large",
+      "file": "03-single-hero.jpg",
+      "visually_inspected": true,
+      "observation": "吊燈搭大型旋鈕改為吊燈配讀數與弧形滑條。",
+      "retained_sha256": "9d8737c3488c8e560a28d27ba4aaf899c2aa2c8980491ec3c10abe8cc595681d",
+      "redactions_needed": false,
+      "privacy_review": "Concept UI and author comparison labels only; no personal/account data, credentials or full prompts visible.",
+      "sha256": "9d8737c3488c8e560a28d27ba4aaf899c2aa2c8980491ec3c10abe8cc595681d"
+    },
+    {
+      "media_id": "2131334062094901248",
+      "source_url": "https://pbs.twimg.com/media/HZQFCYTbYAAszA3.jpg",
+      "attempts": 1,
+      "error": "HTTP Error 403: Forbidden",
+      "retry": {
+        "url": "https://pbs.twimg.com/media/HZQFCYTbYAAszA3?format=jpg&name=large",
+        "reason": "Bare .jpg returned 403; try explicit public image format/size with standard browser UA once.",
+        "http_status": 200
+      },
+      "source_sha256": "665311ee5dea9a2430a37709f2565803e9ff7a33ae5923b9f1323a194f6b00f5",
+      "retrieved_url": "https://pbs.twimg.com/media/HZQFCYTbYAAszA3?format=jpg&name=large",
+      "file": "04-local-redlines.jpg",
+      "visually_inspected": true,
+      "observation": "紅框定位膠囊、裝飾字與滑條問題；新版保留讀數並調邊緣和對齊。",
+      "retained_sha256": "665311ee5dea9a2430a37709f2565803e9ff7a33ae5923b9f1323a194f6b00f5",
+      "redactions_needed": false,
+      "privacy_review": "Concept UI and author comparison labels only; no personal/account data, credentials or full prompts visible.",
+      "sha256": "665311ee5dea9a2430a37709f2565803e9ff7a33ae5923b9f1323a194f6b00f5"
+    },
+    {
+      "media_id": "2131334497451065344",
+      "source_url": "https://pbs.twimg.com/media/HZQFbuIbQAA2Mgo.jpg",
+      "attempts": 1,
+      "error": "HTTP Error 403: Forbidden",
+      "retry": {
+        "url": "https://pbs.twimg.com/media/HZQFbuIbQAA2Mgo?format=jpg&name=large",
+        "reason": "Bare .jpg returned 403; try explicit public image format/size with standard browser UA once.",
+        "http_status": 200
+      },
+      "source_sha256": "04c0a396c5655d2e30889f8c0497926bb1c1ae293a8821e0ac4fac4e8f828d07",
+      "retrieved_url": "https://pbs.twimg.com/media/HZQFbuIbQAA2Mgo?format=jpg&name=large",
+      "file": "05-final-directions.jpg",
+      "visually_inspected": true,
+      "observation": "三種首頁方向同框：暖白客廳、無框戶型與吊燈，並非三個導覽頁。",
+      "retained_sha256": "04c0a396c5655d2e30889f8c0497926bb1c1ae293a8821e0ac4fac4e8f828d07",
+      "redactions_needed": false,
+      "privacy_review": "Concept UI and author comparison labels only; no personal/account data, credentials or full prompts visible.",
+      "sha256": "04c0a396c5655d2e30889f8c0497926bb1c1ae293a8821e0ac4fac4e8f828d07"
+    }
+  ],
+  "media_uninspected": [
+    {
+      "media_id": "2131334152968638464",
+      "source_url": "https://pbs.twimg.com/media/HZQFHq1akAA8JiI.jpg",
+      "status": "not_downloaded_not_visually_inspected",
+      "reason": "Bounded five-image selection supports reset, layout, single-hero, redline and final-composition method; no claims from this unseen image."
+    },
+    {
+      "media_id": "2131334248737165312",
+      "source_url": "https://pbs.twimg.com/media/HZQFNPmaUAA4Tod.jpg",
+      "status": "not_downloaded_not_visually_inspected",
+      "reason": "Bounded five-image selection supports reset, layout, single-hero, redline and final-composition method; no claims from this unseen image."
+    },
+    {
+      "media_id": "2131333032707764224",
+      "source_url": "https://pbs.twimg.com/media/HZQEGdiaMAAnYtA.jpg",
+      "status": "not_downloaded_not_visually_inspected",
+      "reason": "Bounded five-image selection supports reset, layout, single-hero, redline and final-composition method; no claims from this unseen image."
+    },
+    {
+      "media_id": "2131333862802530304",
+      "source_url": "https://pbs.twimg.com/media/HZQE2x4bIAAkjfF.jpg",
+      "status": "not_downloaded_not_visually_inspected",
+      "reason": "Bounded five-image selection supports reset, layout, single-hero, redline and final-composition method; no claims from this unseen image."
+    },
+    {
+      "media_id": "2131334879115894785",
+      "source_url": "https://pbs.twimg.com/media/HZQFx78aYAE7jJ4.jpg",
+      "status": "not_downloaded_not_visually_inspected",
+      "reason": "Bounded five-image selection supports reset, layout, single-hero, redline and final-composition method; no claims from this unseen image."
+    }
+  ],
+  "dedup": {
+    "all_case_files_scanned": 340,
+    "queries": [
+      "2131337752050639230",
+      "2131331401488404480",
+      "智慧家居",
+      "智能家居",
+      "smart-home",
+      "smart home"
+    ],
+    "other_matching_cards": [],
+    "decision": "New smart-home first-draft method card; flight companion has related method but distinct context; no same-flow existing card found."
+  },
+  "verification_boundaries": {
+    "observed": "Five primary comparison images individually inspected; full author article parsed.",
+    "author_claims": "Five-step production workflow, model used, 200% self-check and later expansion; not rerun.",
+    "inference": "Benefits of fixing structure before material and maintaining scoped edits; no measured outcome.",
+    "not_verified": [
+      "remaining five article images",
+      "embedded motion and runtime dragging",
+      "live product, device states and usability"
+    ],
+    "no_full_prompts_or_raw_videos_in_card": true
+  },
+  "card": "cases/ian-smart-home-first-draft-method/case.md"
+}

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+  "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 170,
+    "case_count": 174,
     "series_cards": 29,
-    "other_cards": 141,
+    "other_cards": 145,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -82,14 +82,14 @@
     },
     "note": "999 is the series name, not a claim that 999 posts have been published.",
     "last_check": {
-      "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
       "official_mapping_url": "https://vibedesign.tips/",
       "maximum_explicit_issue": "029",
       "scope": "current official index only; not complete account coverage"
     }
   },
   "media": {
-    "images": 846,
+    "images": 873,
     "videos": 58,
     "retained": "Historical source videos plus sampled frames; episodes 017/018 and carousel variants retain selected frames only."
   },
@@ -3551,24 +3551,114 @@
       "author": "ryolu_"
     },
     "2127637783774974403": {
-      "decision": "pending_verification",
+      "decision": "collected_or_merged",
       "reason": "Kubai對元件庫與競品結構的短評已核對；Niall完整教學與文內案例未取得，不依預覽推定全文內容。",
-      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
       "source": "https://x.com/Kubai087/status/2127637783774974403",
-      "verification": "official_public_SSR_complete_post",
+      "verification": "canonical association reused from existing local pending record; quote not re-requested",
       "published_at": "2026-12-01T05:35:51+00:00",
       "author": "Kubai087",
-      "canonical_id": "2126904588364333381"
+      "canonical_id": "2126904588364333381",
+      "cards": [
+        "niall-reference-skeleton-visual-copy"
+      ],
+      "actual_gaps": [
+        "quote relationship not independently refreshed this run"
+      ],
+      "last_bounded_check": {
+        "checked_at_utc": "2026-12-11T17:05:36.477993+00:00",
+        "requests": [
+          {
+            "name": "ian",
+            "url": "https://denotes.dev",
+            "checked_at_utc": "2026-12-11T17:04:01.094404+00:00",
+            "attempt": 1,
+            "http_status": 200,
+            "final_url": "https://denotes.dev",
+            "bytes": 131452,
+            "sha256": "5e324776c193b56cf664cc9c39d6ed8613edbc1b4da37ad192e853df84a48a6d"
+          },
+          {
+            "name": "niall-article",
+            "url": "https://x.com/i/article/2126898298791559168",
+            "checked_at_utc": "2026-12-11T17:04:04.672533+00:00",
+            "attempt": 1,
+            "http_status": 200,
+            "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2126898298791559168&mode=login",
+            "bytes": 32712,
+            "sha256": "47df8a9ab9f6ffdb1871948281f608fc83934bb3f03970cbcb1b654d6555a1d1"
+          },
+          {
+            "name": "niall-post",
+            "url": "https://x.com/NiallxYoung/status/2126904588364333381",
+            "checked_at_utc": "2026-12-11T17:04:09.947096+00:00",
+            "attempt": 1,
+            "http_status": 200,
+            "final_url": "https://x.com/NiallxYoung/status/2126904588364333381",
+            "bytes": 381183,
+            "sha256": "2b68ec59d29dd7a023ae4933ab55f996fc677a9f362e70b2361bea3b3829bbcc"
+          }
+        ],
+        "request_policy": "One request per listed exact resource, no retries; standard HTTP redirect followed for direct article.",
+        "outcome": "actual_fulltext_recovered_from_official_post_SSR"
+      }
     },
     "2126904588364333381": {
-      "decision": "pending_verification",
+      "decision": "collected_or_merged",
       "reason": "官方SSR僅提供Article標題／preview；直接官方article頁無plain_text或content_state，仍缺完整正文與文內媒體。",
-      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00",
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
       "source": "https://x.com/NiallxYoung/status/2126904588364333381",
-      "verification": "official_public_SSR_article_title_preview_only; article_body_unavailable",
+      "verification": "official_public_SSR_fulltext_and_content_state; exact_source_ids_validated; one_image_inspected",
       "published_at": "2026-11-29T05:02:24+00:00",
       "author": "NiallxYoung",
-      "article_url": "https://x.com/i/article/2126898298791559168"
+      "article_url": "https://x.com/i/article/2126898298791559168",
+      "canonical_id": "2126904588364333381",
+      "article_id": "2126898298791559168",
+      "cards": [
+        "niall-reference-skeleton-visual-copy"
+      ],
+      "actual_gaps": [
+        "2 selected original images HTTP 403",
+        "21 other article media not requested or inspected",
+        "runtime NOT_RUN"
+      ],
+      "last_bounded_check": {
+        "checked_at_utc": "2026-12-11T17:05:36.477993+00:00",
+        "requests": [
+          {
+            "name": "ian",
+            "url": "https://denotes.dev",
+            "checked_at_utc": "2026-12-11T17:04:01.094404+00:00",
+            "attempt": 1,
+            "http_status": 200,
+            "final_url": "https://denotes.dev",
+            "bytes": 131452,
+            "sha256": "5e324776c193b56cf664cc9c39d6ed8613edbc1b4da37ad192e853df84a48a6d"
+          },
+          {
+            "name": "niall-article",
+            "url": "https://x.com/i/article/2126898298791559168",
+            "checked_at_utc": "2026-12-11T17:04:04.672533+00:00",
+            "attempt": 1,
+            "http_status": 200,
+            "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2126898298791559168&mode=login",
+            "bytes": 32712,
+            "sha256": "47df8a9ab9f6ffdb1871948281f608fc83934bb3f03970cbcb1b654d6555a1d1"
+          },
+          {
+            "name": "niall-post",
+            "url": "https://x.com/NiallxYoung/status/2126904588364333381",
+            "checked_at_utc": "2026-12-11T17:04:09.947096+00:00",
+            "attempt": 1,
+            "http_status": 200,
+            "final_url": "https://x.com/NiallxYoung/status/2126904588364333381",
+            "bytes": 381183,
+            "sha256": "2b68ec59d29dd7a023ae4933ab55f996fc677a9f362e70b2361bea3b3829bbcc"
+          }
+        ],
+        "request_policy": "One request per listed exact resource, no retries; standard HTTP redirect followed for direct article.",
+        "outcome": "actual_fulltext_recovered_from_official_post_SSR"
+      }
     },
     "2127947988446449877": {
       "decision": "collected_or_merged",
@@ -4641,41 +4731,57 @@
       "checked_at_utc": "2026-12-08T17:07:36.591474+00:00"
     },
     "2130174514042745184": {
-      "source": "https://x.com/ianneo_ai/status/2130174514042745184",
+      "source": "https://denotes.dev",
       "author": "ianneo_ai",
       "published_at": "2026-12-08T05:35:55+00:00",
-      "decision": "collected_or_merged",
+      "decision": "pending_verification",
       "cards": [
         "ian-rough-prototype-before-production"
       ],
       "canonical_id": "2130174514042745184",
       "reason": "原帖完整正文與配圖支持四階段方法；完整課文另留pending。",
-      "verification": {
-        "request": {
-          "url": "https://x.com/ianneo_ai/status/2130174514042745184",
-          "checked_at_utc": "2026-12-08T17:03:25.757709+00:00",
-          "attempts": 1,
-          "http_status": 200,
-          "final_url": "https://x.com/ianneo_ai/status/2130174514042745184",
-          "response_bytes": 94072,
-          "response_sha256": "43b7ccfcff287d3e4a0ce26be18b3d42d591c9f67bd0ae085fbdcefaa75b6388"
-        },
-        "text_chars": 183,
-        "text_sha256": "5a85c8f01ce19c3051a75caa2f6c6b7be8f9e77fae8c6bae5ad0289fba90a806",
-        "note_id": null,
-        "media_ids": [
-          "2130174422724329472"
+      "verification": "official_public_homepage_only",
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "actual_gaps": [
+        "lesson 10 fulltext unavailable"
+      ],
+      "last_bounded_check": {
+        "checked_at_utc": "2026-12-11T17:05:36.477993+00:00",
+        "requests": [
+          {
+            "name": "ian",
+            "url": "https://denotes.dev",
+            "checked_at_utc": "2026-12-11T17:04:01.094404+00:00",
+            "attempt": 1,
+            "http_status": 200,
+            "final_url": "https://denotes.dev",
+            "bytes": 131452,
+            "sha256": "5e324776c193b56cf664cc9c39d6ed8613edbc1b4da37ad192e853df84a48a6d"
+          },
+          {
+            "name": "niall-article",
+            "url": "https://x.com/i/article/2126898298791559168",
+            "checked_at_utc": "2026-12-11T17:04:04.672533+00:00",
+            "attempt": 1,
+            "http_status": 200,
+            "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2126898298791559168&mode=login",
+            "bytes": 32712,
+            "sha256": "47df8a9ab9f6ffdb1871948281f608fc83934bb3f03970cbcb1b654d6555a1d1"
+          },
+          {
+            "name": "niall-post",
+            "url": "https://x.com/NiallxYoung/status/2126904588364333381",
+            "checked_at_utc": "2026-12-11T17:04:09.947096+00:00",
+            "attempt": 1,
+            "http_status": 200,
+            "final_url": "https://x.com/NiallxYoung/status/2126904588364333381",
+            "bytes": 381183,
+            "sha256": "2b68ec59d29dd7a023ae4933ab55f996fc677a9f362e70b2361bea3b3829bbcc"
+          }
         ],
-        "media_inspected": "one original photo",
-        "primary_article": {
-          "url": "https://denotes.dev",
-          "final_url": "https://denotes.dev",
-          "http_status": 200,
-          "sha256": "ff85744a70a5a2eff3fefddba1ca7176389c9a3604fd0694c6fbbbbaaa7d25e3"
-        },
-        "hands_on": "NOT_RUN"
-      },
-      "checked_at_utc": "2026-12-08T17:07:36.591474+00:00"
+        "request_policy": "One request per listed exact resource, no retries; standard HTTP redirect followed for direct article.",
+        "outcome": "full_lesson_unavailable"
+      }
     },
     "2130196791819977208": {
       "source": "https://x.com/Heylaosan/status/2130196791819977208",
@@ -5281,16 +5387,1077 @@
       "cards": [
         "jog-lighthouse-ascii-hero"
       ]
+    },
+    "2131272980940603569": {
+      "decision": "collected_or_merged",
+      "reason": "Apple Watch使用示範：錶面入口、Calling可讀狀態、角色與逐字稿；七幀檢視四張裁圖，未操作或驗證版本／工具執行。",
+      "checked_at_utc": "2026-12-11T17:07:13.437448+00:00",
+      "source": "https://x.com/Kubai087/status/2131272980940603569",
+      "author": "Kubai087",
+      "published_at": "2026-12-11T06:20:50+00:00",
+      "verification": "official_public_SSR_text; attached media inspected where present",
+      "official_payload_sha256": "a548bcc41c4bdd7189f30838b75672e9054d3ed58c21994083abd2748137e069",
+      "cards": [
+        "grok-bot-watch-voice-session"
+      ]
+    },
+    "2131213159700869359": {
+      "decision": "not_selected",
+      "reason": "App Icon幫看活動邀請；已看Dribbble作品頁截圖，正文未提供個別評語或具體改進方法。",
+      "checked_at_utc": "2026-12-11T17:07:13.437448+00:00",
+      "source": "https://x.com/Kubai087/status/2131213159700869359",
+      "author": "Kubai087",
+      "published_at": "2026-12-11T02:23:07+00:00",
+      "verification": "official_public_SSR_text; attached media inspected where present",
+      "official_payload_sha256": "ffe007f26ebec031856285f9087ddfc2643ceb1c652cd30e84d8a8b8ddc3511b"
+    },
+    "2131206608906834348": {
+      "decision": "not_selected",
+      "reason": "Design Harness限制與參考程度的開放式短評，沒有具體介面做法或可核實流程。",
+      "checked_at_utc": "2026-12-11T17:07:13.437448+00:00",
+      "source": "https://x.com/Kubai087/status/2131206608906834348",
+      "author": "Kubai087",
+      "published_at": "2026-12-11T01:57:06+00:00",
+      "verification": "official_public_SSR_text; attached media inspected where present",
+      "official_payload_sha256": "9c3d3177c4616284e858dbe5ffc46debc64fe42a04f3f17ea82966dd94a53b14"
+    },
+    "2131069774570332606": {
+      "id": "2131069774570332606",
+      "url": "https://x.com/Ayoubka_/status/2131069774570332606",
+      "author": "Ayoubka_",
+      "published_at": "2026-12-10T16:53:22Z",
+      "role": "canonical",
+      "canonical_id": "2131069774570332606",
+      "card": "cases/ayoub-four-swiftui-motion-demos/case.md",
+      "decision": "collected_or_merged",
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "source": "https://x.com/Ayoubka_/status/2131069774570332606",
+      "cards": [
+        "ayoub-four-swiftui-motion-demos"
+      ]
+    },
+    "2131242338542604659": {
+      "id": "2131242338542604659",
+      "url": "https://x.com/Kubai087/status/2131242338542604659",
+      "author": "Kubai087",
+      "published_at": "2026-12-11T04:19:04Z",
+      "role": "quote",
+      "canonical_id": "2131069774570332606",
+      "card": "cases/ayoub-four-swiftui-motion-demos/case.md",
+      "decision": "collected_or_merged",
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "source": "https://x.com/Kubai087/status/2131242338542604659",
+      "cards": [
+        "ayoub-four-swiftui-motion-demos"
+      ]
+    },
+    "2131337752050639230": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/ianneo_ai/status/2131337752050639230",
+      "author": "ianneo_ai",
+      "canonical_id": "2131337752050639230",
+      "article_id": "2131331401488404480",
+      "reason": "完整第一方文章已驗證；5 張支撐方法的圖片逐張實看並收錄新卡，剩餘5圖與互動未驗證。",
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "verification": "lossless_recursive_all_scripts_json_strings_all_article_versions; richest matching article ID selected",
+      "cards": [
+        "ian-smart-home-first-draft-method"
+      ],
+      "source_evidence": {
+        "official_ssr_cache": "/tmp/qiuge-dec11/2131337752050639230.json",
+        "official_ssr_cache_sha256": "ace5f8c21d33145d5b606956db03e1609416d9f2e3f551a76dc9937c81f941b1",
+        "article_keys": [
+          "__typename",
+          "cover_media_results",
+          "id",
+          "preview_text",
+          "title"
+        ],
+        "has_content_state": false,
+        "has_plain_text": false,
+        "direct_article": {
+          "article_id": "2131331401488404480",
+          "url": "https://x.com/i/article/2131331401488404480",
+          "attempts": 1,
+          "checked_at_utc": "2026-12-11T17:04:57.913378+00:00",
+          "method": "normal public HTTP GET; no cookies; no retries",
+          "http_status": 200,
+          "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2131331401488404480&mode=login",
+          "bytes": 32712,
+          "sha256": "b16c46de1c4a466dec414374fe7155faf597a6d225fecd7fff97b74daa3e4b55",
+          "has_content_state": false,
+          "has_plain_text": false
+        },
+        "cover": {
+          "name": "ian",
+          "url": "https://pbs.twimg.com/media/HZQC2enaMAAKaJu.jpg",
+          "attempts": 1,
+          "http_status": 200,
+          "path": "/tmp/dec11-articles-evidence/ian-cover.jpg",
+          "sha256": "2766f25ef920b520422853cb763847235293ec140588beed4aec0bb37d9ffba7",
+          "visually_inspected": true,
+          "observation": "封面將設計需求經由審美開眼、競品調研、設計判斷連至三個智慧家居首稿方案。圖中不是航班流程；不能證明正文步驟或與既有航班文章的延伸關係。"
+        },
+        "article_media_inspected": 0,
+        "canonical_author_status_followup": {
+          "author": "ianneo_ai",
+          "status_id": "2131337752050639230",
+          "url": "https://x.com/ianneo_ai/status/2131337752050639230",
+          "attempts": 1,
+          "checked_at_utc": "2026-12-11T17:06:46.403003+00:00",
+          "user_agent": "Mozilla/5.0",
+          "http_status": 200,
+          "final_url": "https://x.com/ianneo_ai/status/2131337752050639230",
+          "bytes": 439593,
+          "sha256": "e58b11e939526da0b8c2795fd1bb8c2eb66a2df185e4d5d237125c8a6c04dd08",
+          "requested_status_present": true,
+          "articles": [
+            {
+              "id": "QXJ0aWNsZUVudGl0eToyMTMxMzMxNDAxNDg4NDA0NDgw",
+              "title": "别再直接把参考图丢给 AI 了，怎么用 Gemini 4 Neon 从 0 到 1 磨出高质量第一稿？",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "parsed_article_path": "/tmp/dec11-articles-evidence/2131337752050639230-canonical-articles.json",
+          "canonical_author_observed": "ianneo_ai"
+        },
+        "lossless_canonical_retry": {
+          "url": "https://x.com/ianneo_ai/status/2131337752050639230",
+          "status_id": "2131337752050639230",
+          "article_id": "2131331401488404480",
+          "author": "ianneo_ai",
+          "attempts": 1,
+          "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+          "checked_at_utc": "2026-12-11T17:08:22.603172+00:00",
+          "http_status": 200,
+          "final_url": "https://x.com/ianneo_ai/status/2131337752050639230",
+          "bytes": 439594,
+          "sha256": "65cd4eeefab8a5e6d6b1f797da96e1534ad7614968a68d720297773fd7027606",
+          "script_count": 30,
+          "all_article_candidates": 5,
+          "matching_article_candidates": 4,
+          "matching_tweet_versions": 3,
+          "matching_tweet_paths": [
+            "script/6/literal/80/decoded/data/tweet_result_by_rest_id/result",
+            "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+            "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result"
+          ],
+          "article_versions": [
+            {
+              "path": "script/6/literal/80/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/6/literal/85/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__typename",
+                "content_state",
+                "cover_media_results",
+                "id",
+                "media_entities",
+                "metadata",
+                "plain_text",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 157,
+              "plain_text_chars": 5538
+            },
+            {
+              "path": "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "walked_nodes": 3973,
+          "selected_path": "script/6/literal/85/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+          "selected_counts": {
+            "content_state_blocks": 157,
+            "plain_text_chars": 5538
+          },
+          "title": "别再直接把参考图丢给 AI 了，怎么用 Gemini 4 Neon 从 0 到 1 磨出高质量第一稿？",
+          "full_article_recovered": true,
+          "sanitized_article_path": "/tmp/dec11-articles-evidence/2131337752050639230-richest-article.json",
+          "raw_html_retained": false
+        },
+        "article_headings": [
+          "第一步：先拆透参考机制，把风格和场景定实",
+          "第二步：先出三版初稿探方向，该修的修、底子歪了就重来",
+          "第三步：拆掉常规卡片框，让主角和控件从场景里长出来",
+          "第四步：先让 AI 放大 200% 自查，再把看着怪说具体",
+          "第五步：退远同框收齐整体感，再定下最终方案",
+          "第一稿立住以后，往后扩页就轻松多了",
+          "最后，继续聊两句审美判断怎么练"
+        ],
+        "article_media_entities_count": 10,
+        "sanitized_article_sha256": "9d74d9debea81490ef1cc059034c7ce40c45e93d236121e6ab01e9c5db3e105d",
+        "card_evidence": "cases/ian-smart-home-first-draft-method/evidence.json"
+      },
+      "published_at": "2026-12-11T10:38:13+00:00"
+    },
+    "2131339830814740628": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Kubai087/status/2131339830814740628",
+      "author": "Kubai087",
+      "canonical_id": "2131337752050639230",
+      "article_id": "2131331401488404480",
+      "reason": "完整第一方文章已驗證；5 張支撐方法的圖片逐張實看並收錄新卡，剩餘5圖與互動未驗證。",
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "verification": "lossless_recursive_all_scripts_json_strings_all_article_versions; richest matching article ID selected",
+      "cards": [
+        "ian-smart-home-first-draft-method"
+      ],
+      "source_evidence": {
+        "official_ssr_cache": "/tmp/qiuge-dec11/2131337752050639230.json",
+        "official_ssr_cache_sha256": "ace5f8c21d33145d5b606956db03e1609416d9f2e3f551a76dc9937c81f941b1",
+        "article_keys": [
+          "__typename",
+          "cover_media_results",
+          "id",
+          "preview_text",
+          "title"
+        ],
+        "has_content_state": false,
+        "has_plain_text": false,
+        "direct_article": {
+          "article_id": "2131331401488404480",
+          "url": "https://x.com/i/article/2131331401488404480",
+          "attempts": 1,
+          "checked_at_utc": "2026-12-11T17:04:57.913378+00:00",
+          "method": "normal public HTTP GET; no cookies; no retries",
+          "http_status": 200,
+          "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2131331401488404480&mode=login",
+          "bytes": 32712,
+          "sha256": "b16c46de1c4a466dec414374fe7155faf597a6d225fecd7fff97b74daa3e4b55",
+          "has_content_state": false,
+          "has_plain_text": false
+        },
+        "cover": {
+          "name": "ian",
+          "url": "https://pbs.twimg.com/media/HZQC2enaMAAKaJu.jpg",
+          "attempts": 1,
+          "http_status": 200,
+          "path": "/tmp/dec11-articles-evidence/ian-cover.jpg",
+          "sha256": "2766f25ef920b520422853cb763847235293ec140588beed4aec0bb37d9ffba7",
+          "visually_inspected": true,
+          "observation": "封面將設計需求經由審美開眼、競品調研、設計判斷連至三個智慧家居首稿方案。圖中不是航班流程；不能證明正文步驟或與既有航班文章的延伸關係。"
+        },
+        "article_media_inspected": 0,
+        "canonical_author_status_followup": {
+          "author": "ianneo_ai",
+          "status_id": "2131337752050639230",
+          "url": "https://x.com/ianneo_ai/status/2131337752050639230",
+          "attempts": 1,
+          "checked_at_utc": "2026-12-11T17:06:46.403003+00:00",
+          "user_agent": "Mozilla/5.0",
+          "http_status": 200,
+          "final_url": "https://x.com/ianneo_ai/status/2131337752050639230",
+          "bytes": 439593,
+          "sha256": "e58b11e939526da0b8c2795fd1bb8c2eb66a2df185e4d5d237125c8a6c04dd08",
+          "requested_status_present": true,
+          "articles": [
+            {
+              "id": "QXJ0aWNsZUVudGl0eToyMTMxMzMxNDAxNDg4NDA0NDgw",
+              "title": "别再直接把参考图丢给 AI 了，怎么用 Gemini 4 Neon 从 0 到 1 磨出高质量第一稿？",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "parsed_article_path": "/tmp/dec11-articles-evidence/2131337752050639230-canonical-articles.json",
+          "canonical_author_observed": "ianneo_ai"
+        },
+        "lossless_canonical_retry": {
+          "url": "https://x.com/ianneo_ai/status/2131337752050639230",
+          "status_id": "2131337752050639230",
+          "article_id": "2131331401488404480",
+          "author": "ianneo_ai",
+          "attempts": 1,
+          "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+          "checked_at_utc": "2026-12-11T17:08:22.603172+00:00",
+          "http_status": 200,
+          "final_url": "https://x.com/ianneo_ai/status/2131337752050639230",
+          "bytes": 439594,
+          "sha256": "65cd4eeefab8a5e6d6b1f797da96e1534ad7614968a68d720297773fd7027606",
+          "script_count": 30,
+          "all_article_candidates": 5,
+          "matching_article_candidates": 4,
+          "matching_tweet_versions": 3,
+          "matching_tweet_paths": [
+            "script/6/literal/80/decoded/data/tweet_result_by_rest_id/result",
+            "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+            "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result"
+          ],
+          "article_versions": [
+            {
+              "path": "script/6/literal/80/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/6/literal/85/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__typename",
+                "content_state",
+                "cover_media_results",
+                "id",
+                "media_entities",
+                "metadata",
+                "plain_text",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 157,
+              "plain_text_chars": 5538
+            },
+            {
+              "path": "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "walked_nodes": 3973,
+          "selected_path": "script/6/literal/85/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+          "selected_counts": {
+            "content_state_blocks": 157,
+            "plain_text_chars": 5538
+          },
+          "title": "别再直接把参考图丢给 AI 了，怎么用 Gemini 4 Neon 从 0 到 1 磨出高质量第一稿？",
+          "full_article_recovered": true,
+          "sanitized_article_path": "/tmp/dec11-articles-evidence/2131337752050639230-richest-article.json",
+          "raw_html_retained": false
+        },
+        "article_headings": [
+          "第一步：先拆透参考机制，把风格和场景定实",
+          "第二步：先出三版初稿探方向，该修的修、底子歪了就重来",
+          "第三步：拆掉常规卡片框，让主角和控件从场景里长出来",
+          "第四步：先让 AI 放大 200% 自查，再把看着怪说具体",
+          "第五步：退远同框收齐整体感，再定下最终方案",
+          "第一稿立住以后，往后扩页就轻松多了",
+          "最后，继续聊两句审美判断怎么练"
+        ],
+        "article_media_entities_count": 10,
+        "sanitized_article_sha256": "9d74d9debea81490ef1cc059034c7ce40c45e93d236121e6ab01e9c5db3e105d",
+        "card_evidence": "cases/ian-smart-home-first-draft-method/evidence.json"
+      },
+      "published_at": "2026-12-11T10:46:28+00:00"
+    },
+    "2131252639295754520": {
+      "decision": "pending_verification",
+      "source": "https://x.com/ZacharyZhang/status/2131252639295754520",
+      "author": "ZacharyZhang",
+      "canonical_id": "2131252639295754520",
+      "article_id": "2131241886048268288",
+      "reason": "完整遞迴解析本次精確 canonical HTML，保留所有候選、不按 Tweet ID 覆寫；3 個匹配 ArticleEntity 均為 0 blocks／0 plain_text 字元。此回應未恢復全文。",
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "verification": "lossless_recursive_all_scripts_json_strings_all_article_versions; richest matching article ID selected",
+      "cards": [],
+      "source_evidence": {
+        "official_ssr_cache": "/tmp/qiuge-dec11/2131272282148647010.json",
+        "official_ssr_cache_sha256": "b914f68d86793dbeffaec936f515810035c621a9c202b18d127ebaf73ca4590e",
+        "article_keys": [
+          "__isArticleResult",
+          "__typename",
+          "cover_media_results",
+          "id",
+          "media_entities_results",
+          "preview_text",
+          "rest_id",
+          "title"
+        ],
+        "has_content_state": false,
+        "has_plain_text": false,
+        "direct_article": {
+          "article_id": "2131241886048268288",
+          "url": "https://x.com/i/article/2131241886048268288",
+          "attempts": 1,
+          "checked_at_utc": "2026-12-11T17:04:57.913875+00:00",
+          "method": "normal public HTTP GET; no cookies; no retries",
+          "http_status": 200,
+          "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2131241886048268288&mode=login",
+          "bytes": 32711,
+          "sha256": "a915fec8217e7ce9ffc4916cc57acd7d7b2e166be5ca1e023b8d5a37b86e18d9",
+          "has_content_state": false,
+          "has_plain_text": false
+        },
+        "cover": {
+          "name": "zachary",
+          "url": "https://pbs.twimg.com/media/HZOxUDMX0AAFDZT.jpg",
+          "attempts": 1,
+          "error": "HTTP Error 403: Forbidden",
+          "visually_inspected": false,
+          "observation": "封面下載一次回傳 HTTP 403，未實看；文章內媒體只有索引，沒有可用圖片內容。"
+        },
+        "article_media_inspected": 0,
+        "canonical_author_status_followup": {
+          "author": "ZacharyZhang",
+          "status_id": "2131252639295754520",
+          "url": "https://x.com/ZacharyZhang/status/2131252639295754520",
+          "attempts": 1,
+          "checked_at_utc": "2026-12-11T17:06:46.403613+00:00",
+          "user_agent": "Mozilla/5.0",
+          "http_status": 200,
+          "final_url": "https://x.com/ZacharyZhang/status/2131252639295754520",
+          "bytes": 606003,
+          "sha256": "5c04c58172d37e162146a6d7e929bf725c8cb4dbb96e5bb960b47aecfc60fe5e",
+          "requested_status_present": true,
+          "articles": [
+            {
+              "id": "QXJ0aWNsZUVudGl0eToyMTMxMjQxODg2MDQ4MjY4Mjg4",
+              "title": "零网格 3D 像素游戏：SDF 与 3D Gaussian Splatting 建模、渲染管线及数学原理，所有代码全平台开源。",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "parsed_article_path": "/tmp/dec11-articles-evidence/2131252639295754520-canonical-articles.json",
+          "canonical_author_observed": "ZacharyZhang"
+        },
+        "lossless_canonical_retry": {
+          "url": "https://x.com/ZacharyZhang/status/2131252639295754520",
+          "status_id": "2131252639295754520",
+          "article_id": "2131241886048268288",
+          "author": "ZacharyZhang",
+          "attempts": 1,
+          "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+          "checked_at_utc": "2026-12-11T17:08:22.603722+00:00",
+          "http_status": 200,
+          "final_url": "https://x.com/ZacharyZhang/status/2131252639295754520",
+          "bytes": 606004,
+          "sha256": "ef314e4783d337db49cc22d90ba637d1519e933f52149dc767d7764b18d3a6aa",
+          "script_count": 20,
+          "all_article_candidates": 3,
+          "matching_article_candidates": 3,
+          "matching_tweet_versions": 3,
+          "matching_tweet_paths": [
+            "script/6/literal/59/decoded/data/tweet_result_by_rest_id/result",
+            "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+            "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result"
+          ],
+          "article_versions": [
+            {
+              "path": "script/6/literal/59/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "walked_nodes": 1257,
+          "selected_path": "script/6/literal/59/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+          "selected_counts": {
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          },
+          "title": "零网格 3D 像素游戏：SDF 与 3D Gaussian Splatting 建模、渲染管线及数学原理，所有代码全平台开源。",
+          "full_article_recovered": false,
+          "sanitized_article_path": "/tmp/dec11-articles-evidence/2131252639295754520-richest-article.json",
+          "raw_html_retained": false
+        }
+      },
+      "published_at": "2026-12-11T05:00:00+00:00"
+    },
+    "2131272282148647010": {
+      "decision": "pending_verification",
+      "source": "https://x.com/Kubai087/status/2131272282148647010",
+      "author": "Kubai087",
+      "canonical_id": "2131252639295754520",
+      "article_id": "2131241886048268288",
+      "reason": "完整遞迴解析本次精確 canonical HTML，保留所有候選、不按 Tweet ID 覆寫；3 個匹配 ArticleEntity 均為 0 blocks／0 plain_text 字元。此回應未恢復全文。",
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "verification": "lossless_recursive_all_scripts_json_strings_all_article_versions; richest matching article ID selected",
+      "cards": [],
+      "source_evidence": {
+        "official_ssr_cache": "/tmp/qiuge-dec11/2131272282148647010.json",
+        "official_ssr_cache_sha256": "b914f68d86793dbeffaec936f515810035c621a9c202b18d127ebaf73ca4590e",
+        "article_keys": [
+          "__isArticleResult",
+          "__typename",
+          "cover_media_results",
+          "id",
+          "media_entities_results",
+          "preview_text",
+          "rest_id",
+          "title"
+        ],
+        "has_content_state": false,
+        "has_plain_text": false,
+        "direct_article": {
+          "article_id": "2131241886048268288",
+          "url": "https://x.com/i/article/2131241886048268288",
+          "attempts": 1,
+          "checked_at_utc": "2026-12-11T17:04:57.913875+00:00",
+          "method": "normal public HTTP GET; no cookies; no retries",
+          "http_status": 200,
+          "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2131241886048268288&mode=login",
+          "bytes": 32711,
+          "sha256": "a915fec8217e7ce9ffc4916cc57acd7d7b2e166be5ca1e023b8d5a37b86e18d9",
+          "has_content_state": false,
+          "has_plain_text": false
+        },
+        "cover": {
+          "name": "zachary",
+          "url": "https://pbs.twimg.com/media/HZOxUDMX0AAFDZT.jpg",
+          "attempts": 1,
+          "error": "HTTP Error 403: Forbidden",
+          "visually_inspected": false,
+          "observation": "封面下載一次回傳 HTTP 403，未實看；文章內媒體只有索引，沒有可用圖片內容。"
+        },
+        "article_media_inspected": 0,
+        "canonical_author_status_followup": {
+          "author": "ZacharyZhang",
+          "status_id": "2131252639295754520",
+          "url": "https://x.com/ZacharyZhang/status/2131252639295754520",
+          "attempts": 1,
+          "checked_at_utc": "2026-12-11T17:06:46.403613+00:00",
+          "user_agent": "Mozilla/5.0",
+          "http_status": 200,
+          "final_url": "https://x.com/ZacharyZhang/status/2131252639295754520",
+          "bytes": 606003,
+          "sha256": "5c04c58172d37e162146a6d7e929bf725c8cb4dbb96e5bb960b47aecfc60fe5e",
+          "requested_status_present": true,
+          "articles": [
+            {
+              "id": "QXJ0aWNsZUVudGl0eToyMTMxMjQxODg2MDQ4MjY4Mjg4",
+              "title": "零网格 3D 像素游戏：SDF 与 3D Gaussian Splatting 建模、渲染管线及数学原理，所有代码全平台开源。",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "parsed_article_path": "/tmp/dec11-articles-evidence/2131252639295754520-canonical-articles.json",
+          "canonical_author_observed": "ZacharyZhang"
+        },
+        "lossless_canonical_retry": {
+          "url": "https://x.com/ZacharyZhang/status/2131252639295754520",
+          "status_id": "2131252639295754520",
+          "article_id": "2131241886048268288",
+          "author": "ZacharyZhang",
+          "attempts": 1,
+          "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+          "checked_at_utc": "2026-12-11T17:08:22.603722+00:00",
+          "http_status": 200,
+          "final_url": "https://x.com/ZacharyZhang/status/2131252639295754520",
+          "bytes": 606004,
+          "sha256": "ef314e4783d337db49cc22d90ba637d1519e933f52149dc767d7764b18d3a6aa",
+          "script_count": 20,
+          "all_article_candidates": 3,
+          "matching_article_candidates": 3,
+          "matching_tweet_versions": 3,
+          "matching_tweet_paths": [
+            "script/6/literal/59/decoded/data/tweet_result_by_rest_id/result",
+            "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+            "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result"
+          ],
+          "article_versions": [
+            {
+              "path": "script/6/literal/59/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "walked_nodes": 1257,
+          "selected_path": "script/6/literal/59/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+          "selected_counts": {
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          },
+          "title": "零网格 3D 像素游戏：SDF 与 3D Gaussian Splatting 建模、渲染管线及数学原理，所有代码全平台开源。",
+          "full_article_recovered": false,
+          "sanitized_article_path": "/tmp/dec11-articles-evidence/2131252639295754520-richest-article.json",
+          "raw_html_retained": false
+        }
+      },
+      "published_at": "2026-12-11T06:18:03+00:00"
+    },
+    "2131305734633841081": {
+      "decision": "pending_verification",
+      "source": "https://x.com/kalasoo/status/2131305734633841081",
+      "author": "kalasoo",
+      "canonical_id": "2131305734633841081",
+      "article_id": "2131301507782066176",
+      "reason": "完整遞迴解析本次精確 canonical HTML，保留所有候選、不按 Tweet ID 覆寫；3 個匹配 ArticleEntity 均為 0 blocks／0 plain_text 字元。此回應未恢復全文。",
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "verification": "lossless_recursive_all_scripts_json_strings_all_article_versions; richest matching article ID selected",
+      "cards": [],
+      "source_evidence": {
+        "official_ssr_cache": "/tmp/qiuge-dec11/2131310242499826113.json",
+        "official_ssr_cache_sha256": "ae7ff76cad298a7dddbcde92474078b76268baf69bc6c35e3c8272356a3caf00",
+        "article_keys": [
+          "__isArticleResult",
+          "__typename",
+          "cover_media_results",
+          "id",
+          "media_entities_results",
+          "preview_text",
+          "rest_id",
+          "title"
+        ],
+        "has_content_state": false,
+        "has_plain_text": false,
+        "direct_article": {
+          "article_id": "2131301507782066176",
+          "url": "https://x.com/i/article/2131301507782066176",
+          "attempts": 1,
+          "checked_at_utc": "2026-12-11T17:04:57.913996+00:00",
+          "method": "normal public HTTP GET; no cookies; no retries",
+          "http_status": 200,
+          "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2131301507782066176&mode=login",
+          "bytes": 32712,
+          "sha256": "360e334f03a0ca460ef4043c6d35616d57fbf264aec968310f71df0e83668164",
+          "has_content_state": false,
+          "has_plain_text": false
+        },
+        "cover": {
+          "name": "kalasoo",
+          "url": "https://pbs.twimg.com/media/HZPndvMa0AABv2x.jpg",
+          "attempts": 1,
+          "http_status": 200,
+          "path": "/tmp/dec11-articles-evidence/kalasoo-cover.jpg",
+          "sha256": "97ccbd62f4093b821d1287d20caf3e0789d0fc1141b3750515147e78123994c9",
+          "visually_inspected": true,
+          "observation": "封面左側是平滑手繪貓與草地，右側是像素樹、雲與草地；沒有八原則文字，不能從插圖反推原則。"
+        },
+        "article_media_inspected": 0,
+        "canonical_author_status_followup": {
+          "author": "kalasoo",
+          "status_id": "2131305734633841081",
+          "url": "https://x.com/kalasoo/status/2131305734633841081",
+          "attempts": 1,
+          "checked_at_utc": "2026-12-11T17:06:46.403771+00:00",
+          "user_agent": "Mozilla/5.0",
+          "http_status": 200,
+          "final_url": "https://x.com/kalasoo/status/2131305734633841081",
+          "bytes": 581714,
+          "sha256": "86f8f43bcfe4cd24003ed55f793e9828abac9195b385448d93fec8c44d7ad8c0",
+          "requested_status_present": true,
+          "articles": [
+            {
+              "id": "QXJ0aWNsZUVudGl0eToyMTMxMzAxNTA3NzgyMDY2MTc2",
+              "title": "如何用 AI 做好真正的像素风游戏",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "parsed_article_path": "/tmp/dec11-articles-evidence/2131305734633841081-canonical-articles.json",
+          "canonical_author_observed": "kalasoo"
+        },
+        "lossless_canonical_retry": {
+          "url": "https://x.com/kalasoo/status/2131305734633841081",
+          "status_id": "2131305734633841081",
+          "article_id": "2131301507782066176",
+          "author": "kalasoo",
+          "attempts": 1,
+          "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+          "checked_at_utc": "2026-12-11T17:08:22.603861+00:00",
+          "http_status": 200,
+          "final_url": "https://x.com/kalasoo/status/2131305734633841081",
+          "bytes": 581713,
+          "sha256": "a7e2eca81522657c329c682cff530c49736bd4b6df9426c56b1a469e1640d4a9",
+          "script_count": 27,
+          "all_article_candidates": 4,
+          "matching_article_candidates": 3,
+          "matching_tweet_versions": 3,
+          "matching_tweet_paths": [
+            "script/6/literal/61/decoded/data/tweet_result_by_rest_id/result",
+            "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+            "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result"
+          ],
+          "article_versions": [
+            {
+              "path": "script/6/literal/61/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "walked_nodes": 2846,
+          "selected_path": "script/6/literal/61/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+          "selected_counts": {
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          },
+          "title": "如何用 AI 做好真正的像素风游戏",
+          "full_article_recovered": false,
+          "sanitized_article_path": "/tmp/dec11-articles-evidence/2131305734633841081-richest-article.json",
+          "raw_html_retained": false
+        }
+      },
+      "published_at": "2026-12-11T08:30:59+00:00"
+    },
+    "2131310242499826113": {
+      "decision": "pending_verification",
+      "source": "https://x.com/Kubai087/status/2131310242499826113",
+      "author": "Kubai087",
+      "canonical_id": "2131305734633841081",
+      "article_id": "2131301507782066176",
+      "reason": "完整遞迴解析本次精確 canonical HTML，保留所有候選、不按 Tweet ID 覆寫；3 個匹配 ArticleEntity 均為 0 blocks／0 plain_text 字元。此回應未恢復全文。",
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "verification": "lossless_recursive_all_scripts_json_strings_all_article_versions; richest matching article ID selected",
+      "cards": [],
+      "source_evidence": {
+        "official_ssr_cache": "/tmp/qiuge-dec11/2131310242499826113.json",
+        "official_ssr_cache_sha256": "ae7ff76cad298a7dddbcde92474078b76268baf69bc6c35e3c8272356a3caf00",
+        "article_keys": [
+          "__isArticleResult",
+          "__typename",
+          "cover_media_results",
+          "id",
+          "media_entities_results",
+          "preview_text",
+          "rest_id",
+          "title"
+        ],
+        "has_content_state": false,
+        "has_plain_text": false,
+        "direct_article": {
+          "article_id": "2131301507782066176",
+          "url": "https://x.com/i/article/2131301507782066176",
+          "attempts": 1,
+          "checked_at_utc": "2026-12-11T17:04:57.913996+00:00",
+          "method": "normal public HTTP GET; no cookies; no retries",
+          "http_status": 200,
+          "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2131301507782066176&mode=login",
+          "bytes": 32712,
+          "sha256": "360e334f03a0ca460ef4043c6d35616d57fbf264aec968310f71df0e83668164",
+          "has_content_state": false,
+          "has_plain_text": false
+        },
+        "cover": {
+          "name": "kalasoo",
+          "url": "https://pbs.twimg.com/media/HZPndvMa0AABv2x.jpg",
+          "attempts": 1,
+          "http_status": 200,
+          "path": "/tmp/dec11-articles-evidence/kalasoo-cover.jpg",
+          "sha256": "97ccbd62f4093b821d1287d20caf3e0789d0fc1141b3750515147e78123994c9",
+          "visually_inspected": true,
+          "observation": "封面左側是平滑手繪貓與草地，右側是像素樹、雲與草地；沒有八原則文字，不能從插圖反推原則。"
+        },
+        "article_media_inspected": 0,
+        "canonical_author_status_followup": {
+          "author": "kalasoo",
+          "status_id": "2131305734633841081",
+          "url": "https://x.com/kalasoo/status/2131305734633841081",
+          "attempts": 1,
+          "checked_at_utc": "2026-12-11T17:06:46.403771+00:00",
+          "user_agent": "Mozilla/5.0",
+          "http_status": 200,
+          "final_url": "https://x.com/kalasoo/status/2131305734633841081",
+          "bytes": 581714,
+          "sha256": "86f8f43bcfe4cd24003ed55f793e9828abac9195b385448d93fec8c44d7ad8c0",
+          "requested_status_present": true,
+          "articles": [
+            {
+              "id": "QXJ0aWNsZUVudGl0eToyMTMxMzAxNTA3NzgyMDY2MTc2",
+              "title": "如何用 AI 做好真正的像素风游戏",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "parsed_article_path": "/tmp/dec11-articles-evidence/2131305734633841081-canonical-articles.json",
+          "canonical_author_observed": "kalasoo"
+        },
+        "lossless_canonical_retry": {
+          "url": "https://x.com/kalasoo/status/2131305734633841081",
+          "status_id": "2131305734633841081",
+          "article_id": "2131301507782066176",
+          "author": "kalasoo",
+          "attempts": 1,
+          "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+          "checked_at_utc": "2026-12-11T17:08:22.603861+00:00",
+          "http_status": 200,
+          "final_url": "https://x.com/kalasoo/status/2131305734633841081",
+          "bytes": 581713,
+          "sha256": "a7e2eca81522657c329c682cff530c49736bd4b6df9426c56b1a469e1640d4a9",
+          "script_count": 27,
+          "all_article_candidates": 4,
+          "matching_article_candidates": 3,
+          "matching_tweet_versions": 3,
+          "matching_tweet_paths": [
+            "script/6/literal/61/decoded/data/tweet_result_by_rest_id/result",
+            "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+            "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result"
+          ],
+          "article_versions": [
+            {
+              "path": "script/6/literal/61/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "walked_nodes": 2846,
+          "selected_path": "script/6/literal/61/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+          "selected_counts": {
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          },
+          "title": "如何用 AI 做好真正的像素风游戏",
+          "full_article_recovered": false,
+          "sanitized_article_path": "/tmp/dec11-articles-evidence/2131305734633841081-richest-article.json",
+          "raw_html_retained": false
+        }
+      },
+      "published_at": "2026-12-11T08:48:54+00:00"
     }
   },
   "public_profile_snapshot_ids": [
     "2117840330712334480",
-    "2131061762875351099",
-    "2130997986456936906",
-    "2130926447623827784",
-    "2130914561876496586",
-    "2130623284568089003",
-    "2130909006726348851"
+    "2131339830814740628",
+    "2131337752050639230",
+    "2131272980940603569",
+    "2131242338542604659",
+    "2131069774570332606",
+    "2131213159700869359"
   ],
   "repost_aliases": {
     "2120215002594587073": {
@@ -5622,6 +6789,30 @@
       "original_id": "2130847735213641825",
       "original_author": "nickch",
       "verification": "same original video source status; attributed sharing, not claimed retweet target"
+    },
+    "2131242338542604659": {
+      "original_id": "2131069774570332606",
+      "original_author": "Ayoubka_",
+      "verification": "official SSR nested original and author attribution",
+      "relation": "quote"
+    },
+    "2131339830814740628": {
+      "original_id": "2131337752050639230",
+      "original_author": "ianneo_ai",
+      "verification": "official SSR nested original and author attribution",
+      "relation": "quote"
+    },
+    "2131272282148647010": {
+      "original_id": "2131252639295754520",
+      "original_author": "ZacharyZhang",
+      "verification": "official SSR nested original and author attribution",
+      "relation": "retweet"
+    },
+    "2131310242499826113": {
+      "original_id": "2131305734633841081",
+      "original_author": "kalasoo",
+      "verification": "official SSR nested original and author attribution",
+      "relation": "retweet"
     }
   },
   "author_prompt_replies": {
@@ -6083,6 +7274,22 @@
     "jog-lighthouse-ascii-hero": [
       "runtime: 僅檢視展示影片，未驗證觸發、實作、效能與減少動態設定",
       "context-media: 前篇的三支其他探索影片未納入本卡與檢視"
+    ],
+    "grok-bot-watch-voice-session": [
+      "release: 依作者在Apple Watch上的使用示範分類product；未核對開發者、商店、版本、官方歸屬或地區可用性，platforms留空避免把watchOS誤填為iOS",
+      "runtime: 未操作裝置或試聽；未驗證錶面安裝、連線、語音辨識、權限、更多選單、結束、逾時與恢復；七張時間取樣不能證明完整事件因果或工具執行"
+    ],
+    "ayoub-four-swiftui-motion-demos": [
+      "未操作 SwiftUI build；上架與正式產品狀態未確認",
+      "影片未呈現手指與裝置姿態，觸發方式依作者說明；取消、失敗與減少動態效果未展示"
+    ],
+    "niall-reference-skeleton-visual-copy": [
+      "images: 已檢視 1/24 個文章媒體；另兩張原圖 HYRGympakAA9-gv、HYRHrDsaMAAmWyj 返回 HTTP 403，其餘 21 個未請求或檢視",
+      "runtime: 未操作示例網站、Figma 或生成流程；未驗證動畫、響應式、可及性與性能"
+    ],
+    "ian-smart-home-first-draft-method": [
+      "article-images: 10 張文內圖選看並保存 5 張，其餘 5 張未下載／未實看",
+      "interaction: 未執行原型，拖動、折射變化與後續多屏動效未驗證"
     ]
   },
   "next_run": [
@@ -6093,14 +7300,18 @@
   ],
   "pending_source_checks": {
     "2127637783774974403": {
-      "reason": "Kubai對元件庫與競品結構的短評已核對；Niall完整教學與文內案例未取得，不依預覽推定全文內容。",
+      "reason": "官方原帖全文已恢復並建方法卡；僅1/24文章媒體已檢視，兩張403、其餘21未檢視，後續只補素材不再標全文缺漏。",
       "source": "https://x.com/Kubai087/status/2127637783774974403",
-      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "card": "niall-reference-skeleton-visual-copy",
+      "last_outcome": "fulltext_recovered_media_coverage_incomplete"
     },
     "2126904588364333381": {
-      "reason": "官方SSR僅提供Article標題／preview；直接官方article頁無plain_text或content_state，仍缺完整正文與文內媒體。",
+      "reason": "官方原帖全文已恢復並建方法卡；僅1/24文章媒體已檢視，兩張403、其餘21未檢視，後續只補素材不再標全文缺漏。",
       "source": "https://x.com/NiallxYoung/status/2126904588364333381",
-      "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "card": "niall-reference-skeleton-visual-copy",
+      "last_outcome": "fulltext_recovered_media_coverage_incomplete"
     },
     "2127945353873768523": {
       "reason": "主線Parfit已核對title／preview及article登錄，官方完整長文與文內媒體仍待補；015保留missing。",
@@ -6117,7 +7328,8 @@
     "2130174514042745184": {
       "source": "https://denotes.dev",
       "reason": "原帖與公開截圖可收錄方法；完整第10篇課文未取得。公開首頁為課程介紹／購買與登入入口，未發現本篇直接文章連結；不聲稱讀完課文。",
-      "checked_at_utc": "2026-12-08T17:07:36.591474+00:00"
+      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "last_outcome": "official_homepage_only_full_lesson_unavailable"
     },
     "2130196791819977208": {
       "source": "https://inspo-design.pages.dev/?tab=app-recap",
@@ -6270,9 +7482,69 @@
       "reason": "Collected on complete primary method plus twelve video samples; paywall UI not visible in samples, so payment flow remains unobserved. Not a current video access failure: smaller public rendition recovered after one diagnosed retry.",
       "scope": "visual coverage gap only; method collection is complete",
       "checked_at_utc": "2026-12-09T17:17:12.834341+00:00"
+    },
+    "2131339830814740628": {
+      "canonical_id": "2131337752050639230",
+      "article_id": "2131331401488404480",
+      "source": "https://x.com/i/article/2131331401488404480",
+      "card": "ian-smart-home-first-draft-method",
+      "status": "collected_with_media_and_interaction_gaps",
+      "scope": "remaining media coverage only; full article and method collection complete",
+      "reason": "限定選看5/10文內圖，其餘5圖未下載／未實看；未播放嵌入影片或操作原型。",
+      "full_article_resolved": true,
+      "checked_at_utc": "2026-12-11T17:13:05.769564+00:00",
+      "uninspected_media_ids": [
+        "2131334152968638464",
+        "2131334248737165312",
+        "2131333032707764224",
+        "2131333862802530304",
+        "2131334879115894785"
+      ]
+    },
+    "2131272282148647010": {
+      "canonical_id": "2131252639295754520",
+      "article_id": "2131241886048268288",
+      "source": "https://x.com/i/article/2131241886048268288",
+      "reason": "完整遞迴解析本次精確 canonical HTML，保留所有候選、不按 Tweet ID 覆寫；3 個匹配 ArticleEntity 均為 0 blocks／0 plain_text 字元。此回應未恢復全文。",
+      "checked_at_utc": "2026-12-11T17:08:22.603722+00:00",
+      "required_evidence": "完整第一方正文與支持具體方法的文內素材；不得用第三方摘要或封面推論補齊。",
+      "attempts_this_run": 1,
+      "cards": [],
+      "canonical_status_followup_attempts": 1,
+      "canonical_status_http_status": 200,
+      "canonical_status_response_sha256": "5c04c58172d37e162146a6d7e929bf725c8cb4dbb96e5bb960b47aecfc60fe5e",
+      "status": "pending_full_primary_article",
+      "full_article_resolved": false,
+      "lossless_retry_response_sha256": "ef314e4783d337db49cc22d90ba637d1519e933f52149dc767d7764b18d3a6aa",
+      "lossless_retry_attempts": 1,
+      "selected_counts": {
+        "content_state_blocks": 0,
+        "plain_text_chars": 0
+      }
+    },
+    "2131310242499826113": {
+      "canonical_id": "2131305734633841081",
+      "article_id": "2131301507782066176",
+      "source": "https://x.com/i/article/2131301507782066176",
+      "reason": "完整遞迴解析本次精確 canonical HTML，保留所有候選、不按 Tweet ID 覆寫；3 個匹配 ArticleEntity 均為 0 blocks／0 plain_text 字元。此回應未恢復全文。",
+      "checked_at_utc": "2026-12-11T17:08:22.603861+00:00",
+      "required_evidence": "完整第一方正文與支持具體方法的文內素材；不得用第三方摘要或封面推論補齊。",
+      "attempts_this_run": 1,
+      "cards": [],
+      "canonical_status_followup_attempts": 1,
+      "canonical_status_http_status": 200,
+      "canonical_status_response_sha256": "86f8f43bcfe4cd24003ed55f793e9828abac9195b385448d93fec8c44d7ad8c0",
+      "status": "pending_full_primary_article",
+      "full_article_resolved": false,
+      "lossless_retry_response_sha256": "a7e2eca81522657c329c682cff530c49736bd4b6df9426c56b1a469e1640d4a9",
+      "lossless_retry_attempts": 1,
+      "selected_counts": {
+        "content_state_blocks": 0,
+        "plain_text_chars": 0
+      }
     }
   },
-  "latest_discovery_index_total": 331,
+  "latest_discovery_index_total": 338,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -6443,12 +7715,16 @@
     "viewport-audit-breakpoint-evidence",
     "demo-soundtrack-semantic-cues",
     "anorha-seed-parcel-app-icon",
-    "jog-lighthouse-ascii-hero"
+    "jog-lighthouse-ascii-hero",
+    "grok-bot-watch-voice-session",
+    "ayoub-four-swiftui-motion-demos",
+    "niall-reference-skeleton-visual-copy",
+    "ian-smart-home-first-draft-method"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
+    "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
     "status": "success_recent_sample_only",
-    "details": "7 official profile Tweet objects; first7 discovery items plus exact original/reply references; not complete timeline"
+    "details": "7 official profile Tweet objects and first7 new discovery items; exact original status and media checks; not full timeline"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -6568,21 +7844,21 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-10T17:09:12.617709+00:00",
-    "method": "official public SSR and linked README; original media inspection; bounded annual-recap provenance check",
-    "status": "three_new_cards; saved upstream Dec8-Dec10 additions UNKNOWN",
+    "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+    "method": "official profile/status SSR, official embed, article primary text and media inspection",
+    "status": "new design cards plus recovered historical and Ian fulltext; unrecovered article leads pending",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 183,
-    "collected_or_merged": 305,
+    "not_selected": 185,
+    "collected_or_merged": 311,
     "supporting_reference": 34,
     "edit_history_alias": 2,
     "merged_update": 6,
     "collected_partial": 1,
     "supporting_existing": 13,
     "repost_merged": 2,
-    "pending_verification": 5
+    "pending_verification": 8
   },
   "discovery_index_audit_2026_12_03": {
     "checked_at_utc": "2026-12-03T17:13:54.535069+00:00",
@@ -7688,5 +8964,434 @@
     ],
     "scope": "first7 new index leads verified plus official profile sample; no complete history claim",
     "initial_item_fetch": "403 without user agent; one diagnosed standard browser user-agent retry recovered source links"
+  },
+  "article_fulltext_audit_2026_12_11": {
+    "counts": {
+      "sources": 3,
+      "pending": 2,
+      "new_cards": 1,
+      "updated_cards": 0,
+      "article_direct_attempts": 3,
+      "covers_downloaded": 2,
+      "covers_individually_inspected": 2,
+      "cover_failures": 1,
+      "canonical_status_followup_attempts": 3,
+      "canonical_status_identity_matches": 3,
+      "lossless_diagnosed_retry_attempts": 3,
+      "full_primary_articles_recovered": 1,
+      "primary_articles_still_preview_only": 2,
+      "article_media_uninspected_ian": 5,
+      "canonical_article_lanes": 3,
+      "pending_full_primary_articles": 2,
+      "ian_article_image_counts": {
+        "article_image_entities": 10,
+        "article_images_selected": 5,
+        "article_image_download_attempts": 10,
+        "initial_403": 5,
+        "diagnosed_image_retries": 5,
+        "article_images_downloaded": 5,
+        "article_images_individually_inspected": 5,
+        "article_images_retained": 5,
+        "article_images_uninspected": 5,
+        "current_selected_image_access_failures": 0,
+        "embedded_videos_downloaded_or_played": 0,
+        "raw_videos_retained": 0,
+        "full_prompts_retained": 0
+      },
+      "collected_source_records": 2,
+      "raw_report_record_entries": 4,
+      "remaining_media_only_checks": 1,
+      "count_basis": "3 canonical article lanes; 2 missing fulltext and 1 collected Ian lane with remaining media gaps"
+    },
+    "canonical_followup": [
+      {
+        "author": "ianneo_ai",
+        "status_id": "2131337752050639230",
+        "url": "https://x.com/ianneo_ai/status/2131337752050639230",
+        "attempts": 1,
+        "checked_at_utc": "2026-12-11T17:06:46.403003+00:00",
+        "user_agent": "Mozilla/5.0",
+        "http_status": 200,
+        "final_url": "https://x.com/ianneo_ai/status/2131337752050639230",
+        "bytes": 439593,
+        "sha256": "e58b11e939526da0b8c2795fd1bb8c2eb66a2df185e4d5d237125c8a6c04dd08",
+        "requested_status_present": true,
+        "articles": [
+          {
+            "id": "QXJ0aWNsZUVudGl0eToyMTMxMzMxNDAxNDg4NDA0NDgw",
+            "title": "别再直接把参考图丢给 AI 了，怎么用 Gemini 4 Neon 从 0 到 1 磨出高质量第一稿？",
+            "keys": [
+              "__typename",
+              "cover_media_results",
+              "id",
+              "preview_text",
+              "title"
+            ],
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          }
+        ],
+        "parsed_article_path": "/tmp/dec11-articles-evidence/2131337752050639230-canonical-articles.json",
+        "canonical_author_observed": "ianneo_ai"
+      },
+      {
+        "author": "ZacharyZhang",
+        "status_id": "2131252639295754520",
+        "url": "https://x.com/ZacharyZhang/status/2131252639295754520",
+        "attempts": 1,
+        "checked_at_utc": "2026-12-11T17:06:46.403613+00:00",
+        "user_agent": "Mozilla/5.0",
+        "http_status": 200,
+        "final_url": "https://x.com/ZacharyZhang/status/2131252639295754520",
+        "bytes": 606003,
+        "sha256": "5c04c58172d37e162146a6d7e929bf725c8cb4dbb96e5bb960b47aecfc60fe5e",
+        "requested_status_present": true,
+        "articles": [
+          {
+            "id": "QXJ0aWNsZUVudGl0eToyMTMxMjQxODg2MDQ4MjY4Mjg4",
+            "title": "零网格 3D 像素游戏：SDF 与 3D Gaussian Splatting 建模、渲染管线及数学原理，所有代码全平台开源。",
+            "keys": [
+              "__typename",
+              "cover_media_results",
+              "id",
+              "preview_text",
+              "title"
+            ],
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          }
+        ],
+        "parsed_article_path": "/tmp/dec11-articles-evidence/2131252639295754520-canonical-articles.json",
+        "canonical_author_observed": "ZacharyZhang"
+      },
+      {
+        "author": "kalasoo",
+        "status_id": "2131305734633841081",
+        "url": "https://x.com/kalasoo/status/2131305734633841081",
+        "attempts": 1,
+        "checked_at_utc": "2026-12-11T17:06:46.403771+00:00",
+        "user_agent": "Mozilla/5.0",
+        "http_status": 200,
+        "final_url": "https://x.com/kalasoo/status/2131305734633841081",
+        "bytes": 581714,
+        "sha256": "86f8f43bcfe4cd24003ed55f793e9828abac9195b385448d93fec8c44d7ad8c0",
+        "requested_status_present": true,
+        "articles": [
+          {
+            "id": "QXJ0aWNsZUVudGl0eToyMTMxMzAxNTA3NzgyMDY2MTc2",
+            "title": "如何用 AI 做好真正的像素风游戏",
+            "keys": [
+              "__typename",
+              "cover_media_results",
+              "id",
+              "preview_text",
+              "title"
+            ],
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          }
+        ],
+        "parsed_article_path": "/tmp/dec11-articles-evidence/2131305734633841081-canonical-articles.json",
+        "canonical_author_observed": "kalasoo"
+      }
+    ],
+    "lossless_followup": [
+      {
+        "url": "https://x.com/ianneo_ai/status/2131337752050639230",
+        "status_id": "2131337752050639230",
+        "article_id": "2131331401488404480",
+        "author": "ianneo_ai",
+        "attempts": 1,
+        "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+        "checked_at_utc": "2026-12-11T17:08:22.603172+00:00",
+        "http_status": 200,
+        "final_url": "https://x.com/ianneo_ai/status/2131337752050639230",
+        "bytes": 439594,
+        "sha256": "65cd4eeefab8a5e6d6b1f797da96e1534ad7614968a68d720297773fd7027606",
+        "script_count": 30,
+        "all_article_candidates": 5,
+        "matching_article_candidates": 4,
+        "matching_tweet_versions": 3,
+        "matching_tweet_paths": [
+          "script/6/literal/80/decoded/data/tweet_result_by_rest_id/result",
+          "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+          "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result"
+        ],
+        "article_versions": [
+          {
+            "path": "script/6/literal/80/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+            "keys": [
+              "__isArticleResult",
+              "__typename",
+              "cover_media_results",
+              "id",
+              "media_entities_results",
+              "preview_text",
+              "rest_id",
+              "title"
+            ],
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          },
+          {
+            "path": "script/6/literal/85/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+            "keys": [
+              "__typename",
+              "content_state",
+              "cover_media_results",
+              "id",
+              "media_entities",
+              "metadata",
+              "plain_text",
+              "preview_text",
+              "title"
+            ],
+            "content_state_blocks": 157,
+            "plain_text_chars": 5538
+          },
+          {
+            "path": "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+            "keys": [
+              "__isArticleResult",
+              "__typename",
+              "cover_media_results",
+              "id",
+              "media_entities_results",
+              "preview_text",
+              "rest_id",
+              "title"
+            ],
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          },
+          {
+            "path": "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+            "keys": [
+              "__typename",
+              "cover_media_results",
+              "id",
+              "preview_text",
+              "title"
+            ],
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          }
+        ],
+        "walked_nodes": 3973,
+        "selected_path": "script/6/literal/85/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+        "selected_counts": {
+          "content_state_blocks": 157,
+          "plain_text_chars": 5538
+        },
+        "title": "别再直接把参考图丢给 AI 了，怎么用 Gemini 4 Neon 从 0 到 1 磨出高质量第一稿？",
+        "full_article_recovered": true,
+        "sanitized_article_path": "/tmp/dec11-articles-evidence/2131337752050639230-richest-article.json",
+        "raw_html_retained": false
+      },
+      {
+        "url": "https://x.com/ZacharyZhang/status/2131252639295754520",
+        "status_id": "2131252639295754520",
+        "article_id": "2131241886048268288",
+        "author": "ZacharyZhang",
+        "attempts": 1,
+        "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+        "checked_at_utc": "2026-12-11T17:08:22.603722+00:00",
+        "http_status": 200,
+        "final_url": "https://x.com/ZacharyZhang/status/2131252639295754520",
+        "bytes": 606004,
+        "sha256": "ef314e4783d337db49cc22d90ba637d1519e933f52149dc767d7764b18d3a6aa",
+        "script_count": 20,
+        "all_article_candidates": 3,
+        "matching_article_candidates": 3,
+        "matching_tweet_versions": 3,
+        "matching_tweet_paths": [
+          "script/6/literal/59/decoded/data/tweet_result_by_rest_id/result",
+          "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+          "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result"
+        ],
+        "article_versions": [
+          {
+            "path": "script/6/literal/59/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+            "keys": [
+              "__isArticleResult",
+              "__typename",
+              "cover_media_results",
+              "id",
+              "media_entities_results",
+              "preview_text",
+              "rest_id",
+              "title"
+            ],
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          },
+          {
+            "path": "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+            "keys": [
+              "__isArticleResult",
+              "__typename",
+              "cover_media_results",
+              "id",
+              "media_entities_results",
+              "preview_text",
+              "rest_id",
+              "title"
+            ],
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          },
+          {
+            "path": "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+            "keys": [
+              "__typename",
+              "cover_media_results",
+              "id",
+              "preview_text",
+              "title"
+            ],
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          }
+        ],
+        "walked_nodes": 1257,
+        "selected_path": "script/6/literal/59/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+        "selected_counts": {
+          "content_state_blocks": 0,
+          "plain_text_chars": 0
+        },
+        "title": "零网格 3D 像素游戏：SDF 与 3D Gaussian Splatting 建模、渲染管线及数学原理，所有代码全平台开源。",
+        "full_article_recovered": false,
+        "sanitized_article_path": "/tmp/dec11-articles-evidence/2131252639295754520-richest-article.json",
+        "raw_html_retained": false
+      },
+      {
+        "url": "https://x.com/kalasoo/status/2131305734633841081",
+        "status_id": "2131305734633841081",
+        "article_id": "2131301507782066176",
+        "author": "kalasoo",
+        "attempts": 1,
+        "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+        "checked_at_utc": "2026-12-11T17:08:22.603861+00:00",
+        "http_status": 200,
+        "final_url": "https://x.com/kalasoo/status/2131305734633841081",
+        "bytes": 581713,
+        "sha256": "a7e2eca81522657c329c682cff530c49736bd4b6df9426c56b1a469e1640d4a9",
+        "script_count": 27,
+        "all_article_candidates": 4,
+        "matching_article_candidates": 3,
+        "matching_tweet_versions": 3,
+        "matching_tweet_paths": [
+          "script/6/literal/61/decoded/data/tweet_result_by_rest_id/result",
+          "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+          "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result"
+        ],
+        "article_versions": [
+          {
+            "path": "script/6/literal/61/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+            "keys": [
+              "__isArticleResult",
+              "__typename",
+              "cover_media_results",
+              "id",
+              "media_entities_results",
+              "preview_text",
+              "rest_id",
+              "title"
+            ],
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          },
+          {
+            "path": "script/14/literal/2/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+            "keys": [
+              "__isArticleResult",
+              "__typename",
+              "cover_media_results",
+              "id",
+              "media_entities_results",
+              "preview_text",
+              "rest_id",
+              "title"
+            ],
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          },
+          {
+            "path": "script/14/literal/2/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+            "keys": [
+              "__typename",
+              "cover_media_results",
+              "id",
+              "preview_text",
+              "title"
+            ],
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
+          }
+        ],
+        "walked_nodes": 2846,
+        "selected_path": "script/6/literal/61/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+        "selected_counts": {
+          "content_state_blocks": 0,
+          "plain_text_chars": 0
+        },
+        "title": "如何用 AI 做好真正的像素风游戏",
+        "full_article_recovered": false,
+        "sanitized_article_path": "/tmp/dec11-articles-evidence/2131305734633841081-richest-article.json",
+        "raw_html_retained": false
+      }
+    ],
+    "previous_conclusion_correction": "Initial cache was quote/RT-derived, including Ian fetched via Kubai path; preview-only result did not establish canonical author/status response fullness. Exact canonical URLs were each requested once in this followup. Lossless diagnosed retry recovered Ian full ArticleEntity from script/6/literal/85. Previous no-fulltext result was false negative from parser overwrite."
+  },
+  "discovery_index_audit_2026_12_11": {
+    "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+    "index_advertised_total": 338,
+    "previous_total": 331,
+    "first_unique_items_checked": 7,
+    "source_items": [
+      {
+        "item": "ig7gk0udtuxrlkkfz5vz6aumd",
+        "post_ids": [
+          "2131310242499826113"
+        ]
+      },
+      {
+        "item": "sm3yv398smfh7lwf1d1i8p46s",
+        "post_ids": [
+          "2131339830814740628"
+        ]
+      },
+      {
+        "item": "r9mzad8rwjxdqkft6driqlnj1",
+        "post_ids": [
+          "2131272282148647010"
+        ]
+      },
+      {
+        "item": "kfybujav1ao5aatfhs1n0wqiw",
+        "post_ids": [
+          "2131272980940603569"
+        ]
+      },
+      {
+        "item": "wptax4gz5vme75w1vvy530qjo",
+        "post_ids": [
+          "2131213159700869359"
+        ]
+      },
+      {
+        "item": "gzk3ybyk69zyyhr5txwo2s7p9",
+        "post_ids": [
+          "2131242338542604659"
+        ]
+      },
+      {
+        "item": "gatv9v5t4jysuvui6c1j3xcwu",
+        "post_ids": [
+          "2131206608906834348"
+        ]
+      }
+    ],
+    "scope": "first7 index leads plus official profile sample only; article access gaps stay pending"
   }
 }

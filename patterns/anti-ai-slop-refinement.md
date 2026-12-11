@@ -1,8 +1,8 @@
 ---
 title: 減少 AI Slop 感：先收斂系統與結構，再做視覺減法
 tags: [visual, content-editing, data-display]
-cards: 30
-date: 2026-12-10
+cards: 32
+date: 2026-12-11
 ---
 
 ## 問題
@@ -15,7 +15,7 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 
 [Google AI 視覺語言](../cases/google-ai-energy-visual-language/case.md)提供產品家族的變體：個別工具採主色及輪廓，再把手選的色相配對落成token；AI提示依任務強弱出現。官方文章支持設計規格，未逐項驗證跨版本呈現。
 
-下列順序是收錄者把各卡片串起來的審稿流程（推論）。各步驟的內容都來自卡片，排列順序則是本文的歸納；其中只有 [ui-visual-refinement-sequence](../cases/ui-visual-refinement-sequence/case.md) 明確給出「結構 → 視覺 → 狀態」的分輪順序。
+下列順序是收錄者把各卡片串起來的審稿流程（推論）。各步驟的內容都來自卡片，排列順序則是本文的歸納；[ui-visual-refinement-sequence](../cases/ui-visual-refinement-sequence/case.md)明確給出「結構 → 視覺 → 狀態」；[Niall官網工作法](../cases/niall-reference-skeleton-visual-copy/case.md)則是「定基調 → 拼骨架 → 補視覺 → 改文案」，不將兩者視為同一套固定順序。
 
 1. **先定頁面定位與內容主次**：先確認頁面給誰用、做什麼，再查內容順序、首屏與模組主次（[ui-visual-refinement-sequence](../cases/ui-visual-refinement-sequence/case.md) 第一輪；[kubai-anti-slop-product-directives](../cases/kubai-anti-slop-product-directives/case.md) 第 5 條「先確定頁面定位」；[kubai-design-principles-ai](../cases/kubai-design-principles-ai/case.md) 的「先釐清使用者與用途」）。
 2. **把散落的值收斂成 token**：深淺模式的灰階色、功能色與主題色用變數管理；圓角、描邊、投影與間距也收進全域變數（kubai-anti-slop-product-directives 第 1、3、4 條；[kubai-layered-design-system](../cases/kubai-layered-design-system/case.md) 的色彩層與樣式層）。品牌差異集中放在主題變數，元件只負責組合與行為（[astryx-theme-component-contract](../cases/astryx-theme-component-contract/case.md)，`product` 卡，元件可及性未驗證）。配色可從一個主色加多階中性色開始，依用途命名，再用灰階與對比檢查（[isaac-color-for-designers](../cases/isaac-color-for-designers/case.md)，`concept` 卡，含收錄者對色階做法的修正）。
@@ -37,6 +37,10 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 [extract-taste 示範](../cases/extract-taste-evidence-specimen-canvas/case.md)將來源接觸表、色板、字級、辨識細節與轉用樣例並列，補充把視覺規則變成可檢查對照的方式；concept 片段，不證明擷取或生成精度，也不作他人品牌的再使用授權。
 
 [007的行長對照](../cases/kubai-999-007-typography/case.md)用同一句標題比較末行孤字與重新分行，正文保持原樣；concept示範不證明實際CSS或閱讀效果。[Viewport audit方法](../cases/viewport-audit-breakpoint-evidence/case.md)則把路由、狀態、寬度及before／after證據連起來；只讀官方規格，未執行審查。兩者補充固定參照與驗收範圍，不能把演示或工具規格當作已通過測試。
+
+[Niall官網工作法](../cases/niall-reference-skeleton-visual-copy/case.md)補充先選參考基調、引入Block時沿用專案變數，再分開處理視覺與文案；作者也提醒生成稿可能捏造付費資訊。全文已恢復，但僅實看1/24個文章媒體，不能據此宣稱示例網站或動效已驗證（concept）。
+
+[Ian智慧家居首稿](../cases/ian-smart-home-first-draft-method/case.md)固定同一組虛構客廳資料比較三種構圖，先移除重複模板與搶主角的旋鈕外殼，再用紅框指定局部材質修正；一版先成品質參照，才拉齊其餘方案。這支持結構先於局部質感，不把作者敘述的自查、拖動折射當成實測（concept，5/10文內圖已看）。
 
 ## 變體
 
@@ -132,3 +136,7 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - [kubai-999-007-typography](../cases/kubai-999-007-typography/case.md)：相同標題的行長比較，正文策略另看；concept，未測程式與相容性。
 - [viewport-audit-breakpoint-evidence](../cases/viewport-audit-breakpoint-evidence/case.md)：實際斷點、隱藏狀態及前後證據的審查方法；concept文件研究，未執行工具或取得實際審查圖。
 - [isaac-color-for-designers](../cases/isaac-color-for-designers/case.md)：介面配色基礎，含彩度收斂、色階、用途命名、狀態、對比與細節；`concept`，missing 不為空。
+
+- [niall-reference-skeleton-visual-copy](../cases/niall-reference-skeleton-visual-copy/case.md)：基調、骨架、視覺、文案分輪處理；concept，作者全文已核對、僅一張文章圖片，未實測。
+
+- [ian-smart-home-first-draft-method](../cases/ian-smart-home-first-draft-method/case.md)：固定資料比較構圖、去框與主角取捨、紅框局部修正；concept，全文及五圖已核對，未操作原型。
