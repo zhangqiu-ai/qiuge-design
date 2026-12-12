@@ -1,8 +1,8 @@
 # X 點讚與收藏：產品設計收錄
 
-已檢查 131 份歷史彙總（其中 Dec8、Dec9、Dec10 僅擷取錯誤紀錄）；原 128 份已初篩、1043 個不同 status ID；台帳識別 361 則設計候選／上下文及已核對排除來源，共用來源以 status ID 查重。
+已檢查 133 份歷史彙總（Dec8–12僅擷取錯誤紀錄）；原128份已初篩、1043 個不同status ID；台帳識別 361 則設計候選／上下文與核對排除來源。
 
-候選處理：221 則對應 186 張卡片，122 則不收錄，18 則待核對。卡片亦可能保留缺漏，見下表。
+候選處理：222 則對應 187 張卡片，122 則不收錄，17 則待核對。卡片亦可能保留缺漏，見下表。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
@@ -129,16 +129,18 @@
 
 ## 設計卡片
 
-- [設計系統分層](../cases/kubai-layered-design-system/case.md)：與Kubai來源共用，保留點讚來源。
+依來源台帳列出目前引用的卡片；共用來源按canonical ID合併，不重建同產品同流程。
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [dinggao：在分屏工作台試看元件，再選擇複用內容](../cases/dinggao-component-preview-reuse-workbench/case.md) | content-editing, visual, navigation |
+| [設計系統分層：從色彩變數一路維護到語義決策](../cases/kubai-layered-design-system/case.md) | visual, content-editing |
 | [Codepilot 宣傳動效：用景深把注意力移到當前狀態](../cases/codepilot-promo-depth-focus/case.md) | visual, feedback |
 | [Paper：用任務決定電子紙頁面的資訊層級](../cases/paper-task-shaped-epaper-pages/case.md) | data-display, ai-chat |
 | [Game-Anything：把排序策略、資源消耗與原因放進同一遊戲畫面](../cases/game-anything-sorting-cost-feedback/case.md) | feedback, data-display |
 | [extract-taste 示範：把來源、設計規格與新場景放在同一畫布](../cases/extract-taste-evidence-specimen-canvas/case.md) | content-editing, visual |
-| [Matteo流體訊息氣泡](../cases/matteo-fluid-expandable-message-bubbles/case.md) | visual, data-display, feedback |
-| [026浮層避讓](../cases/kubai-999-026-overlay-collision-avoidance/case.md) | navigation, feedback, accessibility |
+| [Matteo 的流體訊息氣泡：短訊息合併、展開與重新聚合](../cases/matteo-fluid-expandable-message-bubbles/case.md) | visual, data-display, feedback |
+| [枯白 026：浮層先避邊、再限高，保留內容與操作入口](../cases/kubai-999-026-overlay-collision-avoidance/case.md) | navigation, feedback, accessibility |
 | [預約付款概念：在同一卡片展開排程、日期與重複設定](../cases/kubai-scheduled-payment-accordion-continuity/case.md) | forms, visual, feedback |
 | [Captae：以下載佇列與階段詳情區分讀取、傳輸和入庫](../cases/captae-download-queue-stage-inspector/case.md) | feedback, data-display, navigation |
 | [Codexsplit 配置示範：依接入方式分組，區分已儲存、待測試與已連線](../cases/codexsplit-provider-setup-method-groups/case.md) | forms, feedback, permissions |
@@ -216,8 +218,8 @@
 | [枯白 016：依觸發來源與是否需後續處理區分 Toast 與 Notification](../cases/kubai-999-016-toast-vs-notification/case.md) | feedback, navigation, accessibility, visual |
 | [枯白 017：依任務選 Spinner、Skeleton、Progress 與樂觀更新](../cases/kubai-999-017-waiting-states/case.md) | feedback, data-display, accessibility |
 | [Kubai 圖標作品展示與工程檔贈送](../cases/kubai-icon-asset-release/case.md) | visual |
-| [Kubai Icons 的圖標庫與風格一致生成工作流](../cases/kubai-icons-generation-workflow/case.md) | licensing-Dec4: 本次僅記作者公開說明；未比對授權文件版本或驗證Skill重發布邊界，不替代逐項授權核對；release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收；frameworks: 2026-12-02 Svelte／Solid／SwiftUI 支援為作者公告，正式套件版本與安裝／執行未驗證 |
-| [雜誌式教程索引：先看設計，再取用指令](../cases/kubai-magazine-design-notes/case.md) | Dec4-library: 未操作新增集合搜尋、收藏、複製或安裝，也未審核集合內容、外部資源授權及鍵盤／讀屏行為；copy: 已見複製入口；本次點擊後剪貼簿未取得內容，未驗證成功；export: Get all tips 要求登入，未驗證下載內容或 Agent 自動讀取；mobile-fix: 11 月 23 日點按閃跳修正與 Safari 取色改善為作者公告；未重現前後或實機驗證 |
+| [Kubai Icons 的圖標庫與風格一致生成工作流](../cases/kubai-icons-generation-workflow/case.md) | visual, content-editing |
+| [雜誌式教程索引：先看設計，再取用指令](../cases/kubai-magazine-design-notes/case.md) | navigation, data-display, ai-chat |
 | [Kuse：在網站生成入口提供模板與風格選擇](../cases/kuse-website-template-style-choice/case.md) | onboarding |
 | [先改布局再補提示：把介面減法變成審稿規則](../cases/layout-before-helper-copy/case.md) | visual, navigation |
 | [側欄學習慣用寬度：吸附後仍可停留解鎖微調](../cases/lencx-sidebar-learned-width-snap/case.md) | navigation, feedback, accessibility |
@@ -278,169 +280,208 @@
 | [公眾號排版：生成後先進入可視化預覽](../cases/wechat-format-preview-before-publish/case.md) | content-editing |
 | [X 情境化按讚：把節慶回饋留在既有動作上](../cases/x-contextual-rocket-like/case.md) | feedback, visual |
 | [小伴：從陪伴角色切換到單張圖像教學卡](../cases/xiaoban-companion-learning-cards/case.md) | ai-chat, content-editing, feedback |
-
 | [慢放 UI 微回饋：讓形變對應操作與結果](../cases/kubai-slowed-ui-microfeedback/case.md) | feedback, visual |
 | [麥田：把單期表現、平台趨勢與發布日曆分層呈現](../cases/maitian-cross-platform-dashboard-calendar/case.md) | data-display, navigation, content-editing |
-
 | [OpenMotion：從模板預覽銜接到可編輯時間軸](../cases/openmotion-template-preview-studio/case.md) | content-editing, search, navigation |
+| [Agent 職位名冊：用角色職責與模型標籤輔助點名](../cases/agent-role-roster-mention-picker/case.md) | ai-chat, navigation |
+| [Alma widget：把生成結果變成對話內可操作的樹狀圖](../cases/alma-inline-interactive-tree-widget/case.md) | ai-chat, data-display, feedback |
+| [Amark：在 Agent 旁編輯文件，將選區與快捷動作留在內容側](../cases/amark-agent-editor-selection-context/case.md) | content-editing, ai-chat |
+| [App shell：固定側欄開關，讓動態分頁自行調整](../cases/app-shell-stable-sidebar-toggle/case.md) | navigation, feedback |
+| [Cindy artifact 預告：在同一工作區切換文件、設計與動效成果](../cases/cindy-artifact-editor-surface-preview/case.md) | content-editing, ai-chat |
+| [設計技能教學展示：分類、卡片與章節進度保持同一位置](../cases/design-skill-guide-category-progress-cards/case.md) | data-display, navigation, visual |
+| [設計詞彙圖解：分類、具體示例與需求句並列](../cases/design-vocabulary-category-example-request/case.md) | data-display, visual |
+| [EasyColab：在工作區內搜尋並匯入模型](../cases/easycolab-model-import-search-dialog/case.md) | forms, search |
+| [Editroom 展示：多軌素材與具名游標保留剪輯脈絡](../cases/editroom-agent-cursor-multitrack-context/case.md) | content-editing, collaboration |
+| [Electronics 101：把可操作電路、原理圖與課程放在同一頁](../cases/electronics-101-circuit-linked-explanations/case.md) | data-display, navigation, feedback |
+| [Forma 展示：語意選擇器、模型與匯出結果對照](../cases/forma-semantic-selector-model-preview/case.md) | data-display, content-editing |
+| [FreeCAD Agent 示範：把文字執行脈絡與模型預覽並置](../cases/freecad-agent-model-preview/case.md) | data-display, ai-chat |
+| [浮望示範：讓長篇回答成長時保留對話閱讀區](../cases/fuwang-chat-growing-response-scroll/case.md) | ai-chat, feedback, content-editing |
+| [高山花卉網頁示範：全幅插畫、海拔章節與比較表](../cases/gemini-alpine-essay-editorial-hierarchy/case.md) | visual, data-display, navigation |
+| [Glisse：以背景透視與實色動作維持玻璃元件層級](../cases/glisse-translucent-component-hierarchy/case.md) | visual, forms |
+| [HeroUI 主題示範：以固定元件樣本對照風格與明暗](../cases/heroui-theme-shared-specimen-light-dark/case.md) | visual, data-display |
+| [HeyPCB 展示：Agent 步驟清單與工程畫布並排](../cases/heypcb-agent-step-ledger-canvas/case.md) | ai-chat, feedback, data-display |
+| [Hindsight 更新展示：以章節進度串接功能示例](../cases/hindsight-release-chapter-visual-examples/case.md) | data-display, onboarding |
+| [HTML-in-Canvas 示範：將輸入狀態與繪製事件並排](../cases/html-in-canvas-live-paint-event-inspector/case.md) | feedback, accessibility, forms |
+| [Ian 設計詞彙工具：選詞後切換兩種可見狀態](../cases/ian-design-terminology-comparison/case.md) | data-display, navigation, visual |
+| [工業 Agent 插件：連接、案例與客戶端同步分區](../cases/industrial-agent-connect-examples-client-sync/case.md) | onboarding, permissions, feedback |
+| [iOS 介面詞彙示範：用元件名稱加觸發描述需求](../cases/ios-layout-vocabulary-behavior-examples/case.md) | visual, navigation |
+| [Juice：從任務提示到多方向成果與尺寸預覽](../cases/juice-prompt-starters-loading/case.md) | ai-chat, forms, feedback |
+| [UI Design 5.0／4.0：用獨立樣本格分開材質、讀值與機械意象](../cases/levi-ui-optical-mechanical-specimen-gallery/case.md) | visual, data-display, feedback |
+| [Live Activity 概念：在固定小區域內持續更新狀態](../cases/live-activity-stable-micro-status/case.md) | feedback, data-display, visual |
+| [LoopX：把跨 Goal 注意事項、任務與執行診斷分層](../cases/loopx-global-attention-goal-task-context/case.md) | ai-chat, feedback, navigation |
+| [Lumimax：用來源欄與行內引用支撐跨文件比較](../cases/lumimax-cross-document-citation-comparison/case.md) | data-display, ai-chat |
+| [Magazine Layout：以寬度滑桿對照區域重排與 CSS](../cases/magazine-responsive-layout-breakpoint-preview/case.md) | visual, data-display |
+| [Mika：把技能整理、學會確認與記憶開關分開](../cases/mika-learning-feedback-memory-controls/case.md) | feedback, ai-chat, permissions |
+| [行動測試示範：以裝置與語言標籤並列差異](../cases/mobile-agent-testers-device-language-comparison/case.md) | data-display, accessibility |
+| [Oil UI 動效示範：用原位確認與側邊購物袋串接操作](../cases/oil-motion-feedback-continuous-cart/case.md) | feedback, visual |
+| [OMNICAD：幾何重播同時呈現實體數與進度](../cases/omnicad-geometry-replay-progress/case.md) | feedback, data-display |
+| [一鍵發：以來源、目的地與執行區組織跨平台搬運](../cases/one-click-post-source-destination-transfer/case.md) | content-editing, forms, feedback |
+| [OpenBot：把每日摘要分成總數、時軸與待處理動作](../cases/openbot-daily-brief-action-summary/case.md) | ai-chat, data-display, feedback |
+| [稜鏡式顏色選擇器：讓操作幾何、色碼與數值同步](../cases/prism-color-picker-variants/case.md) | forms, visual, feedback |
+| [Ramka：大圖與縮圖列共用目前圖片脈絡](../cases/ramka-lightbox-image-context/case.md) | navigation, data-display |
+| [Stringers：從風格卡瀏覽到四屏規範對照](../cases/stringers-style-gallery-specimen-copy/case.md) | search, visual, content-editing |
 
 ## 待補素材與全文
 
-以下依當前引用卡片 frontmatter 更新；原文已讀與功能未測分開記錄。
+以下依卡片當前frontmatter同步；全文或圖像恢復不等於互動已測。
 
-| 卡片 | 缺漏 |
+| 卡片 | 待補內容 |
 | --- | --- |
-| [App shell：固定側欄開關，讓動態分頁自行調整](../cases/app-shell-stable-sidebar-toggle/case.md) | 互動驗證：僅核對作者公開示範，未操作元件、測試鍵盤／窄視窗或量測動畫參數；未確認正式發布 |
-| [Kubai Icons 的圖標庫與風格一致生成工作流](../cases/kubai-icons-generation-workflow/case.md) | licensing-Dec4: 本次僅記作者公開說明；未比對授權文件版本或驗證Skill重發布邊界，不替代逐項授權核對；release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收；frameworks: 2026-12-02 Svelte／Solid／SwiftUI 支援為作者公告，正式套件版本與安裝／執行未驗證 |
-| [郵件原文與翻譯切換：保留閱讀區與頂部操作脈絡](../cases/mail-original-translation-switch/case.md) | release: 作者當時表示此小動效尚未發布；產品名稱未確認，未測實際翻譯、錯誤或設定保存；mapping: 問答頁提供原作者影片與直接答覆，但未回傳Kubai問題至影片的直接reply_to欄位 |
-| [shadcn/ui 示範：用同一元件語言容納流程畫布與車隊地圖](../cases/shadcn-workflow-and-fleet-layouts/case.md) | implementation: 未核對元件來源、真實資料與互動行為 |
 | [21st 元件探索：由分類網格進入聚焦預覽與提示詞複用](../cases/21st-component-discovery-preview-prompt/case.md) | 複用驗證：未執行 Copy prompt 或測試生成程式 |
-| [背景 Agent 操作：把工作視窗與使用者前景分開](../cases/bridge-background-agent-separate-cursor/case.md) | 行為驗證：僅讀作者文章與公開圖，未測試背景輸入隔離或 App 相容性 |
-| [雙 Agent 桌面概念：先選工具，再搜尋模型](../cases/dual-agent-searchable-model-picker/case.md) | runtime: 原帖為預告，未驗證搜尋、切換與相容性 |
-| [Today 任務介面：以並排手機畫面比較資訊層次](../cases/swiftui-today-layout-comparison/case.md) | product: 原文未交代影片中任務 App 的產品身分 |
-| [Muse Charm 概念硬體：以輕觸啟動對話](../cases/muse-charm-touch-conversation-entry/case.md) | images: 已下載並檢視原帖影片四張影格，但均為舞台演說或大會標誌，未顯示本文硬體操作，故不作介面證據；verification: 硬體發布資訊未以 Meta 官方消息獨立核實 |
-| [Claude artifact：從內容選單安裝成獨立桌面視窗](../cases/claude-artifact-install-as-desktop-app/case.md) | 互動驗證：僅核對官方 beta 示範；未實際安裝、測試 Windows、連接器、通知、選單列或權限拒絕流程 |
-| [Rikyū：在同一畫布對照 Logo 構造與成品](../cases/rikyu-logo-construction-result-preview/case.md) | 互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果 |
-| [Dashi Taskboard：以狀態欄呈現 Agent 任務](../cases/dashi-taskboard-agent-status-columns/case.md) | runtime: 未驗證狀態同步、拖曳或完成條件 |
-| [Lumimax：用來源欄與行內引用支撐跨文件比較](../cases/lumimax-cross-document-citation-comparison/case.md) | runtime: 未測引用點開、原文定位、上傳、衝突檢測或知識庫正確性；scope: 僅核對續帖影片四張取樣；其餘功能宣稱非驗收 |
-| [Soft Skeuo：以單一意象與克制材質建立圖標系列](../cases/soft-skeuo-single-metaphor-icons/case.md) | 交付驗證：未取得技能輸出檔案或驗證小尺寸效果 |
-| [VoiceKey 改稿：用摘要卡與清單—詳情分區整理語音記錄](../cases/voicekey-summary-history-detail-layout/case.md) | 比較驗證：僅比較作者公開截圖，未執行新舊版本 |
-| [輕擬物圖標：用機窗輪廓框住單一場景](../cases/soft-skeuomorphic-airplane-window-icon/case.md) | prompt: 原帖未提供可重現的完整提示詞 |
-| [作品集概念：以黑白留白與產品截圖建立作品敘事](../cases/portfolio-monochrome-product-proof-layout/case.md) | 交付驗證：僅為生成案例圖，未開啟或操作作品集 |
-| [Captae：以下載佇列與階段詳情區分讀取、傳輸和入庫](../cases/captae-download-queue-stage-inspector/case.md) | 互動驗證：僅核對作者五張公開展示圖及官方發布，未安裝或測試下載、取消、重試、搜尋與轉檔；圖中數據不代表實測結果 |
-| [動畫還原示範：把位移、文案與進場順序分開檢視](../cases/animation-recreation-frame-comparison-method/case.md) | 原片對照：未提供參考原片及誤差資料，無法核驗還原精度；互動驗證：未執行作者方法或驗證實際時長／曲線 |
-| [Kami：用字級、間距與淡分隔保留內容層級](../cases/kami-content-first-document-hierarchy/case.md) | comparison: 未取得完整前後版本與閱讀測試 |
-| [iOS 狀態頁示例：以大數值、區間條與明細分級](../cases/ios-status-summary-card-hierarchy/case.md) | runtime: 未執行 App 或核對系統數值 |
-| [預約付款概念：在同一卡片展開排程、日期與重複設定](../cases/kubai-scheduled-payment-accordion-continuity/case.md) | attribution: 原帖未標明原始介面設計者與產品，尚未確認；verification: 僅官方影片抽樣與文字核對；未操作付款，未量測曲線、時長或驗證提交結果 |
-| [元件工作台：把風格、畫幅與動效播放放在同一預覽](../cases/guizang-component-motion-workbench/case.md) | 互動驗證：只有作者公開截圖，未操作工作台、驗證參數、匯出或正式發布；不能從截圖推定點陣動畫過程 |
-| [Kubai 圖標作品展示與工程檔贈送](../cases/kubai-icon-asset-release/case.md) | assets: 未收錄工程檔、領取結果與使用授權 |
-| [EasyColab：在工作區內搜尋並匯入模型](../cases/easycolab-model-import-search-dialog/case.md) | verification: 未執行登入、模型下載、Token 儲存或跨平台驗收 |
-| [llm_wiki：在聊天輸入處選擇檔案與技能並回看引用](../cases/llm-wiki-file-skill-chat-context/case.md) | 行為驗證：未執行 @檔案、/skill 或寫檔；僅檢視發布示範 |
-| [高山花卉網頁示範：全幅插畫、海拔章節與比較表](../cases/gemini-alpine-essay-editorial-hierarchy/case.md) | 互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式 |
-| [先改布局再補提示：把介面減法變成審稿規則](../cases/layout-before-helper-copy/case.md) | images: 原帖為文字指令，未附實際頁面的前後對照 |
-| [pi Generative UI：逐步呈現資料卡，再補入圖表與表格](../cases/pi-generative-ui-progressive-widget-render/case.md) | runtime: 僅核對作者文章與動圖，未執行擴充 |
-| [狀態圖標分析：以負空間與縮小檢視校正視覺重量](../cases/apple-status-icon-optical-balance-analysis/case.md) | 官方設計證據：文章為作者重繪與分析，未確認 Apple 原稿或上線產品；文章素材：08、14、17 號來源下載回應 404；本卡所引六圖皆已取得並檢視 |
-| [App 圖標圖庫：用展示層架、詳情頁與色彩索引串連探索](../cases/app-icon-shelf-detail-color-index/case.md) | 來源識別：圖庫品牌未由原文確認；素材授權未核對 |
-| [花叔設計工作流：先取品牌色，再用三個方向澄清需求](../cases/huashu-brand-reference-variants/case.md) | images: 原帖沒有附帶介面圖片或影片，本文保留文字方法或需求觀察 |
-| [網址分析首屏：用單一輸入與報告預覽交代服務結果](../cases/url-audit-hero-input-output-preview/case.md) | 產品識別：貼文所述 design.md 服務與附圖的品牌分析文案不一致，待核對 |
-| [Ian 設計詞彙工具：選詞後切換兩種可見狀態](../cases/ian-design-terminology-comparison/case.md) | coverage: 未逐一驗證作者所稱首批 50 個示例；未操作複製功能、鍵盤操作與降低動效模式；未驗證與 denotes.dev 的部署關係；Nov28 詞彙：影片取樣只證明可見狀態；未測就地編輯儲存、密鑰查看／複製、鍵盤、降低動效或安全性；未逐項清點作者所稱 85 個詞彙；Dec1 詞彙：僅核對影片取樣，未逐項清點100詞；未測表格凍結、懸停值、字數計算、錄音權限、取消送出、鍵盤或降低動效 |
-| [設計方案比較：以共用任務和並排縮圖呈現差異](../cases/design-skill-comparison-shared-scenarios/case.md) | 評測重現：未執行原作者測試或取得完整提示與環境 |
-| [參考圖還原：先拆結構與資產，再校準畫布和視窗](../cases/reference-ui-structure-asset-calibration/case.md) | execution: 未執行原帖的還原工作流或量測差異 |
-| [Alma 手機 Agent：在原生對話與遠端終端之間切換](../cases/alma-mobile-agent-native-remote-views/case.md) | 互動驗證：僅觀察作者影片；未操作 App、測試連線切換、端到端加密、圖片傳輸或實際發送指令 |
-| [OpenMotion：從模板預覽銜接到可編輯時間軸](../cases/openmotion-template-preview-studio/case.md) | 互動驗證：僅觀察作者發布影片，未執行模板重建、時間軸編輯或匯出；不採信宣傳中的還原率 |
-| [工業 Agent 插件：連接、案例與客戶端同步分區](../cases/industrial-agent-connect-examples-client-sync/case.md) | version-match: 當前官方公開提供證據不代表示範影片與現行版本相同；runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
-| [Alma widget：把生成結果變成對話內可操作的樹狀圖](../cases/alma-inline-interactive-tree-widget/case.md) | 互動驗證：僅核對作者公開影片，未執行產品或驗證功能正確性 |
-| [Agent 職位名冊：用角色職責與模型標籤輔助點名](../cases/agent-role-roster-mention-picker/case.md) | product: 未確認正式產品名稱或上線狀態；runtime: 未驗證 @ 選擇、跨 Agent 調度或只讀限制 |
-| [Transitions.dev：讓按鈕、選單與折疊面板保持狀態連續](../cases/transitions-dev-state-preserving-components/case.md) | runtime: 未實測鍵盤、減少動態效果與複製出的程式碼 |
-| [Hark：將對話與持續更新的資料卡並排](../cases/hark-chat-persistent-data-cards/case.md) | motion: 原帖僅取得靜態圖，無法核實所稱動效 |
-| [tldraw：在同一畫布以分鏡組織數學解說](../cases/tldraw-storyboard-math-explanation/case.md) | runtime: 未驗證腳本操控、離線行為或影片輸出 |
-| [視覺樣式檢視器：選取頁面元素後產生可交接的修改描述](../cases/visual-style-inspector-prompt-handoff/case.md) | runtime: 未驗證生成描述與實際修改是否一致 |
-| [Agent 工作區：依主要操作者配置中央內容](../cases/agent-primary-vs-editor-primary-workspace/case.md) | usability: 未做兩種配置的任務比較 |
-| [Beam／Orbs：用邊界光束與帶動詞的球體呈現等待](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) | lifecycle: 原片未呈現真實任務的觸發、取消、完成與失敗 |
-| [設計詞彙圖解：分類、具體示例與需求句並列](../cases/design-vocabulary-category-example-request/case.md) | runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
-| [Codexsplit 配置示範：依接入方式分組，區分已儲存、待測試與已連線](../cases/codexsplit-provider-setup-method-groups/case.md) | verification: 僅核對原帖與影片抽樣，未安裝或實測配置、連線與重啟行為；未核對全片逐段操作 |
-| [分享日子：從模板清單回到大圖預覽再分享](../cases/share-days-card-template-preview/case.md) | images: 已遮除示範中人物名稱與頭像，局部視覺細節不保留 |
-| [AI 介面文案：把說明限制在完成任務所需的資訊](../cases/agent-ui-copy-essential-information/case.md) | images：原貼文無圖片或示範介面；成效：未提供文案前後對照或測試 |
-| [gzh-design：以整套閱讀元件區分主題，而非只換色](../cases/gzh-design-theme-components-mobile-reading/case.md) | 平台保真：未實際貼入公眾號編輯器驗證 |
-| [行動測試示範：以裝置與語言標籤並列差異](../cases/mobile-agent-testers-device-language-comparison/case.md) | verification: 未執行測試工具，未逐項重現作者所報問題 |
-| [作品集還原示範：大字介紹與專案縮圖分段呈現](../cases/portfolio-preview-project-grid/case.md) | comparison: 未與原網站逐項對照或實測導覽 |
-| [BaoCut 字幕樣式：先定預覽與選取，再驗收文字位置](../cases/baocut-subtitle-style-preview/case.md) | fix-verification: 原帖記錄預覽文字過高的修正要求，未提供本次可驗證的修復測試 |
-| [UI Design 5.0／4.0：用獨立樣本格分開材質、讀值與機械意象](../cases/levi-ui-optical-mechanical-specimen-gallery/case.md) | media: 5.0與4.0官方6秒影片原尺寸及720p版本均HTTP403；僅取得並檢視兩張官方影片封面，未觀察動效時序；runtime: 未執行示例或驗證WebGL2、取色準確率、效能、拖曳、選區及鍵盤操作；不代表Apple官方規範或正式產品 |
-| [iOS 介面詞彙示範：用元件名稱加觸發描述需求](../cases/ios-layout-vocabulary-behavior-examples/case.md) | runtime: 未執行示範，未確認 Apple 原生實作與鍵盤行為 |
-| [Codex 規劃提問：在選項旁直接說明範圍與代價](../cases/codex-planning-choice-question-card/case.md) | 互動驗證：單張圖未核實複選、鍵盤或跳過後行為 |
-| [BaoCut 原型：讓浮水印預覽、屬性與時間範圍相互對照](../cases/baocut-watermark-preview-inspector/case.md) | 互動／交付：僅核對作者公開原型與文字，未操作原型或驗證正式匯出 |
-| [Vibe Coding 視覺詞典：用前後狀態圖描述等待、恢復與動效邊界](../cases/vibe-coding-dictionary-state-motion-examples/case.md) | 行為驗證：來源為圖解教程，未執行示例或測量性能；卡片選存六張相關圖，不是全文十八張圖的副本 |
-| [OpenGame 示範：瀏覽遊戲模板時保留生成輸入區](../cases/opengame-template-gallery-persistent-composer/case.md) | 互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果 |
-| [COSS UI 與 HeroUI：以元件目錄對照風格與狀態](../cases/coss-heroui-component-state-gallery/case.md) | accessibility: 未測鍵盤、螢幕閱讀器與錯誤狀態 |
-| [Mono Charts：在每張圖卡中保留指標、圖例與複製入口](../cases/mono-charts-contextual-chart-gallery/case.md) | runtime: 未測元件互動、CLI 安裝與真實資料映射 |
-| [設計系統分層：從色彩變數一路維護到語義決策](../cases/kubai-layered-design-system/case.md) | images: 原帖為文字方法，沒有附帶介面圖片或影片；validation: 未附實際系統或前後效果，沒有可用性或維護成本的驗證 |
-| [枯白 026：浮層先避邊、再限高，保留內容與操作入口](../cases/kubai-999-026-overlay-collision-avoidance/case.md) | verification: 僅核對官方原文、作者同串 Prompt 與影片抽樣；未操作示範或實測碰撞、鍵盤、焦點與輔助技術行為 |
-| [修改方案審查：把改什麼、結果與位置放在同一列](../cases/codex-change-proposal-comparison-table/case.md) | images: 原帖未附表格範例，僅可核對文字建議 |
-| [Oil UI 動效示範：用原位確認與側邊購物袋串接操作](../cases/oil-motion-feedback-continuous-cart/case.md) | runtime: 未操作官網、驗證提交、鍵盤或降低動效；motion: 影片取樣未量測時長、曲線或中斷行為 |
-| [X 情境化按讚：把節慶回饋留在既有動作上](../cases/x-contextual-rocket-like/case.md) | images: 原帖未附素材，無法核對火箭動畫的觸發與結束影格 |
-| [HeyPCB 展示：Agent 步驟清單與工程畫布並排](../cases/heypcb-agent-step-ledger-canvas/case.md) | version-match: 當前官方公開提供證據不代表示範影片與現行版本相同；runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
-| [手勢底部面板：讓拖曳、邊界與慣性使用同一套物理感](../cases/gesture-sheet-momentum-rubberband/case.md) | parameters: 原帖影片未提供速度門檻與彈簧參數 |
-| [AR Gallery 示範：模型清單、可旋轉預覽與資產資訊分欄](../cases/ar-gallery-model-roster/case.md) | runtime: 僅核對錄影，未實測模型載入與 iPhone AR |
-| [Ramka：大圖與縮圖列共用目前圖片脈絡](../cases/ramka-lightbox-image-context/case.md) | 互動驗證：未安裝元件、測試虛擬列表規模、焦點回復、鍵盤、縮放或減少動態 |
-| [HeroUI 主題示範：以固定元件樣本對照風格與明暗](../cases/heroui-theme-shared-specimen-light-dark/case.md) | verification: 未安裝 Skill、未驗證樣式生成與可及性；僅觀察示範 |
-| [細胞結構原型：模型、細胞器說明與比較入口分區](../cases/cell-architecture-model-exploration/case.md) | accuracy: 教學精度未核驗，作者亦明說僅前兩個模型完成 |
-| [999 小技巧 010：分層建立液態玻璃材質](../cases/kubai-999-010-liquid-glass/case.md) | verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看 |
-| [Mika：把技能整理、學會確認與記憶開關分開](../cases/mika-learning-feedback-memory-controls/case.md) | media: 同帖兩張靜態宣傳圖回應403，未保留；六段影片已各檢視四張取樣；runtime: 未驗證實機操作、記憶權限與資料刪除 |
-| [Forma 展示：語意選擇器、模型與匯出結果對照](../cases/forma-semantic-selector-model-preview/case.md) | runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
 | [Agent 通知需求：依嚴重程度升級觸達方式](../cases/agent-notification-severity-routing/case.md) | images: 原帖沒有附帶介面圖片或影片，本文保留文字方法或需求觀察 |
-| [慢放 UI 微回饋：讓形變對應操作與結果](../cases/kubai-slowed-ui-microfeedback/case.md) | attribution: 片尾署名 Kabarza，未核對原始發布頁與元件實作；behavior: 未操作元件，長按取消、失敗及鍵盤狀態未驗證 |
-| [Motion 術語短片：情境、名稱與示例同屏對照](../cases/motion-taxonomy-labeled-examples/case.md) | parameters: 原帖未提供逐項曲線、時長與互動程式 |
-| [Lumina 概念：用模式切換與剖面滑桿探索生物構造](../cases/lumina-creature-anatomy-cross-section/case.md) | accuracy: 生成的幻想生物未經解剖或教材精度核驗 |
-| [稜鏡式顏色選擇器：讓操作幾何、色碼與數值同步](../cases/prism-color-picker-variants/case.md) | 互動驗證：僅核對三段公開示範，未操作元件、測試鍵盤或核對光學模型；未確認正式發布 |
-| [Hindsight 更新展示：以章節進度串接功能示例](../cases/hindsight-release-chapter-visual-examples/case.md) | runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
-| [枯白 012：讓訊息材質與對話動效使用同一套語言](../cases/kubai-999-012-message-bubble/case.md) | verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看 |
-| [Webcam 滑翔示範：把身體輸入映射到場景中的飛行方向](../cases/webcam-glider-body-input-feedback/case.md) | 互動驗證：未實際測試姿勢控制、延遲或替代輸入 |
-| [麥田：把單期表現、平台趨勢與發布日曆分層呈現](../cases/maitian-cross-platform-dashboard-calendar/case.md) | media: 原始高畫質影片下載不完整，改用官方 606×360 版本；裁圖小字辨識有限；verification: 未安裝麥田或發布助手，未驗證平台資料、轉化計算與實際發布行為 |
-| [ChunUI：用元件示例與能力表交代主題和狀態](../cases/chunui-component-demo-catalog/case.md) | device: 未安裝 Demo 或驗證真機及訂閱流程 |
-| [baoyu-design：將匯入的設計系統帶入本地原型迭代](../cases/baoyu-design-imported-system-local-preview/case.md) | 匯入互動：附圖未展示完整 Design System 匯入與選擇流程；未執行工具 |
-| [Glisse：以背景透視與實色動作維持玻璃元件層級](../cases/glisse-translucent-component-hierarchy/case.md) | runtime: 未安裝、測效能、對比或鍵盤 |
-| [Fable 介面示範：以中性卡片與單一亮色統一多種控制項](../cases/fable-lime-ui-state-mosaic/case.md) | prompt: 原帖未提供生成方法或設計規格；runtime: 影片不能證明所有元件已實作可用 |
-| [Matteo 的流體訊息氣泡：短訊息合併、展開與重新聚合](../cases/matteo-fluid-expandable-message-bubbles/case.md) | interaction: 影片未明示點擊、長按或自動合併的觸發條件，未操作原型；implementation: 未確認產品、程式碼、動畫參數、訊息排序或減少動態支援；ios 僅指視覺語境，非已上線平台 |
-| [OMNICAD：幾何重播同時呈現實體數與進度](../cases/omnicad-geometry-replay-progress/case.md) | 互動驗證：僅核對作者公開影片，未執行產品或驗證功能正確性 |
-| [OJO 展示：把團隊能力、需求稿與裝置預覽接成流程](../cases/ojo-agent-team-to-canvas-prototype/case.md) | runtime: 僅官方展示，未驗證團隊執行與畫布編輯；plugin: 未安裝新插件，未驗證外部Agent連結專案、資料讀寫與原型生成 |
-| [Cindy artifact 預告：在同一工作區切換文件、設計與動效成果](../cases/cindy-artifact-editor-surface-preview/case.md) | 互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式 |
-| [一鍵發：以來源、目的地與執行區組織跨平台搬運](../cases/one-click-post-source-destination-transfer/case.md) | 互動驗證：僅核對公開原帖與單張圖片；未安裝插件、測試登入授權、內容轉換、發布或失敗恢復 |
-| [Liquid Gooey：以黏合與分離交代控制項的展開](../cases/liquid-gooey-detached-control-motion/case.md) | 產品上線狀態：僅核對公開元件示範，未執行元件或驗證正式產品 |
+| [Agent 工作區：依主要操作者配置中央內容](../cases/agent-primary-vs-editor-primary-workspace/case.md) | usability: 未做兩種配置的任務比較 |
+| [Agent 職位名冊：用角色職責與模型標籤輔助點名](../cases/agent-role-roster-mention-picker/case.md) | product: 未確認正式產品名稱或上線狀態；runtime: 未驗證 @ 選擇、跨 Agent 調度或只讀限制 |
+| [AI 介面文案：把說明限制在完成任務所需的資訊](../cases/agent-ui-copy-essential-information/case.md) | images：原貼文無圖片或示範介面；成效：未提供文案前後對照或測試 |
+| [Alma widget：把生成結果變成對話內可操作的樹狀圖](../cases/alma-inline-interactive-tree-widget/case.md) | 互動驗證：僅核對作者公開影片，未執行產品或驗證功能正確性 |
+| [Alma 手機 Agent：在原生對話與遠端終端之間切換](../cases/alma-mobile-agent-native-remote-views/case.md) | 互動驗證：僅觀察作者影片；未操作 App、測試連線切換、端到端加密、圖片傳輸或實際發送指令 |
 | [Amark：在 Agent 旁編輯文件，將選區與快捷動作留在內容側](../cases/amark-agent-editor-selection-context/case.md) | runtime: 未執行引用、改寫、同步或撤銷；claim: 作者附圖宣稱同步不打架，未驗證同步正確性 |
-| [Magazine Layout：以寬度滑桿對照區域重排與 CSS](../cases/magazine-responsive-layout-breakpoint-preview/case.md) | 互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式 |
-| [Editroom 展示：多軌素材與具名游標保留剪輯脈絡](../cases/editroom-agent-cursor-multitrack-context/case.md) | version-match: 當前官方公開提供證據不代表示範影片與現行版本相同；runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
-| [HTML-in-Canvas 示範：將輸入狀態與繪製事件並排](../cases/html-in-canvas-live-paint-event-inspector/case.md) | runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
-| [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | verification: 原帖全文已恢復；未操作翻頁、中斷、鍵盤、觸控或測效能，舊證據未記媒體ID故未確認與當前素材同ID |
-| [OpenBot：把每日摘要分成總數、時軸與待處理動作](../cases/openbot-daily-brief-action-summary/case.md) | 互動驗證：僅觀察官方示範，未測帳戶連線、待辦保存、批准權限、支付或失敗恢復 |
-| [Electronics 101：把可操作電路、原理圖與課程放在同一頁](../cases/electronics-101-circuit-linked-explanations/case.md) | 互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式 |
-| [雜誌式教程索引：先看設計，再取用指令](../cases/kubai-magazine-design-notes/case.md) | Dec4-library: 未操作新增集合搜尋、收藏、複製或安裝，也未審核集合內容、外部資源授權及鍵盤／讀屏行為；copy: 已見複製入口；本次點擊後剪貼簿未取得內容，未驗證成功；export: Get all tips 要求登入，未驗證下載內容或 Agent 自動讀取；mobile-fix: 11 月 23 日點按閃跳修正與 Safari 取色改善為作者公告；未重現前後或實機驗證 |
-| [浮望示範：讓長篇回答成長時保留對話閱讀區](../cases/fuwang-chat-growing-response-scroll/case.md) | 發布／互動：畫面側欄標示浮望，但原帖未交代正式產品或發布狀態；未操作 App，未核對手動捲動中斷跟隨、鍵盤與減少動態效果 |
-| [通話預約概念：日期、時段與聯絡資料逐步展開](../cases/call-booking-progressive-slot-picker/case.md) | runtime: 概念動畫未驗證時區、占位衝突與寄信 |
-| [Taste Skill 文字方法：把佈局探索、動態與密度分開調整](../cases/taste-skill-design-parameter-boundaries/case.md) | images: 原帖未附同頁參數比較或成品素材；parameters: 原帖未給出可直接重現的參數範圍 |
-| [UI 轉 Figma 示例：行動助手與管理首頁分開編排](../cases/figma-ui-output-summary-and-details/case.md) | figma: 未核對原檔圖層、可編輯性或轉換速度 |
-| [枯白 015：用共享元素連接操作前後的介面狀態](../cases/kubai-999-015-continuity/case.md) | Dec2 延伸文章：ZacharyZhang長文僅取得title／preview；官方article單次嘗試轉登入導引，未取得完整正文與文章內媒體 |
-| [Live Activity 概念：在固定小區域內持續更新狀態](../cases/live-activity-stable-micro-status/case.md) | 互動／上線：僅核對作者公開動態展示，未確認實際 App、系統 Live Activity 實作、點擊或背景更新行為 |
-| [Codex 內嵌預覽：讓執行結果留在對話脈絡內](../cases/codex-inline-browser-task-preview/case.md) | 互動驗證：單張公開截圖，未測試內嵌瀏覽器 |
+| [動畫還原示範：把位移、文案與進場順序分開檢視](../cases/animation-recreation-frame-comparison-method/case.md) | 原片對照：未提供參考原片及誤差資料，無法核驗還原精度；互動驗證：未執行作者方法或驗證實際時長／曲線 |
+| [App 圖標圖庫：用展示層架、詳情頁與色彩索引串連探索](../cases/app-icon-shelf-detail-color-index/case.md) | 來源識別：圖庫品牌未由原文確認；素材授權未核對 |
+| [App shell：固定側欄開關，讓動態分頁自行調整](../cases/app-shell-stable-sidebar-toggle/case.md) | 互動驗證：僅核對作者公開示範，未操作元件、測試鍵盤／窄視窗或量測動畫參數；未確認正式發布 |
+| [狀態圖標分析：以負空間與縮小檢視校正視覺重量](../cases/apple-status-icon-optical-balance-analysis/case.md) | 官方設計證據：文章為作者重繪與分析，未確認 Apple 原稿或上線產品；文章素材：08、14、17 號來源下載回應 404；本卡所引六圖皆已取得並檢視 |
+| [AR Gallery 示範：模型清單、可旋轉預覽與資產資訊分欄](../cases/ar-gallery-model-roster/case.md) | runtime: 僅核對錄影，未實測模型載入與 iPhone AR |
 | [BaoCut 原型：把 Agent 主入口與專案工具串在同一側欄](../cases/baocut-agent-entry-and-project-context/case.md) | implementation: 原帖為原型，CLI 與 API 整合未驗證 |
-| [可編輯 Artifact：把測試結果與修改意見留在同一文件](../cases/editable-artifact-review-contract/case.md) | images: 原帖未附介面圖片；只能核實文字中的欄位與評註構想 |
-| [Raycast：以 Enter 與 Command K 區分主動作與更多操作](../cases/raycast-command-primary-secondary/case.md) | motion: 影片是帶講解的剪輯，三張關鍵影格不是同一次完整操作 |
-| [遞進圓角與連續曲率：先理順嵌套，再修飾輪廓](../cases/kubai-999-004-nested-continuous-corners/case.md) | compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試 |
 | [BaoCut 圖標：先比較語義方向，再以小尺寸及 Dock 校準](../cases/baocut-icon-variant-size-review/case.md) | export: 未驗證輸出檔格式與系統實際顯示 |
-| [Morphicons：在同一預覽位置比較圖標變形與彈性](../cases/morphicons-icon-transition-playground/case.md) | package: 未核對套件體積、演算法與無依賴聲明 |
-| [Siri AI 示範：在卡片網格上方顯示帶脈絡的回答](../cases/siri-contextual-card-editing/case.md) | release: 無官方產品版本證據，保守視為示範；interaction: 關鍵影格無法核實全局手勢與直接編輯的完整步驟 |
-| [Stringers：從風格卡瀏覽到四屏規範對照](../cases/stringers-style-gallery-specimen-copy/case.md) | interaction: 未安裝 Skill、操作多選或驗證複製與換膚；公開入口本次 TLS 連線失敗，發布證據來自作者原帖與直接入口回覆 |
-| [設計技能教學展示：分類、卡片與章節進度保持同一位置](../cases/design-skill-guide-category-progress-cards/case.md) | release: 原帖展示作者製作的技能介紹影片，未提供此教學介面的可操作發布證據；interaction: 未驗證卡片切換、分類導覽或鍵盤操作；不是 Google 產品操作驗收 |
-| [Juice：從任務提示到多方向成果與尺寸預覽](../cases/juice-prompt-starters-loading/case.md) | verification: 已核對公開研究預覽入口及作者試用成果影片；未操作類型按鈕、驗證生成重現性、響應式、SEO、錯誤與取消；生成頁隱私及權限文案未驗證 |
-| [LoopX：把跨 Goal 注意事項、任務與執行診斷分層](../cases/loopx-global-attention-goal-task-context/case.md) | interaction: 未安裝或操作產品，未驗證任務轉移、批准、通知送達與執行恢復；version: 官方現行指南圖未標示拍攝版本，不推定與收藏帖當時介面完全相同 |
-| [枯白 017：依任務選 Spinner、Skeleton、Progress 與樂觀更新](../cases/kubai-999-017-waiting-states/case.md) | verification: 官方直接作者 Prompt 全文已復核；未操作等待策略、離線回退、鍵盤、讀屏或減少動態行為 |
+| [BaoCut 字幕樣式：先定預覽與選取，再驗收文字位置](../cases/baocut-subtitle-style-preview/case.md) | fix-verification: 原帖記錄預覽文字過高的修正要求，未提供本次可驗證的修復測試 |
+| [BaoCut 原型：讓浮水印預覽、屬性與時間範圍相互對照](../cases/baocut-watermark-preview-inspector/case.md) | 互動／交付：僅核對作者公開原型與文字，未操作原型或驗證正式匯出 |
+| [baoyu-design：將匯入的設計系統帶入本地原型迭代](../cases/baoyu-design-imported-system-local-preview/case.md) | 匯入互動：附圖未展示完整 Design System 匯入與選擇流程；未執行工具 |
+| [Beam／Orbs：用邊界光束與帶動詞的球體呈現等待](../cases/beam-orbs-labeled-ai-waiting-feedback/case.md) | lifecycle: 原片未呈現真實任務的觸發、取消、完成與失敗 |
+| [背景 Agent 操作：把工作視窗與使用者前景分開](../cases/bridge-background-agent-separate-cursor/case.md) | 行為驗證：僅讀作者文章與公開圖，未測試背景輸入隔離或 App 相容性 |
+| [通話預約概念：日期、時段與聯絡資料逐步展開](../cases/call-booking-progressive-slot-picker/case.md) | runtime: 概念動畫未驗證時區、占位衝突與寄信 |
+| [Captae：以下載佇列與階段詳情區分讀取、傳輸和入庫](../cases/captae-download-queue-stage-inspector/case.md) | 互動驗證：僅核對作者五張公開展示圖及官方發布，未安裝或測試下載、取消、重試、搜尋與轉檔；圖中數據不代表實測結果 |
+| [細胞結構原型：模型、細胞器說明與比較入口分區](../cases/cell-architecture-model-exploration/case.md) | accuracy: 教學精度未核驗，作者亦明說僅前兩個模型完成 |
+| [ChunUI：用元件示例與能力表交代主題和狀態](../cases/chunui-component-demo-catalog/case.md) | device: 未安裝 Demo 或驗證真機及訂閱流程 |
+| [Cindy artifact 預告：在同一工作區切換文件、設計與動效成果](../cases/cindy-artifact-editor-surface-preview/case.md) | 互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式 |
+| [Claude artifact：從內容選單安裝成獨立桌面視窗](../cases/claude-artifact-install-as-desktop-app/case.md) | 互動驗證：僅核對官方 beta 示範；未實際安裝、測試 Windows、連接器、通知、選單列或權限拒絕流程 |
 | [Codepilot 宣傳動效：用景深把注意力移到當前狀態](../cases/codepilot-promo-depth-focus/case.md) | motion: 僅實看36秒影片的四張時間取樣，未核對逐幀銜接或無縫循環；interaction: 宣傳合成畫面不證明批准、建置或檔案修改真的執行 |
-| [Paper：用任務決定電子紙頁面的資訊層級](../cases/paper-task-shaped-epaper-pages/case.md) | interaction: 未操作實體裝置、語音生成或MCP連線；僅宣傳影片四張取樣與官網；availability: 官網提供購買與未來出貨文案，未驗證實際出貨或硬體刷新表現 |
-| [Game-Anything：把排序策略、資源消耗與原因放進同一遊戲畫面](../cases/game-anything-sorting-cost-feedback/case.md) | interaction: 僅官方README GIF四張影格取樣，未實際遊玩、驗算比較次數或驗證學習成效；version: 現行main素材與收藏帖截圖可能不同版本；不將GIF當成同一回合的完整錄影 |
+| [修改方案審查：把改什麼、結果與位置放在同一列](../cases/codex-change-proposal-comparison-table/case.md) | images: 原帖未附表格範例，僅可核對文字建議 |
+| [Codex 內嵌預覽：讓執行結果留在對話脈絡內](../cases/codex-inline-browser-task-preview/case.md) | 互動驗證：單張公開截圖，未測試內嵌瀏覽器 |
+| [Codex 規劃提問：在選項旁直接說明範圍與代價](../cases/codex-planning-choice-question-card/case.md) | 互動驗證：單張圖未核實複選、鍵盤或跳過後行為 |
+| [Codexsplit 配置示範：依接入方式分組，區分已儲存、待測試與已連線](../cases/codexsplit-provider-setup-method-groups/case.md) | verification: 僅核對原帖與影片抽樣，未安裝或實測配置、連線與重啟行為；未核對全片逐段操作 |
+| [COSS UI 與 HeroUI：以元件目錄對照風格與狀態](../cases/coss-heroui-component-state-gallery/case.md) | accessibility: 未測鍵盤、螢幕閱讀器與錯誤狀態 |
+| [Dashi Taskboard：以狀態欄呈現 Agent 任務](../cases/dashi-taskboard-agent-status-columns/case.md) | runtime: 未驗證狀態同步、拖曳或完成條件 |
+| [設計方案比較：以共用任務和並排縮圖呈現差異](../cases/design-skill-comparison-shared-scenarios/case.md) | 評測重現：未執行原作者測試或取得完整提示與環境 |
+| [設計技能教學展示：分類、卡片與章節進度保持同一位置](../cases/design-skill-guide-category-progress-cards/case.md) | release: 原帖展示作者製作的技能介紹影片，未提供此教學介面的可操作發布證據；interaction: 未驗證卡片切換、分類導覽或鍵盤操作；不是 Google 產品操作驗收 |
+| [設計詞彙圖解：分類、具體示例與需求句並列](../cases/design-vocabulary-category-example-request/case.md) | runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
+| [dinggao：在分屏工作台試看元件，再選擇複用內容](../cases/dinggao-component-preview-reuse-workbench/case.md) | verification: 未操作線上工作台、複製、付費解鎖或生成結果；影片未呈現游標與輸入事件，不能確認拖動觸發、阻尼參數或實測幀率 |
+| [雙 Agent 桌面概念：先選工具，再搜尋模型](../cases/dual-agent-searchable-model-picker/case.md) | runtime: 原帖為預告，未驗證搜尋、切換與相容性 |
+| [EasyColab：在工作區內搜尋並匯入模型](../cases/easycolab-model-import-search-dialog/case.md) | verification: 未執行登入、模型下載、Token 儲存或跨平台驗收 |
+| [可編輯 Artifact：把測試結果與修改意見留在同一文件](../cases/editable-artifact-review-contract/case.md) | images: 原帖未附介面圖片；只能核實文字中的欄位與評註構想 |
+| [Editroom 展示：多軌素材與具名游標保留剪輯脈絡](../cases/editroom-agent-cursor-multitrack-context/case.md) | version-match: 當前官方公開提供證據不代表示範影片與現行版本相同；runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
+| [Electronics 101：把可操作電路、原理圖與課程放在同一頁](../cases/electronics-101-circuit-linked-explanations/case.md) | 互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式 |
 | [extract-taste 示範：把來源、設計規格與新場景放在同一畫布](../cases/extract-taste-evidence-specimen-canvas/case.md) | interaction: 僅作者14.805秒示範四張取樣，未執行skill或驗證畫布元件互動；motion: 畫布標註幀率與剪接節奏不等於本次量測，未逐幀驗證還原精度 |
+| [Fable 介面示範：以中性卡片與單一亮色統一多種控制項](../cases/fable-lime-ui-state-mosaic/case.md) | prompt: 原帖未提供生成方法或設計規格；runtime: 影片不能證明所有元件已實作可用 |
+| [UI 轉 Figma 示例：行動助手與管理首頁分開編排](../cases/figma-ui-output-summary-and-details/case.md) | figma: 未核對原檔圖層、可編輯性或轉換速度 |
+| [Forma 展示：語意選擇器、模型與匯出結果對照](../cases/forma-semantic-selector-model-preview/case.md) | runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
 | [FreeCAD Agent 示範：把文字執行脈絡與模型預覽並置](../cases/freecad-agent-model-preview/case.md) | runtime: 僅核對轉述原帖及兩張附圖，未執行FreeCAD或MCP，不能確認指令到模型的因果、正確性及失敗恢復；provenance: 圖片內為freecad-mcp README示例；未核對原始示例版本與拍攝平台，小尺寸文字不可可靠辨識 |
+| [浮望示範：讓長篇回答成長時保留對話閱讀區](../cases/fuwang-chat-growing-response-scroll/case.md) | 發布／互動：畫面側欄標示浮望，但原帖未交代正式產品或發布狀態；未操作 App，未核對手動捲動中斷跟隨、鍵盤與減少動態效果 |
+| [Game-Anything：把排序策略、資源消耗與原因放進同一遊戲畫面](../cases/game-anything-sorting-cost-feedback/case.md) | interaction: 僅官方README GIF四張影格取樣，未實際遊玩、驗算比較次數或驗證學習成效；version: 現行main素材與收藏帖截圖可能不同版本；不將GIF當成同一回合的完整錄影 |
+| [高山花卉網頁示範：全幅插畫、海拔章節與比較表](../cases/gemini-alpine-essay-editorial-hierarchy/case.md) | 互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式 |
+| [手勢底部面板：讓拖曳、邊界與慣性使用同一套物理感](../cases/gesture-sheet-momentum-rubberband/case.md) | parameters: 原帖影片未提供速度門檻與彈簧參數 |
+| [Glisse：以背景透視與實色動作維持玻璃元件層級](../cases/glisse-translucent-component-hierarchy/case.md) | runtime: 未安裝、測效能、對比或鍵盤 |
+| [元件工作台：把風格、畫幅與動效播放放在同一預覽](../cases/guizang-component-motion-workbench/case.md) | 互動驗證：只有作者公開截圖，未操作工作台、驗證參數、匯出或正式發布；不能從截圖推定點陣動畫過程 |
+| [gzh-design：以整套閱讀元件區分主題，而非只換色](../cases/gzh-design-theme-components-mobile-reading/case.md) | 平台保真：未實際貼入公眾號編輯器驗證 |
+| [Hark：將對話與持續更新的資料卡並排](../cases/hark-chat-persistent-data-cards/case.md) | motion: 原帖僅取得靜態圖，無法核實所稱動效 |
+| [HeroUI 主題示範：以固定元件樣本對照風格與明暗](../cases/heroui-theme-shared-specimen-light-dark/case.md) | verification: 未安裝 Skill、未驗證樣式生成與可及性；僅觀察示範 |
+| [HeyPCB 展示：Agent 步驟清單與工程畫布並排](../cases/heypcb-agent-step-ledger-canvas/case.md) | version-match: 當前官方公開提供證據不代表示範影片與現行版本相同；runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
+| [Hindsight 更新展示：以章節進度串接功能示例](../cases/hindsight-release-chapter-visual-examples/case.md) | runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
+| [HTML-in-Canvas 示範：將輸入狀態與繪製事件並排](../cases/html-in-canvas-live-paint-event-inspector/case.md) | runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
+| [花叔設計工作流：先取品牌色，再用三個方向澄清需求](../cases/huashu-brand-reference-variants/case.md) | images: 原帖沒有附帶介面圖片或影片，本文保留文字方法或需求觀察 |
+| [Ian 設計詞彙工具：選詞後切換兩種可見狀態](../cases/ian-design-terminology-comparison/case.md) | coverage: 未逐一驗證作者所稱首批 50 個示例；未操作複製功能、鍵盤操作與降低動效模式；未驗證與 denotes.dev 的部署關係；Nov28 詞彙：影片取樣只證明可見狀態；未測就地編輯儲存、密鑰查看／複製、鍵盤、降低動效或安全性；未逐項清點作者所稱 85 個詞彙；Dec1 詞彙：僅核對影片取樣，未逐項清點100詞；未測表格凍結、懸停值、字數計算、錄音權限、取消送出、鍵盤或降低動效 |
+| [工業 Agent 插件：連接、案例與客戶端同步分區](../cases/industrial-agent-connect-examples-client-sync/case.md) | version-match: 當前官方公開提供證據不代表示範影片與現行版本相同；runtime: 僅核對公開展示，未安裝、操作或測試實際功能 |
+| [iOS 介面詞彙示範：用元件名稱加觸發描述需求](../cases/ios-layout-vocabulary-behavior-examples/case.md) | runtime: 未執行示範，未確認 Apple 原生實作與鍵盤行為 |
+| [iOS 狀態頁示例：以大數值、區間條與明細分級](../cases/ios-status-summary-card-hierarchy/case.md) | runtime: 未執行 App 或核對系統數值 |
+| [Juice：從任務提示到多方向成果與尺寸預覽](../cases/juice-prompt-starters-loading/case.md) | verification: 已核對公開研究預覽入口及作者試用成果影片；未操作類型按鈕、驗證生成重現性、響應式、SEO、錯誤與取消；生成頁隱私及權限文案未驗證 |
+| [Kami：用字級、間距與淡分隔保留內容層級](../cases/kami-content-first-document-hierarchy/case.md) | comparison: 未取得完整前後版本與閱讀測試 |
+| [遞進圓角與連續曲率：先理順嵌套，再修飾輪廓](../cases/kubai-999-004-nested-continuous-corners/case.md) | compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試 |
+| [書頁式卡片：沿左側逐層翻開，保留原本占位](../cases/kubai-999-006-book-card/case.md) | verification: 原帖全文已恢復；未操作翻頁、中斷、鍵盤、觸控或測效能，舊證據未記媒體ID故未確認與當前素材同ID |
+| [999 小技巧 010：分層建立液態玻璃材質](../cases/kubai-999-010-liquid-glass/case.md) | verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看 |
+| [枯白 012：讓訊息材質與對話動效使用同一套語言](../cases/kubai-999-012-message-bubble/case.md) | verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看 |
+| [枯白 015：用共享元素連接操作前後的介面狀態](../cases/kubai-999-015-continuity/case.md) | Dec2 延伸文章：ZacharyZhang長文僅取得title／preview；官方article單次嘗試轉登入導引，未取得完整正文與文章內媒體 |
+| [枯白 017：依任務選 Spinner、Skeleton、Progress 與樂觀更新](../cases/kubai-999-017-waiting-states/case.md) | verification: 官方直接作者 Prompt 全文已復核；未操作等待策略、離線回退、鍵盤、讀屏或減少動態行為 |
+| [枯白 026：浮層先避邊、再限高，保留內容與操作入口](../cases/kubai-999-026-overlay-collision-avoidance/case.md) | verification: 僅核對官方原文、作者同串 Prompt 與影片抽樣；未操作示範或實測碰撞、鍵盤、焦點與輔助技術行為 |
+| [Kubai 圖標作品展示與工程檔贈送](../cases/kubai-icon-asset-release/case.md) | assets: 未收錄工程檔、領取結果與使用授權 |
+| [Kubai Icons 的圖標庫與風格一致生成工作流](../cases/kubai-icons-generation-workflow/case.md) | licensing-Dec4: 本次僅記作者公開說明；未比對授權文件版本或驗證Skill重發布邊界，不替代逐項授權核對；release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收；frameworks: 2026-12-02 Svelte／Solid／SwiftUI 支援為作者公告，正式套件版本與安裝／執行未驗證 |
+| [設計系統分層：從色彩變數一路維護到語義決策](../cases/kubai-layered-design-system/case.md) | images: 原帖為文字方法，沒有附帶介面圖片或影片；validation: 未附實際系統或前後效果，沒有可用性或維護成本的驗證 |
+| [雜誌式教程索引：先看設計，再取用指令](../cases/kubai-magazine-design-notes/case.md) | Dec4-library: 未操作新增集合搜尋、收藏、複製或安裝，也未審核集合內容、外部資源授權及鍵盤／讀屏行為；copy: 已見複製入口；本次點擊後剪貼簿未取得內容，未驗證成功；export: Get all tips 要求登入，未驗證下載內容或 Agent 自動讀取；mobile-fix: 11 月 23 日點按閃跳修正與 Safari 取色改善為作者公告；未重現前後或實機驗證 |
+| [預約付款概念：在同一卡片展開排程、日期與重複設定](../cases/kubai-scheduled-payment-accordion-continuity/case.md) | attribution: 原帖未標明原始介面設計者與產品，尚未確認；verification: 僅官方影片抽樣與文字核對；未操作付款，未量測曲線、時長或驗證提交結果 |
+| [慢放 UI 微回饋：讓形變對應操作與結果](../cases/kubai-slowed-ui-microfeedback/case.md) | attribution: 片尾署名 Kabarza，未核對原始發布頁與元件實作；behavior: 未操作元件，長按取消、失敗及鍵盤狀態未驗證 |
+| [先改布局再補提示：把介面減法變成審稿規則](../cases/layout-before-helper-copy/case.md) | images: 原帖為文字指令，未附實際頁面的前後對照 |
+| [UI Design 5.0／4.0：用獨立樣本格分開材質、讀值與機械意象](../cases/levi-ui-optical-mechanical-specimen-gallery/case.md) | media: 5.0與4.0官方6秒影片原尺寸及720p版本均HTTP403；僅取得並檢視兩張官方影片封面，未觀察動效時序；runtime: 未執行示例或驗證WebGL2、取色準確率、效能、拖曳、選區及鍵盤操作；不代表Apple官方規範或正式產品 |
+| [Liquid Gooey：以黏合與分離交代控制項的展開](../cases/liquid-gooey-detached-control-motion/case.md) | 產品上線狀態：僅核對公開元件示範，未執行元件或驗證正式產品 |
+| [Live Activity 概念：在固定小區域內持續更新狀態](../cases/live-activity-stable-micro-status/case.md) | 互動／上線：僅核對作者公開動態展示，未確認實際 App、系統 Live Activity 實作、點擊或背景更新行為 |
+| [llm_wiki：在聊天輸入處選擇檔案與技能並回看引用](../cases/llm-wiki-file-skill-chat-context/case.md) | 行為驗證：未執行 @檔案、/skill 或寫檔；僅檢視發布示範 |
+| [LoopX：把跨 Goal 注意事項、任務與執行診斷分層](../cases/loopx-global-attention-goal-task-context/case.md) | interaction: 未安裝或操作產品，未驗證任務轉移、批准、通知送達與執行恢復；version: 官方現行指南圖未標示拍攝版本，不推定與收藏帖當時介面完全相同 |
+| [Lumimax：用來源欄與行內引用支撐跨文件比較](../cases/lumimax-cross-document-citation-comparison/case.md) | runtime: 未測引用點開、原文定位、上傳、衝突檢測或知識庫正確性；scope: 僅核對續帖影片四張取樣；其餘功能宣稱非驗收 |
+| [Lumina 概念：用模式切換與剖面滑桿探索生物構造](../cases/lumina-creature-anatomy-cross-section/case.md) | accuracy: 生成的幻想生物未經解剖或教材精度核驗 |
+| [Magazine Layout：以寬度滑桿對照區域重排與 CSS](../cases/magazine-responsive-layout-breakpoint-preview/case.md) | 互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式 |
+| [郵件原文與翻譯切換：保留閱讀區與頂部操作脈絡](../cases/mail-original-translation-switch/case.md) | release: 作者當時表示此小動效尚未發布；產品名稱未確認，未測實際翻譯、錯誤或設定保存；mapping: 問答頁提供原作者影片與直接答覆，但未回傳Kubai問題至影片的直接reply_to欄位 |
+| [麥田：把單期表現、平台趨勢與發布日曆分層呈現](../cases/maitian-cross-platform-dashboard-calendar/case.md) | media: 原始高畫質影片下載不完整，改用官方 606×360 版本；裁圖小字辨識有限；verification: 未安裝麥田或發布助手，未驗證平台資料、轉化計算與實際發布行為 |
+| [Matteo 的流體訊息氣泡：短訊息合併、展開與重新聚合](../cases/matteo-fluid-expandable-message-bubbles/case.md) | interaction: 影片未明示點擊、長按或自動合併的觸發條件，未操作原型；implementation: 未確認產品、程式碼、動畫參數、訊息排序或減少動態支援；ios 僅指視覺語境，非已上線平台 |
+| [Mika：把技能整理、學會確認與記憶開關分開](../cases/mika-learning-feedback-memory-controls/case.md) | media: 同帖兩張靜態宣傳圖回應403，未保留；六段影片已各檢視四張取樣；runtime: 未驗證實機操作、記憶權限與資料刪除 |
+| [行動測試示範：以裝置與語言標籤並列差異](../cases/mobile-agent-testers-device-language-comparison/case.md) | verification: 未執行測試工具，未逐項重現作者所報問題 |
+| [Mono Charts：在每張圖卡中保留指標、圖例與複製入口](../cases/mono-charts-contextual-chart-gallery/case.md) | runtime: 未測元件互動、CLI 安裝與真實資料映射 |
+| [Morphicons：在同一預覽位置比較圖標變形與彈性](../cases/morphicons-icon-transition-playground/case.md) | package: 未核對套件體積、演算法與無依賴聲明 |
+| [Motion 術語短片：情境、名稱與示例同屏對照](../cases/motion-taxonomy-labeled-examples/case.md) | parameters: 原帖未提供逐項曲線、時長與互動程式 |
+| [Muse Charm 概念硬體：以輕觸啟動對話](../cases/muse-charm-touch-conversation-entry/case.md) | images: 已下載並檢視原帖影片四張影格，但均為舞台演說或大會標誌，未顯示本文硬體操作，故不作介面證據；verification: 硬體發布資訊未以 Meta 官方消息獨立核實 |
+| [Oil UI 動效示範：用原位確認與側邊購物袋串接操作](../cases/oil-motion-feedback-continuous-cart/case.md) | runtime: 未操作官網、驗證提交、鍵盤或降低動效；motion: 影片取樣未量測時長、曲線或中斷行為 |
+| [OJO 展示：把團隊能力、需求稿與裝置預覽接成流程](../cases/ojo-agent-team-to-canvas-prototype/case.md) | runtime: 僅官方展示，未驗證團隊執行與畫布編輯；plugin: 未安裝新插件，未驗證外部Agent連結專案、資料讀寫與原型生成 |
+| [OMNICAD：幾何重播同時呈現實體數與進度](../cases/omnicad-geometry-replay-progress/case.md) | 互動驗證：僅核對作者公開影片，未執行產品或驗證功能正確性 |
+| [一鍵發：以來源、目的地與執行區組織跨平台搬運](../cases/one-click-post-source-destination-transfer/case.md) | 互動驗證：僅核對公開原帖與單張圖片；未安裝插件、測試登入授權、內容轉換、發布或失敗恢復 |
+| [OpenBot：把每日摘要分成總數、時軸與待處理動作](../cases/openbot-daily-brief-action-summary/case.md) | 互動驗證：僅觀察官方示範，未測帳戶連線、待辦保存、批准權限、支付或失敗恢復 |
+| [OpenGame 示範：瀏覽遊戲模板時保留生成輸入區](../cases/opengame-template-gallery-persistent-composer/case.md) | 互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果 |
+| [OpenMotion：從模板預覽銜接到可編輯時間軸](../cases/openmotion-template-preview-studio/case.md) | 互動驗證：僅觀察作者發布影片，未執行模板重建、時間軸編輯或匯出；不採信宣傳中的還原率 |
+| [Paper：用任務決定電子紙頁面的資訊層級](../cases/paper-task-shaped-epaper-pages/case.md) | interaction: 未操作實體裝置、語音生成或MCP連線；僅宣傳影片四張取樣與官網；availability: 官網提供購買與未來出貨文案，未驗證實際出貨或硬體刷新表現 |
+| [pi Generative UI：逐步呈現資料卡，再補入圖表與表格](../cases/pi-generative-ui-progressive-widget-render/case.md) | runtime: 僅核對作者文章與動圖，未執行擴充 |
+| [作品集概念：以黑白留白與產品截圖建立作品敘事](../cases/portfolio-monochrome-product-proof-layout/case.md) | 交付驗證：僅為生成案例圖，未開啟或操作作品集 |
+| [作品集還原示範：大字介紹與專案縮圖分段呈現](../cases/portfolio-preview-project-grid/case.md) | comparison: 未與原網站逐項對照或實測導覽 |
+| [稜鏡式顏色選擇器：讓操作幾何、色碼與數值同步](../cases/prism-color-picker-variants/case.md) | 互動驗證：僅核對三段公開示範，未操作元件、測試鍵盤或核對光學模型；未確認正式發布 |
+| [Ramka：大圖與縮圖列共用目前圖片脈絡](../cases/ramka-lightbox-image-context/case.md) | 互動驗證：未安裝元件、測試虛擬列表規模、焦點回復、鍵盤、縮放或減少動態 |
+| [Raycast：以 Enter 與 Command K 區分主動作與更多操作](../cases/raycast-command-primary-secondary/case.md) | motion: 影片是帶講解的剪輯，三張關鍵影格不是同一次完整操作 |
+| [參考圖還原：先拆結構與資產，再校準畫布和視窗](../cases/reference-ui-structure-asset-calibration/case.md) | execution: 未執行原帖的還原工作流或量測差異 |
+| [Rikyū：在同一畫布對照 Logo 構造與成品](../cases/rikyu-logo-construction-result-preview/case.md) | 互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果 |
+| [shadcn/ui 示範：用同一元件語言容納流程畫布與車隊地圖](../cases/shadcn-workflow-and-fleet-layouts/case.md) | implementation: 未核對元件來源、真實資料與互動行為 |
+| [分享日子：從模板清單回到大圖預覽再分享](../cases/share-days-card-template-preview/case.md) | images: 已遮除示範中人物名稱與頭像，局部視覺細節不保留 |
+| [Siri AI 示範：在卡片網格上方顯示帶脈絡的回答](../cases/siri-contextual-card-editing/case.md) | release: 無官方產品版本證據，保守視為示範；interaction: 關鍵影格無法核實全局手勢與直接編輯的完整步驟 |
+| [Soft Skeuo：以單一意象與克制材質建立圖標系列](../cases/soft-skeuo-single-metaphor-icons/case.md) | 交付驗證：未取得技能輸出檔案或驗證小尺寸效果 |
+| [輕擬物圖標：用機窗輪廓框住單一場景](../cases/soft-skeuomorphic-airplane-window-icon/case.md) | prompt: 原帖未提供可重現的完整提示詞 |
+| [Stringers：從風格卡瀏覽到四屏規範對照](../cases/stringers-style-gallery-specimen-copy/case.md) | interaction: 未安裝 Skill、操作多選或驗證複製與換膚；公開入口本次 TLS 連線失敗，發布證據來自作者原帖與直接入口回覆 |
+| [Today 任務介面：以並排手機畫面比較資訊層次](../cases/swiftui-today-layout-comparison/case.md) | product: 原文未交代影片中任務 App 的產品身分 |
+| [Taste Skill 文字方法：把佈局探索、動態與密度分開調整](../cases/taste-skill-design-parameter-boundaries/case.md) | images: 原帖未附同頁參數比較或成品素材；parameters: 原帖未給出可直接重現的參數範圍 |
+| [tldraw：在同一畫布以分鏡組織數學解說](../cases/tldraw-storyboard-math-explanation/case.md) | runtime: 未驗證腳本操控、離線行為或影片輸出 |
+| [Transitions.dev：讓按鈕、選單與折疊面板保持狀態連續](../cases/transitions-dev-state-preserving-components/case.md) | runtime: 未實測鍵盤、減少動態效果與複製出的程式碼 |
+| [網址分析首屏：用單一輸入與報告預覽交代服務結果](../cases/url-audit-hero-input-output-preview/case.md) | 產品識別：貼文所述 design.md 服務與附圖的品牌分析文案不一致，待核對 |
+| [Vibe Coding 視覺詞典：用前後狀態圖描述等待、恢復與動效邊界](../cases/vibe-coding-dictionary-state-motion-examples/case.md) | 行為驗證：來源為圖解教程，未執行示例或測量性能；卡片選存六張相關圖，不是全文十八張圖的副本 |
+| [視覺樣式檢視器：選取頁面元素後產生可交接的修改描述](../cases/visual-style-inspector-prompt-handoff/case.md) | runtime: 未驗證生成描述與實際修改是否一致 |
+| [VoiceKey 改稿：用摘要卡與清單—詳情分區整理語音記錄](../cases/voicekey-summary-history-detail-layout/case.md) | 比較驗證：僅比較作者公開截圖，未執行新舊版本 |
+| [Webcam 滑翔示範：把身體輸入映射到場景中的飛行方向](../cases/webcam-glider-body-input-feedback/case.md) | 互動驗證：未實際測試姿勢控制、延遲或替代輸入 |
+| [X 情境化按讚：把節慶回饋留在既有動作上](../cases/x-contextual-rocket-like/case.md) | images: 原帖未附素材，無法核對火箭動畫的觸發與結束影格 |
 
 ## 待核對來源
 
-- [Dinggao 原帖](https://x.com/VaneAILab/status/2129450720747466978)：文章入口轉登入；全文與內文素材待補，未用彙總摘要建立卡片。
+以下為當前17則未完成核對；已恢復全文的dinggao移至卡片索引，互動缺漏仍記於卡片。
 
 | 原帖 | 來源彙總 | 原因 |
 | --- | --- | --- |
-| [X 2067039941960327204](https://x.com/dotey/status/2067039941960327204) | X-2026-07-30.md, X-2026-08-04.md | primary_text；primary_media |
-| [X 2088093704376762378](https://x.com/IndieDevHailey/status/2088093704376762378) | X-2026-08-17.md | 官方 syndication TweetTombstone：This Post is from a suspended account. |
-| [X 2103327328420217240](https://x.com/Lakr233/status/2103327328420217240) | X-2026-09-30.md | primary_text；primary_media |
-| [X 2055980925452968351](https://x.com/MinLiBuilds/status/2055980925452968351) | X-2026-07-05.md | primary_article_text: 官方回傳仍只有文章預覽，未取得全文 |
-| [X 2088566304777048130](https://x.com/SevenXL77/status/2088566304777048130) | X-2026-08-17.md | primary_text；primary_media |
-| [X 2088566363107242092](https://x.com/SevenXL77/status/2088566363107242092) | X-2026-08-17.md | verification: X 原頁 404；官方 syndication 回傳 TweetTombstone，明示原作者刪帖，無法確認原文方法 |
-| [X 2089329138406760639](https://x.com/yetone/status/2089329138406760639) | X-2026-08-18.md | primary_source: 已恢復公開短文，但 Cumora 連結內的介面與素材尚未核對 |
-| [X 2106394380299022620](https://x.com/yetone/status/2106394380299022620) | X-2026-10-04.md | primary_source: 已恢復公開短文；dynamic widgets 引用來源及互動素材未核對 |
-| [X 2115667965328977920](https://x.com/dotey/status/2115667965328977920) | X-2026-11-01.md | original: 官方 syndication 明確回覆原作者已刪除。；images: 官方公開來源無法取得原帖素材 |
-| [X 2117442507306901741](https://x.com/dotey/status/2117442507306901741) | X-2026-11-03.md | original: 官方 syndication 明確回覆原作者已刪除。；images: 官方公開來源無法取得原帖素材 |
-| [X 2123645210697884105](https://x.com/xiaohu/status/2123645210697884105) | X-2026-11-22.md | media: 官方圖片 HXiyk-8bEAADkP-.jpg、HXiyo6xbQAAAfTs.jpg 回應 403；media: 跨文件引用示範影片未核對 |
-| [X 2124437302068011026](https://x.com/mingzi206/status/2124437302068011026) | X-2026-11-23.md | media: 官方原圖 HXuEZAua0AAj3D7.jpg 本次仍 HTTP 403；引用圖未核對 |
-| [X 2124846250826842387](https://x.com/Mileson07/status/2124846250826842387) | X-2026-11-24.md | media: 官方原圖 HXz4J0zakAARcqe.jpg 與 name=orig 形式均 HTTP 403，未核對擴展介面 |
-| [X 2124087160907403401](https://x.com/dashiAIxz/status/2124087160907403401) | X-2026-11-25.md | primary_article_text: 官方原帖可讀，ArticleEntity 僅含標題與預覽；直接文章頁未提供可讀全文；primary_media: 未取得文章內完整素材，無法判斷是否有具體產品介面流程 |
+| [X 2067039941960327204](https://x.com/dotey/status/2067039941960327204) | X-2026-07-30.md, X-2026-08-04.md | primary_text: This post was deleted by the post author. Learn more；primary_media: 原帖不可公開取得 |
+| [X 2088093704376762378](https://x.com/IndieDevHailey/status/2088093704376762378) | X-2026-08-17.md | primary_text: This post is from a suspended account. Learn more；primary_media: 原帖不可公開取得 |
+| [X 2103327328420217240](https://x.com/Lakr233/status/2103327328420217240) | X-2026-09-30.md | primary_text: This post was deleted by the post author. Learn more；primary_media: 原帖不可公開取得 |
+| [X 2055980925452968351](https://x.com/MinLiBuilds/status/2055980925452968351) | X-2026-07-05.md | primary_article_text: Dec12 lossless檢查3個同文章版本均無content_state或plain_text，仍只有預覽；primary_media: 文章內素材未完整核對 |
+| [X 2088566304777048130](https://x.com/SevenXL77/status/2088566304777048130) | X-2026-08-17.md | primary_text: This post was deleted by the post author. Learn more；primary_media: 原帖不可公開取得 |
+| [X 2088566363107242092](https://x.com/SevenXL77/status/2088566363107242092) | X-2026-08-17.md | primary_text: This post was deleted by the post author. Learn more；primary_media: 原帖不可公開取得 |
+| [X 2089329138406760639](https://x.com/yetone/status/2089329138406760639) | X-2026-08-18.md | historical_primary_media: Dec9原帖無附帶媒體，收藏時期版本與具體互動仍缺 |
+| [X 2115667965328977920](https://x.com/dotey/status/2115667965328977920) | X-2026-11-01.md | primary_text: This post was deleted by the post author. Learn more；primary_media: 原帖不可公開取得 |
+| [X 2117442507306901741](https://x.com/dotey/status/2117442507306901741) | X-2026-11-03.md | primary_text: This post was deleted by the post author. Learn more；primary_media: 原帖不可公開取得 |
+| [X 2124087160907403401](https://x.com/dashiAIxz/status/2124087160907403401) | X-2026-11-25.md | primary_article_text: Dec9官方文章未取得全文，不能把預覽當全文；primary_media: 文章內素材未能完整核對 |
+| [X 2088831092379775198](https://x.com/gengdaJ/status/2088831092379775198) | X-2026-08-17.md | primary_article_text: Dec9官方文章未取得全文，不能把預覽當全文；primary_media: 文章內素材未能完整核對 |
+| [X 2127945353873768523](https://x.com/ZacharyZhang/status/2127945353873768523) | X-2026-12-02.md | primary_article_text: Dec9官方文章未取得全文，不能把預覽當全文；primary_media: 文章內素材未能完整核對 |
+| [X 2128196006265164000](https://x.com/dotey/status/2128196006265164000) | X-2026-12-03.md | primary_text: Dec9仍無完整轉述正文／NoteTweet全文；12張影片取樣不代替全文 |
+| [X 2128563226766115002](https://x.com/lencx_/status/2128563226766115002) | X-2026-12-04.md | primary_text: 兩次SSR無目標Tweet；官方syndication只有截短正文和NoteTweet ID，未得轉述全文 |
+| [X 2128026328871952420](https://x.com/addyosmani/status/2128026328871952420) | X-2026-12-04.md | primary_article_text: Dec9官方文章未取得全文，不能把預覽當全文；primary_media: 文章內素材未能完整核對 |
+| [X 2128425258000454011](https://x.com/lxfater/status/2128425258000454011) | X-2026-12-04.md | primary_text: 官方SSR HTTP404；一次官方syndication明示作者刪帖；primary_media: 官方原帖不可取得 |
+| [X 2128546860163879229](https://x.com/gregisenberg/status/2128546860163879229) | X-2026-12-05.md | primary_article_text: Dec9官方文章未取得全文，不能把預覽當全文；primary_media: 文章內素材未能完整核對 |
 
-未選入的設計相關候選與理由保留在 JSON；一般程式開發、模型／架構新聞、促銷及純影像創作未做成設計卡片。
+未選入來源與理由保留於JSON；缺文／缺圖不作排除理由。
 
 ## 2026-11-15 增量檢查
 
@@ -668,3 +709,12 @@ Kubai `2125599807125561658` 在本檔來源為「点赞、收藏」，已核對�
 - 唯讀掃描全部 cases 與 K 台帳的 canonical ID；新增候選集合為空，沒有重複建卡或新增 K 交接項。18則歷史 pending 無已知條件變化，未盲目重試刪帖、停權或相同全文障礙；原缺漏與先前核對日期完整保留。已檢視 `/tmp/qiuge-dec09/fetch.py`，本輪沒有需要重用的請求。
 - 新增0張、合併0張、下載0份素材、原文／媒體請求0次；361候選維持221收錄／合併、122排除、18待查，共引用186張卡片。本輪不產生未經原文與媒體核對的卡片，未保留原始影片或完整提示詞。
 - 僅更新本來源兩份台帳與暫存報告；KB、K、patterns、記憶、automation與Git均未操作。內容台帳核對無應用功能變更，以SHA、JSON計數、canonical集合與寫入範圍驗證。證據及精確計數：`/tmp/dec11-saved-report.json`。
+
+
+## 2026-12-12：saved-source 增量與 lossless 有界補查
+
+- 唯讀重算133份來源SHA：新增 `X-2026-12-12.md` 僅為中斷紀錄，132舊檔未變、無刪除；1043 canonical status ID不變。live `read_thread` 最新完成 turn `01a2690c-733c-7da1-a873-1182a355682f` 確認擴充可列分頁，但開收藏及讀既有X分頁均逾時；兩列表未掃描、登入／驗證未核實。**Dec8–12新增量未知**，保留Dec7成功邊界。
+- 讀過指定lossless helper後，僅選MinLiBuilds `2055980925452968351` 與Vane `2129450720747466978` 各一次精確作者/status官方重試。MinLi三個文章版本均無全文，維持pending；Vane四版本中一個恢復90 blocks／2665字元全文，未再以最後的preview覆蓋rich版本。
+- 新增 [dinggao分屏預覽與複用工作台](../cases/dinggao-component-preview-reuse-workbench/case.md)：讀完整文章，實看4張圖、兩段7.2秒影片各5張取樣；保留兩圖與六影格。預覽、速度控制、畫框與四種複用頁籤可見；未實測操作、複製、付費或生成，影片觸發與阻尼參數未驗證。原始「点赞、收藏」、文章與status ID、發布時間、response及媒體SHA記於JSON／evidence。
+- 全cases與K台帳唯讀canonical去重，另查產品與流程，沒有同流程卡；既有同作者術語／復刻方法不當成本產品重複。新候選0、歷史補收1、新卡1、更新既有卡0；361候選為222收錄／合併、122排除、17待查，引用187張卡。
+- 完整提示內容已從暫存文章移除；本輪原始影片與多餘取樣已刪除。來源彙總、記憶與排程保持唯讀。內容更新無應用功能變動；新卡及追蹤檔由主線整合，並以SHA、JSON計數、來源／素材與寫入範圍驗證。

@@ -6,23 +6,23 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-11T17:04:24.821823+00:00",
+  "checked_at_utc": "2026-12-12T16:58:31.091976+00:00",
   "coverage": {
-    "archive_files": 132,
+    "archive_files": 133,
     "distinct_archive_status_ids": 1043,
     "design_candidates": 361,
     "decision_counts": {
-      "collected_or_merged": 221,
+      "collected_or_merged": 222,
       "not_selected": 122,
-      "pending_verification": 18
+      "pending_verification": 17
     },
-    "cards_referenced": 186,
+    "cards_referenced": 187,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
     "upstream_complete": false,
     "upstream_additions_known": false,
-    "upstream_gap": "2026-12-08 至 2026-12-11：Chrome 擴充連接逾時；點讚／收藏掃描未完成，實際新增 UNKNOWN；保留 Dec7 成功邊界。",
+    "upstream_gap": "2026-12-08 至 2026-12-12：Chrome 擴充連接／讀頁逾時；點讚／收藏掃描未完成，實際新增 UNKNOWN；保留 Dec7 成功邊界。",
     "upstream_recovery": {
       "date": "2026-12-07",
       "status": "incremental_scan_crossed_previous_success_boundary",
@@ -30,23 +30,23 @@
       "evidence": "live read_thread automation x heartbeat: 12新增、4雙來源、likes38/bookmarks31；兩列表跨舊邊界、未達cap。Dec6 ad-hoc問答未用作擷取。"
     },
     "latest_upstream_attempt": {
-      "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
       "host_id": "local",
-      "turn_id": "01a263e8-b588-7071-acb3-f3478d09b104",
-      "trigger_at_utc": "2026-12-11T07:02:04.933+00:00",
-      "completed_at_utc": "2026-12-11T07:03:45+00:00",
-      "checked_at_utc": "2026-12-11T17:04:24.821823+00:00",
+      "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
+      "turn_id": "01a2690c-733c-7da1-a873-1182a355682f",
+      "trigger_at_utc": "2026-12-12T06:59:13.336Z",
+      "completed_at_utc": "2026-12-12T07:01:56+00:00",
+      "checked_at_utc": "2026-12-12T16:58:31.091976+00:00",
       "status": "failed_chrome_extension_timeouts",
       "posts_appended": 0,
       "additions": "UNKNOWN",
       "last_successful_boundary": "2026-12-07",
-      "evidence": "live read_thread 最新已完成 turn：feature 擴充可見但兩次開啟收藏頁失敗／逾時；點讚與收藏均未掃描，登入／驗證狀態未核實。final heartbeat 明記 Dec8–11 實際新增未知，保留 Dec7 各500 URL；未達cap。",
-      "archive_file": "X-2026-12-11.md",
-      "archive_sha256": "f91ced0c3ba0c31d478db248d9581024663707da7a61dd16f9890c19e2d040eb",
+      "archive_file": "X-2026-12-12.md",
+      "archive_sha256": "3b16a07c605bbbf57e48e1032dbdb43633e10fd325ba5e7c0e262730ac06c26e",
       "source_urls": [
         "https://x.com/i/bookmarks",
         "https://x.com/future_ai_free/likes"
-      ]
+      ],
+      "evidence": "live read_thread最新已完成Dec12 automation turn：擴充恢復標籤頁列表，新開收藏與讀既有X分頁均逾時。兩頁未掃描，登入／驗證未核實；Dec8–12實際新增未知，保留Dec7各500 URL，未達cap。"
     },
     "upstream_attempt_history": [
       {
@@ -78,6 +78,25 @@
         ],
         "archive_file": "X-2026-12-10.md",
         "archive_sha256": "a91e6235ebd5d167fe67ffb93785d00341bfe8e18851de4ec68998337b367566"
+      },
+      {
+        "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
+        "host_id": "local",
+        "turn_id": "01a263e8-b588-7071-acb3-f3478d09b104",
+        "trigger_at_utc": "2026-12-11T07:02:04.933+00:00",
+        "completed_at_utc": "2026-12-11T07:03:45+00:00",
+        "checked_at_utc": "2026-12-11T17:04:24.821823+00:00",
+        "status": "failed_chrome_extension_timeouts",
+        "posts_appended": 0,
+        "additions": "UNKNOWN",
+        "last_successful_boundary": "2026-12-07",
+        "evidence": "live read_thread 最新已完成 turn：feature 擴充可見但兩次開啟收藏頁失敗／逾時；點讚與收藏均未掃描，登入／驗證狀態未核實。final heartbeat 明記 Dec8–11 實際新增未知，保留 Dec7 各500 URL；未達cap。",
+        "archive_file": "X-2026-12-11.md",
+        "archive_sha256": "f91ced0c3ba0c31d478db248d9581024663707da7a61dd16f9890c19e2d040eb",
+        "source_urls": [
+          "https://x.com/i/bookmarks",
+          "https://x.com/future_ai_free/likes"
+        ]
       }
     ]
   },
@@ -609,6 +628,10 @@
     {
       "filename": "X-2026-12-11.md",
       "sha256": "f91ced0c3ba0c31d478db248d9581024663707da7a61dd16f9890c19e2d040eb"
+    },
+    {
+      "filename": "X-2026-12-12.md",
+      "sha256": "3b16a07c605bbbf57e48e1032dbdb43633e10fd325ba5e7c0e262730ac06c26e"
     }
   ],
   "processed_posts": {
@@ -2960,71 +2983,92 @@
       "published_at": "2026-05-17T11:57:05+00:00",
       "verification": "official_public_post",
       "missing": [
-        "primary_article_text: Dec9官方文章未取得全文，不能把預覽當全文",
-        "primary_media: 文章內素材未能完整核對"
+        "primary_article_text: Dec12 lossless檢查3個同文章版本均無content_state或plain_text，仍只有預覽",
+        "primary_media: 文章內素材未完整核對"
       ],
-      "note": "Dec9官方原帖可讀，ArticleEntity仍只有標題／預覽；直接文章單次檢查仍為登入導向或通用殼，未取得全文。",
+      "note": "Dec12精確作者/status單次lossless重試；三版本均無全文，維持pending，不追加同頁重試。",
       "latest_retry": {
-        "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
+        "checked_at_utc": "2026-12-12T16:58:31.091976+00:00",
         "attempts": 1,
-        "method": "one_bounded_official_post_attempt_with_gap_targeted_official_followup_and_small_media_once",
-        "source_url": "https://x.com/MinLiBuilds/status/2055980925452968351",
+        "method": "lossless_recursive_exact_author_status_all_article_versions",
         "result": {
-          "id": "2055980925452968351",
-          "source_url": "https://x.com/MinLiBuilds/status/2055980925452968351",
-          "requests": [
+          "url": "https://x.com/MinLiBuilds/status/2055980925452968351",
+          "status_id": "2055980925452968351",
+          "article_id": "2055855300629106688",
+          "author": "MinLiBuilds",
+          "attempts": 1,
+          "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+          "checked_at_utc": "2026-12-12T16:56:47.520776+00:00",
+          "http_status": 200,
+          "final_url": "https://x.com/MinLiBuilds/status/2055980925452968351",
+          "bytes": 326841,
+          "sha256": "9085912304400126b97e210bae1b0da2eb350a683a8f18ec96a52e6237e8f5b9",
+          "script_count": 20,
+          "all_article_candidates": 3,
+          "matching_article_candidates": 3,
+          "matching_tweet_versions": 3,
+          "matching_tweet_paths": [
+            "script/6/literal/78/decoded/data/tweet_result_by_rest_id/result",
+            "script/14/literal/1/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+            "script/14/literal/1/decoded/data/tweet_result_by_rest_id/result"
+          ],
+          "article_versions": [
             {
-              "url": "https://x.com/MinLiBuilds/status/2055980925452968351",
-              "checked_at_utc": "2026-12-09T17:21:31.802421+00:00",
-              "attempts": 1,
-              "http_status": 200,
-              "final_url": "https://x.com/MinLiBuilds/status/2055980925452968351",
-              "bytes": 332591,
-              "sha256": "8000aca82daa4f88beb6a8c89bbef3c266efd3b5302982f9fad79bc239253fd8"
+              "path": "script/6/literal/78/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
             },
             {
-              "url": "https://x.com/i/article/2055855300629106688",
-              "checked_at_utc": "2026-12-09T17:22:55.779494+00:00",
-              "attempts": 1,
-              "http_status": 200,
-              "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2055855300629106688&mode=login",
-              "bytes": 32621,
-              "sha256": "881f9c3faf90c1014fd06b99d1d69e6b9f423b260a2dcb2914194040bfb42203"
+              "path": "script/14/literal/1/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/14/literal/1/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
             }
           ],
-          "media": [],
-          "text_complete": true,
-          "text_chars": 23,
-          "text_sha256": "98ac505c8dc5af47d4f9ba6989fbe4f22bb1c0b51e10b2058ecb0adfdde1a8f3",
-          "text_excerpt": "https://t.co/gXAlSLHLqe",
-          "article_metadata": {
-            "article_results": {
-              "id": "QXJ0aWNsZUVudGl0eVJlc3VsdHM6MjA1NTg1NTMwMDYyOTEwNjY4OA==",
-              "result": {
-                "__typename": "ArticleEntity",
-                "cover_media_results": {
-                  "id": "QXBpTWVkaWFSZXN1bHRzOgwABQoAARyH3bpW27AACgACF098vi2aEAEAAA==",
-                  "result": {
-                    "__typename": "ApiMedia",
-                    "id": "QXBpTWVkaWE6DAAFCgABHIfdulbbsAAKAAIXT3y+LZoQAQAA",
-                    "media_info": {
-                      "__typename": "ApiImage",
-                      "original_img_url": "https://pbs.twimg.com/media/HIfdulbbsAA3t2o.jpg"
-                    }
-                  }
-                },
-                "id": "QXJ0aWNsZUVudGl0eToyMDU1ODU1MzAwNjI5MTA2Njg4",
-                "preview_text": "我每次要把 MD 草稿排版到公众号，手动调样式 30 ～120分钟一篇。这种中频场景，非常适合做一个 Skill 。\n这篇我用这个公众号 skill 当例子，把\"怎么写一个 skill\"讲清楚——重要的是你知道 skill",
-                "title": "创建真正可用的 Skill 完整教程 - 拆解公众号排版"
-              }
-            }
+          "walked_nodes": 1723,
+          "selected_path": "script/6/literal/78/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+          "selected_counts": {
+            "content_state_blocks": 0,
+            "plain_text_chars": 0
           },
-          "outcome": "article_login_or_shell_no_fulltext",
-          "article_full_text": false,
-          "article_id": "2055855300629106688"
+          "title": "创建真正可用的 Skill 完整教程 - 拆解公众号排版",
+          "full_article_recovered": false,
+          "sanitized_article_path": "/tmp/dec12-saved-evidence/2055980925452968351-richest-article.json",
+          "raw_html_retained": false
         }
       },
-      "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
+      "checked_at_utc": "2026-12-12T16:58:31.091976+00:00",
       "verification_history": [
         {
           "previous_record": {
@@ -3222,10 +3266,106 @@
               }
             }
           }
+        },
+        {
+          "recorded_at_utc": "2026-12-12T16:58:31.091976+00:00",
+          "previous_record": {
+            "url": "https://x.com/MinLiBuilds/status/2055980925452968351",
+            "archive_files": [
+              "X-2026-07-05.md"
+            ],
+            "saved_via": [
+              "收藏"
+            ],
+            "decision": "pending_verification",
+            "cards": [],
+            "published_at": "2026-05-17T11:57:05+00:00",
+            "verification": "official_public_post",
+            "missing": [
+              "primary_article_text: Dec9官方文章未取得全文，不能把預覽當全文",
+              "primary_media: 文章內素材未能完整核對"
+            ],
+            "note": "Dec9官方原帖可讀，ArticleEntity仍只有標題／預覽；直接文章單次檢查仍為登入導向或通用殼，未取得全文。",
+            "latest_retry": {
+              "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
+              "attempts": 1,
+              "method": "one_bounded_official_post_attempt_with_gap_targeted_official_followup_and_small_media_once",
+              "source_url": "https://x.com/MinLiBuilds/status/2055980925452968351",
+              "result": {
+                "id": "2055980925452968351",
+                "source_url": "https://x.com/MinLiBuilds/status/2055980925452968351",
+                "requests": [
+                  {
+                    "url": "https://x.com/MinLiBuilds/status/2055980925452968351",
+                    "checked_at_utc": "2026-12-09T17:21:31.802421+00:00",
+                    "attempts": 1,
+                    "http_status": 200,
+                    "final_url": "https://x.com/MinLiBuilds/status/2055980925452968351",
+                    "bytes": 332591,
+                    "sha256": "8000aca82daa4f88beb6a8c89bbef3c266efd3b5302982f9fad79bc239253fd8"
+                  },
+                  {
+                    "url": "https://x.com/i/article/2055855300629106688",
+                    "checked_at_utc": "2026-12-09T17:22:55.779494+00:00",
+                    "attempts": 1,
+                    "http_status": 200,
+                    "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2055855300629106688&mode=login",
+                    "bytes": 32621,
+                    "sha256": "881f9c3faf90c1014fd06b99d1d69e6b9f423b260a2dcb2914194040bfb42203"
+                  }
+                ],
+                "media": [],
+                "text_complete": true,
+                "text_chars": 23,
+                "text_sha256": "98ac505c8dc5af47d4f9ba6989fbe4f22bb1c0b51e10b2058ecb0adfdde1a8f3",
+                "text_excerpt": "https://t.co/gXAlSLHLqe",
+                "article_metadata": {
+                  "article_results": {
+                    "id": "QXJ0aWNsZUVudGl0eVJlc3VsdHM6MjA1NTg1NTMwMDYyOTEwNjY4OA==",
+                    "result": {
+                      "__typename": "ArticleEntity",
+                      "cover_media_results": {
+                        "id": "QXBpTWVkaWFSZXN1bHRzOgwABQoAARyH3bpW27AACgACF098vi2aEAEAAA==",
+                        "result": {
+                          "__typename": "ApiMedia",
+                          "id": "QXBpTWVkaWE6DAAFCgABHIfdulbbsAAKAAIXT3y+LZoQAQAA",
+                          "media_info": {
+                            "__typename": "ApiImage",
+                            "original_img_url": "https://pbs.twimg.com/media/HIfdulbbsAA3t2o.jpg"
+                          }
+                        }
+                      },
+                      "id": "QXJ0aWNsZUVudGl0eToyMDU1ODU1MzAwNjI5MTA2Njg4",
+                      "preview_text": "我每次要把 MD 草稿排版到公众号，手动调样式 30 ～120分钟一篇。这种中频场景，非常适合做一个 Skill 。\n这篇我用这个公众号 skill 当例子，把\"怎么写一个 skill\"讲清楚——重要的是你知道 skill",
+                      "title": "创建真正可用的 Skill 完整教程 - 拆解公众号排版"
+                    }
+                  }
+                },
+                "outcome": "article_login_or_shell_no_fulltext",
+                "article_full_text": false,
+                "article_id": "2055855300629106688"
+              }
+            },
+            "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
+            "author": "实践哥 Li (@MinLiBuilds)",
+            "last_retry_at_utc": "2026-12-09T17:25:24.425427+00:00",
+            "retry_evidence": {
+              "official_ssr": "Tweet with ArticleEntity title and preview only",
+              "article": {
+                "article_id": "2055855300629106688",
+                "url": "https://x.com/i/article/2055855300629106688",
+                "http": 200,
+                "bytes": 30884,
+                "title_present": false,
+                "result": "shell_without_article_text"
+              }
+            },
+            "article_full_text": false
+          }
         }
       ],
       "author": "实践哥 Li (@MinLiBuilds)",
-      "last_retry_at_utc": "2026-12-09T17:25:24.425427+00:00",
+      "last_retry_at_utc": "2026-12-12T16:58:31.091976+00:00",
       "retry_evidence": {
         "official_ssr": "Tweet with ArticleEntity title and preview only",
         "article": {
@@ -11317,20 +11457,21 @@
           "value": "点赞、收藏"
         }
       ],
-      "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
+      "checked_at_utc": "2026-12-12T16:58:31.091976+00:00",
       "author": "VaneAILab",
-      "cards": [],
-      "missing": [
-        "primary_article_text: Dec9官方文章未取得全文，不能把預覽當全文",
-        "primary_media: 文章內素材未能完整核對"
+      "cards": [
+        "dinggao-component-preview-reuse-workbench"
       ],
-      "verification": "official_ssr_article_title_preview_only",
-      "media_count": 0,
+      "missing": [
+        "verification: 未操作工作台、複製、付費或生成；影片觸發與實作參數未驗證"
+      ],
+      "verification": "official_full_article_and_four_images_two_videos_sampled",
+      "media_count": 6,
       "published_at": "2026-12-06T05:39:49+00:00",
-      "decision": "pending_verification",
+      "decision": "collected_or_merged",
       "article_id": "2128894890968846336",
-      "article_full_text": false,
-      "note": "Dec9官方原帖可讀，ArticleEntity仍只有標題／預覽；直接文章單次檢查仍為登入導向或通用殼，未取得全文。",
+      "article_full_text": true,
+      "note": "Dec12 lossless抽取恢復90 blocks／2665字元正文，4張內文圖與兩段影片各5張取樣實看；新增分屏預覽與複用工作台卡，保留8張素材。未保存完整提示詞或原片。",
       "verification_history": [
         {
           "recorded_at_utc": "2026-12-09T17:25:24.425427+00:00",
@@ -11364,69 +11505,262 @@
             "article_full_text": false,
             "note": "Dinggao有具體設計線索，保留pending；未登入或繞過驗證，不建立推測卡。"
           }
-        }
-      ],
-      "latest_retry": {
-        "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
-        "attempts": 1,
-        "method": "one_bounded_official_post_attempt_with_gap_targeted_official_followup_and_small_media_once",
-        "source_url": "https://x.com/VaneAILab/status/2129450720747466978",
-        "result": {
-          "id": "2129450720747466978",
-          "source_url": "https://x.com/VaneAILab/status/2129450720747466978",
-          "requests": [
-            {
-              "url": "https://x.com/VaneAILab/status/2129450720747466978",
-              "checked_at_utc": "2026-12-09T17:21:55.297520+00:00",
+        },
+        {
+          "recorded_at_utc": "2026-12-12T16:58:31.091976+00:00",
+          "previous_record": {
+            "url": "https://x.com/VaneAILab/status/2129450720747466978",
+            "archive_files": [
+              "X-2026-12-07.md"
+            ],
+            "saved_via": [
+              "点赞",
+              "收藏"
+            ],
+            "saved_via_raw": [
+              {
+                "archive_file": "X-2026-12-07.md",
+                "value": "点赞、收藏"
+              }
+            ],
+            "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
+            "author": "VaneAILab",
+            "cards": [],
+            "missing": [
+              "primary_article_text: Dec9官方文章未取得全文，不能把預覽當全文",
+              "primary_media: 文章內素材未能完整核對"
+            ],
+            "verification": "official_ssr_article_title_preview_only",
+            "media_count": 0,
+            "published_at": "2026-12-06T05:39:49+00:00",
+            "decision": "pending_verification",
+            "article_id": "2128894890968846336",
+            "article_full_text": false,
+            "note": "Dec9官方原帖可讀，ArticleEntity仍只有標題／預覽；直接文章單次檢查仍為登入導向或通用殼，未取得全文。",
+            "latest_retry": {
+              "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
               "attempts": 1,
-              "http_status": 200,
-              "final_url": "https://x.com/VaneAILab/status/2129450720747466978",
-              "bytes": 305128,
-              "sha256": "ab9fc08a5e129b2103cc37605a57d718a604d01e654f0638557cc1f337cf87d0"
-            },
-            {
-              "url": "https://x.com/i/article/2128894890968846336",
-              "checked_at_utc": "2026-12-09T17:21:59.696200+00:00",
-              "attempts": 1,
-              "http_status": 200,
-              "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2128894890968846336&mode=login",
-              "bytes": 32623,
-              "sha256": "ca8f290a282b62cc90d2d36390c4b04d446ac0b9829b0d41a08d9e0acfc3fd33"
-            }
-          ],
-          "media": [],
-          "text_complete": true,
-          "text_chars": 23,
-          "text_sha256": "1a741f60295354658ad7c0e84dec052b618bed0b30878157c697211ad5710f1f",
-          "text_excerpt": "https://t.co/ikTrd2UsBV",
-          "article_metadata": {
-            "article_results": {
-              "id": "QXJ0aWNsZUVudGl0eVJlc3VsdHM6MjEyODg5NDg5MDk2ODg0NjMzNg==",
+              "method": "one_bounded_official_post_attempt_with_gap_targeted_official_followup_and_small_media_once",
+              "source_url": "https://x.com/VaneAILab/status/2129450720747466978",
               "result": {
-                "__typename": "ArticleEntity",
-                "cover_media_results": {
-                  "id": "QXBpTWVkaWFSZXN1bHRzOgwABQoAAR2LbAP1W4AACgACGtGRxdBbUAAAAA==",
-                  "result": {
-                    "__typename": "ApiMedia",
-                    "id": "QXBpTWVkaWE6DAAFCgABHYtsA/VbgAAKAAIa0ZHF0FtQAAAA",
-                    "media_info": {
-                      "__typename": "ApiImage",
-                      "original_img_url": "https://pbs.twimg.com/media/HYtsA_VbgAAjGIz.jpg"
+                "id": "2129450720747466978",
+                "source_url": "https://x.com/VaneAILab/status/2129450720747466978",
+                "requests": [
+                  {
+                    "url": "https://x.com/VaneAILab/status/2129450720747466978",
+                    "checked_at_utc": "2026-12-09T17:21:55.297520+00:00",
+                    "attempts": 1,
+                    "http_status": 200,
+                    "final_url": "https://x.com/VaneAILab/status/2129450720747466978",
+                    "bytes": 305128,
+                    "sha256": "ab9fc08a5e129b2103cc37605a57d718a604d01e654f0638557cc1f337cf87d0"
+                  },
+                  {
+                    "url": "https://x.com/i/article/2128894890968846336",
+                    "checked_at_utc": "2026-12-09T17:21:59.696200+00:00",
+                    "attempts": 1,
+                    "http_status": 200,
+                    "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2128894890968846336&mode=login",
+                    "bytes": 32623,
+                    "sha256": "ca8f290a282b62cc90d2d36390c4b04d446ac0b9829b0d41a08d9e0acfc3fd33"
+                  }
+                ],
+                "media": [],
+                "text_complete": true,
+                "text_chars": 23,
+                "text_sha256": "1a741f60295354658ad7c0e84dec052b618bed0b30878157c697211ad5710f1f",
+                "text_excerpt": "https://t.co/ikTrd2UsBV",
+                "article_metadata": {
+                  "article_results": {
+                    "id": "QXJ0aWNsZUVudGl0eVJlc3VsdHM6MjEyODg5NDg5MDk2ODg0NjMzNg==",
+                    "result": {
+                      "__typename": "ArticleEntity",
+                      "cover_media_results": {
+                        "id": "QXBpTWVkaWFSZXN1bHRzOgwABQoAAR2LbAP1W4AACgACGtGRxdBbUAAAAA==",
+                        "result": {
+                          "__typename": "ApiMedia",
+                          "id": "QXBpTWVkaWE6DAAFCgABHYtsA/VbgAAKAAIa0ZHF0FtQAAAA",
+                          "media_info": {
+                            "__typename": "ApiImage",
+                            "original_img_url": "https://pbs.twimg.com/media/HYtsA_VbgAAjGIz.jpg"
+                          }
+                        }
+                      },
+                      "id": "QXJ0aWNsZUVudGl0eToyMTI4ODk0ODkwOTY4ODQ2MzM2",
+                      "preview_text": "让 AI 做个开关、做个按钮，出来的东西你一定见过：紫蓝渐变、霓虹外发光、再糊一层毛玻璃\n看多了是真受不了，所以自己做了个库，叫 dinggao（定稿），现在 126 件，每件都能在线试玩，一键复制给 AI",
+                      "title": "怎么让 Gemini 4 Neon 做出设计师级别的 UI 动效"
                     }
                   }
                 },
-                "id": "QXJ0aWNsZUVudGl0eToyMTI4ODk0ODkwOTY4ODQ2MzM2",
-                "preview_text": "让 AI 做个开关、做个按钮，出来的东西你一定见过：紫蓝渐变、霓虹外发光、再糊一层毛玻璃\n看多了是真受不了，所以自己做了个库，叫 dinggao（定稿），现在 126 件，每件都能在线试玩，一键复制给 AI",
-                "title": "怎么让 Gemini 4 Neon 做出设计师级别的 UI 动效"
+                "article_full_text": false,
+                "article_id": "2128894890968846336",
+                "outcome": "article_login_or_shell_no_fulltext"
               }
-            }
-          },
-          "article_full_text": false,
+            },
+            "last_retry_at_utc": "2026-12-09T17:25:24.425427+00:00"
+          }
+        }
+      ],
+      "latest_retry": {
+        "checked_at_utc": "2026-12-12T16:58:31.091976+00:00",
+        "attempts": 1,
+        "method": "lossless_recursive_exact_author_status_all_article_versions",
+        "result": {
+          "url": "https://x.com/VaneAILab/status/2129450720747466978",
+          "status_id": "2129450720747466978",
           "article_id": "2128894890968846336",
-          "outcome": "article_login_or_shell_no_fulltext"
+          "author": "VaneAILab",
+          "attempts": 1,
+          "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+          "checked_at_utc": "2026-12-12T16:56:47.521297+00:00",
+          "http_status": 200,
+          "final_url": "https://x.com/VaneAILab/status/2129450720747466978",
+          "bytes": 308640,
+          "sha256": "cf3bd53d70764f344368580d4960d237cea5a500a4d40f2c5fa3ea63a303d28a",
+          "script_count": 21,
+          "all_article_candidates": 4,
+          "matching_article_candidates": 4,
+          "matching_tweet_versions": 3,
+          "matching_tweet_paths": [
+            "script/6/literal/72/decoded/data/tweet_result_by_rest_id/result",
+            "script/14/literal/1/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+            "script/14/literal/1/decoded/data/tweet_result_by_rest_id/result"
+          ],
+          "article_versions": [
+            {
+              "path": "script/6/literal/72/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/6/literal/76/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__typename",
+                "content_state",
+                "cover_media_results",
+                "id",
+                "media_entities",
+                "metadata",
+                "plain_text",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 90,
+              "plain_text_chars": 2665
+            },
+            {
+              "path": "script/14/literal/1/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+              "keys": [
+                "__isArticleResult",
+                "__typename",
+                "cover_media_results",
+                "id",
+                "media_entities_results",
+                "preview_text",
+                "rest_id",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            },
+            {
+              "path": "script/14/literal/1/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+              "keys": [
+                "__typename",
+                "cover_media_results",
+                "id",
+                "preview_text",
+                "title"
+              ],
+              "content_state_blocks": 0,
+              "plain_text_chars": 0
+            }
+          ],
+          "walked_nodes": 2691,
+          "selected_path": "script/6/literal/76/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+          "selected_counts": {
+            "content_state_blocks": 90,
+            "plain_text_chars": 2665
+          },
+          "title": "怎么让 Gemini 4 Neon 做出设计师级别的 UI 动效",
+          "full_article_recovered": true,
+          "sanitized_article_path": "/tmp/dec12-saved-evidence/2129450720747466978-richest-article.json",
+          "raw_html_retained": false
         }
       },
-      "last_retry_at_utc": "2026-12-09T17:25:24.425427+00:00"
+      "last_retry_at_utc": "2026-12-12T16:58:31.091976+00:00",
+      "media_verification": [
+        {
+          "media_id": "2128919695718072320",
+          "url": "https://video.twimg.com/amplify_video/2128919695718072320/vid/avc1/476x360/k7ry2ykSMwToL7gf.mp4?tag=29",
+          "checked_at_utc": "2026-12-12T16:57:10.031443+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "sha256": "e76e31f8a7553cb805d468ce1bf2120ac596fe35b87131879c429bfe8cd3afd0",
+          "bytes": 68918,
+          "path": "/tmp/dec12-saved-evidence/2128919695718072320.mp4"
+        },
+        {
+          "media_id": "2128920473862037504",
+          "url": "https://video.twimg.com/amplify_video/2128920473862037504/vid/avc1/476x360/bp-qp3qvspRJ0FQl.mp4?tag=29",
+          "checked_at_utc": "2026-12-12T16:57:10.031979+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "sha256": "7cc1512940e32faeefe31ac2e19840a923f9be245c7be50bd7f8cd0f0fbbde36",
+          "bytes": 84589,
+          "path": "/tmp/dec12-saved-evidence/2128920473862037504.mp4"
+        },
+        {
+          "media_id": "2128894836539301888",
+          "url": "https://pbs.twimg.com/media/HYtakxAWoAAevYQ.jpg",
+          "checked_at_utc": "2026-12-12T16:57:10.032149+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "sha256": "17ebde227d1106b0d6be9f9f586d0814ff1ea7761931010d2febf48d556a1734",
+          "bytes": 63747,
+          "path": "/tmp/dec12-saved-evidence/2128894836539301888.jpg"
+        },
+        {
+          "media_id": "2128894833154560000",
+          "url": "https://pbs.twimg.com/media/HYtakkZXkAAjqod.jpg",
+          "checked_at_utc": "2026-12-12T16:57:10.032344+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "sha256": "d779cc3ab3431af936144e60d00be61e34c6d9f9faf3f983ee38aa267aa50b9c",
+          "bytes": 84725,
+          "path": "/tmp/dec12-saved-evidence/2128894833154560000.jpg"
+        },
+        {
+          "media_id": "2128894830201729024",
+          "url": "https://pbs.twimg.com/media/HYtakZZW8AAcJDu.jpg",
+          "checked_at_utc": "2026-12-12T16:57:10.032474+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "sha256": "5cbb9fe39d3a0dde7b36c15f162117992783daa44d4cba05a49be1ce4378d374",
+          "bytes": 100807,
+          "path": "/tmp/dec12-saved-evidence/2128894830201729024.jpg"
+        },
+        {
+          "media_id": "2128894835499159552",
+          "url": "https://pbs.twimg.com/media/HYtaktIXUAAkYg4.jpg",
+          "checked_at_utc": "2026-12-12T16:57:10.032612+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "sha256": "7d9b61d40724299bf26334c908521cf0ba7f7df2bbc170a130b5ccc995b4ac88",
+          "bytes": 19654,
+          "path": "/tmp/dec12-saved-evidence/2128894835499159552.jpg"
+        }
+      ]
     }
   },
   "pending_source_ids": [
@@ -11446,343 +11780,255 @@
     "2128563226766115002",
     "2128026328871952420",
     "2128425258000454011",
-    "2128546860163879229",
-    "2129450720747466978"
+    "2128546860163879229"
   ],
   "open_card_gaps": {
-    "app-shell-stable-sidebar-toggle": [
-      "互動驗證：僅核對作者公開示範，未操作元件、測試鍵盤／窄視窗或量測動畫參數；未確認正式發布"
-    ],
-    "kubai-icons-generation-workflow": [
-      "licensing-Dec4: 本次僅記作者公開說明；未比對授權文件版本或驗證Skill重發布邊界，不替代逐項授權核對",
-      "release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收",
-      "frameworks: 2026-12-02 Svelte／Solid／SwiftUI 支援為作者公告，正式套件版本與安裝／執行未驗證"
-    ],
-    "mail-original-translation-switch": [
-      "release: 作者當時表示此小動效尚未發布；產品名稱未確認，未測實際翻譯、錯誤或設定保存",
-      "mapping: 問答頁提供原作者影片與直接答覆，但未回傳Kubai問題至影片的直接reply_to欄位"
-    ],
-    "shadcn-workflow-and-fleet-layouts": [
-      "implementation: 未核對元件來源、真實資料與互動行為"
-    ],
     "21st-component-discovery-preview-prompt": [
       "複用驗證：未執行 Copy prompt 或測試生成程式"
     ],
-    "bridge-background-agent-separate-cursor": [
-      "行為驗證：僅讀作者文章與公開圖，未測試背景輸入隔離或 App 相容性"
+    "agent-notification-severity-routing": [
+      "images: 原帖沒有附帶介面圖片或影片，本文保留文字方法或需求觀察"
     ],
-    "dual-agent-searchable-model-picker": [
-      "runtime: 原帖為預告，未驗證搜尋、切換與相容性"
+    "agent-primary-vs-editor-primary-workspace": [
+      "usability: 未做兩種配置的任務比較"
     ],
-    "swiftui-today-layout-comparison": [
-      "product: 原文未交代影片中任務 App 的產品身分"
+    "agent-role-roster-mention-picker": [
+      "product: 未確認正式產品名稱或上線狀態",
+      "runtime: 未驗證 @ 選擇、跨 Agent 調度或只讀限制"
     ],
-    "muse-charm-touch-conversation-entry": [
-      "images: 已下載並檢視原帖影片四張影格，但均為舞台演說或大會標誌，未顯示本文硬體操作，故不作介面證據",
-      "verification: 硬體發布資訊未以 Meta 官方消息獨立核實"
+    "agent-ui-copy-essential-information": [
+      "images：原貼文無圖片或示範介面",
+      "成效：未提供文案前後對照或測試"
     ],
-    "claude-artifact-install-as-desktop-app": [
-      "互動驗證：僅核對官方 beta 示範；未實際安裝、測試 Windows、連接器、通知、選單列或權限拒絕流程"
+    "alma-inline-interactive-tree-widget": [
+      "互動驗證：僅核對作者公開影片，未執行產品或驗證功能正確性"
     ],
-    "rikyu-logo-construction-result-preview": [
-      "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
+    "alma-mobile-agent-native-remote-views": [
+      "互動驗證：僅觀察作者影片；未操作 App、測試連線切換、端到端加密、圖片傳輸或實際發送指令"
     ],
-    "dashi-taskboard-agent-status-columns": [
-      "runtime: 未驗證狀態同步、拖曳或完成條件"
-    ],
-    "lumimax-cross-document-citation-comparison": [
-      "runtime: 未測引用點開、原文定位、上傳、衝突檢測或知識庫正確性",
-      "scope: 僅核對續帖影片四張取樣；其餘功能宣稱非驗收"
-    ],
-    "soft-skeuo-single-metaphor-icons": [
-      "交付驗證：未取得技能輸出檔案或驗證小尺寸效果"
-    ],
-    "voicekey-summary-history-detail-layout": [
-      "比較驗證：僅比較作者公開截圖，未執行新舊版本"
-    ],
-    "soft-skeuomorphic-airplane-window-icon": [
-      "prompt: 原帖未提供可重現的完整提示詞"
-    ],
-    "portfolio-monochrome-product-proof-layout": [
-      "交付驗證：僅為生成案例圖，未開啟或操作作品集"
-    ],
-    "captae-download-queue-stage-inspector": [
-      "互動驗證：僅核對作者五張公開展示圖及官方發布，未安裝或測試下載、取消、重試、搜尋與轉檔；圖中數據不代表實測結果"
+    "amark-agent-editor-selection-context": [
+      "runtime: 未執行引用、改寫、同步或撤銷",
+      "claim: 作者附圖宣稱同步不打架，未驗證同步正確性"
     ],
     "animation-recreation-frame-comparison-method": [
       "原片對照：未提供參考原片及誤差資料，無法核驗還原精度",
       "互動驗證：未執行作者方法或驗證實際時長／曲線"
     ],
-    "kami-content-first-document-hierarchy": [
-      "comparison: 未取得完整前後版本與閱讀測試"
+    "app-icon-shelf-detail-color-index": [
+      "來源識別：圖庫品牌未由原文確認；素材授權未核對"
     ],
-    "ios-status-summary-card-hierarchy": [
-      "runtime: 未執行 App 或核對系統數值"
-    ],
-    "kubai-scheduled-payment-accordion-continuity": [
-      "attribution: 原帖未標明原始介面設計者與產品，尚未確認",
-      "verification: 僅官方影片抽樣與文字核對；未操作付款，未量測曲線、時長或驗證提交結果"
-    ],
-    "guizang-component-motion-workbench": [
-      "互動驗證：只有作者公開截圖，未操作工作台、驗證參數、匯出或正式發布；不能從截圖推定點陣動畫過程"
-    ],
-    "kubai-icon-asset-release": [
-      "assets: 未收錄工程檔、領取結果與使用授權"
-    ],
-    "easycolab-model-import-search-dialog": [
-      "verification: 未執行登入、模型下載、Token 儲存或跨平台驗收"
-    ],
-    "llm-wiki-file-skill-chat-context": [
-      "行為驗證：未執行 @檔案、/skill 或寫檔；僅檢視發布示範"
-    ],
-    "gemini-alpine-essay-editorial-hierarchy": [
-      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
-    ],
-    "layout-before-helper-copy": [
-      "images: 原帖為文字指令，未附實際頁面的前後對照"
-    ],
-    "pi-generative-ui-progressive-widget-render": [
-      "runtime: 僅核對作者文章與動圖，未執行擴充"
+    "app-shell-stable-sidebar-toggle": [
+      "互動驗證：僅核對作者公開示範，未操作元件、測試鍵盤／窄視窗或量測動畫參數；未確認正式發布"
     ],
     "apple-status-icon-optical-balance-analysis": [
       "官方設計證據：文章為作者重繪與分析，未確認 Apple 原稿或上線產品",
       "文章素材：08、14、17 號來源下載回應 404；本卡所引六圖皆已取得並檢視"
     ],
-    "app-icon-shelf-detail-color-index": [
-      "來源識別：圖庫品牌未由原文確認；素材授權未核對"
+    "ar-gallery-model-roster": [
+      "runtime: 僅核對錄影，未實測模型載入與 iPhone AR"
+    ],
+    "baocut-agent-entry-and-project-context": [
+      "implementation: 原帖為原型，CLI 與 API 整合未驗證"
+    ],
+    "baocut-icon-variant-size-review": [
+      "export: 未驗證輸出檔格式與系統實際顯示"
+    ],
+    "baocut-subtitle-style-preview": [
+      "fix-verification: 原帖記錄預覽文字過高的修正要求，未提供本次可驗證的修復測試"
+    ],
+    "baocut-watermark-preview-inspector": [
+      "互動／交付：僅核對作者公開原型與文字，未操作原型或驗證正式匯出"
+    ],
+    "baoyu-design-imported-system-local-preview": [
+      "匯入互動：附圖未展示完整 Design System 匯入與選擇流程；未執行工具"
+    ],
+    "beam-orbs-labeled-ai-waiting-feedback": [
+      "lifecycle: 原片未呈現真實任務的觸發、取消、完成與失敗"
+    ],
+    "bridge-background-agent-separate-cursor": [
+      "行為驗證：僅讀作者文章與公開圖，未測試背景輸入隔離或 App 相容性"
+    ],
+    "call-booking-progressive-slot-picker": [
+      "runtime: 概念動畫未驗證時區、占位衝突與寄信"
+    ],
+    "captae-download-queue-stage-inspector": [
+      "互動驗證：僅核對作者五張公開展示圖及官方發布，未安裝或測試下載、取消、重試、搜尋與轉檔；圖中數據不代表實測結果"
+    ],
+    "cell-architecture-model-exploration": [
+      "accuracy: 教學精度未核驗，作者亦明說僅前兩個模型完成"
+    ],
+    "chunui-component-demo-catalog": [
+      "device: 未安裝 Demo 或驗證真機及訂閱流程"
+    ],
+    "cindy-artifact-editor-surface-preview": [
+      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
+    ],
+    "claude-artifact-install-as-desktop-app": [
+      "互動驗證：僅核對官方 beta 示範；未實際安裝、測試 Windows、連接器、通知、選單列或權限拒絕流程"
+    ],
+    "codepilot-promo-depth-focus": [
+      "motion: 僅實看36秒影片的四張時間取樣，未核對逐幀銜接或無縫循環",
+      "interaction: 宣傳合成畫面不證明批准、建置或檔案修改真的執行"
+    ],
+    "codex-change-proposal-comparison-table": [
+      "images: 原帖未附表格範例，僅可核對文字建議"
+    ],
+    "codex-inline-browser-task-preview": [
+      "互動驗證：單張公開截圖，未測試內嵌瀏覽器"
+    ],
+    "codex-planning-choice-question-card": [
+      "互動驗證：單張圖未核實複選、鍵盤或跳過後行為"
+    ],
+    "codexsplit-provider-setup-method-groups": [
+      "verification: 僅核對原帖與影片抽樣，未安裝或實測配置、連線與重啟行為；未核對全片逐段操作"
+    ],
+    "coss-heroui-component-state-gallery": [
+      "accessibility: 未測鍵盤、螢幕閱讀器與錯誤狀態"
+    ],
+    "dashi-taskboard-agent-status-columns": [
+      "runtime: 未驗證狀態同步、拖曳或完成條件"
+    ],
+    "design-skill-comparison-shared-scenarios": [
+      "評測重現：未執行原作者測試或取得完整提示與環境"
+    ],
+    "design-skill-guide-category-progress-cards": [
+      "release: 原帖展示作者製作的技能介紹影片，未提供此教學介面的可操作發布證據",
+      "interaction: 未驗證卡片切換、分類導覽或鍵盤操作；不是 Google 產品操作驗收"
+    ],
+    "design-vocabulary-category-example-request": [
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+    ],
+    "dinggao-component-preview-reuse-workbench": [
+      "verification: 未操作線上工作台、複製、付費解鎖或生成結果；影片未呈現游標與輸入事件，不能確認拖動觸發、阻尼參數或實測幀率"
+    ],
+    "dual-agent-searchable-model-picker": [
+      "runtime: 原帖為預告，未驗證搜尋、切換與相容性"
+    ],
+    "easycolab-model-import-search-dialog": [
+      "verification: 未執行登入、模型下載、Token 儲存或跨平台驗收"
+    ],
+    "editable-artifact-review-contract": [
+      "images: 原帖未附介面圖片；只能核實文字中的欄位與評註構想"
+    ],
+    "editroom-agent-cursor-multitrack-context": [
+      "version-match: 當前官方公開提供證據不代表示範影片與現行版本相同",
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+    ],
+    "electronics-101-circuit-linked-explanations": [
+      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
+    ],
+    "extract-taste-evidence-specimen-canvas": [
+      "interaction: 僅作者14.805秒示範四張取樣，未執行skill或驗證畫布元件互動",
+      "motion: 畫布標註幀率與剪接節奏不等於本次量測，未逐幀驗證還原精度"
+    ],
+    "fable-lime-ui-state-mosaic": [
+      "prompt: 原帖未提供生成方法或設計規格",
+      "runtime: 影片不能證明所有元件已實作可用"
+    ],
+    "figma-ui-output-summary-and-details": [
+      "figma: 未核對原檔圖層、可編輯性或轉換速度"
+    ],
+    "forma-semantic-selector-model-preview": [
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+    ],
+    "freecad-agent-model-preview": [
+      "runtime: 僅核對轉述原帖及兩張附圖，未執行FreeCAD或MCP，不能確認指令到模型的因果、正確性及失敗恢復",
+      "provenance: 圖片內為freecad-mcp README示例；未核對原始示例版本與拍攝平台，小尺寸文字不可可靠辨識"
+    ],
+    "fuwang-chat-growing-response-scroll": [
+      "發布／互動：畫面側欄標示浮望，但原帖未交代正式產品或發布狀態；未操作 App，未核對手動捲動中斷跟隨、鍵盤與減少動態效果"
+    ],
+    "game-anything-sorting-cost-feedback": [
+      "interaction: 僅官方README GIF四張影格取樣，未實際遊玩、驗算比較次數或驗證學習成效",
+      "version: 現行main素材與收藏帖截圖可能不同版本；不將GIF當成同一回合的完整錄影"
+    ],
+    "gemini-alpine-essay-editorial-hierarchy": [
+      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
+    ],
+    "gesture-sheet-momentum-rubberband": [
+      "parameters: 原帖影片未提供速度門檻與彈簧參數"
+    ],
+    "glisse-translucent-component-hierarchy": [
+      "runtime: 未安裝、測效能、對比或鍵盤"
+    ],
+    "guizang-component-motion-workbench": [
+      "互動驗證：只有作者公開截圖，未操作工作台、驗證參數、匯出或正式發布；不能從截圖推定點陣動畫過程"
+    ],
+    "gzh-design-theme-components-mobile-reading": [
+      "平台保真：未實際貼入公眾號編輯器驗證"
+    ],
+    "hark-chat-persistent-data-cards": [
+      "motion: 原帖僅取得靜態圖，無法核實所稱動效"
+    ],
+    "heroui-theme-shared-specimen-light-dark": [
+      "verification: 未安裝 Skill、未驗證樣式生成與可及性；僅觀察示範"
+    ],
+    "heypcb-agent-step-ledger-canvas": [
+      "version-match: 當前官方公開提供證據不代表示範影片與現行版本相同",
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+    ],
+    "hindsight-release-chapter-visual-examples": [
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+    ],
+    "html-in-canvas-live-paint-event-inspector": [
+      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
     ],
     "huashu-brand-reference-variants": [
       "images: 原帖沒有附帶介面圖片或影片，本文保留文字方法或需求觀察"
-    ],
-    "url-audit-hero-input-output-preview": [
-      "產品識別：貼文所述 design.md 服務與附圖的品牌分析文案不一致，待核對"
     ],
     "ian-design-terminology-comparison": [
       "coverage: 未逐一驗證作者所稱首批 50 個示例；未操作複製功能、鍵盤操作與降低動效模式；未驗證與 denotes.dev 的部署關係",
       "Nov28 詞彙：影片取樣只證明可見狀態；未測就地編輯儲存、密鑰查看／複製、鍵盤、降低動效或安全性；未逐項清點作者所稱 85 個詞彙",
       "Dec1 詞彙：僅核對影片取樣，未逐項清點100詞；未測表格凍結、懸停值、字數計算、錄音權限、取消送出、鍵盤或降低動效"
     ],
-    "design-skill-comparison-shared-scenarios": [
-      "評測重現：未執行原作者測試或取得完整提示與環境"
-    ],
-    "reference-ui-structure-asset-calibration": [
-      "execution: 未執行原帖的還原工作流或量測差異"
-    ],
-    "alma-mobile-agent-native-remote-views": [
-      "互動驗證：僅觀察作者影片；未操作 App、測試連線切換、端到端加密、圖片傳輸或實際發送指令"
-    ],
-    "openmotion-template-preview-studio": [
-      "互動驗證：僅觀察作者發布影片，未執行模板重建、時間軸編輯或匯出；不採信宣傳中的還原率"
-    ],
     "industrial-agent-connect-examples-client-sync": [
       "version-match: 當前官方公開提供證據不代表示範影片與現行版本相同",
       "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
     ],
-    "alma-inline-interactive-tree-widget": [
-      "互動驗證：僅核對作者公開影片，未執行產品或驗證功能正確性"
-    ],
-    "agent-role-roster-mention-picker": [
-      "product: 未確認正式產品名稱或上線狀態",
-      "runtime: 未驗證 @ 選擇、跨 Agent 調度或只讀限制"
-    ],
-    "transitions-dev-state-preserving-components": [
-      "runtime: 未實測鍵盤、減少動態效果與複製出的程式碼"
-    ],
-    "hark-chat-persistent-data-cards": [
-      "motion: 原帖僅取得靜態圖，無法核實所稱動效"
-    ],
-    "tldraw-storyboard-math-explanation": [
-      "runtime: 未驗證腳本操控、離線行為或影片輸出"
-    ],
-    "visual-style-inspector-prompt-handoff": [
-      "runtime: 未驗證生成描述與實際修改是否一致"
-    ],
-    "agent-primary-vs-editor-primary-workspace": [
-      "usability: 未做兩種配置的任務比較"
-    ],
-    "beam-orbs-labeled-ai-waiting-feedback": [
-      "lifecycle: 原片未呈現真實任務的觸發、取消、完成與失敗"
-    ],
-    "design-vocabulary-category-example-request": [
-      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
-    ],
-    "codexsplit-provider-setup-method-groups": [
-      "verification: 僅核對原帖與影片抽樣，未安裝或實測配置、連線與重啟行為；未核對全片逐段操作"
-    ],
-    "share-days-card-template-preview": [
-      "images: 已遮除示範中人物名稱與頭像，局部視覺細節不保留"
-    ],
-    "agent-ui-copy-essential-information": [
-      "images：原貼文無圖片或示範介面",
-      "成效：未提供文案前後對照或測試"
-    ],
-    "gzh-design-theme-components-mobile-reading": [
-      "平台保真：未實際貼入公眾號編輯器驗證"
-    ],
-    "mobile-agent-testers-device-language-comparison": [
-      "verification: 未執行測試工具，未逐項重現作者所報問題"
-    ],
-    "portfolio-preview-project-grid": [
-      "comparison: 未與原網站逐項對照或實測導覽"
-    ],
-    "baocut-subtitle-style-preview": [
-      "fix-verification: 原帖記錄預覽文字過高的修正要求，未提供本次可驗證的修復測試"
-    ],
-    "levi-ui-optical-mechanical-specimen-gallery": [
-      "media: 5.0與4.0官方6秒影片原尺寸及720p版本均HTTP403；僅取得並檢視兩張官方影片封面，未觀察動效時序",
-      "runtime: 未執行示例或驗證WebGL2、取色準確率、效能、拖曳、選區及鍵盤操作；不代表Apple官方規範或正式產品"
-    ],
     "ios-layout-vocabulary-behavior-examples": [
       "runtime: 未執行示範，未確認 Apple 原生實作與鍵盤行為"
     ],
-    "codex-planning-choice-question-card": [
-      "互動驗證：單張圖未核實複選、鍵盤或跳過後行為"
+    "ios-status-summary-card-hierarchy": [
+      "runtime: 未執行 App 或核對系統數值"
     ],
-    "baocut-watermark-preview-inspector": [
-      "互動／交付：僅核對作者公開原型與文字，未操作原型或驗證正式匯出"
+    "juice-prompt-starters-loading": [
+      "verification: 已核對公開研究預覽入口及作者試用成果影片；未操作類型按鈕、驗證生成重現性、響應式、SEO、錯誤與取消；生成頁隱私及權限文案未驗證"
     ],
-    "vibe-coding-dictionary-state-motion-examples": [
-      "行為驗證：來源為圖解教程，未執行示例或測量性能；卡片選存六張相關圖，不是全文十八張圖的副本"
+    "kami-content-first-document-hierarchy": [
+      "comparison: 未取得完整前後版本與閱讀測試"
     ],
-    "opengame-template-gallery-persistent-composer": [
-      "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
-    ],
-    "coss-heroui-component-state-gallery": [
-      "accessibility: 未測鍵盤、螢幕閱讀器與錯誤狀態"
-    ],
-    "mono-charts-contextual-chart-gallery": [
-      "runtime: 未測元件互動、CLI 安裝與真實資料映射"
-    ],
-    "kubai-layered-design-system": [
-      "images: 原帖為文字方法，沒有附帶介面圖片或影片",
-      "validation: 未附實際系統或前後效果，沒有可用性或維護成本的驗證"
-    ],
-    "kubai-999-026-overlay-collision-avoidance": [
-      "verification: 僅核對官方原文、作者同串 Prompt 與影片抽樣；未操作示範或實測碰撞、鍵盤、焦點與輔助技術行為"
-    ],
-    "codex-change-proposal-comparison-table": [
-      "images: 原帖未附表格範例，僅可核對文字建議"
-    ],
-    "oil-motion-feedback-continuous-cart": [
-      "runtime: 未操作官網、驗證提交、鍵盤或降低動效",
-      "motion: 影片取樣未量測時長、曲線或中斷行為"
-    ],
-    "x-contextual-rocket-like": [
-      "images: 原帖未附素材，無法核對火箭動畫的觸發與結束影格"
-    ],
-    "heypcb-agent-step-ledger-canvas": [
-      "version-match: 當前官方公開提供證據不代表示範影片與現行版本相同",
-      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
-    ],
-    "gesture-sheet-momentum-rubberband": [
-      "parameters: 原帖影片未提供速度門檻與彈簧參數"
-    ],
-    "ar-gallery-model-roster": [
-      "runtime: 僅核對錄影，未實測模型載入與 iPhone AR"
-    ],
-    "ramka-lightbox-image-context": [
-      "互動驗證：未安裝元件、測試虛擬列表規模、焦點回復、鍵盤、縮放或減少動態"
-    ],
-    "heroui-theme-shared-specimen-light-dark": [
-      "verification: 未安裝 Skill、未驗證樣式生成與可及性；僅觀察示範"
-    ],
-    "cell-architecture-model-exploration": [
-      "accuracy: 教學精度未核驗，作者亦明說僅前兩個模型完成"
-    ],
-    "kubai-999-010-liquid-glass": [
-      "verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看"
-    ],
-    "mika-learning-feedback-memory-controls": [
-      "media: 同帖兩張靜態宣傳圖回應403，未保留；六段影片已各檢視四張取樣",
-      "runtime: 未驗證實機操作、記憶權限與資料刪除"
-    ],
-    "forma-semantic-selector-model-preview": [
-      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
-    ],
-    "agent-notification-severity-routing": [
-      "images: 原帖沒有附帶介面圖片或影片，本文保留文字方法或需求觀察"
-    ],
-    "kubai-slowed-ui-microfeedback": [
-      "attribution: 片尾署名 Kabarza，未核對原始發布頁與元件實作",
-      "behavior: 未操作元件，長按取消、失敗及鍵盤狀態未驗證"
-    ],
-    "motion-taxonomy-labeled-examples": [
-      "parameters: 原帖未提供逐項曲線、時長與互動程式"
-    ],
-    "lumina-creature-anatomy-cross-section": [
-      "accuracy: 生成的幻想生物未經解剖或教材精度核驗"
-    ],
-    "prism-color-picker-variants": [
-      "互動驗證：僅核對三段公開示範，未操作元件、測試鍵盤或核對光學模型；未確認正式發布"
-    ],
-    "hindsight-release-chapter-visual-examples": [
-      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
-    ],
-    "kubai-999-012-message-bubble": [
-      "verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看"
-    ],
-    "webcam-glider-body-input-feedback": [
-      "互動驗證：未實際測試姿勢控制、延遲或替代輸入"
-    ],
-    "maitian-cross-platform-dashboard-calendar": [
-      "media: 原始高畫質影片下載不完整，改用官方 606×360 版本；裁圖小字辨識有限",
-      "verification: 未安裝麥田或發布助手，未驗證平台資料、轉化計算與實際發布行為"
-    ],
-    "chunui-component-demo-catalog": [
-      "device: 未安裝 Demo 或驗證真機及訂閱流程"
-    ],
-    "baoyu-design-imported-system-local-preview": [
-      "匯入互動：附圖未展示完整 Design System 匯入與選擇流程；未執行工具"
-    ],
-    "glisse-translucent-component-hierarchy": [
-      "runtime: 未安裝、測效能、對比或鍵盤"
-    ],
-    "fable-lime-ui-state-mosaic": [
-      "prompt: 原帖未提供生成方法或設計規格",
-      "runtime: 影片不能證明所有元件已實作可用"
-    ],
-    "matteo-fluid-expandable-message-bubbles": [
-      "interaction: 影片未明示點擊、長按或自動合併的觸發條件，未操作原型",
-      "implementation: 未確認產品、程式碼、動畫參數、訊息排序或減少動態支援；ios 僅指視覺語境，非已上線平台"
-    ],
-    "omnicad-geometry-replay-progress": [
-      "互動驗證：僅核對作者公開影片，未執行產品或驗證功能正確性"
-    ],
-    "ojo-agent-team-to-canvas-prototype": [
-      "runtime: 僅官方展示，未驗證團隊執行與畫布編輯",
-      "plugin: 未安裝新插件，未驗證外部Agent連結專案、資料讀寫與原型生成"
-    ],
-    "cindy-artifact-editor-surface-preview": [
-      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
-    ],
-    "one-click-post-source-destination-transfer": [
-      "互動驗證：僅核對公開原帖與單張圖片；未安裝插件、測試登入授權、內容轉換、發布或失敗恢復"
-    ],
-    "liquid-gooey-detached-control-motion": [
-      "產品上線狀態：僅核對公開元件示範，未執行元件或驗證正式產品"
-    ],
-    "amark-agent-editor-selection-context": [
-      "runtime: 未執行引用、改寫、同步或撤銷",
-      "claim: 作者附圖宣稱同步不打架，未驗證同步正確性"
-    ],
-    "magazine-responsive-layout-breakpoint-preview": [
-      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
-    ],
-    "editroom-agent-cursor-multitrack-context": [
-      "version-match: 當前官方公開提供證據不代表示範影片與現行版本相同",
-      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
-    ],
-    "html-in-canvas-live-paint-event-inspector": [
-      "runtime: 僅核對公開展示，未安裝、操作或測試實際功能"
+    "kubai-999-004-nested-continuous-corners": [
+      "compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試"
     ],
     "kubai-999-006-book-card": [
       "verification: 原帖全文已恢復；未操作翻頁、中斷、鍵盤、觸控或測效能，舊證據未記媒體ID故未確認與當前素材同ID"
     ],
-    "openbot-daily-brief-action-summary": [
-      "互動驗證：僅觀察官方示範，未測帳戶連線、待辦保存、批准權限、支付或失敗恢復"
+    "kubai-999-010-liquid-glass": [
+      "verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看"
     ],
-    "electronics-101-circuit-linked-explanations": [
-      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
+    "kubai-999-012-message-bubble": [
+      "verification: 已取得官方直接作者 Prompt 全文；未操作示範、測試鍵盤、可及性、瀏覽器相容性或效能；既有影片未重新觀看"
+    ],
+    "kubai-999-015-continuity": [
+      "Dec2 延伸文章：ZacharyZhang長文僅取得title／preview；官方article單次嘗試轉登入導引，未取得完整正文與文章內媒體"
+    ],
+    "kubai-999-017-waiting-states": [
+      "verification: 官方直接作者 Prompt 全文已復核；未操作等待策略、離線回退、鍵盤、讀屏或減少動態行為"
+    ],
+    "kubai-999-026-overlay-collision-avoidance": [
+      "verification: 僅核對官方原文、作者同串 Prompt 與影片抽樣；未操作示範或實測碰撞、鍵盤、焦點與輔助技術行為"
+    ],
+    "kubai-icon-asset-release": [
+      "assets: 未收錄工程檔、領取結果與使用授權"
+    ],
+    "kubai-icons-generation-workflow": [
+      "licensing-Dec4: 本次僅記作者公開說明；未比對授權文件版本或驗證Skill重發布邊界，不替代逐項授權核對",
+      "release: 雙色正式發布版本與 Skill 安裝／生成未驗證；本次引用帖及靜態截圖不能代替發布與執行驗收",
+      "frameworks: 2026-12-02 Svelte／Solid／SwiftUI 支援為作者公告，正式套件版本與安裝／執行未驗證"
+    ],
+    "kubai-layered-design-system": [
+      "images: 原帖為文字方法，沒有附帶介面圖片或影片",
+      "validation: 未附實際系統或前後效果，沒有可用性或維護成本的驗證"
     ],
     "kubai-magazine-design-notes": [
       "Dec4-library: 未操作新增集合搜尋、收藏、複製或安裝，也未審核集合內容、外部資源授權及鍵盤／讀屏行為",
@@ -11790,86 +12036,176 @@
       "export: Get all tips 要求登入，未驗證下載內容或 Agent 自動讀取",
       "mobile-fix: 11 月 23 日點按閃跳修正與 Safari 取色改善為作者公告；未重現前後或實機驗證"
     ],
-    "fuwang-chat-growing-response-scroll": [
-      "發布／互動：畫面側欄標示浮望，但原帖未交代正式產品或發布狀態；未操作 App，未核對手動捲動中斷跟隨、鍵盤與減少動態效果"
+    "kubai-scheduled-payment-accordion-continuity": [
+      "attribution: 原帖未標明原始介面設計者與產品，尚未確認",
+      "verification: 僅官方影片抽樣與文字核對；未操作付款，未量測曲線、時長或驗證提交結果"
     ],
-    "call-booking-progressive-slot-picker": [
-      "runtime: 概念動畫未驗證時區、占位衝突與寄信"
+    "kubai-slowed-ui-microfeedback": [
+      "attribution: 片尾署名 Kabarza，未核對原始發布頁與元件實作",
+      "behavior: 未操作元件，長按取消、失敗及鍵盤狀態未驗證"
     ],
-    "taste-skill-design-parameter-boundaries": [
-      "images: 原帖未附同頁參數比較或成品素材",
-      "parameters: 原帖未給出可直接重現的參數範圍"
+    "layout-before-helper-copy": [
+      "images: 原帖為文字指令，未附實際頁面的前後對照"
     ],
-    "figma-ui-output-summary-and-details": [
-      "figma: 未核對原檔圖層、可編輯性或轉換速度"
+    "levi-ui-optical-mechanical-specimen-gallery": [
+      "media: 5.0與4.0官方6秒影片原尺寸及720p版本均HTTP403；僅取得並檢視兩張官方影片封面，未觀察動效時序",
+      "runtime: 未執行示例或驗證WebGL2、取色準確率、效能、拖曳、選區及鍵盤操作；不代表Apple官方規範或正式產品"
     ],
-    "kubai-999-015-continuity": [
-      "Dec2 延伸文章：ZacharyZhang長文僅取得title／preview；官方article單次嘗試轉登入導引，未取得完整正文與文章內媒體"
+    "liquid-gooey-detached-control-motion": [
+      "產品上線狀態：僅核對公開元件示範，未執行元件或驗證正式產品"
     ],
     "live-activity-stable-micro-status": [
       "互動／上線：僅核對作者公開動態展示，未確認實際 App、系統 Live Activity 實作、點擊或背景更新行為"
     ],
-    "codex-inline-browser-task-preview": [
-      "互動驗證：單張公開截圖，未測試內嵌瀏覽器"
-    ],
-    "baocut-agent-entry-and-project-context": [
-      "implementation: 原帖為原型，CLI 與 API 整合未驗證"
-    ],
-    "editable-artifact-review-contract": [
-      "images: 原帖未附介面圖片；只能核實文字中的欄位與評註構想"
-    ],
-    "raycast-command-primary-secondary": [
-      "motion: 影片是帶講解的剪輯，三張關鍵影格不是同一次完整操作"
-    ],
-    "kubai-999-004-nested-continuous-corners": [
-      "compatibility: 11 月 23 日瀏覽器支援公告僅為作者當時說法；未查核官方支援文件或實機測試"
-    ],
-    "baocut-icon-variant-size-review": [
-      "export: 未驗證輸出檔格式與系統實際顯示"
-    ],
-    "morphicons-icon-transition-playground": [
-      "package: 未核對套件體積、演算法與無依賴聲明"
-    ],
-    "siri-contextual-card-editing": [
-      "release: 無官方產品版本證據，保守視為示範",
-      "interaction: 關鍵影格無法核實全局手勢與直接編輯的完整步驟"
-    ],
-    "stringers-style-gallery-specimen-copy": [
-      "interaction: 未安裝 Skill、操作多選或驗證複製與換膚；公開入口本次 TLS 連線失敗，發布證據來自作者原帖與直接入口回覆"
-    ],
-    "design-skill-guide-category-progress-cards": [
-      "release: 原帖展示作者製作的技能介紹影片，未提供此教學介面的可操作發布證據",
-      "interaction: 未驗證卡片切換、分類導覽或鍵盤操作；不是 Google 產品操作驗收"
-    ],
-    "juice-prompt-starters-loading": [
-      "verification: 已核對公開研究預覽入口及作者試用成果影片；未操作類型按鈕、驗證生成重現性、響應式、SEO、錯誤與取消；生成頁隱私及權限文案未驗證"
+    "llm-wiki-file-skill-chat-context": [
+      "行為驗證：未執行 @檔案、/skill 或寫檔；僅檢視發布示範"
     ],
     "loopx-global-attention-goal-task-context": [
       "interaction: 未安裝或操作產品，未驗證任務轉移、批准、通知送達與執行恢復",
       "version: 官方現行指南圖未標示拍攝版本，不推定與收藏帖當時介面完全相同"
     ],
-    "kubai-999-017-waiting-states": [
-      "verification: 官方直接作者 Prompt 全文已復核；未操作等待策略、離線回退、鍵盤、讀屏或減少動態行為"
+    "lumimax-cross-document-citation-comparison": [
+      "runtime: 未測引用點開、原文定位、上傳、衝突檢測或知識庫正確性",
+      "scope: 僅核對續帖影片四張取樣；其餘功能宣稱非驗收"
     ],
-    "codepilot-promo-depth-focus": [
-      "motion: 僅實看36秒影片的四張時間取樣，未核對逐幀銜接或無縫循環",
-      "interaction: 宣傳合成畫面不證明批准、建置或檔案修改真的執行"
+    "lumina-creature-anatomy-cross-section": [
+      "accuracy: 生成的幻想生物未經解剖或教材精度核驗"
+    ],
+    "magazine-responsive-layout-breakpoint-preview": [
+      "互動驗證：僅核對官方公開原文及影片取樣，未操作產品或執行程式"
+    ],
+    "mail-original-translation-switch": [
+      "release: 作者當時表示此小動效尚未發布；產品名稱未確認，未測實際翻譯、錯誤或設定保存",
+      "mapping: 問答頁提供原作者影片與直接答覆，但未回傳Kubai問題至影片的直接reply_to欄位"
+    ],
+    "maitian-cross-platform-dashboard-calendar": [
+      "media: 原始高畫質影片下載不完整，改用官方 606×360 版本；裁圖小字辨識有限",
+      "verification: 未安裝麥田或發布助手，未驗證平台資料、轉化計算與實際發布行為"
+    ],
+    "matteo-fluid-expandable-message-bubbles": [
+      "interaction: 影片未明示點擊、長按或自動合併的觸發條件，未操作原型",
+      "implementation: 未確認產品、程式碼、動畫參數、訊息排序或減少動態支援；ios 僅指視覺語境，非已上線平台"
+    ],
+    "mika-learning-feedback-memory-controls": [
+      "media: 同帖兩張靜態宣傳圖回應403，未保留；六段影片已各檢視四張取樣",
+      "runtime: 未驗證實機操作、記憶權限與資料刪除"
+    ],
+    "mobile-agent-testers-device-language-comparison": [
+      "verification: 未執行測試工具，未逐項重現作者所報問題"
+    ],
+    "mono-charts-contextual-chart-gallery": [
+      "runtime: 未測元件互動、CLI 安裝與真實資料映射"
+    ],
+    "morphicons-icon-transition-playground": [
+      "package: 未核對套件體積、演算法與無依賴聲明"
+    ],
+    "motion-taxonomy-labeled-examples": [
+      "parameters: 原帖未提供逐項曲線、時長與互動程式"
+    ],
+    "muse-charm-touch-conversation-entry": [
+      "images: 已下載並檢視原帖影片四張影格，但均為舞台演說或大會標誌，未顯示本文硬體操作，故不作介面證據",
+      "verification: 硬體發布資訊未以 Meta 官方消息獨立核實"
+    ],
+    "oil-motion-feedback-continuous-cart": [
+      "runtime: 未操作官網、驗證提交、鍵盤或降低動效",
+      "motion: 影片取樣未量測時長、曲線或中斷行為"
+    ],
+    "ojo-agent-team-to-canvas-prototype": [
+      "runtime: 僅官方展示，未驗證團隊執行與畫布編輯",
+      "plugin: 未安裝新插件，未驗證外部Agent連結專案、資料讀寫與原型生成"
+    ],
+    "omnicad-geometry-replay-progress": [
+      "互動驗證：僅核對作者公開影片，未執行產品或驗證功能正確性"
+    ],
+    "one-click-post-source-destination-transfer": [
+      "互動驗證：僅核對公開原帖與單張圖片；未安裝插件、測試登入授權、內容轉換、發布或失敗恢復"
+    ],
+    "openbot-daily-brief-action-summary": [
+      "互動驗證：僅觀察官方示範，未測帳戶連線、待辦保存、批准權限、支付或失敗恢復"
+    ],
+    "opengame-template-gallery-persistent-composer": [
+      "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
+    ],
+    "openmotion-template-preview-studio": [
+      "互動驗證：僅觀察作者發布影片，未執行模板重建、時間軸編輯或匯出；不採信宣傳中的還原率"
     ],
     "paper-task-shaped-epaper-pages": [
       "interaction: 未操作實體裝置、語音生成或MCP連線；僅宣傳影片四張取樣與官網",
       "availability: 官網提供購買與未來出貨文案，未驗證實際出貨或硬體刷新表現"
     ],
-    "game-anything-sorting-cost-feedback": [
-      "interaction: 僅官方README GIF四張影格取樣，未實際遊玩、驗算比較次數或驗證學習成效",
-      "version: 現行main素材與收藏帖截圖可能不同版本；不將GIF當成同一回合的完整錄影"
+    "pi-generative-ui-progressive-widget-render": [
+      "runtime: 僅核對作者文章與動圖，未執行擴充"
     ],
-    "extract-taste-evidence-specimen-canvas": [
-      "interaction: 僅作者14.805秒示範四張取樣，未執行skill或驗證畫布元件互動",
-      "motion: 畫布標註幀率與剪接節奏不等於本次量測，未逐幀驗證還原精度"
+    "portfolio-monochrome-product-proof-layout": [
+      "交付驗證：僅為生成案例圖，未開啟或操作作品集"
     ],
-    "freecad-agent-model-preview": [
-      "runtime: 僅核對轉述原帖及兩張附圖，未執行FreeCAD或MCP，不能確認指令到模型的因果、正確性及失敗恢復",
-      "provenance: 圖片內為freecad-mcp README示例；未核對原始示例版本與拍攝平台，小尺寸文字不可可靠辨識"
+    "portfolio-preview-project-grid": [
+      "comparison: 未與原網站逐項對照或實測導覽"
+    ],
+    "prism-color-picker-variants": [
+      "互動驗證：僅核對三段公開示範，未操作元件、測試鍵盤或核對光學模型；未確認正式發布"
+    ],
+    "ramka-lightbox-image-context": [
+      "互動驗證：未安裝元件、測試虛擬列表規模、焦點回復、鍵盤、縮放或減少動態"
+    ],
+    "raycast-command-primary-secondary": [
+      "motion: 影片是帶講解的剪輯，三張關鍵影格不是同一次完整操作"
+    ],
+    "reference-ui-structure-asset-calibration": [
+      "execution: 未執行原帖的還原工作流或量測差異"
+    ],
+    "rikyu-logo-construction-result-preview": [
+      "互動驗證：僅檢視公開示範影片，未操作產品或驗證生成／匯出結果"
+    ],
+    "shadcn-workflow-and-fleet-layouts": [
+      "implementation: 未核對元件來源、真實資料與互動行為"
+    ],
+    "share-days-card-template-preview": [
+      "images: 已遮除示範中人物名稱與頭像，局部視覺細節不保留"
+    ],
+    "siri-contextual-card-editing": [
+      "release: 無官方產品版本證據，保守視為示範",
+      "interaction: 關鍵影格無法核實全局手勢與直接編輯的完整步驟"
+    ],
+    "soft-skeuo-single-metaphor-icons": [
+      "交付驗證：未取得技能輸出檔案或驗證小尺寸效果"
+    ],
+    "soft-skeuomorphic-airplane-window-icon": [
+      "prompt: 原帖未提供可重現的完整提示詞"
+    ],
+    "stringers-style-gallery-specimen-copy": [
+      "interaction: 未安裝 Skill、操作多選或驗證複製與換膚；公開入口本次 TLS 連線失敗，發布證據來自作者原帖與直接入口回覆"
+    ],
+    "swiftui-today-layout-comparison": [
+      "product: 原文未交代影片中任務 App 的產品身分"
+    ],
+    "taste-skill-design-parameter-boundaries": [
+      "images: 原帖未附同頁參數比較或成品素材",
+      "parameters: 原帖未給出可直接重現的參數範圍"
+    ],
+    "tldraw-storyboard-math-explanation": [
+      "runtime: 未驗證腳本操控、離線行為或影片輸出"
+    ],
+    "transitions-dev-state-preserving-components": [
+      "runtime: 未實測鍵盤、減少動態效果與複製出的程式碼"
+    ],
+    "url-audit-hero-input-output-preview": [
+      "產品識別：貼文所述 design.md 服務與附圖的品牌分析文案不一致，待核對"
+    ],
+    "vibe-coding-dictionary-state-motion-examples": [
+      "行為驗證：來源為圖解教程，未執行示例或測量性能；卡片選存六張相關圖，不是全文十八張圖的副本"
+    ],
+    "visual-style-inspector-prompt-handoff": [
+      "runtime: 未驗證生成描述與實際修改是否一致"
+    ],
+    "voicekey-summary-history-detail-layout": [
+      "比較驗證：僅比較作者公開截圖，未執行新舊版本"
+    ],
+    "webcam-glider-body-input-feedback": [
+      "互動驗證：未實際測試姿勢控制、延遲或替代輸入"
+    ],
+    "x-contextual-rocket-like": [
+      "images: 原帖未附素材，無法核對火箭動畫的觸發與結束影格"
     ]
   },
   "next_run": [
@@ -11878,45 +12214,19 @@
     "共用K來源或同產品流程先交主線；本次未改Kledger與patterns。"
   ],
   "pending_retry_summary": {
-    "date": "2026-12-09",
+    "date": "2026-12-12",
     "retried_ids": [
-      "2067039941960327204",
-      "2088093704376762378",
-      "2103327328420217240",
       "2055980925452968351",
-      "2088566304777048130",
-      "2088566363107242092",
-      "2089329138406760639",
-      "2115667965328977920",
-      "2117442507306901741",
-      "2124087160907403401",
-      "2088831092379775198",
-      "2127945353873768523",
-      "2128196006265164000",
-      "2128430039532552672",
-      "2128338687045857426",
-      "2128563226766115002",
-      "2128026328871952420",
-      "2128425258000454011",
-      "2128546860163879229",
-      "2128688426455343424",
-      "2128871993495994442",
-      "2128542537535365125",
       "2129450720747466978"
     ],
-    "direct_post_attempts": 22,
-    "reused_current_k015_failure": 1,
+    "direct_post_attempts": 2,
     "retry_rounds_per_id": 1,
-    "resolved": 5,
-    "remaining_pending": 18,
+    "resolved": 1,
+    "remaining_pending": 17,
     "resolved_ids": {
-      "2128430039532552672": "collected_or_merged",
-      "2128338687045857426": "not_selected",
-      "2128688426455343424": "not_selected",
-      "2128871993495994442": "not_selected",
-      "2128542537535365125": "not_selected"
+      "2129450720747466978": "collected_or_merged"
     },
-    "basis": "依使用者要求全23則有界核對；22原帖各一次，K015沿用今日官方失敗。針對缺漏補官方syndication／直接article及每項small媒體各一次，未重試同一URL。6張照片及5段影片的15張取樣實看；Rex/工程輸出據實看不收錄。"
+    "basis": "診斷舊extractor覆蓋rich版本後，各一次lossless精確作者/status重查兩則promising文章；Vane恢復全文及媒體，MinLi仍預覽；其餘16則不重試。"
   },
   "incremental_screening": [
     {
@@ -12558,6 +12868,26 @@
       "upstream_additions": "UNKNOWN",
       "upstream_turn_id": "01a263e8-b588-7071-acb3-f3478d09b104",
       "basis": "132份唯讀SHA核對，僅今日中斷紀錄新增；131舊檔未變、無刪除，1043個canonical ID未變。全cases與K帳唯讀掃描，新增候選為空。18則歷史缺漏沒有已知條件變化，不盲試刪帖／停權、相同文章登入或截斷障礙。SSR helper已讀，未重用或發送請求。"
+    },
+    {
+      "date": "2026-12-12",
+      "checked_at_utc": "2026-12-12T16:58:31.091976+00:00",
+      "archive_files_hashed": 133,
+      "new_files": [
+        "X-2026-12-12.md"
+      ],
+      "changed_files": [],
+      "deleted_files": [],
+      "new_status_ids": [],
+      "posts_screened": 0,
+      "design_candidates": 0,
+      "cards_created": 1,
+      "cards_merged": 0,
+      "historical_pending_retried": 2,
+      "historical_pending_remaining": 17,
+      "upstream_additions": "UNKNOWN",
+      "upstream_turn_id": "01a2690c-733c-7da1-a873-1182a355682f",
+      "basis": "132舊檔SHA未變；新增僅中斷紀錄，1043 canonical ID不變。全cases/K唯讀去重；兩則歷史有界lossless重查，恢復Vane全文並新增1卡，MinLi維持pending。"
     }
   ]
 }

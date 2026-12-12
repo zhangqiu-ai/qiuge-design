@@ -1,0 +1,230 @@
+{
+  "checked_at_utc": "2026-12-12T16:58:31.091976+00:00",
+  "status_id": "2129450720747466978",
+  "article_id": "2128894890968846336",
+  "author": "VaneAILab",
+  "source_aliases": [
+    "https://x.com/VaneAILab/status/2129450720747466978",
+    "https://x.com/i/article/2128894890968846336"
+  ],
+  "published_at": "2026-12-06T05:39:49+00:00",
+  "saved_via_raw": [
+    {
+      "archive_file": "X-2026-12-07.md",
+      "value": "点赞、收藏"
+    }
+  ],
+  "primary_response": {
+    "url": "https://x.com/VaneAILab/status/2129450720747466978",
+    "status_id": "2129450720747466978",
+    "article_id": "2128894890968846336",
+    "author": "VaneAILab",
+    "attempts": 1,
+    "retry_reason": "Previous extractor overwrote same-ID Tweet versions; raw HTML not retained. One diagnosed retry with lossless recursive extraction.",
+    "checked_at_utc": "2026-12-12T16:56:47.521297+00:00",
+    "http_status": 200,
+    "final_url": "https://x.com/VaneAILab/status/2129450720747466978",
+    "bytes": 308640,
+    "sha256": "cf3bd53d70764f344368580d4960d237cea5a500a4d40f2c5fa3ea63a303d28a",
+    "script_count": 21,
+    "all_article_candidates": 4,
+    "matching_article_candidates": 4,
+    "matching_tweet_versions": 3,
+    "matching_tweet_paths": [
+      "script/6/literal/72/decoded/data/tweet_result_by_rest_id/result",
+      "script/14/literal/1/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result",
+      "script/14/literal/1/decoded/data/tweet_result_by_rest_id/result"
+    ],
+    "article_versions": [
+      {
+        "path": "script/6/literal/72/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+        "keys": [
+          "__isArticleResult",
+          "__typename",
+          "cover_media_results",
+          "id",
+          "media_entities_results",
+          "preview_text",
+          "rest_id",
+          "title"
+        ],
+        "content_state_blocks": 0,
+        "plain_text_chars": 0
+      },
+      {
+        "path": "script/6/literal/76/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+        "keys": [
+          "__typename",
+          "content_state",
+          "cover_media_results",
+          "id",
+          "media_entities",
+          "metadata",
+          "plain_text",
+          "preview_text",
+          "title"
+        ],
+        "content_state_blocks": 90,
+        "plain_text_chars": 2665
+      },
+      {
+        "path": "script/14/literal/1/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+        "keys": [
+          "__isArticleResult",
+          "__typename",
+          "cover_media_results",
+          "id",
+          "media_entities_results",
+          "preview_text",
+          "rest_id",
+          "title"
+        ],
+        "content_state_blocks": 0,
+        "plain_text_chars": 0
+      },
+      {
+        "path": "script/14/literal/1/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+        "keys": [
+          "__typename",
+          "cover_media_results",
+          "id",
+          "preview_text",
+          "title"
+        ],
+        "content_state_blocks": 0,
+        "plain_text_chars": 0
+      }
+    ],
+    "walked_nodes": 2691,
+    "selected_path": "script/6/literal/76/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+    "selected_counts": {
+      "content_state_blocks": 90,
+      "plain_text_chars": 2665
+    },
+    "title": "怎么让 Gemini 4 Neon 做出设计师级别的 UI 动效",
+    "full_article_recovered": true,
+    "sanitized_article_path": "/tmp/dec12-saved-evidence/2129450720747466978-richest-article.json",
+    "raw_html_retained": false
+  },
+  "media_requests": [
+    {
+      "media_id": "2128919695718072320",
+      "url": "https://video.twimg.com/amplify_video/2128919695718072320/vid/avc1/476x360/k7ry2ykSMwToL7gf.mp4?tag=29",
+      "checked_at_utc": "2026-12-12T16:57:10.031443+00:00",
+      "attempts": 1,
+      "http_status": 200,
+      "sha256": "e76e31f8a7553cb805d468ce1bf2120ac596fe35b87131879c429bfe8cd3afd0",
+      "bytes": 68918,
+      "path": "/tmp/dec12-saved-evidence/2128919695718072320.mp4"
+    },
+    {
+      "media_id": "2128920473862037504",
+      "url": "https://video.twimg.com/amplify_video/2128920473862037504/vid/avc1/476x360/bp-qp3qvspRJ0FQl.mp4?tag=29",
+      "checked_at_utc": "2026-12-12T16:57:10.031979+00:00",
+      "attempts": 1,
+      "http_status": 200,
+      "sha256": "7cc1512940e32faeefe31ac2e19840a923f9be245c7be50bd7f8cd0f0fbbde36",
+      "bytes": 84589,
+      "path": "/tmp/dec12-saved-evidence/2128920473862037504.mp4"
+    },
+    {
+      "media_id": "2128894836539301888",
+      "url": "https://pbs.twimg.com/media/HYtakxAWoAAevYQ.jpg",
+      "checked_at_utc": "2026-12-12T16:57:10.032149+00:00",
+      "attempts": 1,
+      "http_status": 200,
+      "sha256": "17ebde227d1106b0d6be9f9f586d0814ff1ea7761931010d2febf48d556a1734",
+      "bytes": 63747,
+      "path": "/tmp/dec12-saved-evidence/2128894836539301888.jpg"
+    },
+    {
+      "media_id": "2128894833154560000",
+      "url": "https://pbs.twimg.com/media/HYtakkZXkAAjqod.jpg",
+      "checked_at_utc": "2026-12-12T16:57:10.032344+00:00",
+      "attempts": 1,
+      "http_status": 200,
+      "sha256": "d779cc3ab3431af936144e60d00be61e34c6d9f9faf3f983ee38aa267aa50b9c",
+      "bytes": 84725,
+      "path": "/tmp/dec12-saved-evidence/2128894833154560000.jpg"
+    },
+    {
+      "media_id": "2128894830201729024",
+      "url": "https://pbs.twimg.com/media/HYtakZZW8AAcJDu.jpg",
+      "checked_at_utc": "2026-12-12T16:57:10.032474+00:00",
+      "attempts": 1,
+      "http_status": 200,
+      "sha256": "5cbb9fe39d3a0dde7b36c15f162117992783daa44d4cba05a49be1ce4378d374",
+      "bytes": 100807,
+      "path": "/tmp/dec12-saved-evidence/2128894830201729024.jpg"
+    },
+    {
+      "media_id": "2128894835499159552",
+      "url": "https://pbs.twimg.com/media/HYtaktIXUAAkYg4.jpg",
+      "checked_at_utc": "2026-12-12T16:57:10.032612+00:00",
+      "attempts": 1,
+      "http_status": 200,
+      "sha256": "7d9b61d40724299bf26334c908521cf0ba7f7df2bbc170a130b5ccc995b4ac88",
+      "bytes": 19654,
+      "path": "/tmp/dec12-saved-evidence/2128894835499159552.jpg"
+    }
+  ],
+  "inspection": {
+    "images": 4,
+    "video_samples_each": [
+      0,
+      1.8,
+      3.6,
+      5.4,
+      6.84
+    ],
+    "video_duration_seconds": [
+      7.2,
+      7.2
+    ],
+    "input_trigger_observed": false,
+    "raw_video_retained": false,
+    "full_prompts_retained": false
+  },
+  "assets": [
+    {
+      "path": "01-library.jpg",
+      "sha256": "d779cc3ab3431af936144e60d00be61e34c6d9f9faf3f983ee38aa267aa50b9c",
+      "source_asset": "2128894833154560000.jpg"
+    },
+    {
+      "path": "02-workbench.jpg",
+      "sha256": "17ebde227d1106b0d6be9f9f586d0814ff1ea7761931010d2febf48d556a1734",
+      "source_asset": "2128894836539301888.jpg"
+    },
+    {
+      "path": "03-dock-center.png",
+      "sha256": "5ec6a8f0eed38b67229418ed007025703207d601ccdfc483be6ff6a92319030b",
+      "source_asset": "2128919695718072320-0.png"
+    },
+    {
+      "path": "04-dock-right.png",
+      "sha256": "6b2b624d684cf37267b0d719166c7a693372b40192280e42fed196f60752a33e",
+      "source_asset": "2128919695718072320-1.png"
+    },
+    {
+      "path": "05-dock-left.png",
+      "sha256": "baed951207b5ec0a48f54426b231c71dd7d85606152c6d9baf8f73b9af53fdf2",
+      "source_asset": "2128919695718072320-3.png"
+    },
+    {
+      "path": "06-ruler-80.png",
+      "sha256": "6fd3d83c52528ccb4cb3191bfad77c472457b9701786cd2e4e018f0523235cd5",
+      "source_asset": "2128920473862037504-0.png"
+    },
+    {
+      "path": "07-ruler-29.png",
+      "sha256": "bd61185b62b1eccfb0bff3cf320f8a1f8f7545436c268b87f994c2bfcf188820",
+      "source_asset": "2128920473862037504-1.png"
+    },
+    {
+      "path": "08-ruler-81.png",
+      "sha256": "a636fe69a73d7711497d0af009dbbb872a607b57497f6272b3382dc7f94ba76c",
+      "source_asset": "2128920473862037504-3.png"
+    }
+  ]
+}

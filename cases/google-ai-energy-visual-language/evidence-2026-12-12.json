@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-12",
+  "checked_at_utc": "2026-12-12T16:59:17.609853+00:00",
+  "source_records": [
+    {
+      "source": "https://x.com/Kubai087/status/2131788766197227548",
+      "author": "Kubai087",
+      "published_at": "2026-12-12T16:30:23+00:00",
+      "decision": "supplemented",
+      "cards": [
+        "google-ai-energy-visual-language"
+      ],
+      "canonical_id": "2131784577433874499",
+      "relationship": "quotes",
+      "quoted_status_id": "2131784577433874499",
+      "text_chars": 16,
+      "text_sha256": "bf5e2491d62135d10f555321775a43c1f9db7853a5759683176b659db839dfe3",
+      "note_id": null,
+      "media_ids": [],
+      "reason": "同一產品同一流程補充原卡；引用帖為發現來源，官方帖為設計證據。"
+    },
+    {
+      "source": "https://x.com/GoogleDesign/status/2131784577433874499",
+      "author": "GoogleDesign",
+      "published_at": "2026-12-12T16:13:44+00:00",
+      "decision": "supplemented",
+      "cards": [
+        "google-ai-energy-visual-language"
+      ],
+      "canonical_id": "2131784577433874499",
+      "relationship": "primary",
+      "quoted_status_id": null,
+      "text_chars": 366,
+      "text_sha256": "e175d047929d10cb7e1b786b2d67b1fcd6231d68ff8e5ba0f70df6a8a41fee12",
+      "note_id": "Tm90ZVR3ZWV0OjIxMzE3ODQ1NzczMzMzMDEyNDg=",
+      "media_ids": [
+        "2131784545179758592"
+      ],
+      "reason": "同一產品同一流程補充原卡；引用帖為發現來源，官方帖為設計證據。"
+    }
+  ],
+  "canonical_relationships": [
+    {
+      "from_id": "2131788766197227548",
+      "relation": "quotes",
+      "to_id": "2131784577433874499"
+    },
+    {
+      "from_id": "2131784577433874499",
+      "relation": "links_to",
+      "to_url": "https://design.google/library/google-ai-era-visual-identity"
+    },
+    {
+      "from_id": "2130086786558992666",
+      "relation": "same_article_not_same_media",
+      "to_id": "2131784577433874499"
+    }
+  ],
+  "source_verification": {
+    "method": "user-provided exact X SSR cache; full official NoteTweet and media metadata read; direct web open failed; official article and media fetched successfully",
+    "cache": [
+      {
+        "name": "google-quote.json",
+        "bytes": 9496,
+        "sha256": "106197c5e0d1698b3987042d15f5ec968156797f7816d5795a634a5149be57d2"
+      },
+      {
+        "name": "google-quote.html",
+        "bytes": 124758,
+        "sha256": "351936c7968838becc44d3e59e223ccb3d5480e8c4e313ff4d7a6baf5856b6aa"
+      }
+    ],
+    "article": {
+      "url": "https://design.google/library/google-ai-era-visual-identity",
+      "http_status": 200,
+      "bytes": 109182,
+      "sha256": "2f4dca7073a7596605cbe586d505fedffe40ab35fbd75dc01abdfa2fa3cd15f6",
+      "read_full_text": true,
+      "published_at": null,
+      "shortlink_final_url": "https://design.google/library/google-ai-era-visual-identity"
+    }
+  },
+  "media_source": {
+    "id": "2131784545179758592",
+    "type": "animated_gif",
+    "url": "https://video.twimg.com/tweet_video/HZWev8kbcAAF7Hr.mp4",
+    "http_status": 200,
+    "bytes": 129371,
+    "sha256": "e45ed639aad2e596d73db3464bc184aab17c4baff7126862669133d01a8b683e",
+    "width": 960,
+    "height": 540,
+    "metadata_duration_seconds": 9.52,
+    "metadata_total_frames": 476,
+    "photo_count": 0,
+    "video_count": 1
+  },
+  "inspection": {
+    "method": "ffmpeg timestamp samples inspected individually",
+    "sample_count": 6,
+    "continuous_playback": false,
+    "coverage": "partial; six frames only, not full animation",
+    "runtime": "NOT_RUN",
+    "prior_stills_compared": 3
+  },
+  "media": [
+    {
+      "path": "04-2026-12-12-icons-01.png",
+      "sample_time_seconds": 0,
+      "sha256": "65fd046a1ee098037e3617cef40f390c114b3b5414fe4415350c28bb7d0ab404",
+      "bytes": 104311,
+      "viewed": true
+    },
+    {
+      "path": "05-2026-12-12-icons-02.png",
+      "sample_time_seconds": 1.9,
+      "sha256": "56ff6b467658b8c5ca5fdcb7ed69abe4d0458ce136932e0198021256a116b212",
+      "bytes": 156760,
+      "viewed": true
+    },
+    {
+      "path": "06-2026-12-12-icons-03.png",
+      "sample_time_seconds": 3.8,
+      "sha256": "0e6247fe633ea3e2449a1ab5650edac77d2df55b10c24e60223483e326879540",
+      "bytes": 144633,
+      "viewed": true
+    },
+    {
+      "path": "07-2026-12-12-icons-04.png",
+      "sample_time_seconds": 5.7,
+      "sha256": "3ae099969255077cf0ece7009c2dbed4d88dc7a7964302b4b2a96a796f2cfb55",
+      "bytes": 140667,
+      "viewed": true
+    },
+    {
+      "path": "08-2026-12-12-icons-05.png",
+      "sample_time_seconds": 7.6,
+      "sha256": "174f76c39c8552e7238bba052e96f6129de3c0d2c45b8e637b285b33c75284cc",
+      "bytes": 155945,
+      "viewed": true
+    },
+    {
+      "path": "09-2026-12-12-icons-06.png",
+      "sample_time_seconds": 9.4,
+      "sha256": "f2ad6e151cd344f240a51aa55e523f13f55764025918b6fbba4ecbc707f22cc7",
+      "bytes": 127916,
+      "viewed": true
+    }
+  ],
+  "comparison": {
+    "worthwhile": true,
+    "added": "五分區構圖、十五枚圖示總覽、Docs具象輪廓與Keep清晰／柔化狀態；不是新產品互動流程。",
+    "already_covered": "主色辨識、Keep暖粉色交界及第三色原則已在舊卡；不重複當新發現。",
+    "old_media_id": "2130086669948989440",
+    "new_media_id": "2131784545179758592",
+    "same_media_id": false,
+    "old_duration_seconds": 50.016,
+    "old_duration_basis": "user supplied prior record",
+    "old_motion_gap_resolved": false
+  },
+  "new_gaps": [
+    "motion: 12/12動畫僅檢視六個取樣影格，未連續播放；觸發、插值、循環接縫及精確節奏未驗證"
+  ],
+  "raw_video_retained": false,
+  "full_prompt_retained": false
+}

@@ -1,0 +1,53 @@
+{
+  "checked_at_utc": "2026-12-12T16:59:08.375510+00:00",
+  "canonical_status_id": "2131732098302234785",
+  "source": "https://x.com/Kubai087/status/2131732098302234785",
+  "published_at": "2026-12-12T12:45:12+00:00",
+  "author_reply_id": "2131732243672707122",
+  "author_reply_url": "https://x.com/Kubai087/status/2131732243672707122",
+  "portfolio_url": "https://dribbble.com/Kubai087",
+  "scope": "Author reply supplies portfolio link; webpage not independently inspected. Collection is not the prior gift list.",
+  "media_id": "2131731117917233152",
+  "media_url": "https://video.twimg.com/amplify_video/2131731117917233152/vid/avc1/960x720/QusCndCddAu1kyjF.mp4?tag=29",
+  "duration_ms": 25500,
+  "source_video_sha256": "ba2169eb4d0735118e42ad1ffdbec7730c790ac39613829c7ee0963cb415f2e5",
+  "sampling": "six frames at 0,5,10,15,20,25 seconds all inspected; five retained. Discrete sampling, not full transitions or interactive behavior verification",
+  "retained_images": [
+    {
+      "file": "04-bold-symbol.png",
+      "sha256": "6e220caba40c44e7dc5c827afe882dc2ec6894c9bbe130fb58ffdd3a662802bc",
+      "sample_time_seconds": 0,
+      "crop": "none; frame contains authored icon artwork only"
+    },
+    {
+      "file": "05-translucent-layers.png",
+      "sha256": "f4706aeb49b294f9f7596242d9d86a77794b7d59d622ff589c62687587ba819e",
+      "sample_time_seconds": 5,
+      "crop": "none; frame contains authored icon artwork only"
+    },
+    {
+      "file": "06-character.png",
+      "sha256": "df0f643cdaf0e987735a430e28917dc6e62ceae79419040f5cee7090af8f8f54",
+      "sample_time_seconds": 10,
+      "crop": "none; frame contains authored icon artwork only"
+    },
+    {
+      "file": "07-lion-face.png",
+      "sha256": "3068ecc5354cb53322df1099d64ba67ffd47ebb084da9297bc7dd2fd1ef128d3",
+      "sample_time_seconds": 15,
+      "crop": "none; frame contains authored icon artwork only"
+    },
+    {
+      "file": "08-device-metaphor.png",
+      "sha256": "f4597f119f5ac3d66304f2c3ea2618e7dd84ab2560352b315cc9b2b6960f1584",
+      "sample_time_seconds": 20,
+      "crop": "none; frame contains authored icon artwork only"
+    }
+  ],
+  "unretained_sample": "25s payment-wallet artwork not retained; no claim from unretained image",
+  "verification_boundaries": [
+    "Exact work count, biggest archive claim and editing process not verified",
+    "No project file delivery, commercial licensing or app install verified",
+    "Player artwork is a visual metaphor, not proof of controls/audio behavior"
+  ]
+}

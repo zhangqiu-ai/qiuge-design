@@ -1,13 +1,13 @@
 ---
 title: 編輯時保留結果：讓參數、來源與預覽可以就地對照
 tags: [content-editing, forms, visual]
-cards: 5
-date: 2026-12-09
+cards: 6
+date: 2026-12-12
 ---
 
 ## 問題
 
-調整濾鏡、色彩或曲面貼花時，如果控制面板遮住作品，使用者就得記住前一個狀態，再猜數值改變了什麼。這五張卡把主要結果與控制同時留在畫面中，但控制的形式隨任務改變。
+調整濾鏡、色彩或曲面貼花時，如果控制面板遮住作品，使用者就得記住前一個狀態，再猜數值改變了什麼。這六張卡把主要結果與控制同時留在畫面中，但控制的形式隨任務改變。
 
 ## 共通做法
 
@@ -16,6 +16,8 @@ date: 2026-12-09
 3. **保留同一參照，辨認變的是哪一部分。** ASCII Dither比較同一山景；Quick Hues保留同一花形輪廓並改色；Simple 3D右側保留來源曲線和文字。推論：固定來源有助於把變化歸因到參數，但沒有控制變量的成效測試（[ASCII](../cases/ascii-dither-figma-plugin/case.md)、[Quick Hues](../cases/quick-hues-color-editing/case.md)、[Simple 3D](../cases/simple3d-extrusion-decals/case.md)）。
 
 [Lody GenUI](../cases/lody-genui-session-actions/case.md)把花朵圖、Preset、圖層開關與滑桿放在同一對話卡；另一個Launcher用明確按鈕送出新請求。可借鑑本地調整與再次生成的界線，但影片取樣不證明狀態持久性或完整事件因果。
+
+[dinggao工作台](../cases/dinggao-component-preview-reuse-workbench/case.md)將大預覽與速度、裝置畫框及四種複用選項並排；複製按鈕寫明Prompt與Source。這是預覽與交付選擇的變體，不表示速度控制能改作品內容，也未驗證複製結果（product，僅官方素材與取樣）。
 
 ## 變體
 
@@ -30,7 +32,7 @@ date: 2026-12-09
 - **畫面可見，不等於輸出可用。** ASCII Dither未安裝、未驗證匯入／匯出；Quick Hues未測色彩精度與復原；Simple 3D只見Developer VM，未核對公開提供及矢量圖層輸出。這些數值／按鈕都不能作執行驗收，見[濾鏡](../cases/ascii-dither-figma-plugin/case.md)；另見[色彩](../cases/quick-hues-color-editing/case.md)與[曲面](../cases/simple3d-extrusion-decals/case.md)各自缺漏。
 - **靜態對照不等於操作前後。** ASCII與Dither兩張截圖有不同設定，未看到一次切換如何保留參數；不將它們寫成已驗證的模式狀態保存（[ASCII Dither](../cases/ascii-dither-figma-plugin/case.md)）。
 - **選取高亮不等於材質。** 曲面上的藍色／黃色高亮會隨編輯狀態改變，不能照搬成最終輸出顏色（[Simple 3D](../cases/simple3d-extrusion-decals/case.md)）。
-- **證據限制。** ASCII Dither、Quick Hues及Lody為product但未實測；Simple 3D與Forma為concept。全部只支持公開畫面與取樣觀察，沒有證明低延遲、可及性或學習效率。
+- **證據限制。** ASCII Dither、Quick Hues、Lody及dinggao為product但未實測；Simple 3D與Forma為concept。全部只支持公開畫面與取樣觀察，沒有證明低延遲、可及性或學習效率。
 
 - **部位名與模型對照也需要驗證。** [Forma](../cases/forma-semantic-selector-model-preview/case.md)把具名部位、模型與匯出比較並列；目前僅展示片取樣，不證明選擇器實際命中、修復或匯出成功，旁列指標也不是獨立基準測試。
 
@@ -49,3 +51,5 @@ date: 2026-12-09
 - [forma-semantic-selector-model-preview](../cases/forma-semantic-selector-model-preview/case.md)：具名部位與模型／匯出示例對照；concept，未驗證選取、修復、匯出或比較指標。
 
 - [lody-genui-session-actions](../cases/lody-genui-session-actions/case.md)：對話內的圖形與參數同卡、Launcher另行送出生成；product，官方影片取樣，未測狀態保存或API。
+
+- [dinggao-component-preview-reuse-workbench](../cases/dinggao-component-preview-reuse-workbench/case.md)：大預覽旁保留速度、裝置畫框、複用格式與明確複製入口；product，未操作工作台或驗證輸出。
