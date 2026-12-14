@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "task": "Dec14UTC K leads + shared tooltip",
+  "cards": [
+    "ian-gift-card-wish-redeem"
+  ],
+  "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+  "source_records": [
+    {
+      "source_id": "2132039698269003972",
+      "source": "https://x.com/Kubai087/status/2132039698269003972",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T09:07:30+00:00",
+      "canonical_id": "2132038464489333041",
+      "relationship": "retweets",
+      "quoted_status_id": null,
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "ian-gift-card-wish-redeem"
+      ],
+      "text_chars": 140,
+      "text_sha256": "c43c04fcec0e60efd5917216622dc1b3d470142b798556872944b1c07624d995",
+      "media_ids": [],
+      "official_payload_sha256": "2621013a5670bffcca033009312f07b2f7689a33fdaeefe4535538ad30d01a2c",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+      "raw_archive": "/tmp/dec14-leads/gift.html"
+    },
+    {
+      "source_id": "2132038464489333041",
+      "source": "https://x.com/ianneo_ai/status/2132038464489333041",
+      "author": "ianneo_ai",
+      "published_at": "2026-12-13T09:02:35+00:00",
+      "canonical_id": "2132038464489333041",
+      "relationship": "primary",
+      "quoted_status_id": null,
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "ian-gift-card-wish-redeem"
+      ],
+      "text_chars": 160,
+      "text_sha256": "9e7048697d94a4129920edbdb32e00f98aef549de03cd70c99e17dd05f3a2656",
+      "media_ids": [
+        "2132036158368743424"
+      ],
+      "official_payload_sha256": "300a46a049074b803c96e42ab19c00f3292c2476d173cb1d46b33ecc5baabbbb",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+      "raw_archive": "/tmp/dec14-leads/ian.html"
+    }
+  ],
+  "media": [
+    {
+      "type": "video",
+      "source_id": "2132038464489333041",
+      "media_id": "2132036158368743424",
+      "url": "https://video.twimg.com/amplify_video/2132036158368743424/vid/avc1/1900x1414/uVTXF9jn3JHLLXhq.mp4?tag=29",
+      "sha256": "d0a8b89ab7d11607d6db2e2dd76c12ccac6271d1a275b8411d0fed7a11286b0a",
+      "duration_seconds": 13.581,
+      "original_size": [
+        1900,
+        1414
+      ],
+      "observed_sampling_fps": 1,
+      "retained_frames": [
+        {
+          "file": "01-idle.png",
+          "time_seconds": 0,
+          "crop_xywh": [
+            520,
+            170,
+            860,
+            1080
+          ],
+          "resize_to": null,
+          "sha256": "571d110978d25ca09eff636056f86d6f11e8afb353742165d8e4f26b851a9c78"
+        },
+        {
+          "file": "02-focus.png",
+          "time_seconds": 1,
+          "crop_xywh": [
+            520,
+            170,
+            860,
+            1080
+          ],
+          "resize_to": null,
+          "sha256": "2c43df0f1c52eacb7fe74bece025288252a852650b6a634ea8718d2a718d8f51"
+        },
+        {
+          "file": "03-error.png",
+          "time_seconds": 8,
+          "crop_xywh": [
+            520,
+            170,
+            860,
+            1080
+          ],
+          "resize_to": null,
+          "sha256": "0a57deca8c6084ae7217740ae63c165c00635a38a223bfcc050412f25639c029",
+          "redactions_xyxy": [
+            [
+              190,
+              712,
+              650,
+              765
+            ],
+            [
+              575,
+              450,
+              635,
+              485
+            ]
+          ],
+          "redaction_reason": "Cover displayed code and card suffix; neutral blocks are archive redactions, not original UI."
+        },
+        {
+          "file": "04-hold.png",
+          "time_seconds": 9,
+          "crop_xywh": [
+            520,
+            170,
+            860,
+            1080
+          ],
+          "resize_to": null,
+          "sha256": "ebb2addf5e5437d7ea7e61a24b81e41dbb39bf200a415c48e6342d589efa2607",
+          "redactions_xyxy": [
+            [
+              190,
+              712,
+              650,
+              765
+            ],
+            [
+              575,
+              450,
+              635,
+              485
+            ]
+          ],
+          "redaction_reason": "Cover displayed code and card suffix; neutral blocks are archive redactions, not original UI."
+        },
+        {
+          "file": "05-celebrate.png",
+          "time_seconds": 10,
+          "crop_xywh": [
+            520,
+            170,
+            860,
+            1080
+          ],
+          "resize_to": null,
+          "sha256": "dd0fcdea0f561ceb91aa9c992d3db8b460b4889694a23331c3d2a46a3802c0d3",
+          "redactions_xyxy": [
+            [
+              190,
+              712,
+              650,
+              765
+            ],
+            [
+              575,
+              450,
+              635,
+              485
+            ]
+          ],
+          "redaction_reason": "Cover displayed code and card suffix; neutral blocks are archive redactions, not original UI."
+        },
+        {
+          "file": "06-granted.png",
+          "time_seconds": 13,
+          "crop_xywh": [
+            520,
+            170,
+            860,
+            1080
+          ],
+          "resize_to": null,
+          "sha256": "a5e96565273dfa9b4c03ba4d76d8f141b73caa1b883323add8605a8020cd4870"
+        }
+      ],
+      "original_retained_in_repo": false
+    }
+  ],
+  "pending_gaps": [
+    {
+      "cards": [
+        "ian-gift-card-wish-redeem"
+      ],
+      "kind": "verification",
+      "reason": "Video prototype only; no interactive prototype, cancellation or keyboard/reduced-motion validation."
+    }
+  ],
+  "prompt_policy": "No full prompt or raw SSR copied into card folder; hashes only.",
+  "evidence_scope": "design observation; no application development or production validation",
+  "archive_redactions": {
+    "files": [
+      "03-error.png",
+      "04-hold.png",
+      "05-celebrate.png"
+    ],
+    "reason": "Source prototype displays a full numeric gift-code string; removed regardless of whether demo or valid; validity unverified."
+  }
+}

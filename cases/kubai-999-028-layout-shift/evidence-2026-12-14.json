@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "task": "Dec14UTC K leads + shared tooltip",
+  "cards": [
+    "kubai-999-028-layout-shift"
+  ],
+  "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+  "source_records": [
+    {
+      "source_id": "2131985783229939940",
+      "source": "https://x.com/Kubai087/status/2131985783229939940",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T05:33:15+00:00",
+      "canonical_id": "2131985783229939940",
+      "relationship": "quotes",
+      "quoted_status_id": "2131847505117958478",
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "kubai-999-028-layout-shift"
+      ],
+      "text_chars": 51,
+      "text_sha256": "7a1944e580fb77f938e864809126e16badf0a5c89448d0fbff23b2d73c61ffaa",
+      "media_ids": [],
+      "official_payload_sha256": "f061eea884beadb8b734fbea91948483ab7d132bd063679b423f07f2ea00f25f",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+      "raw_archive": "/tmp/dec14-leads/stable.html"
+    },
+    {
+      "source_id": "2131847505117958478",
+      "source": "https://x.com/stefanmatar/status/2131847505117958478",
+      "author": "stefanmatar",
+      "published_at": "2026-12-12T20:23:47+00:00",
+      "canonical_id": "2131767029338366428",
+      "relationship": "quotes",
+      "quoted_status_id": "2131767029338366428",
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "kubai-999-028-layout-shift"
+      ],
+      "text_chars": 187,
+      "text_sha256": "02b84a093a8152623bf2c111e80babfe38348da8861dd58909bd4e21e7c9b05e",
+      "media_ids": [],
+      "official_payload_sha256": "26e6906f540c1a98f031dbc99c58b4063c555ca3f9f55ca4902a4acdd887a706",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+      "raw_archive": "/tmp/dec14-leads/stefan.html"
+    },
+    {
+      "source_id": "2131767029338366428",
+      "source": "https://x.com/a1x45h/status/2131767029338366428",
+      "author": "a1x45h",
+      "published_at": "2026-12-12T15:04:00+00:00",
+      "canonical_id": "2131767029338366428",
+      "relationship": "primary_media",
+      "quoted_status_id": null,
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "kubai-999-028-layout-shift"
+      ],
+      "text_chars": 50,
+      "text_sha256": "e472c134025ec281049fa1f270d9b4526d77324f87ee97fb6a612a25ce8f4763",
+      "media_ids": [
+        "2131766888078442496"
+      ],
+      "official_payload_sha256": "9da433729626598449103ab7fad0e86e8c4f55e23a7a2281553fe913de8de10f",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+      "raw_archive": "/tmp/dec14-leads/akash.html"
+    }
+  ],
+  "media": [
+    {
+      "type": "video",
+      "source_id": "2131767029338366428",
+      "media_id": "2131766888078442496",
+      "url": "https://video.twimg.com/amplify_video/2131766888078442496/vid/avc1/1360x1500/Mn98TwZbAL_tdibH.mp4?tag=29",
+      "sha256": "ca710640dee0cbc785f3aecbe2a4f24c58cbd41cd3f74c46e9b3134d189e1d3d",
+      "duration_seconds": 12.77,
+      "original_size": [
+        1360,
+        1500
+      ],
+      "observed_sampling_fps": 1,
+      "retained_frames": [
+        {
+          "file": "dec14-01-planning.png",
+          "time_seconds": 0,
+          "crop_xywh": [
+            0,
+            0,
+            1360,
+            1500
+          ],
+          "resize_to": null,
+          "sha256": "4e6b2547f473cbad6fdde597b3b5812a94241f99532a57d2b3e735415db9e53a"
+        },
+        {
+          "file": "dec14-02-expanded.png",
+          "time_seconds": 5,
+          "crop_xywh": [
+            0,
+            0,
+            1360,
+            1500
+          ],
+          "resize_to": null,
+          "sha256": "40ecc92675d89d16b4778ad0d7dde375fa729479944c80313a064be47ee44de2"
+        },
+        {
+          "file": "dec14-03-collapsed.png",
+          "time_seconds": 9,
+          "crop_xywh": [
+            0,
+            0,
+            1360,
+            1500
+          ],
+          "resize_to": null,
+          "sha256": "0eb388d4b24abc9a32ddd15207e2ceb9795169c860a223f009b701372b8496e8"
+        },
+        {
+          "file": "dec14-04-done.png",
+          "time_seconds": 12,
+          "crop_xywh": [
+            0,
+            0,
+            1360,
+            1500
+          ],
+          "resize_to": null,
+          "sha256": "08465b728cbc3343ee06a9884c2a02fa8879b22622b877e2bf2f7885de79b547"
+        }
+      ],
+      "original_retained_in_repo": false
+    }
+  ],
+  "pending_gaps": [
+    {
+      "cards": [
+        "kubai-999-028-layout-shift"
+      ],
+      "kind": "verification",
+      "reason": "Counterexample video only; no measured displacement, actual Stop execution or usability test; existing missing retained."
+    }
+  ],
+  "prompt_policy": "No full prompt or raw SSR copied into card folder; hashes only.",
+  "evidence_scope": "design observation; no application development or production validation"
+}

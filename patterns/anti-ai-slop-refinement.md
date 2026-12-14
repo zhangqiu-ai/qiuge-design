@@ -1,8 +1,8 @@
 ---
 title: 減少 AI Slop 感：先收斂系統與結構，再做視覺減法
 tags: [visual, content-editing, data-display]
-cards: 32
-date: 2026-12-11
+cards: 34
+date: 2026-12-14
 ---
 
 ## 問題
@@ -42,6 +42,8 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 
 [Ian智慧家居首稿](../cases/ian-smart-home-first-draft-method/case.md)固定同一組虛構客廳資料比較三種構圖，先移除重複模板與搶主角的旋鈕外殼，再用紅框指定局部材質修正；一版先成品質參照，才拉齊其餘方案。這支持結構先於局部質感，不把作者敘述的自查、拖動折射當成實測（concept，5/10文內圖已看）。
 
+[Designme](../cases/designme-shared-specimen-three-styles/case.md)以同一Decision prompt比較三種風格，支持固定內容後再比較視覺的官方方法說明（product；未取得本地畫面或操作）。[dinggao手機方法](../cases/dinggao-mobile-single-hero-state-method/case.md)則把單一主角與核心操作區分開，另寫跨屏狀態規格（concept；全文與一張靜態圖，四段影片未核對）。兩者都不支持把簡化或單一主角當成通用規則。
+
 ## 變體
 
 | 情境 | 做法 | 例子卡片 |
@@ -73,7 +75,7 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - **減色不能減掉語義**：ember-dashboard-visual-subtraction 與 component-theme-propagation-review 都提醒，警示、成功與資料系列的顏色不應一律淡化或換成品牌色。isaac-color-for-designers 同樣把紅、綠留給錯誤與成功，並要求不只靠顏色傳達。
 - **收斂配色有失去個性的風險**（推論）：isaac-color-for-designers 的規則若全數照做，容易趨同為灰白底加單一藍色按鈕；品牌個性需要另外定義。
 - **不適合的情境**：品牌官網與敘事型頁面需要的文案量和表現力，與文案減法相反（kubai-anti-slop-product-directives）。不要拿這套流程硬套「高級風」（ui-visual-refinement-sequence）。
-- **證據強度**：30 張卡中 Google AI 視覺語言、astryx-theme-component-contract、Ian 詞彙對照與 Chrome 擴充管理列表為 `kind: product`；其中 Google 未逐一核對發布版本或狀態動效，其餘分別未驗證元件可及性、詞彙示範互動及實際列表操作；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）、isaac-color-for-designers（無深色模式配圖、無成效）。
+- **證據強度**：34 張卡中 Google AI 視覺語言、astryx-theme-component-contract、Ian 詞彙對照、Chrome 擴充管理列表與Designme為 `kind: product`；其中 Google 未逐一核對發布版本或狀態動效，其餘分別未驗證元件可及性、詞彙示範互動及實際列表操作；Designme只有官方文字、未取得畫面或操作；其餘都是 `kind: concept`，多數是純文字方法或改版演示，沒有成效數據。以下卡片的 `missing` 不為空：kubai-layered-design-system（無圖、無驗證）、layout-before-helper-copy、agent-ui-copy-essential-information（無圖、無成效）、kev-type-spacing-design-baselines（無實作檔、無驗證）、kubai-optical-alignment-blur 與 kubai-ai-icon-refinement（作者出處未確認）、kubai-999-004-nested-continuous-corners（瀏覽器相容性未查核）、isaac-color-for-designers（無深色模式配圖、無成效）。
 
 - **比較頁不等於效果驗收**：[Ian 詞彙對照](../cases/ian-design-terminology-comparison/case.md) 的大彩色標籤、錯位按鈕可能是刻意保留的反例；不能因詞條建議減法就把示範目前狀態寫成改善結果。必要狀態仍需文字，密鑰遮罩也不代替存取控制；卡片為 product、公開部署不代表已操作儲存與複製。
 
@@ -140,3 +142,6 @@ AI 或 Vibe Coding 生成的介面常見的情況是：同一屬性隨手取值�
 - [niall-reference-skeleton-visual-copy](../cases/niall-reference-skeleton-visual-copy/case.md)：基調、骨架、視覺、文案分輪處理；concept，作者全文已核對、僅一張文章圖片，未實測。
 
 - [ian-smart-home-first-draft-method](../cases/ian-smart-home-first-draft-method/case.md)：固定資料比較構圖、去框與主角取捨、紅框局部修正；concept，全文及五圖已核對，未操作原型。
+
+- [designme-shared-specimen-three-styles](../cases/designme-shared-specimen-three-styles/case.md)：相同決策任務比較三種風格；product，官方文字，無本地畫面與互動驗證。
+- [dinggao-mobile-single-hero-state-method](../cases/dinggao-mobile-single-hero-state-method/case.md)：單一主角／核心操作區與跨屏狀態規格分開；concept，影片及方法重現未驗證。

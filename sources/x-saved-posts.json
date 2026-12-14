@@ -6,47 +6,50 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-12T16:58:31.091976+00:00",
+  "checked_at_utc": "2026-12-14T01:10:58.493094+00:00",
   "coverage": {
-    "archive_files": 133,
-    "distinct_archive_status_ids": 1043,
-    "design_candidates": 361,
+    "archive_files": 134,
+    "distinct_archive_status_ids": 1102,
+    "design_candidates": 395,
     "decision_counts": {
-      "collected_or_merged": 222,
-      "not_selected": 122,
-      "pending_verification": 17
+      "collected_or_merged": 238,
+      "not_selected": 127,
+      "pending_verification": 30
     },
-    "cards_referenced": 187,
+    "cards_referenced": 198,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
-    "upstream_complete": false,
-    "upstream_additions_known": false,
-    "upstream_gap": "2026-12-08 至 2026-12-12：Chrome 擴充連接／讀頁逾時；點讚／收藏掃描未完成，實際新增 UNKNOWN；保留 Dec7 成功邊界。",
+    "upstream_complete": true,
+    "upstream_additions_known": true,
+    "upstream_gap": null,
     "upstream_recovery": {
-      "date": "2026-12-07",
-      "status": "incremental_scan_crossed_previous_success_boundary",
-      "turn_id": "01a24f4b-322c-7da2-9a3b-b39b79bf9b73",
-      "evidence": "live read_thread automation x heartbeat: 12新增、4雙來源、likes38/bookmarks31；兩列表跨舊邊界、未達cap。Dec6 ad-hoc問答未用作擷取。"
+      "date": "2026-12-13",
+      "status": "incremental_scan_crossed_dec7_boundary",
+      "turn_id": "01a26fe7-3a4f-79b3-8767-20e34c4b482e",
+      "evidence": "本輪live read_thread最新completed turn最終heartbeat：Chrome擴充逾時後，同一已登入Chrome完成兩頁掃描，均跨Dec7成功邊界，無cap，無需登入／驗證。59補錄、29雙來源；不是完整帳戶匯出。"
     },
     "latest_upstream_attempt": {
       "host_id": "local",
       "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
-      "turn_id": "01a2690c-733c-7da1-a873-1182a355682f",
-      "trigger_at_utc": "2026-12-12T06:59:13.336Z",
-      "completed_at_utc": "2026-12-12T07:01:56+00:00",
-      "checked_at_utc": "2026-12-12T16:58:31.091976+00:00",
-      "status": "failed_chrome_extension_timeouts",
-      "posts_appended": 0,
-      "additions": "UNKNOWN",
-      "last_successful_boundary": "2026-12-07",
-      "archive_file": "X-2026-12-12.md",
-      "archive_sha256": "3b16a07c605bbbf57e48e1032dbdb43633e10fd325ba5e7c0e262730ac06c26e",
-      "source_urls": [
-        "https://x.com/i/bookmarks",
-        "https://x.com/future_ai_free/likes"
-      ],
-      "evidence": "live read_thread最新已完成Dec12 automation turn：擴充恢復標籤頁列表，新開收藏與讀既有X分頁均逾時。兩頁未掃描，登入／驗證未核實；Dec8–12實際新增未知，保留Dec7各500 URL，未達cap。"
+      "turn_id": "01a26fe7-3a4f-79b3-8767-20e34c4b482e",
+      "trigger_at_utc": "2026-12-13T14:55:54.442Z",
+      "completed_at_utc": "2026-12-13T15:19:31+00:00",
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "status": "incremental_scan_crossed_dec7_boundary",
+      "posts_appended": 59,
+      "likes_checked": 80,
+      "bookmarks_checked": 54,
+      "both_sources": 29,
+      "last_successful_boundary": "2026-12-13",
+      "archive_file": "X-2026-12-13.md",
+      "archive_sha256": "dc491b869c0f260d8512f209a2bd4a3fb77258a4cdba5eef628d25a6420adca6",
+      "evidence": "本輪live read_thread最新completed turn最終heartbeat：Chrome擴充逾時後，同一已登入Chrome完成兩頁掃描，均跨Dec7成功邊界，無cap，無需登入／驗證。59補錄、29雙來源；不是完整帳戶匯出。",
+      "both_crossed_dec7": true,
+      "likes_crossed_dec7": true,
+      "bookmarks_crossed_dec7": true,
+      "scan_capped": false,
+      "partial": false
     },
     "upstream_attempt_history": [
       {
@@ -97,6 +100,25 @@
           "https://x.com/i/bookmarks",
           "https://x.com/future_ai_free/likes"
         ]
+      },
+      {
+        "host_id": "local",
+        "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
+        "turn_id": "01a2690c-733c-7da1-a873-1182a355682f",
+        "trigger_at_utc": "2026-12-12T06:59:13.336Z",
+        "completed_at_utc": "2026-12-12T07:01:56+00:00",
+        "checked_at_utc": "2026-12-12T16:58:31.091976+00:00",
+        "status": "failed_chrome_extension_timeouts",
+        "posts_appended": 0,
+        "additions": "UNKNOWN",
+        "last_successful_boundary": "2026-12-07",
+        "archive_file": "X-2026-12-12.md",
+        "archive_sha256": "3b16a07c605bbbf57e48e1032dbdb43633e10fd325ba5e7c0e262730ac06c26e",
+        "source_urls": [
+          "https://x.com/i/bookmarks",
+          "https://x.com/future_ai_free/likes"
+        ],
+        "evidence": "live read_thread最新已完成Dec12 automation turn：擴充恢復標籤頁列表，新開收藏與讀既有X分頁均逾時。兩頁未掃描，登入／驗證未核實；Dec8–12實際新增未知，保留Dec7各500 URL，未達cap。"
       }
     ]
   },
@@ -632,6 +654,10 @@
     {
       "filename": "X-2026-12-12.md",
       "sha256": "3b16a07c605bbbf57e48e1032dbdb43633e10fd325ba5e7c0e262730ac06c26e"
+    },
+    {
+      "filename": "X-2026-12-13.md",
+      "sha256": "dc491b869c0f260d8512f209a2bd4a3fb77258a4cdba5eef628d25a6420adca6"
     }
   ],
   "processed_posts": {
@@ -9772,14 +9798,14 @@
           "value": "点赞、收藏"
         }
       ],
-      "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
       "cards": [],
       "verification": "official_ssr_article_title_preview_only",
       "published_at": "2026-12-02T07:19:48+00:00",
       "decision": "pending_verification",
       "missing": [
-        "primary_article_text: Dec9官方文章未取得全文，不能把預覽當全文",
-        "primary_media: 文章內素材未能完整核對"
+        "primary_article_text: Dec14 lossless同文章版本仍只有標題／預覽，未得全文",
+        "primary_media: 文章內素材未完整核對"
       ],
       "note": "Dec9官方原帖可讀，ArticleEntity仍只有標題／預覽；直接文章單次檢查仍為登入導向或通用殼，未取得全文。",
       "article_id": "2127631642999336960",
@@ -9818,64 +9844,37 @@
         }
       ],
       "latest_retry": {
-        "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
+        "date": "2026-12-14",
         "attempts": 1,
-        "method": "one_bounded_official_post_attempt_with_gap_targeted_official_followup_and_small_media_once",
-        "source_url": "https://x.com/addyosmani/status/2128026328871952420",
-        "result": {
-          "id": "2128026328871952420",
-          "source_url": "https://x.com/addyosmani/status/2128026328871952420",
-          "requests": [
-            {
-              "url": "https://x.com/addyosmani/status/2128026328871952420",
-              "checked_at_utc": "2026-12-09T17:21:45.821622+00:00",
-              "attempts": 1,
-              "http_status": 200,
-              "final_url": "https://x.com/addyosmani/status/2128026328871952420",
-              "bytes": 404560,
-              "sha256": "375a00133e2ebfbb5ef1656969980fd4ec6efdff9311c233cca5729d44e54dc4"
-            },
-            {
-              "url": "https://x.com/i/article/2127631642999336960",
-              "checked_at_utc": "2026-12-09T17:21:50.679737+00:00",
-              "attempts": 1,
-              "http_status": 200,
-              "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2127631642999336960&mode=login",
-              "bytes": 32623,
-              "sha256": "42063c880d0fcd5fe193f5d6d908bb5ae005f3c6e54994810742d37469b39c49"
-            }
+        "meta": {
+          "url": "https://x.com/addyosmani/status/2128026328871952420",
+          "sha256": "d69af7ebb271138368f5a893fb39212323fe33dcbd7c225ab87b663aebd2386a",
+          "versions": {
+            "2128026328871952420": 3,
+            "2128149518902571042": 1,
+            "2128413555443876218": 1,
+            "2128412907243442672": 1,
+            "2128126297943449896": 1
+          }
+        },
+        "articles": [
+          [
+            "script/6/literal/43/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+            0
           ],
-          "media": [],
-          "text_complete": true,
-          "text_chars": 23,
-          "text_sha256": "44b65a8581c13524304cacf8d853a9318e9d5374edcae768dafeacfae4140934",
-          "text_excerpt": "https://t.co/SJFsXypMvJ",
-          "article_metadata": {
-            "article_results": {
-              "id": "QXJ0aWNsZUVudGl0eVJlc3VsdHM6MjEyNzYzMTY0Mjk5OTMzNjk2MA==",
-              "result": {
-                "__typename": "ArticleEntity",
-                "cover_media_results": {
-                  "id": "QXBpTWVkaWFSZXN1bHRzOgwABQoAAR2IIQEU2oAACgACAAAAAAIcqMMAAA==",
-                  "result": {
-                    "__typename": "ApiMedia",
-                    "id": "QXBpTWVkaWE6DAAFCgABHYghARTagAAKAAIAAAAAAhyowwAA",
-                    "media_info": {
-                      "__typename": "ApiImage",
-                      "original_img_url": "https://pbs.twimg.com/media/HYghARTagAAW8ET.jpg"
-                    }
-                  }
-                },
-                "id": "QXJ0aWNsZUVudGl0eToyMTI3NjMxNjQyOTk5MzM2OTYw",
-                "preview_text": "The 10-100x more ambitious version of your goals may be more achievable with today's models than you think. You may be holding yourself back. That's because you need to overcome not just your own but",
-                "title": "Your Ambition is your Agent's Bottleneck."
-              }
-            }
-          },
-          "article_full_text": false,
-          "article_id": "2127631642999336960",
-          "outcome": "article_login_or_shell_no_fulltext"
-        }
+          [
+            "script/14/literal/1/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+            0
+          ],
+          [
+            "script/14/literal/1/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/2/content/items/0/item/content/tweet_results/result/quoted_tweet_results/result/article/article_results/result",
+            0
+          ],
+          [
+            "script/14/literal/1/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+            0
+          ]
+        ]
       },
       "last_retry_at_utc": "2026-12-09T17:25:24.425427+00:00"
     },
@@ -10235,20 +10234,17 @@
           "value": "点赞、收藏"
         }
       ],
-      "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
       "cards": [],
-      "verification": "official_ssr_article_title_preview_only",
-      "missing": [
-        "primary_article_text: Dec9官方文章未取得全文，不能把預覽當全文",
-        "primary_media: 文章內素材未能完整核對"
-      ],
+      "verification": "official_article_entity_full_text",
+      "missing": [],
       "author": "gregisenberg",
       "published_at": "2026-12-03T17:48:12+00:00",
       "media_count": 0,
-      "decision": "pending_verification",
+      "decision": "not_selected",
       "article_id": "2128540039353139200",
       "article_full_text": false,
-      "note": "Dec9官方原帖可讀，ArticleEntity仍只有標題／預覽；直接文章單次檢查仍為登入導向或通用殼，未取得全文。",
+      "note": "精確作者/status與ArticleEntity 2128540039353139200全文恢復；全文為brief、記憶、技能、eval與協作工作方法。四張文章圖均實看，為架構／迴圈流程圖，無具體產品UI。",
       "media_verification": [],
       "verification_history": [
         {
@@ -10287,66 +10283,44 @@
         }
       ],
       "latest_retry": {
-        "checked_at_utc": "2026-12-09T17:25:24.425427+00:00",
+        "date": "2026-12-14",
         "attempts": 1,
-        "method": "one_bounded_official_post_attempt_with_gap_targeted_official_followup_and_small_media_once",
-        "source_url": "https://x.com/gregisenberg/status/2128546860163879229",
-        "result": {
-          "id": "2128546860163879229",
-          "source_url": "https://x.com/gregisenberg/status/2128546860163879229",
-          "requests": [
-            {
-              "url": "https://x.com/gregisenberg/status/2128546860163879229",
-              "checked_at_utc": "2026-12-09T17:21:47.500439+00:00",
-              "attempts": 1,
-              "http_status": 200,
-              "final_url": "https://x.com/gregisenberg/status/2128546860163879229",
-              "bytes": 468077,
-              "sha256": "0f6f53325e6d2e8596cbbd803b35104e97a3bbd0c876e6fdd7827efa1a10da3c"
-            },
-            {
-              "url": "https://x.com/i/article/2128540039353139200",
-              "checked_at_utc": "2026-12-09T17:21:50.860968+00:00",
-              "attempts": 1,
-              "http_status": 200,
-              "final_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fi%2Farticle%2F2128540039353139200&mode=login",
-              "bytes": 32623,
-              "sha256": "163f2520d816deef13382c1c5e75af960b6189753647268623b5a061b5c210de"
-            }
+        "meta": {
+          "url": "https://x.com/gregisenberg/status/2128546860163879229",
+          "sha256": "cf39267bd027ce061efe7f05e921e1567296e3d4ac8e02928686bc1d085b2415",
+          "versions": {
+            "2128546860163879229": 3,
+            "2128839896345575627": 1,
+            "2128839439262916825": 1,
+            "2128549155547349064": 1,
+            "2128825863017742836": 1
+          }
+        },
+        "articles": [
+          [
+            "script/6/literal/47/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+            0
           ],
-          "media": [],
-          "text_complete": true,
-          "text_chars": 23,
-          "text_sha256": "d9229237a5de277141450e17ea16163511ecc40bfa834dda1501ed3efd178c37",
-          "text_excerpt": "https://t.co/Z4i8dvjHxv",
-          "article_metadata": {
-            "article_results": {
-              "id": "QXJ0aWNsZUVudGl0eVJlc3VsdHM6MjEyODU0MDAzOTM1MzEzOTIwMA==",
-              "result": {
-                "__typename": "ArticleEntity",
-                "cover_media_results": {
-                  "id": "QXBpTWVkaWFSZXN1bHRzOgwABQoAAR2KHYosV5AACgACAAAAAADfbJsAAA==",
-                  "result": {
-                    "__typename": "ApiMedia",
-                    "id": "QXBpTWVkaWE6DAAFCgABHYodiixXkAAKAAIAAAAAAN9smwAA",
-                    "media_info": {
-                      "__typename": "ApiImage",
-                      "original_img_url": "https://pbs.twimg.com/media/HYodiixXkAAIgGf.jpg"
-                    }
-                  }
-                },
-                "id": "QXJ0aWNsZUVudGl0eToyMTI4NTQwMDM5MzUzMTM5MjAw",
-                "preview_text": "The defacto guide for using AI agents and getting more out of 'em. Probably the most important skill to learn right now if you're starting a company, wanting to get hired or want to get a raise.\nIf",
-                "title": "How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)"
-              }
-            }
-          },
-          "article_full_text": false,
-          "article_id": "2128540039353139200",
-          "outcome": "article_login_or_shell_no_fulltext"
-        }
+          [
+            "script/6/literal/51/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+            32408
+          ],
+          [
+            "script/14/literal/1/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+            0
+          ],
+          [
+            "script/14/literal/1/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/1/content/items/0/item/content/tweet_results/result/quoted_tweet_results/result/article/article_results/result",
+            0
+          ],
+          [
+            "script/14/literal/1/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+            0
+          ]
+        ]
       },
-      "last_retry_at_utc": "2026-12-09T17:25:24.425427+00:00"
+      "last_retry_at_utc": "2026-12-09T17:25:24.425427+00:00",
+      "article_verification": "official_article_entity_full_text"
     },
     "2128688426455343424": {
       "url": "https://x.com/blackanger/status/2128688426455343424",
@@ -11761,6 +11735,1402 @@
           "path": "/tmp/dec12-saved-evidence/2128894835499159552.jpg"
         }
       ]
+    },
+    "2131710656105550309": {
+      "url": "https://x.com/yaohongan2025/status/2131710656105550309",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "yaohongan2025",
+      "published_at": "2026-12-12T11:20:00+00:00",
+      "primary_response": {
+        "url": "https://x.com/yaohongan2025/status/2131710656105550309",
+        "sha256": "a7fc499f31fa785814e066a009b58b412115c5c79b70cede0855bba1910a84a3",
+        "versions": {
+          "2131710656105550309": 3,
+          "2130809089894895706": 3,
+          "2131767163782623636": 1,
+          "2132017236428914857": 1,
+          "2131943737836364241": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "quoted_status_id": "2130809089894895706",
+      "decision": "pending_verification",
+      "missing": [
+        "原帖為付費數據轉述；未核對被引用原作與付費牆介面，不推定轉換成效"
+      ],
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2131637926945775807": {
+      "url": "https://x.com/dingyi/status/2131637926945775807",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [
+        "designme-shared-specimen-three-styles"
+      ],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "dingyi",
+      "published_at": "2026-12-12T06:31:00+00:00",
+      "primary_response": {
+        "url": "https://x.com/dingyi/status/2131637926945775807",
+        "sha256": "2dbdfe7f9ae7c87af6502fdda98b5d3f5d89bd7d00dd2553485c4912ea56f358",
+        "versions": {
+          "2131637926945775807": 3,
+          "2131710739077627922": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "collected_or_merged",
+      "note": "新增saved-only卡片；原文觀察與未核對部分分開記錄。"
+    },
+    "2131596036108095784": {
+      "url": "https://x.com/ianneo_ai/status/2131596036108095784",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [
+        "ian-smart-home-first-draft-method"
+      ],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "ianneo_ai",
+      "published_at": "2026-12-12T03:44:32+00:00",
+      "primary_response": {
+        "url": "https://x.com/ianneo_ai/status/2131596036108095784",
+        "sha256": "e53c98dde4587d94390cacecc75af53d63a38923ce8d651819e4d21589e149e3",
+        "versions": {
+          "2131596036108095784": 3,
+          "2131337752050639230": 3,
+          "2131680731101266189": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "quoted_status_id": "2131337752050639230",
+      "decision": "collected_or_merged",
+      "note": "canonical或同產品同流程查重；既有卡片唯讀，僅補saved來源台帳。",
+      "media_attempts": [
+        {
+          "url": "https://pbs.twimg.com/media/HZTzNU1bUAA2M9x.jpg"
+        }
+      ]
+    },
+    "2131626007857967427": {
+      "url": "https://x.com/awe0_io/status/2131626007857967427",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [
+        "awe-card-detail-shared-element-comparison"
+      ],
+      "checked_at_utc": "2026-12-14T01:06:11.110390+00:00",
+      "author": "awe0_io",
+      "published_at": "2026-12-12T05:43:38+00:00",
+      "primary_response": {
+        "url": "https://x.com/awe0_io/status/2131626007857967427",
+        "sha256": "7b047d6d22eabc87861855d2b254637210419fa6142eeed5b657f76ba5c07592",
+        "versions": {
+          "2131626007857967427": 3,
+          "2131636424369688760": 1
+        }
+      },
+      "verification": "official_text_and_actual_media_inspected",
+      "decision": "collected_or_merged",
+      "missing": [],
+      "media_attempts": [
+        {
+          "url": "https://video.twimg.com/amplify_video/2131625994696196096/vid/avc1/480x270/GviqgFEzEiXw1Sfq.mp4?tag=29",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131625994696196096/vid/avc1/480x270/GviqgFEzEiXw1Sfq.mp4?tag=29",
+          "http_status": "200",
+          "headers": "User-Agent Mozilla/5.0; Referer https://x.com/",
+          "bytes": 38968,
+          "sha256": "a159f3011b7cc2e3cfd75f67227cad0e46578cff75fecd9b4d6d0c0d57dc6ac4"
+        }
+      ],
+      "decision_history": [
+        {
+          "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+          "decision": "pending_verification",
+          "missing": [
+            "共享元素轉場影片HTTP403，未觀察觸發與結束；未保存完整Prompt"
+          ]
+        }
+      ],
+      "note": "四來源有界補查；原文與影片實看後建立範圍限定卡片。",
+      "media_followup": {
+        "checked_at_utc": "2026-12-14T01:06:11.110390+00:00",
+        "duration_seconds": 6.0,
+        "readability_upgrade": {
+          "url": "https://video.twimg.com/amplify_video/2131625994696196096/vid/avc1/1280x720/XdRBo6iSwoB7NeDE.mp4?tag=29",
+          "http_status": "200",
+          "reason": "檢查小字與中間態，最多一次較高解析度請求",
+          "sha256": "8028305645af8f611e1bd6772dfb0ff5fec936bbfb7b72f1f2e0676839cae064"
+        },
+        "observation": "影片取樣已實看；保留關鍵影格及sha256，未操作產品。",
+        "resolved_previous_403": true,
+        "request_change": "curl with public User-Agent and Referer; first new request HTTP200, no variant fallback needed"
+      }
+    },
+    "2131332432007950709": {
+      "url": "https://x.com/yhslgg/status/2131332432007950709",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "yhslgg",
+      "published_at": "2026-12-11T10:17:04+00:00",
+      "primary_response": {
+        "url": "https://x.com/yhslgg/status/2131332432007950709",
+        "sha256": "5517d2aec6c3fb084d625a9cc21706f4406aa6f9b9727e336c9d8cb535af7362",
+        "versions": {
+          "2131332432007950709": 3,
+          "2131332435493507185": 1,
+          "2131518737711083731": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "pending_verification",
+      "missing": [
+        "公眾號聚合首頁影片曾HTTP403（舊請求方式）；本輪未以修正後請求重查，正文可讀，未觀察實際佈局"
+      ],
+      "media_attempts": [
+        {
+          "url": "https://video.twimg.com/amplify_video/2131331129416597504/vid/avc1/480x270/SD5sWRfE7LpgQbbp.mp4?tag=29",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2131069774570332606": {
+      "url": "https://x.com/Ayoubka_/status/2131069774570332606",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [
+        "ayoub-four-swiftui-motion-demos"
+      ],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "Ayoubka_",
+      "published_at": "2026-12-10T16:53:22+00:00",
+      "primary_response": {
+        "url": "https://x.com/Ayoubka_/status/2131069774570332606",
+        "sha256": "6c6affe44df8323ed7c7c33c9ac3ff4e44b00c5d918a73774d3ea69531b3bdd1",
+        "versions": {
+          "2131069774570332606": 3,
+          "2131089329862688882": 1,
+          "2131388837385642245": 1,
+          "2131428774004830672": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "collected_or_merged",
+      "note": "canonical或同產品同流程查重；既有卡片唯讀，僅補saved來源台帳。"
+    },
+    "2131337752050639230": {
+      "url": "https://x.com/ianneo_ai/status/2131337752050639230",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [
+        "ian-smart-home-first-draft-method"
+      ],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "ianneo_ai",
+      "published_at": "2026-12-11T10:38:13+00:00",
+      "primary_response": {
+        "url": "https://x.com/ianneo_ai/status/2131337752050639230",
+        "sha256": "e96f46c5ed28334a22548be43d4d21112d7b1232784dc75fc9840038569dfda7",
+        "versions": {
+          "2131337752050639230": 3,
+          "2131350468374974498": 1,
+          "2128824110746878115": 1,
+          "2131649393510232188": 1,
+          "2131373816341225692": 1,
+          "2129499012562919492": 1,
+          "2129810458098254072": 1,
+          "2129927864095248680": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "collected_or_merged",
+      "note": "canonical或同產品同流程查重；既有卡片唯讀，僅補saved來源台帳。"
+    },
+    "2131158240939422088": {
+      "url": "https://x.com/dotey/status/2131158240939422088",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [
+        "icones-sketch-search-result-grid"
+      ],
+      "checked_at_utc": "2026-12-14T01:06:11.110390+00:00",
+      "author": "dotey",
+      "published_at": "2026-12-10T22:44:54+00:00",
+      "primary_response": {
+        "url": "https://x.com/dotey/status/2131158240939422088",
+        "sha256": "c11536ca99b29d6847e8690dcc9b613766588a4947cfcbaad2a7ce0cecf34901",
+        "versions": {
+          "2131158240939422088": 3,
+          "2130833660001788167": 3,
+          "2131257006858383854": 1
+        }
+      },
+      "verification": "official_text_and_actual_media_inspected",
+      "quoted_status_id": "2130833660001788167",
+      "decision": "collected_or_merged",
+      "missing": [],
+      "canonical_source_id": "2130833660001788167",
+      "decision_history": [
+        {
+          "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+          "decision": "pending_verification",
+          "missing": [
+            "Icônes轉述全文可讀；原作者與實際搜尋流程素材仍待核對"
+          ]
+        }
+      ],
+      "note": "與lencx同canonical原作；已讀原作與原作者單圖，共用同一卡，不重複建立。",
+      "canonical_primary_response": {
+        "url": "https://x.com/antfu7/status/2130833660001788167",
+        "sha256": "4df2c3daf2ab0d6e646d7a2c4df36395235558091be2c1d91b1374696c019e8d",
+        "versions": {
+          "2130833660001788167": 3,
+          "2130833661880873004": 1,
+          "2130833663470485922": 1,
+          "2130833666020687899": 1,
+          "2129893870263517576": 1,
+          "2130833668080054409": 1,
+          "2130255111138181521": 1,
+          "2130992426022248869": 1
+        }
+      },
+      "canonical_media_verified": true
+    },
+    "2131969360365502761": {
+      "url": "https://x.com/awe0_io/status/2131969360365502761",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [
+        "awe-progressive-blur-navigation-boundary"
+      ],
+      "checked_at_utc": "2026-12-14T01:06:11.110390+00:00",
+      "author": "awe0_io",
+      "published_at": "2026-12-13T04:28:00+00:00",
+      "primary_response": {
+        "url": "https://x.com/awe0_io/status/2131969360365502761",
+        "sha256": "f610cf7764fbc48cfb5e292dfc2337abd996ff128fc2b9efb7d2193cc62c7530",
+        "versions": {
+          "2131969360365502761": 3,
+          "2131989157518184704": 1
+        }
+      },
+      "verification": "official_text_and_actual_media_inspected",
+      "decision": "collected_or_merged",
+      "missing": [],
+      "media_attempts": [
+        {
+          "url": "https://video.twimg.com/amplify_video/2131969337334677504/vid/avc1/480x270/5CVI4pkweSI1wmPx.mp4?tag=29",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131969337334677504/vid/avc1/480x270/5CVI4pkweSI1wmPx.mp4?tag=29",
+          "http_status": "200",
+          "headers": "User-Agent Mozilla/5.0; Referer https://x.com/",
+          "bytes": 98491,
+          "sha256": "c5d9624f8e8b9c987194ffb3042ecfaa30fe0a03a6d0c2e9e7e3b8a58c71f9a3"
+        }
+      ],
+      "decision_history": [
+        {
+          "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+          "decision": "pending_verification",
+          "missing": [
+            "漸進模糊影片HTTP403，未觀察滾動；未保存完整Prompt"
+          ]
+        }
+      ],
+      "note": "四來源有界補查；原文與影片實看後建立範圍限定卡片。",
+      "media_followup": {
+        "checked_at_utc": "2026-12-14T01:06:11.110390+00:00",
+        "duration_seconds": 8.0,
+        "readability_upgrade": {
+          "url": "https://video.twimg.com/amplify_video/2131969337334677504/vid/avc1/1280x720/rKOEg78kYkZlkvIJ.mp4?tag=29",
+          "http_status": "200",
+          "reason": "檢查小字與中間態，最多一次較高解析度請求",
+          "sha256": "c4ade180ebcaf823a61d0f20edadf208475f09485df65e9d215c8bd371023b10"
+        },
+        "observation": "影片取樣已實看；保留關鍵影格及sha256，未操作產品。",
+        "resolved_previous_403": true,
+        "request_change": "curl with public User-Agent and Referer; first new request HTTP200, no variant fallback needed"
+      }
+    },
+    "2131935123679613357": {
+      "url": "https://x.com/Kubai087/status/2131935123679613357",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [
+        "andreas-tooltip-group-instant-switch"
+      ],
+      "checked_at_utc": "2026-12-14T01:10:58.493094+00:00",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T02:11:57+00:00",
+      "primary_response": {
+        "url": "https://x.com/Kubai087/status/2131935123679613357",
+        "sha256": "a726c4037f58caf94ade1f79fb673b225a99438ba518043e20464e59228b5b11",
+        "versions": {
+          "2131935123679613357": 3,
+          "2131340466368983234": 3,
+          "2131936597021221032": 1,
+          "2125741330328391991": 1,
+          "2131970891978309683": 1
+        }
+      },
+      "verification": "shared_K_worker_primary_text_and_media_evidence",
+      "quoted_status_id": "2131340466368983234",
+      "decision": "collected_or_merged",
+      "missing": [
+        "verification: 僅觀察作者 Before／After 示範，未操作互動版本或量測實際延時；鍵盤、觸控、離組重置及水平捲動未驗證"
+      ],
+      "owner": "shared_K_card_saved_attribution_complete",
+      "canonical_source_id": "2131340466368983234",
+      "decision_history": [
+        {
+          "decision": "pending_verification",
+          "missing": [
+            "主線交接：K worker 已完成 andreas-tooltip-group-instant-switch；待主線掛接saved attribution，非媒體取得失敗"
+          ],
+          "checked_at_utc": "2026-12-14T01:00:53.197878+00:00"
+        }
+      ],
+      "note": "依使用者指示完成既有K卡saved attribution；canonical只計一次，缺漏直接同步卡片YAML。",
+      "shared_evidence": "cases/andreas-tooltip-group-instant-switch/evidence-2026-12-14.json"
+    },
+    "2131672833235550620": {
+      "url": "https://x.com/jaywcjlove/status/2131672833235550620",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "jaywcjlove",
+      "published_at": "2026-12-12T08:49:42+00:00",
+      "primary_response": {
+        "url": "https://x.com/jaywcjlove/status/2131672833235550620",
+        "sha256": "084810c786ec423933df75ff6c10ca1f15609a1ecd89f0dd1c7c567d7f37adc8",
+        "versions": {
+          "2131672833235550620": 3,
+          "2132049989325271058": 1,
+          "2131790336255242429": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "pending_verification",
+      "missing": [
+        "Agent Screen能力說明已讀；實際介面與原作尚未核對"
+      ],
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2131627608525746579": {
+      "url": "https://x.com/xqliu/status/2131627608525746579",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "xqliu",
+      "published_at": "2026-12-12T05:50:00+00:00",
+      "primary_response": {
+        "url": "https://x.com/xqliu/status/2131627608525746579",
+        "sha256": "0c9f7ec5afdd0a55d47bc29b5c665137c6b83f51ef28f085020b5a4fdb420326",
+        "versions": {
+          "2131627608525746579": 3,
+          "2131627609301622873": 1,
+          "2131920679603966268": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "pending_verification",
+      "missing": [
+        "genoffice轉述可讀，附圖與官方編輯流程未核對"
+      ],
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2131619679534010583": {
+      "url": "https://x.com/turingou/status/2131619679534010583",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [
+        "visio-onboarding-feature-auth-carousel"
+      ],
+      "checked_at_utc": "2026-12-14T01:06:11.110390+00:00",
+      "author": "turingou",
+      "published_at": "2026-12-12T05:18:29+00:00",
+      "primary_response": {
+        "url": "https://x.com/turingou/status/2131619679534010583",
+        "sha256": "f5986641f4347ba85c19614b6077b4cda9c47a8bc00d3f27191a6f830f09cb6f",
+        "versions": {
+          "2131619679534010583": 3,
+          "2131667426643481006": 1,
+          "2131636822291976698": 1,
+          "2131630641703719361": 1
+        }
+      },
+      "verification": "official_text_and_actual_media_inspected",
+      "decision": "collected_or_merged",
+      "missing": [],
+      "media_attempts": [
+        {
+          "url": "https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/320x694/oKKJJ1F3I7BoXFiy.mp4?tag=29",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/320x694/oKKJJ1F3I7BoXFiy.mp4?tag=29",
+          "http_status": "200",
+          "headers": "User-Agent Mozilla/5.0; Referer https://x.com/",
+          "bytes": 550234,
+          "sha256": "36300605f699c1baed52cd30c6f0608afe7beb7bea27c82f0458a1bbb10abe89"
+        }
+      ],
+      "decision_history": [
+        {
+          "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+          "decision": "pending_verification",
+          "missing": [
+            "onboarding影片HTTP403；不能由一句生成宣稱推定操作流程"
+          ]
+        }
+      ],
+      "note": "四來源有界補查；原文與影片實看後建立範圍限定卡片。",
+      "media_followup": {
+        "checked_at_utc": "2026-12-14T01:06:11.110390+00:00",
+        "duration_seconds": 10.735011,
+        "readability_upgrade": null,
+        "observation": "影片取樣已實看；保留關鍵影格及sha256，未操作產品。",
+        "resolved_previous_403": true,
+        "request_change": "curl with public User-Agent and Referer; first new request HTTP200, no variant fallback needed"
+      }
+    },
+    "2131680227768275035": {
+      "url": "https://x.com/ianneo_ai/status/2131680227768275035",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "ianneo_ai",
+      "published_at": "2026-12-12T09:19:05+00:00",
+      "primary_response": {
+        "url": "https://x.com/ianneo_ai/status/2131680227768275035",
+        "sha256": "066d83f025aafccdc39ffda0e477f41bf4c4e93042dc18aaf2b397090ffe37a4",
+        "versions": {
+          "2131680227768275035": 3,
+          "2131692757320413519": 1,
+          "2131727140924317725": 1,
+          "2131721810383413612": 1,
+          "2131716347398922745": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "pending_verification",
+      "missing": [
+        "Icon Museum官方頁無可讀內容，圖牆與探索流程未核對"
+      ],
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2130707717618892983": {
+      "url": "https://x.com/meow2149/status/2130707717618892983",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "meow2149",
+      "published_at": "2026-12-09T16:54:41+00:00",
+      "primary_response": {
+        "url": "https://x.com/meow2149/status/2130707717618892983",
+        "sha256": "a29cd0e49a6e49df0d5329ee4840c1e5f9cf363e2ab73d9d1272a4c46a89c0f0",
+        "versions": {
+          "2130707717618892983": 3,
+          "2130707720403927047": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "pending_verification",
+      "missing": [
+        "UI Harness轉述全文可讀，未核對官方示範介面；能力介紹不代替UI觀察"
+      ],
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2130953227210572166": {
+      "url": "https://x.com/VaneAILab/status/2130953227210572166",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [
+        "dinggao-mobile-single-hero-state-method"
+      ],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "VaneAILab",
+      "published_at": "2026-12-10T09:10:15+00:00",
+      "primary_response": {
+        "url": "https://x.com/VaneAILab/status/2130953227210572166",
+        "sha256": "9263a3d348356c2458fec6a2db2df00140ba706b89460596b745dbc154dcee21",
+        "versions": {
+          "2130953227210572166": 3,
+          "2131210112413155678": 1,
+          "2131303570456912152": 1,
+          "2131352705931280828": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "collected_or_merged",
+      "note": "新增saved-only卡片；原文觀察與未核對部分分開記錄。"
+    },
+    "2131266229151334648": {
+      "url": "https://x.com/ianneo_ai/status/2131266229151334648",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "ianneo_ai",
+      "published_at": "2026-12-11T05:54:00+00:00",
+      "primary_response": {
+        "url": "https://x.com/ianneo_ai/status/2131266229151334648",
+        "sha256": "8e8dfbeee851ee10a2900b9b0b08f4c9a32d6f01abb92671205c783271ee2ee4",
+        "versions": {
+          "2131266229151334648": 3,
+          "2111001941677617197": 3,
+          "2131341267242242459": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "quoted_status_id": "2111001941677617197",
+      "decision": "pending_verification",
+      "missing": [
+        "縮小退場為轉述建議；被引用原作2111001941677617197與影片未核對"
+      ],
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2131011090008215578": {
+      "url": "https://x.com/lencx_/status/2131011090008215578",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [
+        "icones-sketch-search-result-grid"
+      ],
+      "checked_at_utc": "2026-12-14T01:06:11.110390+00:00",
+      "author": "lencx_",
+      "published_at": "2026-12-10T13:00:10+00:00",
+      "primary_response": {
+        "url": "https://x.com/lencx_/status/2131011090008215578",
+        "sha256": "01678d88f736242b83181ed078fc8c5cdf2e326a8db2ef4e2a2af3447ad81901",
+        "versions": {
+          "2131011090008215578": 3,
+          "2130833660001788167": 3,
+          "2131295529045021138": 1
+        }
+      },
+      "verification": "official_text_and_actual_media_inspected",
+      "quoted_status_id": "2130833660001788167",
+      "decision": "collected_or_merged",
+      "missing": [],
+      "media_attempts": [
+        {
+          "url": "https://video.twimg.com/amplify_video/2131010988787023873/vid/avc1/432x270/WkHI3p_R1Sez_dMY.mp4?tag=29",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2131010988787023873/vid/avc1/432x270/WkHI3p_R1Sez_dMY.mp4?tag=29",
+          "http_status": "200",
+          "headers": "User-Agent Mozilla/5.0; Referer https://x.com/",
+          "bytes": 252522,
+          "sha256": "3ae6f7fe5fdf8ca3380b3d73e5c41dba9cc2049349e37dfbf48c2a7905598396"
+        }
+      ],
+      "canonical_source_id": "2130833660001788167",
+      "decision_history": [
+        {
+          "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+          "decision": "pending_verification",
+          "missing": [
+            "Icônes搜尋影片HTTP403；原作2130833660001788167尚未核對，與寶玉同canonical待合併"
+          ]
+        }
+      ],
+      "note": "四來源有界補查；原文與影片實看後建立範圍限定卡片。",
+      "media_followup": {
+        "checked_at_utc": "2026-12-14T01:06:11.110390+00:00",
+        "duration_seconds": 18.293,
+        "readability_upgrade": {
+          "url": "https://video.twimg.com/amplify_video/2131010988787023873/vid/avc1/2970x1850/qOyVe3SBvvqrBqbG.mp4?tag=29",
+          "http_status": "200",
+          "reason": "檢查小字與中間態，最多一次較高解析度請求",
+          "sha256": "e3e6e46e7682575824962b31e0b1471e05922ff58e474f40d92c85a8a0d91ecd"
+        },
+        "observation": "影片取樣已實看；保留關鍵影格及sha256，未操作產品。",
+        "resolved_previous_403": true,
+        "request_change": "curl with public User-Agent and Referer; first new request HTTP200, no variant fallback needed"
+      },
+      "canonical_primary_response": {
+        "url": "https://x.com/antfu7/status/2130833660001788167",
+        "sha256": "4df2c3daf2ab0d6e646d7a2c4df36395235558091be2c1d91b1374696c019e8d",
+        "versions": {
+          "2130833660001788167": 3,
+          "2130833661880873004": 1,
+          "2130833663470485922": 1,
+          "2130833666020687899": 1,
+          "2129893870263517576": 1,
+          "2130833668080054409": 1,
+          "2130255111138181521": 1,
+          "2130992426022248869": 1
+        }
+      },
+      "canonical_media_verified": true
+    },
+    "2131206500379246710": {
+      "url": "https://x.com/ianneo_ai/status/2131206500379246710",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "ianneo_ai",
+      "published_at": "2026-12-11T01:56:40+00:00",
+      "primary_response": {
+        "url": "https://x.com/ianneo_ai/status/2131206500379246710",
+        "sha256": "8a24f0fe6d0455bf289c19c6243ace2a05234826b417f4acbf025d3e89ccf2ef",
+        "versions": {
+          "2131206500379246710": 3,
+          "2131265390391296133": 1,
+          "2131328069235511444": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "pending_verification",
+      "missing": [
+        "Winkfold官方入口工具無法讀取；未觀察頭像生成與選擇流程"
+      ],
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2131060119207379202": {
+      "url": "https://x.com/MarkBaii/status/2131060119207379202",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [
+        "isaac-color-for-designers"
+      ],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "MarkBaii",
+      "published_at": "2026-12-10T16:15:00+00:00",
+      "primary_response": {
+        "url": "https://x.com/MarkBaii/status/2131060119207379202",
+        "sha256": "be1447f10b454bf42c0277f6838ba8f5b0a83447b55191d13669ab8cbb89d6e4",
+        "versions": {
+          "2131060119207379202": 3,
+          "2130374365435060500": 3,
+          "2131290634434785602": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "quoted_status_id": "2130374365435060500",
+      "decision": "collected_or_merged",
+      "note": "canonical或同產品同流程查重；既有卡片唯讀，僅補saved來源台帳。"
+    },
+    "2130857062200680552": {
+      "url": "https://x.com/ricouii/status/2130857062200680552",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "ricouii",
+      "published_at": "2026-12-10T02:48:07+00:00",
+      "primary_response": {
+        "url": "https://x.com/ricouii/status/2130857062200680552",
+        "sha256": "ad3cdad2eeab370e3c2e9ae2c9c92097e5f7af7f09ba1eef31982e9ed2517683",
+        "versions": {
+          "2130857062200680552": 3
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "pending_verification",
+      "missing": [
+        "Liquid Glass UI影片曾HTTP403（舊請求方式）；本輪未以修正後請求重查；官方文件文字可讀，尚未觀察實際材質與狀態"
+      ],
+      "media_attempts": [
+        {
+          "url": "https://video.twimg.com/amplify_video/2130856912917061632/vid/avc1/334x270/0ImNqJVCftE8KkeJ.mp4?tag=29",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "canonical_product_url": "https://liquidglass.onemorethink.dev/",
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2130941879516852703": {
+      "url": "https://x.com/double_asa/status/2130941879516852703",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "double_asa",
+      "published_at": "2026-12-10T08:25:09+00:00",
+      "primary_response": {
+        "url": "https://x.com/double_asa/status/2130941879516852703",
+        "sha256": "dcbabff030f4365f7e2107704a166a79a6bd4693a0268ba967422eb2bfa3c40a",
+        "versions": {
+          "2130941879516852703": 3,
+          "2128435024290611622": 3,
+          "2130943757298405718": 1,
+          "2131262306789286271": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "quoted_status_id": "2128435024290611622",
+      "decision": "pending_verification",
+      "missing": [
+        "QuotaView設計規範發布全文可讀，原作與實際材質／規範圖尚未核對"
+      ],
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2130896544782061884": {
+      "url": "https://x.com/dotey/status/2130896544782061884",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "dotey",
+      "published_at": "2026-12-10T05:25:01+00:00",
+      "primary_response": {
+        "url": "https://x.com/dotey/status/2130896544782061884",
+        "sha256": "540f688bc17f2aa12e8be09075796039c423426cd5d07b0532e861ab95e1363e",
+        "versions": {
+          "2130896544782061884": 3,
+          "2129317488941048166": 3,
+          "2130913501388648645": 1,
+          "2131017464880492713": 1,
+          "2131213645249986932": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "quoted_status_id": "2129317488941048166",
+      "decision": "not_selected",
+      "note": "紙藝生成技能與渲染流程介紹，不是具體產品操作介面。"
+    },
+    "2130873054922440708": {
+      "url": "https://x.com/yihui_indie/status/2130873054922440708",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "yihui_indie",
+      "published_at": "2026-12-10T03:51:40+00:00",
+      "primary_response": {
+        "url": "https://x.com/yihui_indie/status/2130873054922440708",
+        "sha256": "0cb3e2339e2c9d517d0138713450c75801c7d475ac65019bbc7a722510110c08",
+        "versions": {
+          "2130873054922440708": 3,
+          "2130873917019762965": 1,
+          "2130881255936082090": 1,
+          "2130924211187462586": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "not_selected",
+      "note": "產品與營銷建議，沒有具體介面做法。"
+    },
+    "2130566970441437578": {
+      "url": "https://x.com/slashui/status/2130566970441437578",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "slashui",
+      "published_at": "2026-12-09T07:35:24+00:00",
+      "primary_response": {
+        "url": "https://x.com/slashui/status/2130566970441437578",
+        "sha256": "5181bf7f53b54db77fcd9791e50f79df6f63d78fc551aef9a9d2e8a55b24ee02",
+        "versions": {
+          "2130566970441437578": 3,
+          "2130619827589111854": 1,
+          "2130840930567795032": 1,
+          "2130915048088649819": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "not_selected",
+      "note": "設計Skill發布轉述與偏好評測宣稱，沒有可獨立收錄的介面案例。"
+    },
+    "2130374365435060500": {
+      "url": "https://x.com/isaacdsign/status/2130374365435060500",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [
+        "isaac-color-for-designers"
+      ],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "isaacdsign",
+      "published_at": "2026-12-08T18:50:03+00:00",
+      "primary_response": {
+        "url": "https://x.com/isaacdsign/status/2130374365435060500",
+        "sha256": "0ec1179af141da6a8d1acec680ff4eb6748a0bd9b6c3a55288e07480fef8ca00",
+        "versions": {
+          "2130374365435060500": 3,
+          "2130708971459883009": 1,
+          "2130418687878320600": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "collected_or_merged",
+      "note": "canonical或同產品同流程查重；既有卡片唯讀，僅補saved來源台帳。"
+    },
+    "2130524658705596697": {
+      "url": "https://x.com/kewangx/status/2130524658705596697",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [
+        "isaac-color-for-designers"
+      ],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "kewangx",
+      "published_at": "2026-12-09T04:47:16+00:00",
+      "primary_response": {
+        "url": "https://x.com/kewangx/status/2130524658705596697",
+        "sha256": "39f5c53a9c0d443f5be80caa8072af73a9018afebcc81d0b15f0150c841d484a",
+        "versions": {
+          "2130524658705596697": 3,
+          "2130374365435060500": 3,
+          "2130744009136157052": 1,
+          "2130697769790902502": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "quoted_status_id": "2130374365435060500",
+      "decision": "collected_or_merged",
+      "note": "canonical或同產品同流程查重；既有卡片唯讀，僅補saved來源台帳。"
+    },
+    "2130560415746883632": {
+      "url": "https://x.com/yihui_indie/status/2130560415746883632",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "yihui_indie",
+      "published_at": "2026-12-09T07:09:21+00:00",
+      "primary_response": {
+        "url": "https://x.com/yihui_indie/status/2130560415746883632",
+        "sha256": "aa39cef5204c5d972495743f2aa6193b1b2c2126734fa0c47584de3fad043ffc",
+        "versions": {
+          "2130560415746883632": 3,
+          "2130576678862860639": 1,
+          "2130832827067355398": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "not_selected",
+      "note": "影片製作技能宣傳，未提出產品內介面流程；不以效果宣稱作驗證。"
+    },
+    "2130457145963421992": {
+      "url": "https://x.com/dashiAIxz/status/2130457145963421992",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "dashiAIxz",
+      "published_at": "2026-12-09T00:19:00+00:00",
+      "primary_response": {
+        "url": "https://x.com/dashiAIxz/status/2130457145963421992",
+        "sha256": "da331b090b7a505c1b4226f1be9095090f3dac7d3b16eb0e9b3a2b76da71e6a7",
+        "versions": {
+          "2130457145963421992": 3,
+          "2130474174502371429": 1,
+          "2130612046886772923": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "pending_verification",
+      "missing": [
+        "UIKit Gallery官方入口僅Loading文字，未取得介面證據"
+      ],
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2130474174502371429": {
+      "url": "https://x.com/ponzi_btc_eth/status/2130474174502371429",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "ponzi_btc_eth",
+      "published_at": "2026-12-09T01:26:40+00:00",
+      "primary_response": {
+        "url": "https://x.com/ponzi_btc_eth/status/2130474174502371429",
+        "sha256": "15db82945ed835fa0c13e98774d78115b97cc1bb192ce5657d211d820c202dac",
+        "versions": {
+          "2130474174502371429": 3,
+          "2130457145963421992": 1,
+          "2130494333183045662": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "pending_verification",
+      "missing": [
+        "與RicoUI同Liquid Glass UI文件；官方文字可讀，素材與實際狀態待核對"
+      ],
+      "canonical_product_url": "https://liquidglass.onemorethink.dev/",
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2130259942645100819": {
+      "url": "https://x.com/VaneAILab/status/2130259942645100819",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [
+        "vane-ui-ux-terminology"
+      ],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "VaneAILab",
+      "published_at": "2026-12-08T11:15:23+00:00",
+      "primary_response": {
+        "url": "https://x.com/VaneAILab/status/2130259942645100819",
+        "sha256": "42304a5d852859c73d60885bd9f401d56347392294fb11fb6b94f2f6bd411334",
+        "versions": {
+          "2130259942645100819": 3,
+          "2130323610309128268": 1,
+          "2130274528555319648": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "collected_or_merged",
+      "note": "canonical或同產品同流程查重；既有卡片唯讀，僅補saved來源台帳。"
+    },
+    "2130264227671621806": {
+      "url": "https://x.com/meow2149/status/2130264227671621806",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [
+        "dinggao-component-preview-reuse-workbench"
+      ],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "meow2149",
+      "published_at": "2026-12-08T11:32:24+00:00",
+      "primary_response": {
+        "url": "https://x.com/meow2149/status/2130264227671621806",
+        "sha256": "f459a16a69222b2149d006de1caa22fc302c8b53dd2245d5f2c6f400462349fe",
+        "versions": {
+          "2130264227671621806": 3,
+          "2130264230310113690": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "collected_or_merged",
+      "note": "canonical或同產品同流程查重；既有卡片唯讀，僅補saved來源台帳。"
+    },
+    "2129924134339850447": {
+      "url": "https://x.com/leaf_sanren/status/2129924134339850447",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞"
+        }
+      ],
+      "cards": [
+        "editroom-agent-cursor-multitrack-context"
+      ],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "leaf_sanren",
+      "published_at": "2026-12-07T13:01:00+00:00",
+      "primary_response": {
+        "url": "https://x.com/leaf_sanren/status/2129924134339850447",
+        "sha256": "64350a920cbb698c4c2be158210a0fd4d4c59141a3869ca0f5f4e4ee5d64d083",
+        "versions": {
+          "2129924134339850447": 3,
+          "2129569045469077869": 3,
+          "2129560642000720222": 4,
+          "2122673250778194327": 2,
+          "2129974917211033836": 1,
+          "2129965583987003616": 1,
+          "2130095662608056485": 1,
+          "2130108161701114356": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "quoted_status_id": "2129569045469077869",
+      "decision": "pending_verification",
+      "missing": [
+        "Editroom操作轉述可讀；本帖影片未檢視，不以舊卡素材替代，候選連回既有同產品卡"
+      ],
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2129818387123749269": {
+      "url": "https://x.com/I_am_oil_oil/status/2129818387123749269",
+      "archive_files": [
+        "X-2026-12-13.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-13.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "cards": [],
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "author": "I_am_oil_oil",
+      "published_at": "2026-12-07T06:00:48+00:00",
+      "primary_response": {
+        "url": "https://x.com/I_am_oil_oil/status/2129818387123749269",
+        "sha256": "02a336b00af96eefd9f7dccd0310f9f7b9e229f80805e0adb9e1e2757f86026b",
+        "versions": {
+          "2129818387123749269": 3,
+          "2129819608332873919": 1,
+          "2129908960539165001": 1,
+          "2129921685654733244": 1
+        }
+      },
+      "verification": "official_public_post_text",
+      "decision": "pending_verification",
+      "missing": [
+        "Oil UI更新全文可讀，影片曾HTTP403（舊請求方式）；本輪未以修正後請求重查；尚未核對本版介面變化"
+      ],
+      "media_attempts": [
+        {
+          "url": "https://video.twimg.com/amplify_video/2129817575240720384/vid/avc1/480x270/TW05E4Y_jyPsIsBU.mp4?tag=29",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
     }
   },
   "pending_source_ids": [
@@ -11780,7 +13150,20 @@
     "2128563226766115002",
     "2128026328871952420",
     "2128425258000454011",
-    "2128546860163879229"
+    "2131710656105550309",
+    "2131332432007950709",
+    "2131672833235550620",
+    "2131627608525746579",
+    "2131680227768275035",
+    "2130707717618892983",
+    "2131266229151334648",
+    "2131206500379246710",
+    "2130857062200680552",
+    "2130941879516852703",
+    "2130457145963421992",
+    "2130474174502371429",
+    "2129924134339850447",
+    "2129818387123749269"
   ],
   "open_card_gaps": {
     "21st-component-discovery-preview-prompt": [
@@ -12206,27 +13589,64 @@
     ],
     "x-contextual-rocket-like": [
       "images: 原帖未附素材，無法核對火箭動畫的觸發與結束影格"
+    ],
+    "designme-shared-specimen-three-styles": [
+      "視覺素材：官方頁文字可讀，未取得本地介面截圖或核對動畫",
+      "互動驗證：未操作風格切換、同步回答、CLI 或元件程式"
+    ],
+    "ian-smart-home-first-draft-method": [
+      "article-images: 10 張文內圖選看並保存 5 張，其餘 5 張未下載／未實看",
+      "interaction: 未執行原型，拖動、折射變化與後續多屏動效未驗證"
+    ],
+    "vane-ui-ux-terminology": [
+      "examples: 原帖為純文字清單，沒有圖例、參數或成效數據"
+    ],
+    "dinggao-mobile-single-hero-state-method": [
+      "互動素材：文章四段影片未核對；靜態預覽不證明搓盤、抬針或跨屏狀態聯動",
+      "方法重現：未執行生成、去背、瀏覽器檢查或效能量測"
+    ],
+    "ayoub-four-swiftui-motion-demos": [
+      "未操作 SwiftUI build；上架與正式產品狀態未確認",
+      "影片未呈現手指與裝置姿態，觸發方式依作者說明；取消、失敗與減少動態效果未展示"
+    ],
+    "isaac-color-for-designers": [
+      "dark-mode: 原文只有文字，無深色模式配圖",
+      "validation: 作者未提供可用性或成效數據"
+    ],
+    "awe-card-detail-shared-element-comparison": [
+      "互動驗證：僅觀察作者6秒教學影片，未執行元件、測試中斷／鍵盤／減少動態或量測時長"
+    ],
+    "visio-onboarding-feature-auth-carousel": [
+      "發布／互動：未確認正式產品或測試生成宣稱，未實測登入、暫停、輪播手勢或失敗恢復"
+    ],
+    "awe-progressive-blur-navigation-boundary": [
+      "互動驗證：僅觀察作者8秒影片，未測效能、CSS實作、讀屏／鍵盤或降級"
+    ],
+    "icones-sketch-search-result-grid": [
+      "互動驗證：已核對原作與lencx演示，未操作網站、量測延遲／準確率或測試鍵盤／觸控；寶玉轉載影片未另驗"
+    ],
+    "andreas-tooltip-group-instant-switch": [
+      "verification: 僅觀察作者 Before／After 示範，未操作互動版本或量測實際延時；鍵盤、觸控、離組重置及水平捲動未驗證"
     ]
   },
   "next_run": [
-    "保留所有pending及fulltext gaps；先看本次具體失敗原因，再有界重試。",
-    "轉述lencx_全文缺漏與已核對Chromium原始上下文分開記錄。",
-    "共用K來源或同產品流程先交主線；本次未改Kledger與patterns。"
+    "剩餘新pending先核對原作與實際媒體，既有403保留為歷史，優先以修正後公開請求方式各一次核對。",
+    "歷史刪帖／停權不重複重試；文章全文、轉述全文與歷史版本缺漏分開保留。"
   ],
   "pending_retry_summary": {
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "retried_ids": [
-      "2055980925452968351",
-      "2129450720747466978"
+      "2128026328871952420",
+      "2128546860163879229"
     ],
     "direct_post_attempts": 2,
     "retry_rounds_per_id": 1,
     "resolved": 1,
-    "remaining_pending": 17,
+    "remaining_pending": 36,
     "resolved_ids": {
-      "2129450720747466978": "collected_or_merged"
+      "2128546860163879229": "not_selected"
     },
-    "basis": "診斷舊extractor覆蓋rich版本後，各一次lossless精確作者/status重查兩則promising文章；Vane恢復全文及媒體，MinLi仍預覽；其餘16則不重試。"
+    "basis": "兩則promising舊文章各一次lossless重查；不重試已刪帖。Greg全文及四張圖恢復，無產品介面；Addy仍預覽。"
   },
   "incremental_screening": [
     {
@@ -12888,6 +14308,127 @@
       "upstream_additions": "UNKNOWN",
       "upstream_turn_id": "01a2690c-733c-7da1-a873-1182a355682f",
       "basis": "132舊檔SHA未變；新增僅中斷紀錄，1043 canonical ID不變。全cases/K唯讀去重；兩則歷史有界lossless重查，恢復Vane全文並新增1卡，MinLi維持pending。"
+    },
+    {
+      "date": "2026-12-14",
+      "trigger_at_utc": "2026-12-14T00:55:00Z",
+      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+      "archive_files_hashed": 134,
+      "new_files": [
+        "X-2026-12-13.md"
+      ],
+      "changed_files": [],
+      "deleted_files": [],
+      "new_status_ids": [
+        "2131710656105550309",
+        "2131637926945775807",
+        "2131716190628397081",
+        "2130897804314775695",
+        "2131144556624384330",
+        "2131596036108095784",
+        "2131626007857967427",
+        "2131332432007950709",
+        "2131069774570332606",
+        "2131337752050639230",
+        "2131158240939422088",
+        "2131969360365502761",
+        "2131918232118497680",
+        "2131935123679613357",
+        "2131705627592491190",
+        "2131672833235550620",
+        "2131627608525746579",
+        "2131619679534010583",
+        "2131680227768275035",
+        "2130707717618892983",
+        "2130953227210572166",
+        "2131266229151334648",
+        "2131011090008215578",
+        "2131206500379246710",
+        "2131060119207379202",
+        "2130857062200680552",
+        "2130941879516852703",
+        "2130896544782061884",
+        "2130603385116311980",
+        "2130873054922440708",
+        "2130637492491813212",
+        "2130369758831034744",
+        "2130523512570003708",
+        "2130566970441437578",
+        "2130374365435060500",
+        "2130524658705596697",
+        "2130560415746883632",
+        "2130220202831036770",
+        "2130457145963421992",
+        "2130474174502371429",
+        "2130395451685851206",
+        "2129968672995451320",
+        "2130198795678015606",
+        "2129999268446400616",
+        "2130259942645100819",
+        "2130244838952185873",
+        "2130304376246092250",
+        "2130173026235019435",
+        "2130264227671621806",
+        "2130164133345870174",
+        "2130213469656072304",
+        "2130185003959021891",
+        "2129924134339850447",
+        "2130002486849421820",
+        "2129818387123749269",
+        "2129962742786277793",
+        "2129755557028561346",
+        "2129588031128830413",
+        "2100070815874285734"
+      ],
+      "posts_screened": 59,
+      "design_candidates": 34,
+      "cards_created": 6,
+      "cards_merged": 0,
+      "existing_card_attributions": 8,
+      "new_pending": 20,
+      "historical_resolved": 1,
+      "deferred_to_main": [
+        "2131935123679613357"
+      ],
+      "basis": "59則摘要唯讀初篩；候選核對原文／官方資料；未取得關鍵素材者pending，非設計摘要不公開逐條收藏資訊。",
+      "followup": {
+        "checked_at_utc": "2026-12-14T01:06:11.110390+00:00",
+        "selected_source_ids": [
+          "2131626007857967427",
+          "2131969360365502761",
+          "2131619679534010583",
+          "2131011090008215578"
+        ],
+        "resolved_saved_source_ids": [
+          "2131626007857967427",
+          "2131969360365502761",
+          "2131619679534010583",
+          "2131011090008215578",
+          "2131158240939422088"
+        ],
+        "selected_sources": 4,
+        "saved_source_records_resolved": 5,
+        "canonical_groups": 4,
+        "new_cards": [
+          "awe-card-detail-shared-element-comparison",
+          "awe-progressive-blur-navigation-boundary",
+          "visio-onboarding-feature-auth-carousel",
+          "icones-sketch-search-result-grid"
+        ],
+        "retained_media_files": 14,
+        "actual_video_inspection": true,
+        "canonical_author_photo_inspected": true,
+        "prior_403_diagnosis": "All4 media HTTP200 with curl UA/Referer on first followup request; old403 not current resource unavailability.",
+        "scope_exclusions": "SharedKtooltip and030 owned by main; patterns and prior two cards untouched."
+      },
+      "remaining_new_pending": 14,
+      "shared_tooltip_attribution": {
+        "source_id": "2131935123679613357",
+        "canonical_source_id": "2131340466368983234",
+        "card": "andreas-tooltip-group-instant-switch",
+        "completed_at_utc": "2026-12-14T01:10:58.493094+00:00",
+        "new_card": false
+      }
     }
   ]
 }

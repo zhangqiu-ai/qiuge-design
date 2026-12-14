@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-14",
+  "checked_at_utc": "2026-12-14T00:57:48.420073+00:00",
+  "scope": "historical K boundedgap; two selected public no-auth original images only",
+  "requests": [
+    {
+      "url": "https://pbs.twimg.com/media/HYRGympakAA9-gv.jpg",
+      "attempt": 1,
+      "checked_at_utc": "2026-12-14T00:57:14.628739+00:00",
+      "authentication": "none",
+      "http_status": 200,
+      "final_url": "https://pbs.twimg.com/media/HYRGympakAA9-gv.jpg",
+      "content_type": "image/jpeg",
+      "bytes": 28608,
+      "sha256": "ec7c532d93f3b94f979dde1c13c539a5c413b2c8de445e9f3dd1858bbe9d8d39",
+      "path": "cases/niall-reference-skeleton-visual-copy/02-selected-reference.jpg",
+      "inspected": true
+    },
+    {
+      "url": "https://pbs.twimg.com/media/HYRHrDsaMAAmWyj.jpg",
+      "attempt": 1,
+      "checked_at_utc": "2026-12-14T00:57:16.195199+00:00",
+      "authentication": "none",
+      "http_status": 200,
+      "final_url": "https://pbs.twimg.com/media/HYRHrDsaMAAmWyj.jpg",
+      "content_type": "image/jpeg",
+      "bytes": 40644,
+      "sha256": "9d0a733ae036ddb8afba6b0d0e2b4b50dedc29bbacf0d78a48c8caa9fb94059d",
+      "path": "cases/niall-reference-skeleton-visual-copy/03-selected-reference.jpg",
+      "inspected": true
+    }
+  ],
+  "new_media": [
+    {
+      "url": "https://pbs.twimg.com/media/HYRGympakAA9-gv.jpg",
+      "path": "cases/niall-reference-skeleton-visual-copy/02-selected-reference.jpg",
+      "sha256": "ec7c532d93f3b94f979dde1c13c539a5c413b2c8de445e9f3dd1858bbe9d8d39",
+      "bytes": 28608,
+      "inspected": true
+    },
+    {
+      "url": "https://pbs.twimg.com/media/HYRHrDsaMAAmWyj.jpg",
+      "path": "cases/niall-reference-skeleton-visual-copy/03-selected-reference.jpg",
+      "sha256": "9d0a733ae036ddb8afba6b0d0e2b4b50dedc29bbacf0d78a48c8caa9fb94059d",
+      "bytes": 40644,
+      "inspected": true
+    }
+  ],
+  "source_records": [
+    {
+      "canonical_id": "2126904588364333381",
+      "alias_id": "2127637783774974403",
+      "source": "https://x.com/NiallxYoung/status/2126904588364333381",
+      "card": "cases/niall-reference-skeleton-visual-copy/case.md",
+      "canonical_attribution": "inherited from evidence-2026-12-11.json; not refetched",
+      "alias_attribution": "user-provided scope; not independently revalidated",
+      "decision": "existing_card_updated",
+      "pending_record_modified": false
+    }
+  ],
+  "coverage": {
+    "media_total": 24,
+    "previously_inspected": 1,
+    "newly_inspected": 2,
+    "actual_inspected_count": 3,
+    "unseen_remaining": 21,
+    "full_coverage": false
+  },
+  "fallback": {
+    "used": false,
+    "reason": "both original URLs returned image/jpeg HTTP 200"
+  },
+  "current_missing": [
+    "images: 已檢視 3/24 個文章媒體（2026-12-14 補看兩張先前 HTTP 403 的原圖）；其餘 21 個未請求或檢視",
+    "runtime: 未操作示例網站、Figma 或生成流程；未驗證動畫、響應式、可及性與性能"
+  ],
+  "runtime": "NOT_RUN",
+  "prior_evidence": "evidence-2026-12-11.json",
+  "card_sha256": "3bc870a65f45170288d32cd715a23d94bf07b609c88afc671af1a207cddc19d4"
+}

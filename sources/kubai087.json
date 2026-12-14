@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-12T17:02:21.549821+00:00",
+  "checked_at_utc": "2026-12-14T01:07:05.868671+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 174,
-    "series_cards": 29,
-    "other_cards": 145,
+    "case_count": 178,
+    "series_cards": 30,
+    "other_cards": 148,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -67,9 +67,10 @@
       "026",
       "027",
       "028",
-      "029"
+      "029",
+      "030"
     ],
-    "latest_confirmed_number": "029",
+    "latest_confirmed_number": "030",
     "unconfirmed_numbers_within_001_015": [],
     "unnumbered_candidate": {
       "post_id": "2119359092334743735",
@@ -82,14 +83,14 @@
     },
     "note": "999 is the series name, not a claim that 999 posts have been published.",
     "last_check": {
-      "checked_at_utc": "2026-12-12T17:02:21.549821+00:00",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00",
       "official_mapping_url": "https://vibedesign.tips/",
-      "maximum_explicit_issue": "029",
-      "scope": "current explicit official index only, not proof no unindexed issue exists"
+      "maximum_explicit_issue": "030",
+      "scope": "exact official post plus current explicit index; not complete account history"
     }
   },
   "media": {
-    "images": 884,
+    "images": 909,
     "videos": 58,
     "retained": "Historical source videos plus sampled frames; episodes 017/018 and carousel variants retain selected frames only."
   },
@@ -3601,6 +3602,46 @@
         ],
         "request_policy": "One request per listed exact resource, no retries; standard HTTP redirect followed for direct article.",
         "outcome": "actual_fulltext_recovered_from_official_post_SSR"
+      },
+      "last_media_recheck": {
+        "checked_at_utc": "2026-12-14T00:57:48.420073+00:00",
+        "requests": [
+          {
+            "url": "https://pbs.twimg.com/media/HYRGympakAA9-gv.jpg",
+            "attempt": 1,
+            "checked_at_utc": "2026-12-14T00:57:14.628739+00:00",
+            "authentication": "none",
+            "http_status": 200,
+            "final_url": "https://pbs.twimg.com/media/HYRGympakAA9-gv.jpg",
+            "content_type": "image/jpeg",
+            "bytes": 28608,
+            "sha256": "ec7c532d93f3b94f979dde1c13c539a5c413b2c8de445e9f3dd1858bbe9d8d39",
+            "path": "cases/niall-reference-skeleton-visual-copy/02-selected-reference.jpg",
+            "inspected": true
+          },
+          {
+            "url": "https://pbs.twimg.com/media/HYRHrDsaMAAmWyj.jpg",
+            "attempt": 1,
+            "checked_at_utc": "2026-12-14T00:57:16.195199+00:00",
+            "authentication": "none",
+            "http_status": 200,
+            "final_url": "https://pbs.twimg.com/media/HYRHrDsaMAAmWyj.jpg",
+            "content_type": "image/jpeg",
+            "bytes": 40644,
+            "sha256": "9d0a733ae036ddb8afba6b0d0e2b4b50dedc29bbacf0d78a48c8caa9fb94059d",
+            "path": "cases/niall-reference-skeleton-visual-copy/03-selected-reference.jpg",
+            "inspected": true
+          }
+        ],
+        "coverage": {
+          "media_total": 24,
+          "previously_inspected": 1,
+          "newly_inspected": 2,
+          "actual_inspected_count": 3,
+          "unseen_remaining": 21,
+          "full_coverage": false
+        },
+        "evidence": "cases/niall-reference-skeleton-visual-copy/evidence-2026-12-14.json"
       }
     },
     "2126904588364333381": {
@@ -3658,6 +3699,46 @@
         ],
         "request_policy": "One request per listed exact resource, no retries; standard HTTP redirect followed for direct article.",
         "outcome": "actual_fulltext_recovered_from_official_post_SSR"
+      },
+      "last_media_recheck": {
+        "checked_at_utc": "2026-12-14T00:57:48.420073+00:00",
+        "requests": [
+          {
+            "url": "https://pbs.twimg.com/media/HYRGympakAA9-gv.jpg",
+            "attempt": 1,
+            "checked_at_utc": "2026-12-14T00:57:14.628739+00:00",
+            "authentication": "none",
+            "http_status": 200,
+            "final_url": "https://pbs.twimg.com/media/HYRGympakAA9-gv.jpg",
+            "content_type": "image/jpeg",
+            "bytes": 28608,
+            "sha256": "ec7c532d93f3b94f979dde1c13c539a5c413b2c8de445e9f3dd1858bbe9d8d39",
+            "path": "cases/niall-reference-skeleton-visual-copy/02-selected-reference.jpg",
+            "inspected": true
+          },
+          {
+            "url": "https://pbs.twimg.com/media/HYRHrDsaMAAmWyj.jpg",
+            "attempt": 1,
+            "checked_at_utc": "2026-12-14T00:57:16.195199+00:00",
+            "authentication": "none",
+            "http_status": 200,
+            "final_url": "https://pbs.twimg.com/media/HYRHrDsaMAAmWyj.jpg",
+            "content_type": "image/jpeg",
+            "bytes": 40644,
+            "sha256": "9d0a733ae036ddb8afba6b0d0e2b4b50dedc29bbacf0d78a48c8caa9fb94059d",
+            "path": "cases/niall-reference-skeleton-visual-copy/03-selected-reference.jpg",
+            "inspected": true
+          }
+        ],
+        "coverage": {
+          "media_total": 24,
+          "previously_inspected": 1,
+          "newly_inspected": 2,
+          "actual_inspected_count": 3,
+          "unseen_remaining": 21,
+          "full_coverage": false
+        },
+        "evidence": "cases/niall-reference-skeleton-visual-copy/evidence-2026-12-14.json"
       }
     },
     "2127947988446449877": {
@@ -6977,16 +7058,362 @@
       "reason": "同一產品同一流程補充原卡；引用帖為發現來源，官方帖為設計證據。",
       "checked_at_utc": "2026-12-12T17:02:21.549821+00:00",
       "verification": "official_full_NoteTweet; linked official article read; six samples of new icon montage actually inspected; old video distinct and still uninspected"
+    },
+    "2132276886772269225": {
+      "source": "https://x.com/Kubai087/status/2132276886772269225",
+      "author": "Kubai087",
+      "published_at": "2026-12-14T00:50:00+00:00",
+      "decision": "collected_or_merged",
+      "cards": [
+        "kubai-999-030-streaming-text"
+      ],
+      "episode": "030",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00",
+      "verification": "official complete NoteTweet; official030 guide; 11 video samples inspected, 6 crops retained; Playground not operated",
+      "evidence": "cases/kubai-999-030-streaming-text/evidence-2026-12-14.json"
+    },
+    "2132098354641522858": {
+      "source": "https://x.com/Kubai087/status/2132098354641522858",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T13:00:34+00:00",
+      "decision": "not_selected",
+      "reason": "社群會員與早鳥活動宣傳，沒有具體介面做法；僅讀公開原文，不擷取社群或個人資料。",
+      "verification": "official_public_profile_complete_text",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
+    },
+    "2132131199170863380": {
+      "id": "2132131199170863380",
+      "source": "https://x.com/Kubai087/status/2132131199170863380",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T15:11:05+00:00",
+      "text_chars": 163,
+      "text_sha256": "8b4b9a20dbbdef195bc24658ee6fae48770abb5f2a53dd9fbe0334002d35f436",
+      "official_payload_sha256": "f19bf838cada3794e433a82d8f52b59905bd0d883fb8c34f35dd572ff0dfeb07",
+      "official_html_sha256": "6369ab2786e8de832eef74060d946f94a3cc02bd282ae385add65dbf7d5bd604",
+      "verification": "exact official public status SSR via reviewed safe-import fetch.py; richest Tweet selection",
+      "media_id": "2132130649612173312",
+      "media_type": "video",
+      "duration_ms": 27216,
+      "video_sha256": "50b8e7289d8f31fa50077a7374d9ae182c3b188016b7770c0148864a4f697cdd",
+      "inspected_sample_seconds": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "inspection": "video-understanding returned frames inspected visually; not continuous playback; audio not requested",
+      "decision": "collected_or_merged",
+      "canonical_id": "2132131199170863380",
+      "canonical_source": "https://x.com/Kubai087/status/2131732098302234785",
+      "existing_card": "cases/kubai-icon-asset-release/case.md",
+      "same_portfolio": "https://dribbble.com/Kubai087",
+      "reason": "同一作者作品集的發布公告；六個取樣顯示頁首及三欄圖標網格向下瀏覽，沒有新增製作、交付或授權方法，現卡已涵蓋跨作品比較。僅記來源別名，不新增或補充卡。",
+      "dedup": {
+        "previous_media_id": "2131731117917233152",
+        "new_media_id": "2132130649612173312",
+        "same_media_id": false,
+        "previous_duration_ms": 25500,
+        "new_duration_ms": 27216,
+        "byte_duplicate_claim": false,
+        "relationship": "same portfolio publication, different video; older clip switches individual artwork, new clip records gallery scrolling"
+      },
+      "observations": [
+        "0s profile hero and icon collage; profile not retained",
+        "5s three-column icon tiles",
+        "10s character variations, paired icons and typography tile",
+        "15s character tiles alongside four-icon comparison tile",
+        "20s object-metaphor icons including calculator and phone",
+        "25s final visible rows; not proof of entire library coverage"
+      ],
+      "gaps": [
+        "Author claim entire library published not independently verified",
+        "Dribbble website not independently traversed; no full-library crawl or count",
+        "No project files, licensing, downloads or real interactive behavior verified"
+      ],
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00",
+      "related_prior_status_id": "2131732098302234785",
+      "cards": [
+        "kubai-icon-asset-release"
+      ],
+      "relation": "same_portfolio_publication_different_video_not_repost"
+    },
+    "2132122531666747640": {
+      "id": "2132122531666747640",
+      "source": "https://x.com/Kubai087/status/2132122531666747640",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T14:36:39+00:00",
+      "text_chars": 68,
+      "text_sha256": "2a06f055c6260717951322fe62f4501db7496be4c81f6160e3bf3c22bd590276",
+      "official_payload_sha256": "c8c9ceb68d516d9391f082a31894d5c24e18d83c814b8f3eac7e754bcce946bb",
+      "official_html_sha256": "c032951a9e31b1dc4f8c7102975bb68f8d7d533a3d8a60b6dc944bf65617cfc4",
+      "verification": "exact official public status SSR via reviewed safe-import fetch.py; richest Tweet selection",
+      "media_id": "2132122524272173056",
+      "media_type": "photo",
+      "inspected_photo_count": 1,
+      "retained_photo": {
+        "path": "/tmp/qiuge-dec14/k-lane/minecraft-artwork-crop.png",
+        "sha256": "901562f901e0a945a5039d9742b79da18d7f6a2aa2b5f322f0bd1571ed2988c4",
+        "crop": "x0 y354 width1206 height1608; removes account avatar/name, status bar, engagement counts and post text; uncropped photo deleted"
+      },
+      "decision": "not_selected",
+      "canonical_id": "2131980717206777990",
+      "quoted_status_id": "2131980717206777990",
+      "relationship": "quotes",
+      "reason": "附圖為 Figma 製作 Minecraft 風格字標的成品海報，只有結果對照，未展示製作步驟或結構化 UI；懷舊評論本身不是可操作方法。",
+      "gaps": [
+        "Only one attached photo exists in exact status payload; carousel dots inside photo do not establish more attached images",
+        "No tutorial steps recovered; no broader brand-history research attempted"
+      ],
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
+    },
+    "2131980717206777990": {
+      "id": "2131980717206777990",
+      "source": "https://x.com/motionimo/status/2131980717206777990",
+      "author": "motionimo",
+      "published_at": "2026-12-13T05:13:07+00:00",
+      "text_chars": 70,
+      "text_sha256": "870e8dd9eda4002ddb937d3fb138b8346c94f7a08224f528f9cc498e80c56a12",
+      "official_payload_sha256": "b3c00bedaad884f85202f293ceefe29f7a3fe58b2788ff2eacfb47c94eee812b",
+      "official_html_sha256": "a0414a19ded0eaa24b6244c0143d00f73c3ea938e139962b6da3fcd2be2e888b",
+      "verification": "exact official public status SSR via reviewed safe-import fetch.py; richest Tweet selection",
+      "media_id": "2131980689650135040",
+      "media_type": "video",
+      "duration_ms": 21845,
+      "video_sha256": "bee3e09521be689ec8df1baa12584f23210730196de5dd5adc3c5cfcf0031759",
+      "inspected_sample_seconds": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "inspection": "video-understanding returned frames inspected visually; not continuous playback; audio not requested",
+      "decision": "not_selected",
+      "canonical_id": "2131980717206777990",
+      "relationship": "canonical quoted X post, not proven original designer publication",
+      "reason": "六幀顯示網格構字、立體厚度、透視線及 Minecraft Live／Dungeons 子品牌字標，屬品牌識別影片，未見導航、輸入、狀態或其他結構化 UI 方法；按指定範圍排除。",
+      "observations": [
+        "0s square grid",
+        "4s close-up block letters with darker extrusion",
+        "8s Minecraft wordmark on blue with perspective guides",
+        "12s subtitle geometry aligned below main wordmark",
+        "16s red LIVE sub-brand plaque",
+        "20s Dungeons Ultimate Edition logo"
+      ],
+      "attribution": "Motionimo post credits Bold Scandinavia; not independently verified against designer site",
+      "gaps": [
+        "Sparse visual samples only; audio not inspected",
+        "No official Minecraft launch date or Bold authorship independently verified; not needed for scope exclusion"
+      ],
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
+    },
+    "2132039698269003972": {
+      "source_id": "2132039698269003972",
+      "source": "https://x.com/Kubai087/status/2132039698269003972",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T09:07:30+00:00",
+      "canonical_id": "2132038464489333041",
+      "relationship": "retweets",
+      "quoted_status_id": null,
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "ian-gift-card-wish-redeem"
+      ],
+      "text_chars": 140,
+      "text_sha256": "c43c04fcec0e60efd5917216622dc1b3d470142b798556872944b1c07624d995",
+      "media_ids": [],
+      "official_payload_sha256": "2621013a5670bffcca033009312f07b2f7689a33fdaeefe4535538ad30d01a2c",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
+    },
+    "2132038464489333041": {
+      "source_id": "2132038464489333041",
+      "source": "https://x.com/ianneo_ai/status/2132038464489333041",
+      "author": "ianneo_ai",
+      "published_at": "2026-12-13T09:02:35+00:00",
+      "canonical_id": "2132038464489333041",
+      "relationship": "primary",
+      "quoted_status_id": null,
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "ian-gift-card-wish-redeem"
+      ],
+      "text_chars": 160,
+      "text_sha256": "9e7048697d94a4129920edbdb32e00f98aef549de03cd70c99e17dd05f3a2656",
+      "media_ids": [
+        "2132036158368743424"
+      ],
+      "official_payload_sha256": "300a46a049074b803c96e42ab19c00f3292c2476d173cb1d46b33ecc5baabbbb",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
+    },
+    "2131985783229939940": {
+      "source_id": "2131985783229939940",
+      "source": "https://x.com/Kubai087/status/2131985783229939940",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T05:33:15+00:00",
+      "canonical_id": "2131985783229939940",
+      "relationship": "quotes",
+      "quoted_status_id": "2131847505117958478",
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "kubai-999-028-layout-shift"
+      ],
+      "text_chars": 51,
+      "text_sha256": "7a1944e580fb77f938e864809126e16badf0a5c89448d0fbff23b2d73c61ffaa",
+      "media_ids": [],
+      "official_payload_sha256": "f061eea884beadb8b734fbea91948483ab7d132bd063679b423f07f2ea00f25f",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
+    },
+    "2131847505117958478": {
+      "source_id": "2131847505117958478",
+      "source": "https://x.com/stefanmatar/status/2131847505117958478",
+      "author": "stefanmatar",
+      "published_at": "2026-12-12T20:23:47+00:00",
+      "canonical_id": "2131767029338366428",
+      "relationship": "quotes",
+      "quoted_status_id": "2131767029338366428",
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "kubai-999-028-layout-shift"
+      ],
+      "text_chars": 187,
+      "text_sha256": "02b84a093a8152623bf2c111e80babfe38348da8861dd58909bd4e21e7c9b05e",
+      "media_ids": [],
+      "official_payload_sha256": "26e6906f540c1a98f031dbc99c58b4063c555ca3f9f55ca4902a4acdd887a706",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
+    },
+    "2131767029338366428": {
+      "source_id": "2131767029338366428",
+      "source": "https://x.com/a1x45h/status/2131767029338366428",
+      "author": "a1x45h",
+      "published_at": "2026-12-12T15:04:00+00:00",
+      "canonical_id": "2131767029338366428",
+      "relationship": "primary_media",
+      "quoted_status_id": null,
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "kubai-999-028-layout-shift"
+      ],
+      "text_chars": 50,
+      "text_sha256": "e472c134025ec281049fa1f270d9b4526d77324f87ee97fb6a612a25ce8f4763",
+      "media_ids": [
+        "2131766888078442496"
+      ],
+      "official_payload_sha256": "9da433729626598449103ab7fad0e86e8c4f55e23a7a2281553fe913de8de10f",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
+    },
+    "2131933312604414446": {
+      "source_id": "2131933312604414446",
+      "source": "https://x.com/Kubai087/status/2131933312604414446",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T02:04:45+00:00",
+      "canonical_id": "2131933312604414446",
+      "relationship": "links",
+      "quoted_status_id": null,
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "brand-assets-generator-image-mapping"
+      ],
+      "text_chars": 55,
+      "text_sha256": "9e4d6ed3c6f36efeedacd0905a3af7b9d5de09a50ed2b8da9185c954d2dd2966",
+      "media_ids": [],
+      "official_payload_sha256": "656611f2e6cfed937674f682da2f7c4f53bb44c78efe04b383e2df86a9472e21",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00",
+      "canonical_reference_url": "https://brand-generator.stoyanov.works/"
+    },
+    "2131935123679613357": {
+      "source_id": "2131935123679613357",
+      "source": "https://x.com/Kubai087/status/2131935123679613357",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T02:11:57+00:00",
+      "canonical_id": "2131340466368983234",
+      "relationship": "quotes",
+      "quoted_status_id": "2131340466368983234",
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "andreas-tooltip-group-instant-switch"
+      ],
+      "text_chars": 41,
+      "text_sha256": "b22ea17869319db3ef6d02087dc10409b00c7e1018e4cb1659f74a223b13de99",
+      "media_ids": [],
+      "official_payload_sha256": "ec4924ba22b49a8679a486b5d256b5ea50a13bffe96aa0fdc4acf15367965d71",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
+    },
+    "2131340466368983234": {
+      "source_id": "2131340466368983234",
+      "source": "https://x.com/andreaskruszaki/status/2131340466368983234",
+      "author": "andreaskruszaki",
+      "published_at": "2026-12-11T10:49:00+00:00",
+      "canonical_id": "2131340466368983234",
+      "relationship": "primary",
+      "quoted_status_id": null,
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "andreas-tooltip-group-instant-switch"
+      ],
+      "text_chars": 163,
+      "text_sha256": "efba725bc7f3d2b67b5e8a8d9919cab6b75a8a687c6d0df2d1705daf01ad3c7f",
+      "media_ids": [
+        "2129513366653669376"
+      ],
+      "official_payload_sha256": "f5977ce021c69782fd779bb94e3f423716f3c0882ae05bb7a11ef52e162d238c",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
+    },
+    "2131936597021221032": {
+      "source_id": "2131936597021221032",
+      "source": "https://x.com/Kubai087/status/2131936597021221032",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T02:17:48+00:00",
+      "canonical_id": "2131340466368983234",
+      "relationship": "supporting_reply",
+      "quoted_status_id": "2125741330328391991",
+      "reply_to_id": "2131935123679613357",
+      "decision": "collected_or_merged",
+      "cards": [
+        "andreas-tooltip-group-instant-switch"
+      ],
+      "text_chars": 32,
+      "text_sha256": "7e1f7385ecc26759a6fc5629d39478f74af90338a7f4537f531ba7e5d34bcf1a",
+      "media_ids": [],
+      "official_payload_sha256": "ec4924ba22b49a8679a486b5d256b5ea50a13bffe96aa0fdc4acf15367965d71",
+      "ssr_version_count": 1,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
     }
   },
   "public_profile_snapshot_ids": [
     "2117840330712334480",
-    "2131788766197227548",
-    "2131784577433874499",
-    "2131732098302234785",
-    "2131612421953568849",
-    "2131466959531442389",
-    "2131603442867294701"
+    "2132276886772269225",
+    "2132131199170863380",
+    "2132122531666747640",
+    "2131980717206777990",
+    "2132098354641522858"
   ],
   "repost_aliases": {
     "2120215002594587073": {
@@ -7348,6 +7775,30 @@
       "original_author": "GoogleDesign",
       "relation": "quote",
       "verification": "official SSR quoted_status_id and nested author"
+    },
+    "2132039698269003972": {
+      "original_id": "2132038464489333041",
+      "original_author": "ianneo_ai",
+      "relation": "retweets",
+      "verification": "official SSR original/quote relationship; see card source chain"
+    },
+    "2131985783229939940": {
+      "original_id": "2131847505117958478",
+      "original_author": "stefanmatar",
+      "relation": "quotes",
+      "verification": "official SSR original/quote relationship; see card source chain"
+    },
+    "2131847505117958478": {
+      "original_id": "2131767029338366428",
+      "original_author": "a1x45h",
+      "relation": "quotes",
+      "verification": "official SSR original/quote relationship; see card source chain"
+    },
+    "2131935123679613357": {
+      "original_id": "2131340466368983234",
+      "original_author": "andreaskruszaki",
+      "relation": "quotes",
+      "verification": "official SSR original/quote relationship; see card source chain"
     }
   },
   "author_prompt_replies": {
@@ -7819,12 +8270,26 @@
       "影片未呈現手指與裝置姿態，觸發方式依作者說明；取消、失敗與減少動態效果未展示"
     ],
     "niall-reference-skeleton-visual-copy": [
-      "images: 已檢視 1/24 個文章媒體；另兩張原圖 HYRGympakAA9-gv、HYRHrDsaMAAmWyj 返回 HTTP 403，其餘 21 個未請求或檢視",
+      "images: 已檢視 3/24 個文章媒體（2026-12-14 補看兩張先前 HTTP 403 的原圖）；其餘 21 個未請求或檢視",
       "runtime: 未操作示例網站、Figma 或生成流程；未驗證動畫、響應式、可及性與性能"
     ],
     "ian-smart-home-first-draft-method": [
       "article-images: 10 張文內圖選看並保存 5 張，其餘 5 張未下載／未實看",
       "interaction: 未執行原型，拖動、折射變化與後續多屏動效未驗證"
+    ],
+    "kubai-999-030-streaming-text": [
+      "runtime: 已讀官方主帖與指南，檢視43.983秒示範的11張時間取樣；未操作Playground或真實串流、Markdown、捲動、讀屏及減少動態",
+      "timing: 控制面板數字與指南為作者示範規格，未量測實際入場時長、效能或閱讀效率；未逐幀驗證五種過渡"
+    ],
+    "ian-gift-card-wish-redeem": [
+      "verification: 僅觀察作者原型影片，未取得可操作原型；長按取消、鍵盤等效及減少動態未驗證"
+    ],
+    "brand-assets-generator-image-mapping": [
+      "verification: 僅觀察公開桌面工具的預設圖選擇與畫布更新；未驗證自有圖片上傳、PNG 輸出、行動版或鍵盤操作",
+      "license: 未找到並核對原始碼倉庫與授權，不能由索引摘要認定開源"
+    ],
+    "andreas-tooltip-group-instant-switch": [
+      "verification: 僅觀察作者 Before／After 示範，未操作互動版本或量測實際延時；鍵盤、觸控、離組重置及水平捲動未驗證"
     ]
   },
   "next_run": [
@@ -7835,18 +8300,18 @@
   ],
   "pending_source_checks": {
     "2127637783774974403": {
-      "reason": "官方原帖全文已恢復並建方法卡；僅1/24文章媒體已檢視，兩張403、其餘21未檢視，後續只補素材不再標全文缺漏。",
+      "reason": "全文已恢復；先前兩張403原圖本次皆恢復並實看，累計3/24媒體，仍有21未看；保留素材覆蓋缺漏，不再標兩張圖讀取失敗。",
       "source": "https://x.com/Kubai087/status/2127637783774974403",
-      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00",
       "card": "niall-reference-skeleton-visual-copy",
-      "last_outcome": "fulltext_recovered_media_coverage_incomplete"
+      "last_outcome": "two_images_recovered_total_three_of_24"
     },
     "2126904588364333381": {
-      "reason": "官方原帖全文已恢復並建方法卡；僅1/24文章媒體已檢視，兩張403、其餘21未檢視，後續只補素材不再標全文缺漏。",
+      "reason": "全文已恢復；先前兩張403原圖本次皆恢復並實看，累計3/24媒體，仍有21未看；保留素材覆蓋缺漏，不再標兩張圖讀取失敗。",
       "source": "https://x.com/NiallxYoung/status/2126904588364333381",
-      "checked_at_utc": "2026-12-11T17:14:01.021237+00:00",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00",
       "card": "niall-reference-skeleton-visual-copy",
-      "last_outcome": "fulltext_recovered_media_coverage_incomplete"
+      "last_outcome": "two_images_recovered_total_three_of_24"
     },
     "2127945353873768523": {
       "reason": "主線Parfit已核對title／preview及article登錄，官方完整長文與文內媒體仍待補；015保留missing。",
@@ -8083,7 +8548,7 @@
       "last_canonical_response_sha256": "5e7bfdad0d1325b6c5d8991d8c92e2d43f565139d08bb0e0ed975ace254fb211"
     }
   },
-  "latest_discovery_index_total": 340,
+  "latest_discovery_index_total": 344,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -8258,12 +8723,16 @@
     "grok-bot-watch-voice-session",
     "ayoub-four-swiftui-motion-demos",
     "niall-reference-skeleton-visual-copy",
-    "ian-smart-home-first-draft-method"
+    "ian-smart-home-first-draft-method",
+    "kubai-999-030-streaming-text",
+    "ian-gift-card-wish-redeem",
+    "brand-assets-generator-image-mapping",
+    "andreas-tooltip-group-instant-switch"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-12T17:02:21.549821+00:00",
+    "checked_at_utc": "2026-12-14T01:07:05.868671+00:00",
     "status": "success_recent_sample_only",
-    "details": "7 official profile Tweet objects, first2 newly indexed items plus known IDs from remaining first12; exact source media checks; not complete timeline"
+    "details": "6 official profile objects plus first12 discovery items; exact original/status followups; not complete timeline"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -8356,6 +8825,12 @@
       "checked_at_utc": "2026-12-03T17:13:54.535069+00:00",
       "x_reply_id_verified": true,
       "x_reply_id": "2128294096821481956"
+    },
+    "030": {
+      "url": "https://vibedesign.tips/030-streaming-text/",
+      "verification": "official guide read; prompt block present but not retained or executed",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00",
+      "x_reply_id_verified": false
     }
   },
   "discovery_index_audit_2026_12_02": {
@@ -8383,14 +8858,14 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-12T17:02:21.549821+00:00",
-    "method": "official profile/status SSR with all entity versions, official media and linked author documents",
-    "status": "two existing cards supplemented; two historical articles still preview-only; saved source recovered one historical article separately",
+    "checked_at_utc": "2026-12-14T01:07:05.868671+00:00",
+    "method": "official status SSR richest versions; official030 guide; original photos/video samples and limited public-tool observation",
+    "status": "030 and three exact-flow cards added; 028 and Niall supplemented; saved source recovery handled separately",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 188,
-    "collected_or_merged": 314,
+    "not_selected": 191,
+    "collected_or_merged": 325,
     "supporting_reference": 35,
     "edit_history_alias": 2,
     "merged_update": 6,
@@ -10298,5 +10773,107 @@
       }
     ],
     "scope": "one official exact canonical request per article; all matching versions inspected for text; no repeat retry"
+  },
+  "external_sources": {
+    "https://brand-generator.stoyanov.works/": {
+      "source_id": "https://brand-generator.stoyanov.works/",
+      "source": "https://brand-generator.stoyanov.works/",
+      "author": "Yordan Stoyanov",
+      "published_at": null,
+      "canonical_id": "https://brand-generator.stoyanov.works/",
+      "relationship": "primary_product",
+      "decision": "collected_or_merged",
+      "cards": [
+        "brand-assets-generator-image-mapping"
+      ],
+      "official_payload_sha256": "3ea8e9a470972bee8a9b928331365614b4c015d76908b87e50c21f233607b2ad",
+      "observed_version": "v1.1",
+      "verification": "public creator tool loaded; preset selector and changed canvas observed",
+      "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
+    }
+  },
+  "discovery_index_audit_2026_12_14": {
+    "checked_at_utc": "2026-12-14T01:07:05.868671+00:00",
+    "index_advertised_total": 344,
+    "previous_total": 340,
+    "first_items_matched": 12,
+    "new_indexed_items": 3,
+    "known_newly_indexed_item": "2131788766197227548",
+    "profile_new_series_id": "2132276886772269225",
+    "source_items": [
+      {
+        "item": "op1q55ktdyly0wi2pk2mr3ajg",
+        "post_ids": [
+          "2132039698269003972"
+        ]
+      },
+      {
+        "item": "hd8s2sc39usxql5uog52gkm92",
+        "post_ids": [
+          "2131985783229939940"
+        ]
+      },
+      {
+        "item": "sc0nm71btlx0q2oyj5oaporq0",
+        "post_ids": [
+          "2131933312604414446"
+        ]
+      },
+      {
+        "item": "ewaqxl0hpwthavaffi0g0hjds",
+        "post_ids": [
+          "2131788766197227548"
+        ]
+      },
+      {
+        "item": "xkx7tdeiukp355qn94t3ia2pl",
+        "post_ids": [
+          "2131603442867294701"
+        ]
+      },
+      {
+        "item": "wj115sgbbv1n0y6i120tfmcko",
+        "post_ids": [
+          "2131612421953568849"
+        ]
+      },
+      {
+        "item": "ig7gk0udtuxrlkkfz5vz6aumd",
+        "post_ids": [
+          "2131310242499826113"
+        ]
+      },
+      {
+        "item": "sm3yv398smfh7lwf1d1i8p46s",
+        "post_ids": [
+          "2131339830814740628"
+        ]
+      },
+      {
+        "item": "r9mzad8rwjxdqkft6driqlnj1",
+        "post_ids": [
+          "2131272282148647010"
+        ]
+      },
+      {
+        "item": "kfybujav1ao5aatfhs1n0wqiw",
+        "post_ids": [
+          "2131272980940603569"
+        ]
+      },
+      {
+        "item": "wptax4gz5vme75w1vvy530qjo",
+        "post_ids": [
+          "2131213159700869359"
+        ]
+      },
+      {
+        "item": "gzk3ybyk69zyyhr5txwo2s7p9",
+        "post_ids": [
+          "2131242338542604659"
+        ]
+      }
+    ],
+    "scope": "four new index entries include one already checked Google quote; profile and saved lead fill additional IDs; no global boundary advanced"
   }
 }

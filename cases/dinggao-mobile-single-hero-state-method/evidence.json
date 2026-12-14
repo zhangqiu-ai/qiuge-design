@@ -1,0 +1,68 @@
+{
+  "source": {
+    "url": "https://x.com/VaneAILab/status/2130953227210572166",
+    "sha256": "9263a3d348356c2458fec6a2db2df00140ba706b89460596b745dbc154dcee21",
+    "versions": {
+      "2130953227210572166": 3,
+      "2131210112413155678": 1,
+      "2131303570456912152": 1,
+      "2131352705931280828": 1
+    }
+  },
+  "status_id": "2130953227210572166",
+  "author": "VaneAILab",
+  "article_id": "2130670146716880896",
+  "published_at": "2026-12-10T09:10:15+00:00",
+  "article_versions": [
+    {
+      "path": "script/6/literal/84/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+      "id": "QXJ0aWNsZUVudGl0eToyMTMwNjcwMTQ2NzE2ODgwODk2",
+      "rest_id": "2130670146716880896",
+      "title": "怎么让 Gemini 4 Neon 做出设计师级别的 App UI",
+      "plain_text_chars": 0,
+      "blocks": 0
+    },
+    {
+      "path": "script/6/literal/88/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+      "id": "QXJ0aWNsZUVudGl0eToyMTMwNjcwMTQ2NzE2ODgwODk2",
+      "rest_id": null,
+      "title": "怎么让 Gemini 4 Neon 做出设计师级别的 App UI",
+      "plain_text_chars": 3817,
+      "blocks": 105
+    },
+    {
+      "path": "script/14/literal/1/decoded/data/threaded_conversation_with_injections_v2/instructions/1/entries/0/content/content/tweet_results/result/article/article_results/result",
+      "id": "QXJ0aWNsZUVudGl0eToyMTMwNjcwMTQ2NzE2ODgwODk2",
+      "rest_id": "2130670146716880896",
+      "title": "怎么让 Gemini 4 Neon 做出设计师级别的 App UI",
+      "plain_text_chars": 0,
+      "blocks": 0
+    },
+    {
+      "path": "script/14/literal/1/decoded/data/tweet_result_by_rest_id/result/article/article_results/result",
+      "id": "QXJ0aWNsZUVudGl0eToyMTMwNjcwMTQ2NzE2ODgwODk2",
+      "rest_id": null,
+      "title": "怎么让 Gemini 4 Neon 做出设计师级别的 App UI",
+      "plain_text_chars": 0,
+      "blocks": 0
+    }
+  ],
+  "media": [
+    {
+      "source_url": "https://pbs.twimg.com/media/HZGrlZRaAAATlt-.jpg",
+      "file": "01-vinyl-hero.jpg",
+      "sha256": "36be3f83ff23e3e608eb4297560f7d3fa05223cb27ed495b92a92ddbd6e0812f",
+      "crop": [
+        890,
+        120,
+        1165,
+        535
+      ],
+      "inspected": true
+    }
+  ],
+  "missing": [
+    "互動素材：文章四段影片未核對；靜態預覽不證明搓盤、抬針或跨屏狀態聯動",
+    "方法重現：未執行生成、去背、瀏覽器檢查或效能量測"
+  ]
+}

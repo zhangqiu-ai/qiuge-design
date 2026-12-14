@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **174 張卡片**：999 系列29張，其他設計參考 145 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **178 張卡片**：999 系列30張，其他設計參考 148 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-12（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-14（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -23,7 +23,7 @@
 
 ## 999 小技巧系列
 
-已確認篇號為 001–029。013 已由作者官網期號與 X 原帖回鏈確認；999 是系列名稱，不代表已發布 999 篇。
+已確認篇號為 001–030。013 已由作者官網期號與 X 原帖回鏈確認；999 是系列名稱，不代表已發布 999 篇。
 
 | 篇號 | 卡片 | 原帖 |
 | --- | --- | --- |
@@ -56,11 +56,15 @@
 | 027 | [枯白027：分開入場的方向、表面、內容與背景節奏](../cases/kubai-999-027-refined-entrances/case.md) | [X](https://x.com/Kubai087/status/2127553264422129781) |
 | 028 | [枯白 028：先預留狀態空間，避免操作目標在游標下跳動](../cases/kubai-999-028-layout-shift/case.md) | [X](https://x.com/Kubai087/status/2128290620401697210) |
 | 029 | [029：空間不足時先保留差異，再決定截斷與完整值入口](../cases/kubai-999-029-content-overflow/case.md) | [X](https://x.com/Kubai087/status/2130102559582933352) |
+| 030 | [AI流式文字：節奏、粒度與五種入場](../cases/kubai-999-030-streaming-text/case.md) | [X](https://x.com/Kubai087/status/2132276886772269225) |
 
 ## 其他設計卡片
 
 | 卡片 | 設計問題 |
 | --- | --- |
+| [Ian 禮品卡許願原型：以同一盞追光串起聚焦、報錯與長按回饋](../cases/ian-gift-card-wish-redeem/case.md) | feedback, forms, visual |
+| [Brand Assets Generator：讓素材選擇與幾何覆蓋共用一張持續可見的畫布](../cases/brand-assets-generator-image-mapping/case.md) | content-editing, data-display, visual |
+| [Andreas 工具列 Tooltip 比較：首次等待，組內切換立即接續](../cases/andreas-tooltip-group-instant-switch/case.md) | feedback, navigation, accessibility |
 | [Grok Bot 手錶示範：從錶面入口接到語音狀態與逐字稿](../cases/grok-bot-watch-voice-session/case.md) | ai-chat, feedback, navigation |
 | [Ayoub 四款 SwiftUI 示範：把動效接到操作與物件狀態](../cases/ayoub-four-swiftui-motion-demos/case.md) | visual, feedback, data-display |
 | [Niall 官網工作法：定基調、拼骨架，再補視覺與文案](../cases/niall-reference-skeleton-visual-copy/case.md) | visual, content-editing |
@@ -209,9 +213,9 @@
 
 ## 素材與待補
 
-目前保存 884 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
+目前保存 909 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
 
-當前缺漏依卡片frontmatter更新；原文或素材核對不等於互動已測。
+當前缺漏依卡片frontmatter更新，來源與素材恢復不等於互動已測。
 
 | 卡片 | 待補內容 |
 | --- | --- |
@@ -326,8 +330,12 @@
 | [Jog 概念首頁：用燈塔光束串聯肌理漸變與 ASCII 掃描](../cases/jog-lighthouse-ascii-hero/case.md) | runtime: 僅檢視展示影片，未驗證觸發、實作、效能與減少動態設定；context-media: 前篇的三支其他探索影片未納入本卡與檢視 |
 | [Grok Bot 手錶示範：從錶面入口接到語音狀態與逐字稿](../cases/grok-bot-watch-voice-session/case.md) | release: 依作者在Apple Watch上的使用示範分類product；未核對開發者、商店、版本、官方歸屬或地區可用性，platforms留空避免把watchOS誤填為iOS；runtime: 未操作裝置或試聽；未驗證錶面安裝、連線、語音辨識、權限、更多選單、結束、逾時與恢復；七張時間取樣不能證明完整事件因果或工具執行 |
 | [Ayoub 四款 SwiftUI 示範：把動效接到操作與物件狀態](../cases/ayoub-four-swiftui-motion-demos/case.md) | 未操作 SwiftUI build；上架與正式產品狀態未確認；影片未呈現手指與裝置姿態，觸發方式依作者說明；取消、失敗與減少動態效果未展示 |
-| [Niall 官網工作法：定基調、拼骨架，再補視覺與文案](../cases/niall-reference-skeleton-visual-copy/case.md) | images: 已檢視 1/24 個文章媒體；另兩張原圖 HYRGympakAA9-gv、HYRHrDsaMAAmWyj 返回 HTTP 403，其餘 21 個未請求或檢視；runtime: 未操作示例網站、Figma 或生成流程；未驗證動畫、響應式、可及性與性能 |
+| [Niall 官網工作法：定基調、拼骨架，再補視覺與文案](../cases/niall-reference-skeleton-visual-copy/case.md) | images: 已檢視 3/24 個文章媒體（2026-12-14 補看兩張先前 HTTP 403 的原圖）；其餘 21 個未請求或檢視；runtime: 未操作示例網站、Figma 或生成流程；未驗證動畫、響應式、可及性與性能 |
 | [智慧家居首稿：先分構圖、拆卡片框，再用紅框修材質](../cases/ian-smart-home-first-draft-method/case.md) | article-images: 10 張文內圖選看並保存 5 張，其餘 5 張未下載／未實看；interaction: 未執行原型，拖動、折射變化與後續多屏動效未驗證 |
+| [030：AI 流式文字分開調整節奏、粒度與入場效果](../cases/kubai-999-030-streaming-text/case.md) | runtime: 已讀官方主帖與指南，檢視43.983秒示範的11張時間取樣；未操作Playground或真實串流、Markdown、捲動、讀屏及減少動態；timing: 控制面板數字與指南為作者示範規格，未量測實際入場時長、效能或閱讀效率；未逐幀驗證五種過渡 |
+| [Ian 禮品卡許願原型：以同一盞追光串起聚焦、報錯與長按回饋](../cases/ian-gift-card-wish-redeem/case.md) | verification: 僅觀察作者原型影片，未取得可操作原型；長按取消、鍵盤等效及減少動態未驗證 |
+| [Brand Assets Generator：讓素材選擇與幾何覆蓋共用一張持續可見的畫布](../cases/brand-assets-generator-image-mapping/case.md) | verification: 僅觀察公開桌面工具的預設圖選擇與畫布更新；未驗證自有圖片上傳、PNG 輸出、行動版或鍵盤操作；license: 未找到並核對原始碼倉庫與授權，不能由索引摘要認定開源 |
+| [Andreas 工具列 Tooltip 比較：首次等待，組內切換立即接續](../cases/andreas-tooltip-group-instant-switch/case.md) | verification: 僅觀察作者 Before／After 示範，未操作互動版本或量測實際延時；鍵盤、觸控、離組重置及水平捲動未驗證 |
 
 ## 查找方式
 
@@ -671,3 +679,13 @@ rg -n -F '2119359092334743735' cases sources
 - 兩則新索引條目核對後為模型／時間線觀點，不收錄一般AI新聞。索引340條、官方主頁七個Tweet物件均為局部樣本；官網仍明示029，沒有完整帳戶遍歷或排除未索引篇章。
 - 歷史Zachary及kalasoo兩篇各一次精確原帖請求，所有匹配ArticleEntity仍無正文，保留待核對。
 - 收藏來源133份核對；歷史dinggao全文恢復並另建卡，pending18降至17。今日上游仍未完成掃描，Dec8–12實際新增未知，保留Dec7邊界。
+
+
+## 2026-12-14：030流式文字與操作區的連續性
+
+- 新增030，作者主帖與官網均確認篇號；把buffer節奏、Letter／Word／Phrase粒度與五種入場分開調節。11幀取樣、六張局部裁圖；未操作Playground或真實串流，數字僅作者預設。
+- 新增Ian禮品卡許願、Brand Assets Generator與Andreas Tooltip群組切換；前者是原型，不代表真實加值，數字代碼已遮罩；工具只觀察預設圖選擇；Tooltip只見固定工具列上的游標掃視，不推定水平捲動。
+- 028補並行任務卡反例：Stop跟著內容伸縮而移動，沒有假設已被修復或量測誤點率。Niall兩張先前403的原圖恢復，累計實看3/24，仍有21個未看。
+- 作者作品庫公告與既有作品卡合併來源，沒有再建卡；Minecraft屬品牌影片，未見具體介面流程，依範圍排除。社群宣傳不作設計案例。
+- 索引344條，前12篇與官方主頁均為局部樣本；001–030是已確認篇號，不是全帳戶歷史完成。full_account_history_complete=false、exclusive_incremental_boundary=null維持。
+- 收藏上游Dec13已恢復並補59則，兩列表均跨Dec7邊界、無cap；這只代表該次增量掃描完成，不代表候選原文／素材已全部核實。收藏來源另見x-saved-posts索引。

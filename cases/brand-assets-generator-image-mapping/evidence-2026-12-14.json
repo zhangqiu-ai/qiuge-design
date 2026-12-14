@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "task": "Dec14UTC K leads + shared tooltip",
+  "cards": [
+    "brand-assets-generator-image-mapping"
+  ],
+  "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+  "source_records": [
+    {
+      "source_id": "2131933312604414446",
+      "source": "https://x.com/Kubai087/status/2131933312604414446",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T02:04:45+00:00",
+      "canonical_id": "https://brand-generator.stoyanov.works/",
+      "relationship": "links",
+      "quoted_status_id": null,
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "brand-assets-generator-image-mapping"
+      ],
+      "text_chars": 55,
+      "text_sha256": "9e4d6ed3c6f36efeedacd0905a3af7b9d5de09a50ed2b8da9185c954d2dd2966",
+      "media_ids": [],
+      "official_payload_sha256": "656611f2e6cfed937674f682da2f7c4f53bb44c78efe04b383e2df86a9472e21",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+      "raw_archive": "/tmp/dec14-leads/brand.html"
+    },
+    {
+      "source_id": "https://brand-generator.stoyanov.works/",
+      "source": "https://brand-generator.stoyanov.works/",
+      "author": "Yordan Stoyanov",
+      "published_at": null,
+      "canonical_id": "https://brand-generator.stoyanov.works/",
+      "relationship": "primary_product",
+      "decision": "collected_or_merged",
+      "cards": [
+        "brand-assets-generator-image-mapping"
+      ],
+      "official_payload_sha256": "3ea8e9a470972bee8a9b928331365614b4c015d76908b87e50c21f233607b2ad",
+      "observed_version": "v1.1",
+      "verification": "public creator tool loaded; preset selector and changed canvas observed",
+      "checked_at_utc": "2026-12-14T01:03:50.465307+00:00"
+    }
+  ],
+  "media": [
+    {
+      "type": "public_tool_screenshot",
+      "source_url": "https://brand-generator.stoyanov.works/",
+      "media_id": null,
+      "underlying_resource_urls": [
+        "https://brand-generator.stoyanov.works/image-assets-ys/image-01.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/image-04-noise.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Antlers_Dark.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Balaclava_Blue.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Balaclava_Orange.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Balaclava_Blur.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Falls.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Bloom.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Drape.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Antlers_Light.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Dried_Leaf.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Petals.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Flow.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Eagle.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Dove.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Tulip_Feather.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Tulip_Close.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Glass_Discs.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Ember_Streak.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Mesh_Lily_Dark.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Pale_Lily.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Tulip_Petals.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Mesh_Lily_Light.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Horse.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/YS_Blue_Bloom.webp"
+      ],
+      "viewport": [
+        1440,
+        1000
+      ],
+      "crop_xywh": [
+        0,
+        0,
+        1440,
+        930
+      ],
+      "capture_sequence": 1,
+      "file": "01-default-canvas.png",
+      "captured_at_utc": "2026-12-14T01:01:24.208624+00:00",
+      "sha256": "2a8331485baa233e9a8a55278ec8a3e06f913f8d3542ecf017a3da6c10479f0f"
+    },
+    {
+      "type": "public_tool_screenshot",
+      "source_url": "https://brand-generator.stoyanov.works/",
+      "media_id": null,
+      "underlying_resource_urls": [
+        "https://brand-generator.stoyanov.works/image-assets-ys/image-01.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/image-04-noise.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Antlers_Dark.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Balaclava_Blue.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Balaclava_Orange.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Balaclava_Blur.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Falls.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Bloom.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Drape.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Antlers_Light.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Dried_Leaf.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Petals.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Flow.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Eagle.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Dove.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Tulip_Feather.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Tulip_Close.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Glass_Discs.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Ember_Streak.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Mesh_Lily_Dark.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Pale_Lily.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Tulip_Petals.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Mesh_Lily_Light.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Horse.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/YS_Blue_Bloom.webp"
+      ],
+      "viewport": [
+        1440,
+        1000
+      ],
+      "crop_xywh": [
+        0,
+        0,
+        1440,
+        930
+      ],
+      "capture_sequence": 2,
+      "file": "02-preset-picker.png",
+      "captured_at_utc": "2026-12-14T01:01:27.896355+00:00",
+      "sha256": "2c52703f7bc6ae2fd6f1513fbc909c67c7e8e49b6f0b41f76d061a65815b1264"
+    },
+    {
+      "type": "public_tool_screenshot",
+      "source_url": "https://brand-generator.stoyanov.works/",
+      "media_id": null,
+      "underlying_resource_urls": [
+        "https://brand-generator.stoyanov.works/image-assets-ys/image-01.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/image-04-noise.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Antlers_Dark.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Balaclava_Blue.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Balaclava_Orange.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Balaclava_Blur.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Falls.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Bloom.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Drape.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Antlers_Light.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Dried_Leaf.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Petals.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Blue_Flow.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Eagle.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Dove.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Tulip_Feather.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Tulip_Close.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Glass_Discs.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Ember_Streak.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Mesh_Lily_Dark.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Pale_Lily.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Tulip_Petals.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Mesh_Lily_Light.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/thumbs/YS_Horse.webp",
+        "https://brand-generator.stoyanov.works/image-assets-ys/mj_images_optimized/YS_Blue_Bloom.webp"
+      ],
+      "viewport": [
+        1440,
+        1000
+      ],
+      "crop_xywh": [
+        0,
+        0,
+        1440,
+        930
+      ],
+      "capture_sequence": 3,
+      "file": "03-selected-image.png",
+      "captured_at_utc": "2026-12-14T01:01:29.250686+00:00",
+      "sha256": "7f68decdf6dc0afb2848ce26c291b32ed5433519629a5790b2e4b75bd6670414"
+    }
+  ],
+  "pending_gaps": [
+    {
+      "cards": [
+        "brand-assets-generator-image-mapping"
+      ],
+      "kind": "verification",
+      "reason": "Only preset-selection flow observed; upload/export/mobile/keyboard not validated."
+    },
+    {
+      "cards": [
+        "brand-assets-generator-image-mapping"
+      ],
+      "kind": "license",
+      "reason": "Index called tool open source; primary creator page did not establish repository or license."
+    }
+  ],
+  "prompt_policy": "No full prompt or raw SSR copied into card folder; hashes only.",
+  "evidence_scope": "design observation; no application development or production validation"
+}

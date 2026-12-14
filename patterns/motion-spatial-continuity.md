@@ -1,8 +1,8 @@
 ---
 title: 動效的空間連續：從觸發處出發，讓狀態變化有來處與去處
 tags: [visual, feedback, navigation]
-cards: 22
-date: 2026-12-11
+cards: 25
+date: 2026-12-14
 ---
 
 ## 問題
@@ -25,6 +25,8 @@ date: 2026-12-11
 推論：這些做法的共同前提是，每個移動的元素都要回答兩件事：它從哪裡來（觸發處或舊狀態），要到哪裡去（新位置、原路收回，或由鄰居補位）。答不出來的動畫，多半只是裝飾。
 
 [Ayoub四款SwiftUI示範](../cases/ayoub-four-swiftui-motion-demos/case.md)以杯子姿態、整車轉向把手、箱體揭曉獎卡、圖表與讀值並存，補充「操作物件留在前後狀態」的做法。作者描述觸發，影片僅支持畫面變化；不是實機姿態、解鎖或量測資料的驗收（concept）。
+
+[Ian禮品卡許願](../cases/ian-gift-card-wish-redeem/case.md)用同一追光與卡片表達聚焦、錯誤與結果，但它是戲謔原型，不能把假成功視為錯誤恢復。[Andreas Tooltip](../cases/andreas-tooltip-group-instant-switch/case.md)則在首次等待後立即接續組內提示；只有替換，不支持整個提示框連續滑動或水平捲動的推定。兩張均concept，未量測或操作。
 
 ## 變體
 
@@ -72,6 +74,8 @@ date: 2026-12-11
   - 曲線依意圖分類（入場、退場、場內移動、歸位）。比較曲線時先固定距離和時長；連續點擊、途中反向、快速開關都要實測。
   - 有具體數值的只有 kubai-016 的概念預設，而且只是該卡的示範值：Toast 入場 `500ms`、退場 `220ms`；外框寬度以 `380ms` `cubic-bezier(0.32, 0.72, 0, 1)` 過渡；通知移除時向右滑出 `48px`；reduced-motion 下移除位移、縮放和模糊，只保留約 `150ms` 淡入淡出。kubai-025 的懸停延時示範值：首次顯示 `300–500ms`，移出緩衝 `150–300ms`。kubai-011 的 overshoot 約越過終點 10%。kubai-006 的翻頁公式是 `angle(n) = 42° × 0.7ⁿ`、`delay(n) = 28ms × n`。這些都不是通用標準。
 
+共享元素的並排對照補充：[awe 卡片詳情](../cases/awe-card-detail-shared-element-comparison/case.md)以相同列表比較瞬間換頁與山景連續展開；中間取樣支持物件對應，未量測作者所述 400ms，返回動畫也未逐幀核對。此為 concept，不代表元件或鍵盤行為通過驗證。
+
 ## 支持卡片
 
 - [emil-dropdown-trigger-transform-origin](../cases/emil-dropdown-trigger-transform-origin/case.md)：用 `transform-origin` 對照示範從觸發處縮放；concept，沒有程式碼也沒有驗證互動。
@@ -104,3 +108,8 @@ date: 2026-12-11
 - [kubai-real-world-metaphor-project-index](../cases/kubai-real-world-metaphor-project-index/case.md)：固定列表與預覽框，局部水平分片換圖；concept，原設計者、事件綁定與執行行為未確認。
 
 - [ayoub-four-swiftui-motion-demos](../cases/ayoub-four-swiftui-motion-demos/case.md)：物件姿態、視角與揭曉保持狀態關聯；concept，四段分區影格，不證明手勢因果、實機與領取成功。
+
+- [ian-gift-card-wish-redeem](../cases/ian-gift-card-wish-redeem/case.md)：同一追光沿聚焦、錯誤、長按與完成切換；concept，原型不證明真實兌換或正確恢復。
+- [andreas-tooltip-group-instant-switch](../cases/andreas-tooltip-group-instant-switch/case.md)：群組內的提示即時替換，補意圖延時的邊界；concept，未量測／驗證輸入與離組重置。
+
+- [awe-card-detail-shared-element-comparison](../cases/awe-card-detail-shared-element-comparison/case.md)：同內容左右對照列表到詳情，保留山景物件對應；concept，未實測曲線、快速中斷或焦點。

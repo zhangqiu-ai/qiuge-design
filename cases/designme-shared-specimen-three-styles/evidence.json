@@ -1,0 +1,27 @@
+{
+  "status_id": "2131637926945775807",
+  "author": "dingyi",
+  "primary_post": {
+    "url": "https://x.com/dingyi/status/2131637926945775807",
+    "sha256": "2dbdfe7f9ae7c87af6502fdda98b5d3f5d89bd7d00dd2553485c4912ea56f358",
+    "versions": {
+      "2131637926945775807": 3,
+      "2131710739077627922": 1
+    }
+  },
+  "official_page": {
+    "url": "https://designme.dev/",
+    "read_via": "web.run open",
+    "verified_text": [
+      "Three styles, light and dark",
+      "same Decision prompt",
+      "all three answer together"
+    ],
+    "direct_http_fetch": "HTTP403; web tool readable"
+  },
+  "retained_media": [],
+  "missing": [
+    "視覺素材：官方頁文字可讀，未取得本地介面截圖或核對動畫",
+    "互動驗證：未操作風格切換、同步回答、CLI 或元件程式"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "source": "https://x.com/awe0_io/status/2131626007857967427",
+  "source_aliases": [
+    "https://x.com/awe0_io/status/2131626007857967427"
+  ],
+  "status_id": "2131626007857967427",
+  "author": "awe0_io",
+  "published_at": "2026-12-12T05:43:38+00:00",
+  "primary_response": {
+    "url": "https://x.com/awe0_io/status/2131626007857967427",
+    "sha256": "7b047d6d22eabc87861855d2b254637210419fa6142eeed5b657f76ba5c07592",
+    "versions": {
+      "2131626007857967427": 3,
+      "2131636424369688760": 1
+    }
+  },
+  "video_attempts": [
+    {
+      "url": "https://video.twimg.com/amplify_video/2131625994696196096/vid/avc1/480x270/GviqgFEzEiXw1Sfq.mp4?tag=29",
+      "http_status": "200",
+      "headers": "User-Agent Mozilla/5.0; Referer https://x.com/",
+      "bytes": 38968,
+      "sha256": "a159f3011b7cc2e3cfd75f67227cad0e46578cff75fecd9b4d6d0c0d57dc6ac4"
+    }
+  ],
+  "readability_upgrade": {
+    "url": "https://video.twimg.com/amplify_video/2131625994696196096/vid/avc1/1280x720/XdRBo6iSwoB7NeDE.mp4?tag=29",
+    "http_status": "200",
+    "reason": "檢查小字與中間態，最多一次較高解析度請求",
+    "sha256": "8028305645af8f611e1bd6772dfb0ff5fec936bbfb7b72f1f2e0676839cae064"
+  },
+  "duration_seconds": 6.0,
+  "inspected_samples_seconds": [
+    0.2,
+    1,
+    1.2,
+    1.4,
+    1.6,
+    4.2,
+    4.4,
+    4.6
+  ],
+  "inspection_scope": "取樣觀察；未操作產品或量測曲線／性能",
+  "media": [
+    {
+      "file": "01-list.png",
+      "sha256": "acf8c6ffadbf0f8739265a5af790eb864099473c354b0b5d1a21381a9a7ca835",
+      "source_url": "https://video.twimg.com/amplify_video/2131625994696196096/vid/avc1/1280x720/XdRBo6iSwoB7NeDE.mp4?tag=29",
+      "sample_seconds": 0.2,
+      "crop": null,
+      "inspected": true
+    },
+    {
+      "file": "02-expanding.png",
+      "sha256": "f78a87b7222b10f0ecb9327b09f277b56a5af22b68577f68646f78125b84c8bc",
+      "source_url": "https://video.twimg.com/amplify_video/2131625994696196096/vid/avc1/1280x720/XdRBo6iSwoB7NeDE.mp4?tag=29",
+      "sample_seconds": 1.4,
+      "crop": null,
+      "inspected": true
+    },
+    {
+      "file": "03-detail.png",
+      "sha256": "30f05f8d421adc3b96be104df533f3f0bc5068040c012405ad8d544d0cc0fc12",
+      "source_url": "https://video.twimg.com/amplify_video/2131625994696196096/vid/avc1/1280x720/XdRBo6iSwoB7NeDE.mp4?tag=29",
+      "sample_seconds": 1.6,
+      "crop": null,
+      "inspected": true
+    },
+    {
+      "file": "04-return.png",
+      "sha256": "03c4acb0a39f4d509d7543b6d5d26ed1fb5a986f8da0526506ab635a070b8af6",
+      "source_url": "https://video.twimg.com/amplify_video/2131625994696196096/vid/avc1/1280x720/XdRBo6iSwoB7NeDE.mp4?tag=29",
+      "sample_seconds": 4.2,
+      "crop": null,
+      "inspected": true
+    }
+  ],
+  "missing": [
+    "互動驗證：僅觀察作者6秒教學影片，未執行元件、測試中斷／鍵盤／減少動態或量測時長"
+  ]
+}

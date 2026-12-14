@@ -1,0 +1,92 @@
+{
+  "checked_at_utc": "2026-12-14T00:59:28.923278+00:00",
+  "canonical_status_id": "2132276886772269225",
+  "source": "https://x.com/Kubai087/status/2132276886772269225",
+  "published_at": "2026-12-14T00:50:00+00:00",
+  "series_episode": "030",
+  "episode_basis": "exact official post heading and official website030-streaming-text route",
+  "official_guide": {
+    "url": "https://vibedesign.tips/030-streaming-text/",
+    "sha256": "fd19a7f74fa4425fcda4bc5f759ee0b3fec3f87d9db6de2e3e8dc126c84dc397",
+    "scope": "public guide prose and tuning defaults read; prompt not reproduced or executed; Playground not operated"
+  },
+  "media_id": "2132136664583774208",
+  "media_url": "https://video.twimg.com/amplify_video/2132136664583774208/vid/avc1/1080x1440/JVllJszxvJd9i5kK.mp4?tag=29",
+  "duration_ms": 43983,
+  "source_video_sha256": "055d589a6579d6bd3e24a7f6293f02e6406cfa56ea788f8450ccee5ab85cef63",
+  "sampling": "11 nominal samples 2,6,10,14,18,22,26,30,34,38,42 sec inspected; six independent crops retained, including five mode control panels. Not full-video or runtime verification.",
+  "retained_images": [
+    {
+      "file": "01-soft-edge-preview.png",
+      "sha256": "b4872103bcb6827de149f154542446cc42436a44ae453fcef0a18425dcbc9c09",
+      "sample_time_seconds": 6,
+      "crop_xyxy": [
+        110,
+        300,
+        900,
+        430
+      ]
+    },
+    {
+      "file": "02-soft-edge-controls.png",
+      "sha256": "4bd316cf02e16c7b844e691a00b55a160940afbf3be13d066d10b01cde891bd6",
+      "sample_time_seconds": 6,
+      "crop_xyxy": [
+        40,
+        940,
+        1040,
+        1300
+      ]
+    },
+    {
+      "file": "03-decode-controls.png",
+      "sha256": "ecfada69bc62b9851da32e73fda3d81a40e1f8be9ebb37c9e42113a305512d32",
+      "sample_time_seconds": 14,
+      "crop_xyxy": [
+        40,
+        940,
+        1040,
+        1300
+      ]
+    },
+    {
+      "file": "04-pixel-trail-controls.png",
+      "sha256": "0d3e310cd7e4142fe4d4fac8bda102c02096ad6b5bc85a828a91592a437f6e5d",
+      "sample_time_seconds": 18,
+      "crop_xyxy": [
+        40,
+        940,
+        1040,
+        1340
+      ]
+    },
+    {
+      "file": "05-blur-in-controls.png",
+      "sha256": "af502cbb6e3c6dca2f15c89f9b921cc3227728681786b7ba8ada8661e6ddbfd1",
+      "sample_time_seconds": 26,
+      "crop_xyxy": [
+        40,
+        940,
+        1040,
+        1300
+      ]
+    },
+    {
+      "file": "06-rise-controls.png",
+      "sha256": "7967f8bb1de06afe0ce2785220e74f316fc779939ab558f2d1bbc9b305d954ad",
+      "sample_time_seconds": 42,
+      "crop_xyxy": [
+        40,
+        940,
+        1040,
+        1300
+      ]
+    }
+  ],
+  "privacy": "Cropped author cursor labels, footer handle and demo request text. Each file is one rectangular source crop, not composited.",
+  "limits": [
+    "No actual SSE/WebSocket stream, backpressure, Markdown output, accessibility or reduced-motion tests",
+    "UI numbers are demo state, not measured production timing or performance",
+    "Appearance and intended effect use follow author guide; discrete samples cannot prove every transition"
+  ]
+}

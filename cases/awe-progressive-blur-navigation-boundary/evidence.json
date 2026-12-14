@@ -1,0 +1,69 @@
+{
+  "source": "https://x.com/awe0_io/status/2131969360365502761",
+  "source_aliases": [
+    "https://x.com/awe0_io/status/2131969360365502761"
+  ],
+  "status_id": "2131969360365502761",
+  "author": "awe0_io",
+  "published_at": "2026-12-13T04:28:00+00:00",
+  "primary_response": {
+    "url": "https://x.com/awe0_io/status/2131969360365502761",
+    "sha256": "f610cf7764fbc48cfb5e292dfc2337abd996ff128fc2b9efb7d2193cc62c7530",
+    "versions": {
+      "2131969360365502761": 3,
+      "2131989157518184704": 1
+    }
+  },
+  "video_attempts": [
+    {
+      "url": "https://video.twimg.com/amplify_video/2131969337334677504/vid/avc1/480x270/5CVI4pkweSI1wmPx.mp4?tag=29",
+      "http_status": "200",
+      "headers": "User-Agent Mozilla/5.0; Referer https://x.com/",
+      "bytes": 98491,
+      "sha256": "c5d9624f8e8b9c987194ffb3042ecfaa30fe0a03a6d0c2e9e7e3b8a58c71f9a3"
+    }
+  ],
+  "readability_upgrade": {
+    "url": "https://video.twimg.com/amplify_video/2131969337334677504/vid/avc1/1280x720/rKOEg78kYkZlkvIJ.mp4?tag=29",
+    "http_status": "200",
+    "reason": "檢查小字與中間態，最多一次較高解析度請求",
+    "sha256": "c4ade180ebcaf823a61d0f20edadf208475f09485df65e9d215c8bd371023b10"
+  },
+  "duration_seconds": 8.0,
+  "inspected_samples_seconds": [
+    0.4,
+    1.6,
+    3,
+    4.4
+  ],
+  "inspection_scope": "取樣觀察；未操作產品或量測曲線／性能",
+  "media": [
+    {
+      "file": "01-navigation.png",
+      "sha256": "16b201d4a8f01953be488c19a866e10a74f3430d433b1c0e9c383ade2cde415f",
+      "source_url": "https://video.twimg.com/amplify_video/2131969337334677504/vid/avc1/1280x720/rKOEg78kYkZlkvIJ.mp4?tag=29",
+      "sample_seconds": 0.4,
+      "crop": null,
+      "inspected": true
+    },
+    {
+      "file": "02-scrolling.png",
+      "sha256": "8c0c11a7dba367f0d3e9c023953249c92a2b99d24243319b7764f9ecaca35989",
+      "source_url": "https://video.twimg.com/amplify_video/2131969337334677504/vid/avc1/1280x720/rKOEg78kYkZlkvIJ.mp4?tag=29",
+      "sample_seconds": 1.6,
+      "crop": null,
+      "inspected": true
+    },
+    {
+      "file": "03-content-boundary.png",
+      "sha256": "9c156c31ac7abe3f479d0ba4af33640cbeb2556fefc232a521fb9fae6a8e4299",
+      "source_url": "https://video.twimg.com/amplify_video/2131969337334677504/vid/avc1/1280x720/rKOEg78kYkZlkvIJ.mp4?tag=29",
+      "sample_seconds": 4.4,
+      "crop": null,
+      "inspected": true
+    }
+  ],
+  "missing": [
+    "互動驗證：僅觀察作者8秒影片，未測效能、CSS實作、讀屏／鍵盤或降級"
+  ]
+}

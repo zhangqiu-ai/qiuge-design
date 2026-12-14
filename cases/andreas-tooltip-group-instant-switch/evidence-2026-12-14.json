@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "task": "Dec14UTC K leads + shared tooltip",
+  "cards": [
+    "andreas-tooltip-group-instant-switch"
+  ],
+  "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+  "source_records": [
+    {
+      "source_id": "2131935123679613357",
+      "source": "https://x.com/Kubai087/status/2131935123679613357",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T02:11:57+00:00",
+      "canonical_id": "2131340466368983234",
+      "relationship": "quotes",
+      "quoted_status_id": "2131340466368983234",
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "andreas-tooltip-group-instant-switch"
+      ],
+      "text_chars": 41,
+      "text_sha256": "b22ea17869319db3ef6d02087dc10409b00c7e1018e4cb1659f74a223b13de99",
+      "media_ids": [],
+      "official_payload_sha256": "ec4924ba22b49a8679a486b5d256b5ea50a13bffe96aa0fdc4acf15367965d71",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+      "raw_archive": "/tmp/dec14-leads/shared-tooltip.html"
+    },
+    {
+      "source_id": "2131340466368983234",
+      "source": "https://x.com/andreaskruszaki/status/2131340466368983234",
+      "author": "andreaskruszaki",
+      "published_at": "2026-12-11T10:49:00+00:00",
+      "canonical_id": "2131340466368983234",
+      "relationship": "primary",
+      "quoted_status_id": null,
+      "reply_to_id": null,
+      "decision": "collected_or_merged",
+      "cards": [
+        "andreas-tooltip-group-instant-switch"
+      ],
+      "text_chars": 163,
+      "text_sha256": "efba725bc7f3d2b67b5e8a8d9919cab6b75a8a687c6d0df2d1705daf01ad3c7f",
+      "media_ids": [
+        "2129513366653669376"
+      ],
+      "official_payload_sha256": "f5977ce021c69782fd779bb94e3f423716f3c0882ae05bb7a11ef52e162d238c",
+      "ssr_version_count": 3,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+      "raw_archive": "/tmp/dec14-leads/andreas.html"
+    },
+    {
+      "source_id": "2131936597021221032",
+      "source": "https://x.com/Kubai087/status/2131936597021221032",
+      "author": "Kubai087",
+      "published_at": "2026-12-13T02:17:48+00:00",
+      "canonical_id": "2131340466368983234",
+      "relationship": "supporting_reply",
+      "quoted_status_id": "2125741330328391991",
+      "reply_to_id": "2131935123679613357",
+      "decision": "collected_or_merged",
+      "cards": [
+        "andreas-tooltip-group-instant-switch"
+      ],
+      "text_chars": 32,
+      "text_sha256": "7e1f7385ecc26759a6fc5629d39478f74af90338a7f4537f531ba7e5d34bcf1a",
+      "media_ids": [],
+      "official_payload_sha256": "ec4924ba22b49a8679a486b5d256b5ea50a13bffe96aa0fdc4acf15367965d71",
+      "ssr_version_count": 1,
+      "verification": "official_public_SSR_richest_version; media samples inspected where attached",
+      "checked_at_utc": "2026-12-14T01:03:50.465307+00:00",
+      "raw_archive": "/tmp/dec14-leads/shared-tooltip.html"
+    }
+  ],
+  "media": [
+    {
+      "type": "video",
+      "source_id": "2131340466368983234",
+      "media_id": "2129513366653669376",
+      "url": "https://video.twimg.com/amplify_video/2129513366653669376/vid/avc1/3840x2160/ro6BQa17GzhVPL7i.mp4?tag=29",
+      "sha256": "5e6401f7e55281d9ccda23547954568da16f5cea6295f9133e9087d90c1c1f6d",
+      "duration_seconds": 8.0,
+      "original_size": [
+        3840,
+        2160
+      ],
+      "observed_sampling_fps": 2,
+      "retained_frames": [
+        {
+          "file": "01-comparison.png",
+          "time_seconds": 0,
+          "crop_xywh": [
+            60,
+            420,
+            3720,
+            1320
+          ],
+          "resize_to": [
+            1860,
+            660
+          ],
+          "sha256": "dc2f7c52c98980eca1fd2273c0979c58a52997d9e347f5fcc1236aff0dc2acd7"
+        },
+        {
+          "file": "02-comparison.png",
+          "time_seconds": 0.5,
+          "crop_xywh": [
+            60,
+            420,
+            3720,
+            1320
+          ],
+          "resize_to": [
+            1860,
+            660
+          ],
+          "sha256": "508f8217724355e57782e9711c9596b103ce33419cac51cf8598603dd7bc66c9"
+        },
+        {
+          "file": "03-comparison.png",
+          "time_seconds": 1,
+          "crop_xywh": [
+            60,
+            420,
+            3720,
+            1320
+          ],
+          "resize_to": [
+            1860,
+            660
+          ],
+          "sha256": "a96f000db1b71b1c074df1b179f19c60589d1b933955e668f34f7168614726d9"
+        },
+        {
+          "file": "04-comparison.png",
+          "time_seconds": 3,
+          "crop_xywh": [
+            60,
+            420,
+            3720,
+            1320
+          ],
+          "resize_to": [
+            1860,
+            660
+          ],
+          "sha256": "6797bb2cdbe31423b98d46a57cd849ec344e178b61ad0eea0f05a3db3a7ca479"
+        }
+      ],
+      "original_retained_in_repo": false
+    }
+  ],
+  "pending_gaps": [
+    {
+      "cards": [
+        "andreas-tooltip-group-instant-switch"
+      ],
+      "kind": "verification",
+      "reason": "Before/After demo only; timing, keyboard/touch/reset and actual horizontal scrolling not validated."
+    }
+  ],
+  "prompt_policy": "No full prompt or raw SSR copied into card folder; hashes only.",
+  "evidence_scope": "design observation; no application development or production validation"
+}

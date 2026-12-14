@@ -1,0 +1,81 @@
+{
+  "source": "https://x.com/turingou/status/2131619679534010583",
+  "source_aliases": [
+    "https://x.com/turingou/status/2131619679534010583"
+  ],
+  "status_id": "2131619679534010583",
+  "author": "turingou",
+  "published_at": "2026-12-12T05:18:29+00:00",
+  "primary_response": {
+    "url": "https://x.com/turingou/status/2131619679534010583",
+    "sha256": "f5986641f4347ba85c19614b6077b4cda9c47a8bc00d3f27191a6f830f09cb6f",
+    "versions": {
+      "2131619679534010583": 3,
+      "2131667426643481006": 1,
+      "2131636822291976698": 1,
+      "2131630641703719361": 1
+    }
+  },
+  "video_attempts": [
+    {
+      "url": "https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/320x694/oKKJJ1F3I7BoXFiy.mp4?tag=29",
+      "http_status": "200",
+      "headers": "User-Agent Mozilla/5.0; Referer https://x.com/",
+      "bytes": 550234,
+      "sha256": "36300605f699c1baed52cd30c6f0608afe7beb7bea27c82f0458a1bbb10abe89"
+    }
+  ],
+  "readability_upgrade": null,
+  "duration_seconds": 10.735011,
+  "inspected_samples_seconds": [
+    0.32205033,
+    3.2205033,
+    6.4410066,
+    9.6615099
+  ],
+  "inspection_scope": "取樣觀察；未操作產品或量測曲線／性能",
+  "media": [
+    {
+      "file": "01-story.png",
+      "sha256": "bdf68057ec8171b67f78695b82caabc8d454a812ce63fec9a37af23167980e9a",
+      "source_url": "https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/320x694/oKKJJ1F3I7BoXFiy.mp4?tag=29",
+      "sample_seconds": 0.32205033,
+      "crop": [
+        0,
+        60,
+        320,
+        680
+      ],
+      "inspected": true
+    },
+    {
+      "file": "02-character.png",
+      "sha256": "1f798b5f77fef93201391285f2240374a3889bf601a6233d0992957eee8d8b39",
+      "source_url": "https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/320x694/oKKJJ1F3I7BoXFiy.mp4?tag=29",
+      "sample_seconds": 3.2205033,
+      "crop": [
+        0,
+        60,
+        320,
+        680
+      ],
+      "inspected": true
+    },
+    {
+      "file": "03-stable-auth.png",
+      "sha256": "dcf4f6e8189de43c45790cd8cd30a518a7af9dde6bf7f3b744892d5d21c1c3e8",
+      "source_url": "https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/320x694/oKKJJ1F3I7BoXFiy.mp4?tag=29",
+      "sample_seconds": 6.4410066,
+      "crop": [
+        0,
+        60,
+        320,
+        680
+      ],
+      "inspected": true
+    }
+  ],
+  "missing": [
+    "發布／互動：未確認正式產品或測試生成宣稱，未實測登入、暫停、輪播手勢或失敗恢復"
+  ]
+}

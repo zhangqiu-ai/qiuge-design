@@ -1,0 +1,113 @@
+{
+  "source": "https://x.com/antfu7/status/2130833660001788167",
+  "source_aliases": [
+    "https://x.com/lencx_/status/2131011090008215578",
+    "https://x.com/dotey/status/2131158240939422088"
+  ],
+  "status_id": "2130833660001788167",
+  "author": "antfu7",
+  "published_at": "2026-12-10T01:15:08+00:00",
+  "primary_response": {
+    "url": "https://x.com/lencx_/status/2131011090008215578",
+    "sha256": "01678d88f736242b83181ed078fc8c5cdf2e326a8db2ef4e2a2af3447ad81901",
+    "versions": {
+      "2131011090008215578": 3,
+      "2130833660001788167": 3,
+      "2131295529045021138": 1
+    }
+  },
+  "video_attempts": [
+    {
+      "url": "https://video.twimg.com/amplify_video/2131010988787023873/vid/avc1/432x270/WkHI3p_R1Sez_dMY.mp4?tag=29",
+      "http_status": "200",
+      "headers": "User-Agent Mozilla/5.0; Referer https://x.com/",
+      "bytes": 252522,
+      "sha256": "3ae6f7fe5fdf8ca3380b3d73e5c41dba9cc2049349e37dfbf48c2a7905598396"
+    }
+  ],
+  "readability_upgrade": {
+    "url": "https://video.twimg.com/amplify_video/2131010988787023873/vid/avc1/2970x1850/qOyVe3SBvvqrBqbG.mp4?tag=29",
+    "http_status": "200",
+    "reason": "檢查小字與中間態，最多一次較高解析度請求",
+    "sha256": "e3e6e46e7682575824962b31e0b1471e05922ff58e474f40d92c85a8a0d91ecd"
+  },
+  "duration_seconds": 18.293,
+  "inspected_samples_seconds": [
+    0.5,
+    4.5,
+    8.5,
+    14.5
+  ],
+  "inspection_scope": "取樣觀察；未操作產品或量測曲線／性能",
+  "media": [
+    {
+      "file": "01-line-query.png",
+      "sha256": "cf2c2795e26c6719feaff375fcb58c47ed3b8e84ca46eac0ab934ffaf6e71a11",
+      "source_url": "https://video.twimg.com/amplify_video/2131010988787023873/vid/avc1/2970x1850/qOyVe3SBvvqrBqbG.mp4?tag=29",
+      "sample_seconds": 4.5,
+      "crop": [
+        0,
+        0,
+        2970,
+        650
+      ],
+      "inspected": true
+    },
+    {
+      "file": "02-cross-query.png",
+      "sha256": "7e28703a8ade80321aaba8950ebb547f8a2699e95f56803ff265e68114e2357e",
+      "source_url": "https://video.twimg.com/amplify_video/2131010988787023873/vid/avc1/2970x1850/qOyVe3SBvvqrBqbG.mp4?tag=29",
+      "sample_seconds": 8.5,
+      "crop": [
+        0,
+        0,
+        2970,
+        650
+      ],
+      "inspected": true
+    },
+    {
+      "file": "03-mouse-query.png",
+      "sha256": "6033983e3f959dce201b1b7bd7c9e16cc084fb5a720b1d69968d8f01848bfe3f",
+      "source_url": "https://video.twimg.com/amplify_video/2131010988787023873/vid/avc1/2970x1850/qOyVe3SBvvqrBqbG.mp4?tag=29",
+      "sample_seconds": 14.5,
+      "crop": [
+        0,
+        0,
+        2970,
+        650
+      ],
+      "inspected": true
+    },
+    {
+      "file": "04-engine-specimen.jpg",
+      "sha256": "87cacfe0c9f5fabfc49c168e71af0ec453e316ec779345f723d0537ea1deb1d0",
+      "source_url": "https://pbs.twimg.com/media/HZI8WENacAAYlXk.jpg",
+      "sample_seconds": null,
+      "crop": null,
+      "inspected": true
+    }
+  ],
+  "missing": [
+    "互動驗證：已核對原作與lencx演示，未操作網站、量測延遲／準確率或測試鍵盤／觸控；寶玉轉載影片未另驗"
+  ],
+  "canonical_primary": {
+    "url": "https://x.com/antfu7/status/2130833660001788167",
+    "sha256": "4df2c3daf2ab0d6e646d7a2c4df36395235558091be2c1d91b1374696c019e8d",
+    "versions": {
+      "2130833660001788167": 3,
+      "2130833661880873004": 1,
+      "2130833663470485922": 1,
+      "2130833666020687899": 1,
+      "2129893870263517576": 1,
+      "2130833668080054409": 1,
+      "2130255111138181521": 1,
+      "2130992426022248869": 1
+    }
+  },
+  "canonical_photo": {
+    "url": "https://pbs.twimg.com/media/HZI8WENacAAYlXk.jpg",
+    "sha256": "8e33b0712abb6a8f7c6f1e7db0f3699c77796174d140bc46609580aca33fe1ee"
+  },
+  "official_repo": "https://github.com/antfu/sketch-svg-match"
+}
