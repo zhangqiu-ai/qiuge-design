@@ -6,17 +6,17 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-14T01:10:58.493094+00:00",
+  "checked_at_utc": "2026-12-17T01:03:26.148533+00:00",
   "coverage": {
-    "archive_files": 134,
-    "distinct_archive_status_ids": 1102,
-    "design_candidates": 395,
+    "archive_files": 136,
+    "distinct_archive_status_ids": 1119,
+    "design_candidates": 400,
     "decision_counts": {
-      "collected_or_merged": 238,
+      "collected_or_merged": 242,
       "not_selected": 127,
-      "pending_verification": 30
+      "pending_verification": 31
     },
-    "cards_referenced": 198,
+    "cards_referenced": 202,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
@@ -658,6 +658,14 @@
     {
       "filename": "X-2026-12-13.md",
       "sha256": "dc491b869c0f260d8512f209a2bd4a3fb77258a4cdba5eef628d25a6420adca6"
+    },
+    {
+      "filename": "X-2026-12-15.md",
+      "sha256": "4186b2ec47f66d6ad7c29865de8031fbfbc0ca841d142a024a95d5f7a4c237c4"
+    },
+    {
+      "filename": "X-2026-12-16.md",
+      "sha256": "565ec7dc6221f1641c961b3210f7fbe3078fc734b117fe9c47a0908305cf1dad"
     }
   ],
   "processed_posts": {
@@ -13131,39 +13139,133 @@
         }
       ],
       "followup_queue_note": "本輪嚴格限定4則，未擴大重查此線索；舊urllib HTTP403只代表當次請求失敗，帶公開UA/Referer的curl已對另4則恢復，不能斷言此素材目前不可取得。"
+    },
+    "2132749138332877069": {
+      "url": "https://x.com/ianneo_ai/status/2132749138332877069",
+      "archive_files": [
+        "X-2026-12-15.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "collected_or_merged",
+      "cards": [
+        "ian-progressive-disclosure-options"
+      ],
+      "published_at": "2026-12-15T08:06:33.798000+00:00",
+      "verification": "official_public_post_and_video_samples",
+      "missing": [
+        "驗證：僅檢視影片取樣，未操作示例或測量效能與可及性"
+      ],
+      "checked_at_utc": "2026-12-17T01:03:26.148533+00:00"
+    },
+    "2132132439334265085": {
+      "url": "https://x.com/awe0_io/status/2132132439334265085",
+      "archive_files": [
+        "X-2026-12-15.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "collected_or_merged",
+      "cards": [
+        "awe-layout-pattern-vocabulary"
+      ],
+      "published_at": "2026-12-13T15:16:01.299000+00:00",
+      "verification": "official_public_post_and_video_samples",
+      "missing": [
+        "驗證：僅檢視影片取樣，未操作示例或測量效能與可及性"
+      ],
+      "checked_at_utc": "2026-12-17T01:03:26.148533+00:00"
+    },
+    "2132843095914148310": {
+      "url": "https://x.com/oran_ge/status/2132843095914148310",
+      "archive_files": [
+        "X-2026-12-16.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "collected_or_merged",
+      "cards": [
+        "orange-ai-bilingual-subtitle-overlay"
+      ],
+      "published_at": "2026-12-15T14:19:55.031000+00:00",
+      "verification": "official_public_post_and_video_samples",
+      "missing": [
+        "驗證：僅檢視影片取樣，未操作示例或測量效能與可及性",
+        "延遲：作者估計，未量測字幕同步或確認發布狀態"
+      ],
+      "checked_at_utc": "2026-12-17T01:03:26.148533+00:00"
+    },
+    "2132276886772269225": {
+      "url": "https://x.com/枯白 Kubai（@Kubai087）/status/2132276886772269225",
+      "archive_files": [
+        "X-2026-12-15.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "collected_or_merged",
+      "cards": [
+        "kubai-999-030-streaming-text"
+      ],
+      "published_at": "2026-12-14T00:50:00+00:00",
+      "verification": "official_public_post_and_video_samples",
+      "missing": [
+        "runtime: 已讀官方主帖與指南，檢視43.983秒示範的11張時間取樣；未操作Playground或真實串流、Markdown、捲動、讀屏及減少動態",
+        "timing: 控制面板數字與指南為作者示範規格，未量測實際入場時長、效能或閱讀效率；未逐幀驗證五種過渡"
+      ],
+      "checked_at_utc": "2026-12-17T01:03:26.148533+00:00"
+    },
+    "2132528719696912567": {
+      "url": "https://x.com/natebirdman/status/2132528719696912567",
+      "archive_files": [
+        "X-2026-12-15.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "pending_verification",
+      "cards": [],
+      "missing": [
+        "已看影片取樣，畫面主要為設計工作區；與 iOS 網頁執行宣稱的對應流程仍待核對"
+      ],
+      "checked_at_utc": "2026-12-17T01:03:26.148533+00:00"
     }
   },
   "pending_source_ids": [
+    "2055980925452968351",
     "2067039941960327204",
     "2088093704376762378",
-    "2103327328420217240",
-    "2055980925452968351",
     "2088566304777048130",
     "2088566363107242092",
+    "2088831092379775198",
     "2089329138406760639",
+    "2103327328420217240",
     "2115667965328977920",
     "2117442507306901741",
     "2124087160907403401",
-    "2088831092379775198",
     "2127945353873768523",
-    "2128196006265164000",
-    "2128563226766115002",
     "2128026328871952420",
+    "2128196006265164000",
     "2128425258000454011",
-    "2131710656105550309",
-    "2131332432007950709",
-    "2131672833235550620",
-    "2131627608525746579",
-    "2131680227768275035",
-    "2130707717618892983",
-    "2131266229151334648",
-    "2131206500379246710",
-    "2130857062200680552",
-    "2130941879516852703",
+    "2128563226766115002",
+    "2129818387123749269",
+    "2129924134339850447",
     "2130457145963421992",
     "2130474174502371429",
-    "2129924134339850447",
-    "2129818387123749269"
+    "2130707717618892983",
+    "2130857062200680552",
+    "2130941879516852703",
+    "2131206500379246710",
+    "2131266229151334648",
+    "2131332432007950709",
+    "2131627608525746579",
+    "2131672833235550620",
+    "2131680227768275035",
+    "2131710656105550309",
+    "2132528719696912567"
   ],
   "open_card_gaps": {
     "21st-component-discovery-preview-prompt": [
@@ -13627,6 +13729,20 @@
     ],
     "andreas-tooltip-group-instant-switch": [
       "verification: 僅觀察作者 Before／After 示範，未操作互動版本或量測實際延時；鍵盤、觸控、離組重置及水平捲動未驗證"
+    ],
+    "ian-progressive-disclosure-options": [
+      "驗證：僅檢視影片取樣，未操作示例或測量效能與可及性"
+    ],
+    "awe-layout-pattern-vocabulary": [
+      "驗證：僅檢視影片取樣，未操作示例或測量效能與可及性"
+    ],
+    "orange-ai-bilingual-subtitle-overlay": [
+      "驗證：僅檢視影片取樣，未操作示例或測量效能與可及性",
+      "延遲：作者估計，未量測字幕同步或確認發布狀態"
+    ],
+    "kubai-999-030-streaming-text": [
+      "runtime: 已讀官方主帖與指南，檢視43.983秒示範的11張時間取樣；未操作Playground或真實串流、Markdown、捲動、讀屏及減少動態",
+      "timing: 控制面板數字與指南為作者示範規格，未量測實際入場時長、效能或閱讀效率；未逐幀驗證五種過渡"
     ]
   },
   "next_run": [
@@ -14429,6 +14545,14 @@
         "completed_at_utc": "2026-12-14T01:10:58.493094+00:00",
         "new_card": false
       }
+    },
+    {
+      "checked_at_utc": "2026-12-17T01:03:26.148533+00:00",
+      "files": [
+        "X-2026-12-15.md",
+        "X-2026-12-16.md"
+      ],
+      "basis": "唯讀重掃檔案雜湊；新彙總逐則初篩，原文與影片取樣核對後收錄，Nate 留待重試。"
     }
   ]
 }

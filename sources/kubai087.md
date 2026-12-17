@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **178 張卡片**：999 系列30張，其他設計參考 148 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **180 張卡片**：999 系列31張，其他設計參考 149 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-14（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-17（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -23,7 +23,7 @@
 
 ## 999 小技巧系列
 
-已確認篇號為 001–030。013 已由作者官網期號與 X 原帖回鏈確認；999 是系列名稱，不代表已發布 999 篇。
+已確認篇號為 001–030、032。013 已由作者官網期號與 X 原帖回鏈確認；999 是系列名稱，不代表已發布 999 篇。
 
 | 篇號 | 卡片 | 原帖 |
 | --- | --- | --- |
@@ -57,6 +57,7 @@
 | 028 | [枯白 028：先預留狀態空間，避免操作目標在游標下跳動](../cases/kubai-999-028-layout-shift/case.md) | [X](https://x.com/Kubai087/status/2128290620401697210) |
 | 029 | [029：空間不足時先保留差異，再決定截斷與完整值入口](../cases/kubai-999-029-content-overflow/case.md) | [X](https://x.com/Kubai087/status/2130102559582933352) |
 | 030 | [AI流式文字：節奏、粒度與五種入場](../cases/kubai-999-030-streaming-text/case.md) | [X](https://x.com/Kubai087/status/2132276886772269225) |
+| 032 | [捲動條的位置與導航資訊](../cases/kubai-999-032-scrollbars/case.md) | [X](https://x.com/Kubai087/status/2133364050474016893) |
 
 ## 其他設計卡片
 
@@ -336,6 +337,7 @@
 | [Ian 禮品卡許願原型：以同一盞追光串起聚焦、報錯與長按回饋](../cases/ian-gift-card-wish-redeem/case.md) | verification: 僅觀察作者原型影片，未取得可操作原型；長按取消、鍵盤等效及減少動態未驗證 |
 | [Brand Assets Generator：讓素材選擇與幾何覆蓋共用一張持續可見的畫布](../cases/brand-assets-generator-image-mapping/case.md) | verification: 僅觀察公開桌面工具的預設圖選擇與畫布更新；未驗證自有圖片上傳、PNG 輸出、行動版或鍵盤操作；license: 未找到並核對原始碼倉庫與授權，不能由索引摘要認定開源 |
 | [Andreas 工具列 Tooltip 比較：首次等待，組內切換立即接續](../cases/andreas-tooltip-group-instant-switch/case.md) | verification: 僅觀察作者 Before／After 示範，未操作互動版本或量測實際延時；鍵盤、觸控、離組重置及水平捲動未驗證 |
+
 
 ## 查找方式
 
@@ -687,5 +689,9 @@ rg -n -F '2119359092334743735' cases sources
 - 新增Ian禮品卡許願、Brand Assets Generator與Andreas Tooltip群組切換；前者是原型，不代表真實加值，數字代碼已遮罩；工具只觀察預設圖選擇；Tooltip只見固定工具列上的游標掃視，不推定水平捲動。
 - 028補並行任務卡反例：Stop跟著內容伸縮而移動，沒有假設已被修復或量測誤點率。Niall兩張先前403的原圖恢復，累計實看3/24，仍有21個未看。
 - 作者作品庫公告與既有作品卡合併來源，沒有再建卡；Minecraft屬品牌影片，未見具體介面流程，依範圍排除。社群宣傳不作設計案例。
-- 索引344條，前12篇與官方主頁均為局部樣本；001–030是已確認篇號，不是全帳戶歷史完成。full_account_history_complete=false、exclusive_incremental_boundary=null維持。
+- 索引344條，前12篇與官方主頁均為局部樣本；001–030、032是已確認篇號，不是全帳戶歷史完成。full_account_history_complete=false、exclusive_incremental_boundary=null維持。
 - 收藏上游Dec13已恢復並補59則，兩列表均跨Dec7邊界、無cap；這只代表該次增量掃描完成，不代表候選原文／素材已全部核實。收藏來源另見x-saved-posts索引。
+
+## 2026-12-17
+
+新增 [032 捲動條](../cases/kubai-999-032-scrollbars/case.md) 與 [Vitro](../cases/vitro-icon-workbench/case.md)。031 官網已發布，X 原帖待定位。公開首頁僅提供局部樣本，完整歷史仍待補。

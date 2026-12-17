@@ -1,0 +1,37 @@
+{
+  "source": "https://x.com/Kubai087/status/2133218681773764916",
+  "published_at": "2026-12-16T15:12:21.678000+00:00",
+  "sampling": "官方 X 影片每 4 秒取樣，未保存原片",
+  "frames": [
+    {
+      "file": "01-sample.jpg",
+      "sha256": "7f6b6bd5deb94a1c442953dedac09cc0046d835da15421eff1cf8c4b4645f94a",
+      "sample_index": 0,
+      "approx_seconds": 2
+    },
+    {
+      "file": "02-sample.jpg",
+      "sha256": "40753f5a1d016c00aa571d919f22f8f547d21b233285f620026244ffe8f84242",
+      "sample_index": 1,
+      "approx_seconds": 6
+    },
+    {
+      "file": "03-sample.jpg",
+      "sha256": "10f6a2c148ac36fdd04462e7224ab867473cc1f3a9dee3673e13a257f14ea783",
+      "sample_index": 2,
+      "approx_seconds": 10
+    },
+    {
+      "file": "04-sample.jpg",
+      "sha256": "db2dc791c0ccdc4a19adc914cf438e1da8435943f5a967b0cd257c081ffebe44",
+      "sample_index": 4,
+      "approx_seconds": 18
+    },
+    {
+      "file": "05-sample.jpg",
+      "sha256": "81f5d66b48865b96d2e991d1dee6047a074684ccb1f4a29861a515cd16e5f245",
+      "sample_index": 6,
+      "approx_seconds": 26
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "source": "https://x.com/ianneo_ai/status/2132749138332877069",
+  "published_at": "2026-12-15T08:06:33.798000+00:00",
+  "sampling": "官方 X 影片每 4 秒取樣，未保存原片",
+  "frames": [
+    {
+      "file": "01-sample.jpg",
+      "sha256": "501ea370d12db88f135e5836fd2ae852e79843f79fa8befde31bd33c078c0d4c",
+      "sample_index": 0,
+      "approx_seconds": 2
+    },
+    {
+      "file": "02-sample.jpg",
+      "sha256": "49e72f13422b197355288c51e753e41a44dcae77b4ce356186bb67c7ed64bcee",
+      "sample_index": 1,
+      "approx_seconds": 6
+    }
+  ]
+}

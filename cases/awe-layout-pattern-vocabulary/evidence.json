@@ -1,0 +1,37 @@
+{
+  "source": "https://x.com/awe0_io/status/2132132439334265085",
+  "published_at": "2026-12-13T15:16:01.299000+00:00",
+  "sampling": "官方 X 影片每 4 秒取樣，未保存原片",
+  "frames": [
+    {
+      "file": "01-sample.jpg",
+      "sha256": "0019ef2269047d93b58480b8a53984fe6160c2b5af64d23088acfd73402f462f",
+      "sample_index": 0,
+      "approx_seconds": 2
+    },
+    {
+      "file": "02-sample.jpg",
+      "sha256": "e96d1ef1ab02d77e31d2654bf828433fbf1bb1b2e2705eef82f78d87a55e3aa0",
+      "sample_index": 2,
+      "approx_seconds": 10
+    },
+    {
+      "file": "03-sample.jpg",
+      "sha256": "7aa1ef66a9e16e008b10496dbcb1ef36e10d9e26a5ef0150f87bd0dc670513a3",
+      "sample_index": 3,
+      "approx_seconds": 14
+    },
+    {
+      "file": "04-sample.jpg",
+      "sha256": "1e3f11259890992fe72443c0479d92e6f753bfd0fb94ec6966dba019c3f2c88f",
+      "sample_index": 4,
+      "approx_seconds": 18
+    },
+    {
+      "file": "05-sample.jpg",
+      "sha256": "db4c0819f0a1bbe0cadc36a7db08689ddcedce34c9413593cf8998bc436aa878",
+      "sample_index": 5,
+      "approx_seconds": 22
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "source": "https://x.com/oran_ge/status/2132843095914148310",
+  "published_at": "2026-12-15T14:19:55.031000+00:00",
+  "sampling": "官方 X 影片每 4 秒取樣，未保存原片",
+  "frames": [
+    {
+      "file": "01-sample.jpg",
+      "sha256": "33d196d29ca0829dac081c1a745986a97df56e63c271b56721a844ece3f57f99",
+      "sample_index": 0,
+      "approx_seconds": 2,
+      "crop": [
+        20,
+        300,
+        460,
+        367
+      ]
+    },
+    {
+      "file": "02-sample.jpg",
+      "sha256": "d2a66d77dd94c61775fa8c645fce47a31235455f86ade64123b89c26e31f1f9f",
+      "sample_index": 1,
+      "approx_seconds": 6,
+      "crop": [
+        20,
+        300,
+        460,
+        367
+      ]
+    },
+    {
+      "file": "03-sample.jpg",
+      "sha256": "4799e00b9ffd1e755e6d3e5ef86bf71cdd46d41351f29c485d26d758c8a0c31c",
+      "sample_index": 2,
+      "approx_seconds": 10,
+      "crop": [
+        20,
+        300,
+        460,
+        367
+      ]
+    },
+    {
+      "file": "04-sample.jpg",
+      "sha256": "99bdd945f86c4d8d9699de26c2de5047ab907b3b697f27b6cb0d4f0d611da475",
+      "sample_index": 4,
+      "approx_seconds": 18,
+      "crop": [
+        20,
+        300,
+        460,
+        367
+      ]
+    },
+    {
+      "file": "05-sample.jpg",
+      "sha256": "2fb32a76f99cd204d862b19b67ff077bb15d0501cd151b9c885108c1c12a01ea",
+      "sample_index": 7,
+      "approx_seconds": 30,
+      "crop": [
+        20,
+        300,
+        460,
+        367
+      ]
+    }
+  ]
+}

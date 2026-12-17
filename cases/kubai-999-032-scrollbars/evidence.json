@@ -1,0 +1,79 @@
+{
+  "source": "https://x.com/Kubai087/status/2133364050474016893",
+  "published_at": "2026-12-17T00:50:00.277000+00:00",
+  "sampling": "官方 X 影片每 4 秒取樣，未保存原片",
+  "frames": [
+    {
+      "file": "01-sample.jpg",
+      "sha256": "daf448dabc9ec803c5696b8e5e3facf8614fa78472fdec7dde31997078de539c",
+      "sample_index": 1,
+      "approx_seconds": 6,
+      "crop": [
+        0,
+        0,
+        480,
+        590
+      ]
+    },
+    {
+      "file": "02-sample.jpg",
+      "sha256": "3e39de0f32f6eea10c256bea0d4b37cab9d43ca97c607b7802e26454f87eb64c",
+      "sample_index": 5,
+      "approx_seconds": 22,
+      "crop": [
+        0,
+        0,
+        480,
+        590
+      ]
+    },
+    {
+      "file": "03-sample.jpg",
+      "sha256": "c5a3bf4a028ebb20548cf12b3fa50dbbbcb35ee208d6e177a4d9b50616bcbf33",
+      "sample_index": 9,
+      "approx_seconds": 38,
+      "crop": [
+        0,
+        0,
+        480,
+        590
+      ]
+    },
+    {
+      "file": "04-sample.jpg",
+      "sha256": "46766eeeac72613e280b33401f40bbc8ecdd3e9676f94f917dcedd8bbd8af552",
+      "sample_index": 13,
+      "approx_seconds": 54,
+      "crop": [
+        0,
+        0,
+        480,
+        590
+      ]
+    },
+    {
+      "file": "05-sample.jpg",
+      "sha256": "8fbedb40b048cf3d8ac2e7b6d9dada5bb340a947da336000ced5e4492dbb8d99",
+      "sample_index": 17,
+      "approx_seconds": 70,
+      "crop": [
+        0,
+        0,
+        480,
+        590
+      ]
+    },
+    {
+      "file": "06-sample.jpg",
+      "sha256": "0946783dacc383d7997dd8b9ab767c917f9f29554997fa866b8de206a693a971",
+      "sample_index": 20,
+      "approx_seconds": 82,
+      "crop": [
+        0,
+        0,
+        480,
+        590
+      ]
+    }
+  ]
+}
