@@ -6,17 +6,17 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-17T01:03:26.148533+00:00",
+  "checked_at_utc": "2026-12-18T00:59:19.504431+00:00",
   "coverage": {
-    "archive_files": 136,
-    "distinct_archive_status_ids": 1119,
-    "design_candidates": 400,
+    "archive_files": 137,
+    "distinct_archive_status_ids": 1124,
+    "design_candidates": 401,
     "decision_counts": {
-      "collected_or_merged": 242,
+      "collected_or_merged": 243,
       "not_selected": 127,
       "pending_verification": 31
     },
-    "cards_referenced": 202,
+    "cards_referenced": 203,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
@@ -666,6 +666,10 @@
     {
       "filename": "X-2026-12-16.md",
       "sha256": "565ec7dc6221f1641c961b3210f7fbe3078fc734b117fe9c47a0908305cf1dad"
+    },
+    {
+      "filename": "X-2026-12-17.md",
+      "sha256": "dff94d2971741d41f313816fcc7c09ae880693a1abeb65e52b28efef4b979180"
     }
   ],
   "processed_posts": {
@@ -13232,6 +13236,26 @@
         "已看影片取樣，畫面主要為設計工作區；與 iOS 網頁執行宣稱的對應流程仍待核對"
       ],
       "checked_at_utc": "2026-12-17T01:03:26.148533+00:00"
+    },
+    "2133218681773764916": {
+      "url": "https://x.com/Kubai087/status/2133218681773764916",
+      "archive_files": [
+        "X-2026-12-17.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "collected_or_merged",
+      "cards": [
+        "vitro-icon-workbench"
+      ],
+      "published_at": "2026-12-16T15:12:21.678000+00:00",
+      "verification": "official_public_post_and_video_samples",
+      "missing": [
+        "驗證：僅檢視影片取樣，未操作示例或測量效能與可及性",
+        "授權：尚未核實官方倉庫及授權，功能以作者說明為準"
+      ],
+      "checked_at_utc": "2026-12-18T00:59:19.504431+00:00"
     }
   },
   "pending_source_ids": [
@@ -13743,6 +13767,10 @@
     "kubai-999-030-streaming-text": [
       "runtime: 已讀官方主帖與指南，檢視43.983秒示範的11張時間取樣；未操作Playground或真實串流、Markdown、捲動、讀屏及減少動態",
       "timing: 控制面板數字與指南為作者示範規格，未量測實際入場時長、效能或閱讀效率；未逐幀驗證五種過渡"
+    ],
+    "vitro-icon-workbench": [
+      "驗證：僅檢視影片取樣，未操作示例或測量效能與可及性",
+      "授權：尚未核實官方倉庫及授權，功能以作者說明為準"
     ]
   },
   "next_run": [
@@ -14553,6 +14581,13 @@
         "X-2026-12-16.md"
       ],
       "basis": "唯讀重掃檔案雜湊；新彙總逐則初篩，原文與影片取樣核對後收錄，Nate 留待重試。"
+    },
+    {
+      "checked_at_utc": "2026-12-18T00:59:19.504431+00:00",
+      "files": [
+        "X-2026-12-17.md"
+      ],
+      "basis": "核對五則官方原文。Vitro 掛回既有卡；CI、訂閱價格、跨設備寫作工作流與 API 複刻評論缺少具體產品介面方法，未建卡。上游彙總記載兩頁跨過成功邊界。"
     }
   ]
 }

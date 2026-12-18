@@ -1,0 +1,26 @@
+{
+  "source": "https://x.com/FaizalSukaimi/status/2132814817530683433",
+  "frames": [
+    {
+      "file": "01-example.jpg",
+      "sha256": "b8246093c2102c5fb7692ed91806487765f7bc730181c90198c50032ff34bf6b",
+      "sample_index": 0
+    },
+    {
+      "file": "02-example.jpg",
+      "sha256": "4935f6c67950d3318cd739b94bb08f897144e084874fae04246ff93a88c9e024",
+      "sample_index": 4
+    },
+    {
+      "file": "03-example.jpg",
+      "sha256": "71c8b61eea0abe88d4380d8d595d67a5b010c5f15c025a3f4fa947dc7aa1d43f",
+      "sample_index": 6
+    },
+    {
+      "file": "04-example.jpg",
+      "sha256": "eae725de3bbf41a3d37a5f77fde3ae4dd4dd93a88aa5cafcbc7f765309f30b40",
+      "sample_index": 13
+    }
+  ],
+  "basis": "官方原帖圖片或影片取樣，未保存原片"
+}

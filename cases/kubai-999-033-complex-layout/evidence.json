@@ -1,0 +1,26 @@
+{
+  "source": "https://x.com/Kubai087/status/2133726438163374159",
+  "frames": [
+    {
+      "file": "01-example.jpg",
+      "sha256": "c984563a153156cabe31196aa4e9d43f7a27d3b23c66dca7c3b71bb44361aa18",
+      "sample_index": 1
+    },
+    {
+      "file": "02-example.jpg",
+      "sha256": "c18ad023adb85688ebf4f97061b3874a574b9c4b5431a5aa30daf0ef85537cdc",
+      "sample_index": 4
+    },
+    {
+      "file": "03-example.jpg",
+      "sha256": "c3f3d7073e9b29a4813164ed0651c41376c4f13d111248213f1386f435f04189",
+      "sample_index": 7
+    },
+    {
+      "file": "04-example.jpg",
+      "sha256": "4418b2ae4583770fb4493dad0dcef5a6b1042660d7191f556c9a2e767e608485",
+      "sample_index": 10
+    }
+  ],
+  "basis": "官方原帖圖片或影片取樣，未保存原片"
+}

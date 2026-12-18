@@ -1,8 +1,8 @@
 # X 點讚與收藏：產品設計收錄
 
-已檢查 136 份歷史彙總、1119 個不同 status ID；Dec13 已補掃跨過 Dec7 成功邊界。台帳識別 400 則設計候選／上下文與核對排除來源。
+已檢查 137 份歷史彙總、1124 個不同 status ID；Dec13 已補掃跨過 Dec7 成功邊界。台帳識別 400 則設計候選／上下文與核對排除來源。
 
-候選處理：242 則對應 202 張卡片，127 則不收錄，31 則待核對。
+候選處理：243 則對應 203 張卡片，127 則不收錄，31 則待核對。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
@@ -771,3 +771,7 @@ Kubai `2125599807125561658` 在本檔來源為「点赞、收藏」，已核對�
 ## 2026-12-17
 
 新增 [漸進披露](../cases/ian-progressive-disclosure-options/case.md)、[版面術語](../cases/awe-layout-pattern-vocabulary/case.md)、[雙語字幕](../cases/orange-ai-bilingual-subtitle-overlay/case.md)，並掛接既有 030。Nate 網頁 iOS 影片待核對。原文與影片取樣以 JSON 台帳記錄。
+
+## 2026-12-18
+
+新增 Vitro 來源掛接 [既有卡片](../cases/vitro-icon-workbench/case.md)，沒有重複建卡。其他四則為 CI、訂閱、寫作工作流與 API 能力評論，未見具體產品介面方法。歷史待核對佇列保留。

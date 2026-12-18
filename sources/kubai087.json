@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-17T01:03:26.148533+00:00",
+  "checked_at_utc": "2026-12-18T00:58:52.315323+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 180,
-    "series_cards": 31,
-    "other_cards": 149,
+    "case_count": 183,
+    "series_cards": 32,
+    "other_cards": 151,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -69,9 +69,10 @@
       "028",
       "029",
       "030",
-      "032"
+      "032",
+      "033"
     ],
-    "latest_confirmed_number": "032",
+    "latest_confirmed_number": "033",
     "unconfirmed_numbers_within_001_015": [],
     "unnumbered_candidate": {
       "post_id": "2119359092334743735",
@@ -94,7 +95,7 @@
     ]
   },
   "media": {
-    "images": 920,
+    "images": 929,
     "videos": 58,
     "retained": "Historical source videos plus sampled frames; episodes 017/018 and carousel variants retain selected frames only."
   },
@@ -7437,15 +7438,57 @@
       "reason": "生活感想或遊戲分享，未呈現具體產品介面設計方法",
       "verification": "official_profile_text",
       "checked_at_utc": "2026-12-17T01:03:26.148533+00:00"
+    },
+    "2133726438163374159": {
+      "decision": "collected_or_merged",
+      "card": "kubai-999-033-complex-layout",
+      "source": "https://x.com/Kubai087/status/2133726438163374159",
+      "published_at": "2026-12-18T00:50:00.235000+00:00",
+      "verification": "official_public_post_and_media",
+      "checked_at_utc": "2026-12-18T00:58:52.315323+00:00"
+    },
+    "2132814817530683433": {
+      "decision": "collected_or_merged",
+      "card": "checkbox-toggle-save-semantics",
+      "source": "https://x.com/FaizalSukaimi/status/2132814817530683433",
+      "published_at": "2026-12-15T12:27:32.939000+00:00",
+      "verification": "official_public_post_and_media",
+      "checked_at_utc": "2026-12-18T00:58:52.315323+00:00"
+    },
+    "2133509703821099179": {
+      "decision": "collected_or_merged",
+      "card": "indie-logo-optional-variants",
+      "source": "https://x.com/HiTw93/status/2133509703821099179",
+      "published_at": "2026-12-17T10:28:46.741000+00:00",
+      "verification": "official_public_post_and_media",
+      "checked_at_utc": "2026-12-18T00:58:52.315323+00:00"
+    },
+    "2133522657467564444": {
+      "decision": "repost_merged",
+      "canonical_source_id": "2132814817530683433",
+      "card": "checkbox-toggle-save-semantics",
+      "checked_at_utc": "2026-12-18T00:58:52.315323+00:00"
+    },
+    "2133517152472973714": {
+      "decision": "repost_merged",
+      "canonical_source_id": "2133509703821099179",
+      "card": "indie-logo-optional-variants",
+      "checked_at_utc": "2026-12-18T00:58:52.315323+00:00"
+    },
+    "2133623892661174456": {
+      "decision": "not_selected",
+      "reason": "生活食物分享，無具體介面方法",
+      "checked_at_utc": "2026-12-18T00:58:52.315323+00:00"
     }
   },
   "public_profile_snapshot_ids": [
     "2117840330712334480",
-    "2133364050474016893",
-    "2133249749465903282",
-    "2133218681773764916",
-    "2123470251967000776",
-    "2133194084286414935"
+    "2133726438163374159",
+    "2133623892661174456",
+    "2133522657467564444",
+    "2132814817530683433",
+    "2133517152472973714",
+    "2133509703821099179"
   ],
   "repost_aliases": {
     "2120215002594587073": {
@@ -7831,6 +7874,14 @@
       "original_author": "andreaskruszaki",
       "relation": "quotes",
       "verification": "official SSR original/quote relationship; see card source chain"
+    },
+    "2133522657467564444": {
+      "original_id": "2132814817530683433",
+      "original_author": "FaizalSukaimi"
+    },
+    "2133517152472973714": {
+      "original_id": "2133509703821099179",
+      "original_author": "HiTw93"
     }
   },
   "author_prompt_replies": {
@@ -8329,6 +8380,15 @@
     "vitro-icon-workbench": [
       "驗證：僅檢視影片取樣，未操作示例或測量效能與可及性",
       "授權：尚未核實官方倉庫及授權，功能以作者說明為準"
+    ],
+    "kubai-999-033-complex-layout": [
+      "互動驗證：僅核對公開帖與素材，未實測實作或使用者效果"
+    ],
+    "checkbox-toggle-save-semantics": [
+      "互動驗證：僅核對公開帖與素材，未實測實作或使用者效果"
+    ],
+    "indie-logo-optional-variants": [
+      "互動驗證：僅核對公開帖與素材，未實測實作或使用者效果"
     ]
   },
   "next_run": [
@@ -8773,12 +8833,15 @@
     "brand-assets-generator-image-mapping",
     "andreas-tooltip-group-instant-switch",
     "kubai-999-032-scrollbars",
-    "vitro-icon-workbench"
+    "vitro-icon-workbench",
+    "kubai-999-033-complex-layout",
+    "checkbox-toggle-save-semantics",
+    "indie-logo-optional-variants"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-17T01:03:26.148533+00:00",
+    "checked_at_utc": "2026-12-18T00:58:52.315323+00:00",
     "status": "success_recent_sample_only",
-    "details": "官方公開首頁六個 Tweet 物件，非完整時間線。"
+    "details": "官方首頁局部樣本，並核對原帖與引用影片"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -8904,8 +8967,8 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-17T01:03:26.148533+00:00",
-    "status": "032 與 Vitro 影片取樣；031 官網已發現但 X 原帖尚未定位",
+    "checked_at_utc": "2026-12-18T00:58:52.315323+00:00",
+    "status": "新增033、開關與複選框、可選 Logo；031 原帖仍待定位",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
