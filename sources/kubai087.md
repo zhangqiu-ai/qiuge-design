@@ -700,3 +700,7 @@ rg -n -F '2119359092334743735' cases sources
 ## 2026-12-18
 
 新增 [033](../cases/kubai-999-033-complex-layout/case.md)、[開關與複選框](../cases/checkbox-toggle-save-semantics/case.md)、[可選 Logo](../cases/indie-logo-optional-variants/case.md)。後兩者保留原作者與枯白引用。031 X 原帖仍待定位，首頁僅為局部樣本。
+
+## 2026-12-19
+
+官方首頁未回傳時間線。公開索引首頁顯示 377 條，另核對 RicoUI 文章、SnipTick 圖標、Egolite 用法與漢字導航四筆官方嵌入。文章、圖片或完整文字尚缺，已加入待核對清單。官網系列列表最新為 033；031 原帖仍待定位。

@@ -1,0 +1,12 @@
+{
+  "source": "https://weduboard.com",
+  "file": "01-official-illustration.png",
+  "sha256": "66e38527c9da4cdbc129880b5e17ef5a9cba34d20536f7bf30ea8214c613b7fb",
+  "crop": [
+    170,
+    565,
+    1270,
+    1000
+  ],
+  "basis": "官網示意區域截圖"
+}

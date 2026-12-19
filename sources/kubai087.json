@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-18T00:58:52.315323+00:00",
+  "checked_at_utc": "2026-12-19T00:59:25.804794+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -8650,6 +8650,30 @@
       "source": "https://vibedesign.tips/031-agent-loaders/",
       "reason": "官網已列 Agent loaders；待定位 X 原帖並核對影片，保留篇號缺口",
       "checked_at_utc": "2026-12-17T01:03:26.148533+00:00"
+    },
+    "2133868518689157123": {
+      "source": "https://x.com/Kubai087/status/2133868518689157123",
+      "reason": "RicoUI 文章轉發，官方嵌入僅連結；待取得文章正文及圖像。",
+      "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
+      "verification": "official_oembed_partial"
+    },
+    "2133765422281597281": {
+      "source": "https://x.com/Kubai087/status/2133765422281597281",
+      "reason": "原作者 Ethan Liu 2133763743922459132；SnipTick 接入圖標與 Go 上 Layered 展示，待核對圖片及是否有新流程。",
+      "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
+      "verification": "official_oembed_partial"
+    },
+    "2133779655702483083": {
+      "source": "https://x.com/Kubai087/status/2133779655702483083",
+      "reason": "Egolit​​e 設計調研與狀態走查；官方嵌入在第三項截斷，待完整原文和畫面。",
+      "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
+      "verification": "official_oembed_partial"
+    },
+    "2133736032713806234": {
+      "source": "https://x.com/Kubai087/status/2133736032713806234",
+      "reason": "漢字輪廓導航的趣味互動；官方嵌入僅短評與連結，待原作與畫面。",
+      "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
+      "verification": "official_oembed_partial"
     }
   },
   "latest_discovery_index_total": 344,
@@ -8839,9 +8863,10 @@
     "indie-logo-optional-variants"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-18T00:58:52.315323+00:00",
-    "status": "success_recent_sample_only",
-    "details": "官方首頁局部樣本，並核對原帖與引用影片"
+    "checked_at_utc": "2026-12-19T00:59:25.804794+00:00",
+    "status": "blocked_no_timeline",
+    "details": "官方首頁未回傳時間線；公開索引377條，首頁四個新線索已核對官方嵌入並保留缺漏，不能確認完整覆蓋。",
+    "discovery_index_total": 377
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -8967,8 +8992,8 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-18T00:58:52.315323+00:00",
-    "status": "新增033、開關與複選框、可選 Logo；031 原帖仍待定位",
+    "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
+    "status": "四筆公開索引線索僅取得部分嵌入，保留待核對；WeduBoard 已收錄於收藏來源",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
