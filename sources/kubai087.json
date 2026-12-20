@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-19T00:59:25.804794+00:00",
+  "checked_at_utc": "2026-12-20T01:03:45.689156+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -8863,9 +8863,9 @@
     "indie-logo-optional-variants"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-19T00:59:25.804794+00:00",
+    "checked_at_utc": "2026-12-20T01:03:45.689156+00:00",
     "status": "blocked_no_timeline",
-    "details": "官方首頁未回傳時間線；公開索引377條，首頁四個新線索已核對官方嵌入並保留缺漏，不能確認完整覆蓋。",
+    "details": "官方首頁未回傳時間線，官方 syndication timeline 回覆 Rate limit exceeded；公開索引首頁仍為377條，最新四筆已在台帳。完整時間線與031原帖未取得。",
     "discovery_index_total": 377
   },
   "historical_text_retry": {
@@ -8992,8 +8992,8 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
-    "status": "四筆公開索引線索僅取得部分嵌入，保留待核對；WeduBoard 已收錄於收藏來源",
+    "checked_at_utc": "2026-12-20T01:03:45.689156+00:00",
+    "status": "公開索引與既有首頁線索相同；四筆素材／全文缺漏及031仍待核對，無法確認無新帖。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
@@ -11008,5 +11008,16 @@
       }
     ],
     "scope": "four new index entries include one already checked Google quote; profile and saved lead fill additional IDs; no global boundary advanced"
+  },
+  "historical_retry_2026_12_20": {
+    "checked_at_utc": "2026-12-20T01:04:23.936189+00:00",
+    "status": "partial",
+    "ids": [
+      "2133868518689157123",
+      "2133765422281597281",
+      "2133779655702483083",
+      "2133736032713806234"
+    ],
+    "result": "官方 oEmbed 再查：RicoUI 只有連結；SnipTick 有圖標更新文字；Egolite 第三項截斷；漢字導航只有短評。031 官網未提供可定位的 X status。素材與全文缺口保留。"
   }
 }

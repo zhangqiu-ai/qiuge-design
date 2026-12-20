@@ -6,10 +6,10 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-19T00:59:25.804794+00:00",
+  "checked_at_utc": "2026-12-20T01:03:45.689156+00:00",
   "coverage": {
-    "archive_files": 138,
-    "distinct_archive_status_ids": 1127,
+    "archive_files": 139,
+    "distinct_archive_status_ids": 1132,
     "design_candidates": 404,
     "decision_counts": {
       "collected_or_merged": 244,
@@ -32,24 +32,20 @@
     "latest_upstream_attempt": {
       "host_id": "local",
       "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
-      "turn_id": "01a26fe7-3a4f-79b3-8767-20e34c4b482e",
-      "trigger_at_utc": "2026-12-13T14:55:54.442Z",
-      "completed_at_utc": "2026-12-13T15:19:31+00:00",
-      "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
-      "status": "incremental_scan_crossed_dec7_boundary",
-      "posts_appended": 59,
-      "likes_checked": 80,
-      "bookmarks_checked": 54,
-      "both_sources": 29,
-      "last_successful_boundary": "2026-12-13",
-      "archive_file": "X-2026-12-13.md",
-      "archive_sha256": "dc491b869c0f260d8512f209a2bd4a3fb77258a4cdba5eef628d25a6420adca6",
-      "evidence": "本輪live read_thread最新completed turn最終heartbeat：Chrome擴充逾時後，同一已登入Chrome完成兩頁掃描，均跨Dec7成功邊界，無cap，無需登入／驗證。59補錄、29雙來源；不是完整帳戶匯出。",
-      "both_crossed_dec7": true,
-      "likes_crossed_dec7": true,
-      "bookmarks_crossed_dec7": true,
+      "turn_id": "01a28ed1-7781-7241-bf49-f23c949c3dc7",
+      "trigger_at_utc": "2026-12-19T15:00:22.013Z",
+      "completed_at_utc": "2026-12-19T15:04:05+00:00",
+      "checked_at_utc": "2026-12-20T01:03:45.689156+00:00",
+      "status": "incremental_scan_completed",
+      "posts_appended": 5,
+      "both_sources": 1,
+      "last_successful_boundary": "2026-12-19",
+      "archive_file": "X-2026-12-19.md",
+      "archive_sha256": "67f1a08cfc45992b771423e51007e8ce001af97bcbc13f3cfb910333638b53b0",
+      "evidence": "live read_thread 完成回報：兩頁跨成功邊界，無上限；5則新增、1則雙來源。",
       "scan_capped": false,
-      "partial": false
+      "partial": false,
+      "crossed_previous_boundary": true
     },
     "upstream_attempt_history": [
       {
@@ -119,6 +115,28 @@
           "https://x.com/future_ai_free/likes"
         ],
         "evidence": "live read_thread最新已完成Dec12 automation turn：擴充恢復標籤頁列表，新開收藏與讀既有X分頁均逾時。兩頁未掃描，登入／驗證未核實；Dec8–12實際新增未知，保留Dec7各500 URL，未達cap。"
+      },
+      {
+        "host_id": "local",
+        "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
+        "turn_id": "01a26fe7-3a4f-79b3-8767-20e34c4b482e",
+        "trigger_at_utc": "2026-12-13T14:55:54.442Z",
+        "completed_at_utc": "2026-12-13T15:19:31+00:00",
+        "checked_at_utc": "2026-12-14T01:00:53.197878+00:00",
+        "status": "incremental_scan_crossed_dec7_boundary",
+        "posts_appended": 59,
+        "likes_checked": 80,
+        "bookmarks_checked": 54,
+        "both_sources": 29,
+        "last_successful_boundary": "2026-12-13",
+        "archive_file": "X-2026-12-13.md",
+        "archive_sha256": "dc491b869c0f260d8512f209a2bd4a3fb77258a4cdba5eef628d25a6420adca6",
+        "evidence": "本輪live read_thread最新completed turn最終heartbeat：Chrome擴充逾時後，同一已登入Chrome完成兩頁掃描，均跨Dec7成功邊界，無cap，無需登入／驗證。59補錄、29雙來源；不是完整帳戶匯出。",
+        "both_crossed_dec7": true,
+        "likes_crossed_dec7": true,
+        "bookmarks_crossed_dec7": true,
+        "scan_capped": false,
+        "partial": false
       }
     ]
   },
@@ -674,6 +692,10 @@
     {
       "filename": "X-2026-12-18.md",
       "sha256": "b7cc3fc53eb47c4d14d88277659a2e1a34dfb98c09801d4102106f82090d9dc8"
+    },
+    {
+      "filename": "X-2026-12-19.md",
+      "sha256": "67f1a08cfc45992b771423e51007e8ce001af97bcbc13f3cfb910333638b53b0"
     }
   ],
   "processed_posts": {
@@ -14654,6 +14676,13 @@
         "X-2026-12-18.md"
       ],
       "basis": "WeduBoard 已核對官方嵌入、倉庫與網站；兩篇原文不完整保留重試。"
+    },
+    {
+      "checked_at_utc": "2026-12-20T01:03:45.689156+00:00",
+      "files": [
+        "X-2026-12-19.md"
+      ],
+      "basis": "五則以官方 oEmbed 核對：數學啟蒙、SEO 接法、廣告 API 額度、程式碼協作與語音模型組合均無具體產品介面方法，不建卡。原帖連結見來源檔；未據摘要推定 UI。"
     }
   ]
 }
