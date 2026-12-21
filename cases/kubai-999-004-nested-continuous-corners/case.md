@@ -83,3 +83,7 @@ Kubai 這則貼文本身沒有直接附圖，而是引用 [Mark Davis（@MarkFon
 兩張圖使用近似構圖，把「輪廓接點是否突變」轉成可比較的曲率高度。適合用來向設計或開發同伴說明為何普通圓角與連續曲線看起來不同；不適合據此推算實際 CSS 參數或斷言某形狀具有精確 G² 連續性。本輪未做數學驗證，也不把引用作者對 Apple 的概括當作 Apple 官方規格。
 
 移植時仍先保持既有 `border-radius` 回退，再按目標環境檢查漸進增強；截圖外觀不能證明支援。本次以指定 fetch helper 核對主帖／引用帖全文、作者、日期與官方 pbs.twimg.com 媒體關聯；兩張圖無帳號資料。既有歷史影片與影格維持不變；本輪只新增兩張曲率圖片。
+
+## 2026-12-18 Safari 支援補充
+
+[枯白分享](https://x.com/Kubai087/status/2133751410458333551)提到 Safari 27.3 的連續圓角。 [WebKit 發布說明](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)確認加入 `corner-shape`，可搭配 `border-radius` 使用。支援情況應依目標瀏覽器檢查，本次未在裝置執行。

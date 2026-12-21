@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-20T01:03:45.689156+00:00",
+  "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 183,
-    "series_cards": 32,
-    "other_cards": 151,
+    "case_count": 189,
+    "series_cards": 33,
+    "other_cards": 156,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -69,6 +69,7 @@
       "028",
       "029",
       "030",
+      "031",
       "032",
       "033"
     ],
@@ -84,15 +85,8 @@
       "verified_at_utc": "2026-11-18T17:09:34.690693+00:00"
     },
     "note": "999 is the series name, not a claim that 999 posts have been published.",
-    "last_check": {
-      "checked_at_utc": "2026-12-17T01:03:26.148533+00:00",
-      "official_mapping_url": "https://vibedesign.tips/",
-      "maximum_explicit_issue": "032",
-      "scope": "032 原帖與官網 031 指南；031 X 原帖待定位"
-    },
-    "unconfirmed_numbers_031_032": [
-      "031"
-    ]
+    "last_check": "2026-12-21T01:23:20.670874+00:00",
+    "unconfirmed_numbers_031_032": []
   },
   "media": {
     "images": 929,
@@ -7479,6 +7473,102 @@
       "decision": "not_selected",
       "reason": "生活食物分享，無具體介面方法",
       "checked_at_utc": "2026-12-18T00:58:52.315323+00:00"
+    },
+    "2134627367498957262": {
+      "decision": "merged_update",
+      "source": "https://x.com/Kubai087/status/2134627367498957262",
+      "published_at": "2026-12-20T12:29:58.527+00:00",
+      "reason": "Ian 原帖 2134515984174362882，影片比較行內與彈窗。",
+      "verification": "official_oembed_and_available_media",
+      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
+      "card": "ian-design-terminology-comparison"
+    },
+    "2134630944426561579": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Kubai087/status/2134630944426561579",
+      "published_at": "2026-12-20T12:44:11.333+00:00",
+      "reason": "引用 LerSent 2134523634383302806，官方嵌入截斷。",
+      "verification": "official_oembed_and_available_media",
+      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
+      "card": "ui-proximity-spacing-prompt"
+    },
+    "2134355315806388562": {
+      "decision": "not_selected",
+      "source": "https://x.com/Kubai087/status/2134355315806388562",
+      "published_at": "2026-12-19T18:28:56.349+00:00",
+      "reason": "生活分享，未見具體設計方法。",
+      "verification": "official_oembed_and_available_media",
+      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00"
+    },
+    "2134255060339314742": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Kubai087/status/2134255060339314742",
+      "published_at": "2026-12-19T11:50:33.583+00:00",
+      "reason": "官方原帖影片已取樣，項目與圖標高亮。",
+      "verification": "official_oembed_and_available_media",
+      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
+      "card": "kubai-icons-project-showcase"
+    },
+    "2134241856846434575": {
+      "decision": "merged_update",
+      "source": "https://x.com/ianneo_ai/status/2134241856846434575",
+      "published_at": "2026-12-19T10:58:05.625+00:00",
+      "reason": "Ian 轉發圖標庫數量公告，未逐一清點。",
+      "verification": "official_oembed_and_available_media",
+      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
+      "card": "kubai-icons-generation-workflow"
+    },
+    "2134246679062950003": {
+      "decision": "not_selected",
+      "source": "https://x.com/Kubai087/status/2134246679062950003",
+      "published_at": "2026-12-19T11:17:15.331+00:00",
+      "reason": "課程推薦，原帖未提供具體設計方法。",
+      "verification": "official_oembed_and_available_media",
+      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00"
+    },
+    "2134251202607300642": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Kubai087/status/2134251202607300642",
+      "published_at": "2026-12-19T11:35:13.828+00:00",
+      "reason": "引用敦本 2133790613036474598，展示圖已檢視。",
+      "verification": "official_oembed_and_available_media",
+      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
+      "card": "dunben-oil-pastel-icon-skill"
+    },
+    "2134174511138480552": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Ice_Hazymoon/status/2134174511138480552",
+      "published_at": "2026-12-19T06:30:29.157+00:00",
+      "reason": "作者原帖與官方編輯器預設畫面。",
+      "verification": "official_oembed_and_available_media",
+      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
+      "card": "glintfold-plastic-wrap-editor"
+    },
+    "2134139268511711665": {
+      "decision": "not_selected",
+      "source": "https://x.com/Kubai087/status/2134139268511711665",
+      "published_at": "2026-12-19T04:10:26.660+00:00",
+      "reason": "收益公告，無設計方法。",
+      "verification": "official_oembed_and_available_media",
+      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00"
+    },
+    "2133751410458333551": {
+      "decision": "merged_update",
+      "source": "https://x.com/Kubai087/status/2133751410458333551",
+      "published_at": "2026-12-18T02:29:14.094+00:00",
+      "reason": "WebKit 官方文件確認 Safari 27.3 corner-shape。",
+      "verification": "official_oembed_and_available_media",
+      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
+      "card": "kubai-999-004-nested-continuous-corners"
+    },
+    "2133614130443784306": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/ianneo_ai/status/2133614130443784306",
+      "published_at": "2026-12-17T17:23:43.988+00:00",
+      "reason": "Ian 原帖靜態稿，未執行 HTML。",
+      "verification": "official_oembed_and_available_media",
+      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
+      "card": "ian-noir-film-storyboard-web"
     }
   },
   "public_profile_snapshot_ids": [
@@ -7882,6 +7972,18 @@
     "2133517152472973714": {
       "original_id": "2133509703821099179",
       "original_author": "HiTw93"
+    },
+    "2134627367498957262": {
+      "original_id": "2134515984174362882",
+      "original_author": "ianneo_ai"
+    },
+    "2134630944426561579": {
+      "original_id": "2134523634383302806",
+      "original_author": "LerSentAI"
+    },
+    "2134251202607300642": {
+      "original_id": "2133790613036474598",
+      "original_author": "DunbenVisual"
     }
   },
   "author_prompt_replies": {
@@ -8648,8 +8750,8 @@
     },
     "031": {
       "source": "https://vibedesign.tips/031-agent-loaders/",
-      "reason": "官網已列 Agent loaders；待定位 X 原帖並核對影片，保留篇號缺口",
-      "checked_at_utc": "2026-12-17T01:03:26.148533+00:00"
+      "reason": "已據作者官網與影片收錄，X 原帖仍待定位",
+      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00"
     },
     "2133868518689157123": {
       "source": "https://x.com/Kubai087/status/2133868518689157123",
@@ -8676,7 +8778,7 @@
       "verification": "official_oembed_partial"
     }
   },
-  "latest_discovery_index_total": 344,
+  "latest_discovery_index_total": 386,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -8860,13 +8962,19 @@
     "vitro-icon-workbench",
     "kubai-999-033-complex-layout",
     "checkbox-toggle-save-semantics",
-    "indie-logo-optional-variants"
+    "indie-logo-optional-variants",
+    "kubai-999-031-agent-loaders",
+    "ui-proximity-spacing-prompt",
+    "kubai-icons-project-showcase",
+    "dunben-oil-pastel-icon-skill",
+    "glintfold-plastic-wrap-editor",
+    "ian-noir-film-storyboard-web"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-20T01:03:45.689156+00:00",
+    "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
     "status": "blocked_no_timeline",
-    "details": "官方首頁未回傳時間線，官方 syndication timeline 回覆 Rate limit exceeded；公開索引首頁仍為377條，最新四筆已在台帳。完整時間線與031原帖未取得。",
-    "discovery_index_total": 377
+    "discovery_index_total": 386,
+    "details": "官方首頁未回傳時間線，syndication 限流。公開索引頁顯示386條，已核對新增線索；無法確認完整歷史。"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -8992,16 +9100,16 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-20T01:03:45.689156+00:00",
-    "status": "公開索引與既有首頁線索相同；四筆素材／全文缺漏及031仍待核對，無法確認無新帖。",
+    "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
+    "status": "新增6張、補充3張；031已據官網收錄，X原帖待定位。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 191,
-    "collected_or_merged": 325,
+    "not_selected": 194,
+    "collected_or_merged": 330,
     "supporting_reference": 35,
     "edit_history_alias": 2,
-    "merged_update": 6,
+    "merged_update": 9,
     "collected_partial": 1,
     "supporting_existing": 13,
     "repost_merged": 2,

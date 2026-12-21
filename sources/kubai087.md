@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **183 張卡片**：999 系列32張，其他設計參考 151 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **189 張卡片**：999 系列33張，其他設計參考 156 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-18（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-21（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -57,6 +57,7 @@
 | 028 | [枯白 028：先預留狀態空間，避免操作目標在游標下跳動](../cases/kubai-999-028-layout-shift/case.md) | [X](https://x.com/Kubai087/status/2128290620401697210) |
 | 029 | [029：空間不足時先保留差異，再決定截斷與完整值入口](../cases/kubai-999-029-content-overflow/case.md) | [X](https://x.com/Kubai087/status/2130102559582933352) |
 | 030 | [AI流式文字：節奏、粒度與五種入場](../cases/kubai-999-030-streaming-text/case.md) | [X](https://x.com/Kubai087/status/2132276886772269225) |
+| 031 | [Agent 五態載入](../cases/kubai-999-031-agent-loaders/case.md) | [官網](https://vibedesign.tips/031-agent-loaders/) |
 | 032 | [捲動條的位置與導航資訊](../cases/kubai-999-032-scrollbars/case.md) | [X](https://x.com/Kubai087/status/2133364050474016893) |
 | 033 | [複雜內容的四個布局技巧](../cases/kubai-999-033-complex-layout/case.md) | [X](https://x.com/Kubai087/status/2133726438163374159) |
 
@@ -710,3 +711,9 @@ rg -n -F '2119359092334743735' cases sources
 官方首頁未取得時間線，syndication 回覆限流。公開索引首頁仍為 377 條，最新線索已登記；新增 0、補充 0。031 原帖及四筆原文／素材缺漏保留待查，不能確認帳戶無更新。
 
 本輪重試四筆官方 oEmbed，仍缺文章、畫面或完整文字；031 官網未找到對應 X status。
+
+## 2026-12-21
+
+新增 [項目牆](../cases/kubai-icons-project-showcase/case.md)、[敦本圖標](../cases/dunben-oil-pastel-icon-skill/case.md)、[間距分組](../cases/ui-proximity-spacing-prompt/case.md)、[Glintfold](../cases/glintfold-plastic-wrap-editor/case.md)、[NOIR 分鏡](../cases/ian-noir-film-storyboard-web/case.md)及[031](../cases/kubai-999-031-agent-loaders/case.md)。補充詞彙工具、圖標庫與圓角卡共3張。
+
+公開索引顯示386條，官方時間線仍不可讀。031 已核對作者官網及影片，X 原帖待定位。間距提示詞後段截斷；各卡保留個別驗證缺口。生活、課程推薦與收益公告不收錄。
