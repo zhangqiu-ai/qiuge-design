@@ -1,7 +1,7 @@
 ---
 title: 編輯時保留結果：讓參數、來源與預覽可以就地對照
 tags: [content-editing, forms, visual]
-cards: 8
+cards: 9
 date: 2026-12-14
 ---
 
@@ -61,3 +61,5 @@ date: 2026-12-14
 - [kubai-999-030-streaming-text](../cases/kubai-999-030-streaming-text/case.md)：共同節奏／粒度與模式專屬參數分組，固定內容比較；concept，未操作Playground或真實串流。
 
 - [brand-assets-generator-image-mapping](../cases/brand-assets-generator-image-mapping/case.md)：選圖面板與畫布同屏、換圖後保留程序構圖；product，僅觀察預設素材選擇，未驗證輸出。
+
+- [kubai-999-034-layered-wave-light](../cases/kubai-999-034-layered-wave-light/case.md)：分層光效參數與卡片預覽；concept，未操作 Playground。

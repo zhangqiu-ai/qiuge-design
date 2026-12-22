@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **189 張卡片**：999 系列33張，其他設計參考 156 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **192 張卡片**：999 系列35張，其他設計參考 157 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-21（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-22（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -60,6 +60,8 @@
 | 031 | [Agent 五態載入](../cases/kubai-999-031-agent-loaders/case.md) | [官網](https://vibedesign.tips/031-agent-loaders/) |
 | 032 | [捲動條的位置與導航資訊](../cases/kubai-999-032-scrollbars/case.md) | [X](https://x.com/Kubai087/status/2133364050474016893) |
 | 033 | [複雜內容的四個布局技巧](../cases/kubai-999-033-complex-layout/case.md) | [X](https://x.com/Kubai087/status/2133726438163374159) |
+| 034 | [分層波形光](../cases/kubai-999-034-layered-wave-light/case.md) | [X](https://x.com/Kubai087/status/2134813601856647361) |
+| 035 | [數字過渡](../cases/kubai-999-035-number-transitions/case.md) | [官網](https://vibedesign.tips/035-number-transitions/) |
 
 ## 其他設計卡片
 
@@ -717,3 +719,7 @@ rg -n -F '2119359092334743735' cases sources
 新增 [項目牆](../cases/kubai-icons-project-showcase/case.md)、[敦本圖標](../cases/dunben-oil-pastel-icon-skill/case.md)、[間距分組](../cases/ui-proximity-spacing-prompt/case.md)、[Glintfold](../cases/glintfold-plastic-wrap-editor/case.md)、[NOIR 分鏡](../cases/ian-noir-film-storyboard-web/case.md)及[031](../cases/kubai-999-031-agent-loaders/case.md)。補充詞彙工具、圖標庫與圓角卡共3張。
 
 公開索引顯示386條，官方時間線仍不可讀。031 已核對作者官網及影片，X 原帖待定位。間距提示詞後段截斷；各卡保留個別驗證缺口。生活、課程推薦與收益公告不收錄。
+
+## 2026-12-22
+
+新增 [034 分層波形光](../cases/kubai-999-034-layered-wave-light/case.md)、[035 數字過渡](../cases/kubai-999-035-number-transitions/case.md)及 [Cue Sounds 音效庫](../cases/cue-sounds-ui-library/case.md)，補充 0 張。034 引用與原帖合併；035 官網已確認，X 原帖與發表日期待定位。索引 391 條，僅核對首頁前五筆，官方時間線限流。歷史四筆原文再查仍有全文或素材缺漏；另有夜間 Agent 帖回覆 404，保留待核對。

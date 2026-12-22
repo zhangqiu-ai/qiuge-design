@@ -1,7 +1,7 @@
 ---
 title: 動效的空間連續：從觸發處出發，讓狀態變化有來處與去處
 tags: [visual, feedback, navigation]
-cards: 25
+cards: 26
 date: 2026-12-14
 ---
 
@@ -113,3 +113,5 @@ date: 2026-12-14
 - [andreas-tooltip-group-instant-switch](../cases/andreas-tooltip-group-instant-switch/case.md)：群組內的提示即時替換，補意圖延時的邊界；concept，未量測／驗證輸入與離組重置。
 
 - [awe-card-detail-shared-element-comparison](../cases/awe-card-detail-shared-element-comparison/case.md)：同內容左右對照列表到詳情，保留山景物件對應；concept，未實測曲線、快速中斷或焦點。
+
+- [kubai-999-035-number-transitions](../cases/kubai-999-035-number-transitions/case.md)：數量與總額同向滑動，位數變化時緩動容器寬度；concept，未操作示範。

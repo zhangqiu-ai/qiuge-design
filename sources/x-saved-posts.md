@@ -1,8 +1,8 @@
 # X 點讚與收藏：產品設計收錄
 
-已檢查 140 份歷史彙總、1139 個不同 status ID；Dec13 已補掃跨過 Dec7 成功邊界。台帳識別 400 則設計候選／上下文與核對排除來源。
+已檢查 141 份歷史彙總、1146 個不同 status ID；Dec13 已補掃跨過 Dec7 成功邊界。台帳識別 400 則設計候選／上下文與核對排除來源。
 
-候選處理：247 則收錄或合併，206 張卡片，130 則不收錄，34 則待核對。
+候選處理：250 則收錄或合併，208 張卡片，134 則不收錄，34 則待核對。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
@@ -787,3 +787,7 @@ Kubai `2125599807125561658` 在本檔來源為「点赞、收藏」，已核對�
 ## 2026-12-21
 
 新增 [語音助手狀態](../cases/leo-duplex-voice-assistant-states/case.md)及 [ChatGPT 生成式介面](../cases/chatgpt-intelligent-ui-composed-answers/case.md)，語音開源說明併入同卡。三則無具體介面方法的來源排除，Thilon 長文待核對。上游兩頁跨成功邊界，七則新增、兩則雙來源。
+
+## 2026-12-22
+
+唯讀核對新增 X-2026-12-21.md，既有 140 份雜湊未變。新增 [Lumi 圖表回答](../cases/lumi-interactive-generated-answers/case.md)與 [DuplexVoice 話輪](../cases/duplexvoice-turn-taking/case.md)，補充 [OpenAI Intelligent UI](../cases/chatgpt-intelligent-ui-composed-answers/case.md)來源 1 張。其餘四則為 API、發布與模型觀點，未見具體介面方法。上游兩頁跨舊邊界，新增七則、一則雙來源。Lumi 互動、DuplexVoice 實機與介面素材仍待驗證。

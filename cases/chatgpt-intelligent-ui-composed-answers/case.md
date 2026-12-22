@@ -37,3 +37,7 @@ OpenAI 說明其回應格式結合 Markdown、JavaScript 與 JSX，讓模型使�
 ## 來源與核實
 
 [OpenAI 工程文章](https://openai.com/index/how-we-built-intelligent-ui/)為主要來源，經[相關分享](https://x.com/vikingmute/status/2134282778959282361)發現。圖為文章內的 SVG 示例渲染，未作為產品實機截圖。
+
+## 2026-12-22 來源補充
+
+[Shane Wei 分享](https://x.com/szw666888/status/2134512365559558195)連到同一篇 OpenAI 工程文章。另見 [Lumi 對話圖表示例](../lumi-interactive-generated-answers/case.md)，其實作範圍尚未驗證。

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
+  "checked_at_utc": "2026-12-22T01:06:38.606772+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 189,
-    "series_cards": 33,
-    "other_cards": 156,
+    "case_count": 192,
+    "series_cards": 35,
+    "other_cards": 157,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -71,9 +71,11 @@
       "030",
       "031",
       "032",
-      "033"
+      "033",
+      "034",
+      "035"
     ],
-    "latest_confirmed_number": "033",
+    "latest_confirmed_number": "035",
     "unconfirmed_numbers_within_001_015": [],
     "unnumbered_candidate": {
       "post_id": "2119359092334743735",
@@ -84,12 +86,12 @@
       "verification_url": "https://vibedesign.tips/013-shockwave-glow/",
       "verified_at_utc": "2026-11-18T17:09:34.690693+00:00"
     },
-    "note": "999 is the series name, not a claim that 999 posts have been published.",
-    "last_check": "2026-12-21T01:23:20.670874+00:00",
+    "note": "999 是系列名稱。035 由作者官網確認，X 原帖與發表日期待定位。",
+    "last_check": "2026-12-22T01:06:38.606772+00:00",
     "unconfirmed_numbers_031_032": []
   },
   "media": {
-    "images": 929,
+    "images": 940,
     "videos": 58,
     "retained": "Historical source videos plus sampled frames; episodes 017/018 and carousel variants retain selected frames only."
   },
@@ -7569,6 +7571,57 @@
       "verification": "official_oembed_and_available_media",
       "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
       "card": "ian-noir-film-storyboard-web"
+    },
+    "2134813601856647361": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Kubai087/status/2134813601856647361",
+      "published_at": "2026-12-21T00:50:00.258+00:00",
+      "reason": "034 作者原帖，官網指南及33.6秒影片取樣。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-22T01:06:38.606772+00:00",
+      "card": "kubai-999-034-layered-wave-light"
+    },
+    "2135041686065889370": {
+      "decision": "repost_merged",
+      "source": "https://x.com/Kubai087/status/2135041686065889370",
+      "published_at": "2026-12-21T15:56:19.771+00:00",
+      "reason": "引用同一034原帖。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-22T01:06:38.606772+00:00",
+      "card": "kubai-999-034-layered-wave-light"
+    },
+    "2134963979588178211": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Kubai087/status/2134963979588178211",
+      "published_at": "2026-12-21T10:47:33.103+00:00",
+      "reason": "音效站分類與候選卡已核對官網，未試聽。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-22T01:06:38.606772+00:00",
+      "card": "cue-sounds-ui-library"
+    },
+    "2135060450123604465": {
+      "decision": "not_selected",
+      "source": "https://x.com/Kubai087/status/2135060450123604465",
+      "published_at": "2026-12-21T17:10:53.471+00:00",
+      "reason": "貓觸發 Spotlight 的生活記錄，無具體介面方法。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-22T01:06:38.606772+00:00"
+    },
+    "2134837627086115203": {
+      "decision": "not_selected",
+      "source": "https://x.com/Kubai087/status/2134837627086115203",
+      "published_at": "2026-12-21T02:25:28.319+00:00",
+      "reason": "僅稱禮物卡精緻並附連結，未說明設計方法。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-22T01:06:38.606772+00:00"
+    },
+    "2134839116089225550": {
+      "decision": "pending_verification",
+      "source": "https://x.com/Kubai087/status/2134839116089225550",
+      "published_at": "2026-12-21T02:31:23.325+00:00",
+      "reason": "索引描述夜間 Agent 工作流；官方 oEmbed 回覆 404，待定位原文。",
+      "verification": "official_oembed_404",
+      "checked_at_utc": "2026-12-22T01:06:38.606772+00:00"
     }
   },
   "public_profile_snapshot_ids": [
@@ -7984,6 +8037,10 @@
     "2134251202607300642": {
       "original_id": "2133790613036474598",
       "original_author": "DunbenVisual"
+    },
+    "2135041686065889370": {
+      "original_id": "2134813601856647361",
+      "original_author": "Kubai087"
     }
   },
   "author_prompt_replies": {
@@ -8491,6 +8548,9 @@
     ],
     "indie-logo-optional-variants": [
       "互動驗證：僅核對公開帖與素材，未實測實作或使用者效果"
+    ],
+    "kubai-999-035-number-transitions": [
+      "X 原帖及發表日期待定位；官網指南與影片已核對，未操作調參面板。"
     ]
   },
   "next_run": [
@@ -8776,9 +8836,14 @@
       "reason": "漢字輪廓導航的趣味互動；官方嵌入僅短評與連結，待原作與畫面。",
       "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
       "verification": "official_oembed_partial"
+    },
+    "2134839116089225550": {
+      "source": "https://x.com/Kubai087/status/2134839116089225550",
+      "reason": "索引描述夜間 Agent 工作流；官方 oEmbed 回覆 404，待定位原文。",
+      "checked_at_utc": "2026-12-22T01:06:38.606772+00:00"
     }
   },
-  "latest_discovery_index_total": 386,
+  "latest_discovery_index_total": 391,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -8968,13 +9033,16 @@
     "kubai-icons-project-showcase",
     "dunben-oil-pastel-icon-skill",
     "glintfold-plastic-wrap-editor",
-    "ian-noir-film-storyboard-web"
+    "ian-noir-film-storyboard-web",
+    "kubai-999-034-layered-wave-light",
+    "kubai-999-035-number-transitions",
+    "cue-sounds-ui-library"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
+    "checked_at_utc": "2026-12-22T01:06:38.606772+00:00",
     "status": "blocked_no_timeline",
-    "discovery_index_total": 386,
-    "details": "官方首頁未回傳時間線，syndication 限流。公開索引頁顯示386條，已核對新增線索；無法確認完整歷史。"
+    "discovery_index_total": 391,
+    "details": "官方時間線請求限流；公開索引首頁391條，僅核對前5筆新線索。官網已列035，X原帖待定位。"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -9100,20 +9168,20 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-21T01:23:20.670874+00:00",
-    "status": "新增6張、補充3張；031已據官網收錄，X原帖待定位。",
+    "checked_at_utc": "2026-12-22T01:06:38.606772+00:00",
+    "status": "新增3張、補充0張；034原帖與引用合併，035據官網，X原帖待定位。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 194,
-    "collected_or_merged": 330,
+    "not_selected": 196,
+    "collected_or_merged": 332,
     "supporting_reference": 35,
     "edit_history_alias": 2,
     "merged_update": 9,
     "collected_partial": 1,
     "supporting_existing": 13,
-    "repost_merged": 2,
-    "pending_verification": 8
+    "repost_merged": 3,
+    "pending_verification": 9
   },
   "discovery_index_audit_2026_12_03": {
     "checked_at_utc": "2026-12-03T17:13:54.535069+00:00",
@@ -11127,5 +11195,31 @@
       "2133736032713806234"
     ],
     "result": "官方 oEmbed 再查：RicoUI 只有連結；SnipTick 有圖標更新文字；Egolite 第三項截斷；漢字導航只有短評。031 官網未提供可定位的 X status。素材與全文缺口保留。"
+  },
+  "discovery_index_audit_2026_12_22": {
+    "checked_at_utc": "2026-12-22T01:06:38.606772+00:00",
+    "previous_total": 386,
+    "index_advertised_total": 391,
+    "scope": "首頁前5筆與作者官網034、035；官方時間線限流。未推進全域邊界。",
+    "source_ids": [
+      "2134813601856647361",
+      "2135041686065889370",
+      "2134963979588178211",
+      "2135060450123604465",
+      "2134837627086115203",
+      "2134839116089225550"
+    ],
+    "official_site_only": [
+      "https://vibedesign.tips/035-number-transitions/"
+    ],
+    "historical_retry": {
+      "ids": [
+        "2133868518689157123",
+        "2133765422281597281",
+        "2133779655702483083",
+        "2133736032713806234"
+      ],
+      "result": "RicoUI 僅連結；SnipTick 有文字；Egolite 文字截斷；漢字導航僅短評。保留原有缺漏。"
+    }
   }
 }
