@@ -1,0 +1,31 @@
+{
+  "source": "https://vibedesign.tips/_app/036-DZJYGSPq.mp4",
+  "method": "Public source video sampled and cropped; original video not retained.",
+  "frames": [
+    {
+      "file": "01-divided.jpg",
+      "time_seconds": 0.5,
+      "sha256": "543f8f97b740f62c96f9d3cef2c77187f369773231c40fa6a71c5eb1e9e67f78"
+    },
+    {
+      "file": "02-folded.jpg",
+      "time_seconds": 5,
+      "sha256": "3b0cd43a65507b105fb9c0b66e63dc7f01c901698c89003833c9b84d6749994c"
+    },
+    {
+      "file": "03-floating.jpg",
+      "time_seconds": 15,
+      "sha256": "093468bcf59606846c2ca5551594d64cfa353a59e38a89ee8e46e551f0c2bd9d"
+    },
+    {
+      "file": "04-inset.jpg",
+      "time_seconds": 25,
+      "sha256": "b92a74e52de0a92d785c32d201650ce6da9c9b0e30021f0ed2564421e18ab022"
+    },
+    {
+      "file": "05-mobile.jpg",
+      "time_seconds": 30,
+      "sha256": "237a1ffecdc73887ea0d41ff588b517247a94ade68b081e8f2cd2396bde751b7"
+    }
+  ]
+}

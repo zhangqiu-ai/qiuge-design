@@ -1,0 +1,26 @@
+{
+  "source": "https://x.com/VigoCreativeAI/status/2135202455600386249",
+  "method": "Public source video sampled and cropped; original video not retained.",
+  "frames": [
+    {
+      "file": "01-form.jpg",
+      "time_seconds": 18,
+      "sha256": "70941c6c8b612af9f054ba0989df7e634ddcdbc729491a368220896239fed8ac"
+    },
+    {
+      "file": "02-poster.jpg",
+      "time_seconds": 9,
+      "sha256": "bed7c9f632bdef6eb075b9b24e756187bc8a08a8d8838a759fd58ee03985dbb5"
+    },
+    {
+      "file": "03-audio.jpg",
+      "time_seconds": 24,
+      "sha256": "2315040b97c7961074d5ce9ead9ad091a5b28a320487e36f04e5686bbf9d0db9"
+    },
+    {
+      "file": "04-examples.jpg",
+      "time_seconds": 29,
+      "sha256": "b2f31b5fb596e69effefd667d0726a4dea3a254d6d60d953a5952162fc6e513d"
+    }
+  ]
+}

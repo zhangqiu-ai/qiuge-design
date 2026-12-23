@@ -1,0 +1,26 @@
+{
+  "source": "https://x.com/Eric_Xtwi/status/2135000988016890062",
+  "method": "Public source video sampled and cropped; original video not retained.",
+  "frames": [
+    {
+      "file": "01-partial.jpg",
+      "time_seconds": 20,
+      "sha256": "0c4ec81087c5985c0679f38a5c0488f9ad3d6833bf5c73a1fcf572d59cdefd3d"
+    },
+    {
+      "file": "02-formula.jpg",
+      "time_seconds": 38,
+      "sha256": "4ab95d23d21cf8ca2051334aa13561516111f60bdb596fda130ae6623b32e26e"
+    },
+    {
+      "file": "03-chart-placeholders.jpg",
+      "time_seconds": 55,
+      "sha256": "84db754b03b667b4cd14a77f01cb9ce71cd9cc59c9931f2e8af42c15e3fe3a89"
+    },
+    {
+      "file": "04-expanded.jpg",
+      "time_seconds": 65,
+      "sha256": "e878ea6a9fc1f6cf4f86ab348928f31af43b74a9b0331df7c9a8aee268dcac22"
+    }
+  ]
+}

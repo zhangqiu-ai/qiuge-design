@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-22T01:06:38.606772+00:00",
+  "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 192,
-    "series_cards": 35,
-    "other_cards": 157,
+    "case_count": 196,
+    "series_cards": 36,
+    "other_cards": 160,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -73,9 +73,10 @@
       "032",
       "033",
       "034",
-      "035"
+      "035",
+      "036"
     ],
-    "latest_confirmed_number": "035",
+    "latest_confirmed_number": "036",
     "unconfirmed_numbers_within_001_015": [],
     "unnumbered_candidate": {
       "post_id": "2119359092334743735",
@@ -87,11 +88,11 @@
       "verified_at_utc": "2026-11-18T17:09:34.690693+00:00"
     },
     "note": "999 是系列名稱。035 由作者官網確認，X 原帖與發表日期待定位。",
-    "last_check": "2026-12-22T01:06:38.606772+00:00",
+    "last_check": "2026-12-23T01:05:48.234120+00:00",
     "unconfirmed_numbers_031_032": []
   },
   "media": {
-    "images": 940,
+    "images": 961,
     "videos": 58,
     "retained": "Historical source videos plus sampled frames; episodes 017/018 and carousel variants retain selected frames only."
   },
@@ -7622,6 +7623,102 @@
       "reason": "索引描述夜間 Agent 工作流；官方 oEmbed 回覆 404，待定位原文。",
       "verification": "official_oembed_404",
       "checked_at_utc": "2026-12-22T01:06:38.606772+00:00"
+    },
+    "2134964512931369004": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/zachkrasner/status/2134964512931369004",
+      "published_at": "2026-12-21T10:49:40.262+00:00",
+      "reason": "品牌影片方塊、色帶與場景切換。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
+      "card": "mistral-design-rewind-motion"
+    },
+    "2135008599252582621": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/ozkanhancioglu/status/2135008599252582621",
+      "published_at": "2026-12-21T13:44:51.260+00:00",
+      "reason": "語言選單與地景插畫切換。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
+      "card": "ozkan-language-switch-journey"
+    },
+    "2135202455600386249": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/VigoCreativeAI/status/2135202455600386249",
+      "published_at": "2026-12-22T02:35:10.215+00:00",
+      "reason": "短表單與海報、音訊結果。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
+      "card": "elevencreative-movie-trailer-form"
+    },
+    "2135325122320080971": {
+      "decision": "repost_merged",
+      "source": "https://x.com/Kubai087/status/2135325122320080971",
+      "published_at": "2026-12-22T10:42:36.240+00:00",
+      "reason": "引用 Zach 的同一影片。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
+      "card": "mistral-design-rewind-motion"
+    },
+    "2135284653435351320": {
+      "decision": "repost_merged",
+      "source": "https://x.com/Kubai087/status/2135284653435351320",
+      "published_at": "2026-12-22T08:01:47.706+00:00",
+      "reason": "引用 Ozkan 原示例。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
+      "card": "ozkan-language-switch-journey"
+    },
+    "2135218636826755539": {
+      "decision": "repost_merged",
+      "source": "https://x.com/Kubai087/status/2135218636826755539",
+      "published_at": "2026-12-22T03:39:28.120+00:00",
+      "reason": "引用 Vigo 原示例。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
+      "card": "elevencreative-movie-trailer-form"
+    },
+    "2135236746468319353": {
+      "decision": "merged_update",
+      "source": "https://x.com/Kubai087/status/2135236746468319353",
+      "published_at": "2026-12-22T04:51:25.795+00:00",
+      "reason": "補充聚類、減少巢狀與產品文案。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
+      "card": "kubai-anti-slop-product-directives"
+    },
+    "2135219902357418220": {
+      "decision": "supporting_existing",
+      "source": "https://x.com/kalasoo/status/2135219902357418220",
+      "published_at": "2026-12-22T03:44:29.846+00:00",
+      "reason": "原帖列出線條、文字與排版問題。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
+      "card": "kubai-anti-slop-product-directives"
+    },
+    "2135413052384424278": {
+      "decision": "not_selected",
+      "source": "https://x.com/Kubai087/status/2135413052384424278",
+      "published_at": "2026-12-22T16:32:00.401+00:00",
+      "reason": "Arc 告別影片僅顯示標誌，文字列功能，未展示具體設計方法。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-23T01:05:48.234120+00:00"
+    },
+    "2135262118656287038": {
+      "decision": "not_selected",
+      "source": "https://x.com/Kubai087/status/2135262118656287038",
+      "published_at": "2026-12-22T06:32:14.996+00:00",
+      "reason": "模型品質評論。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-23T01:05:48.234120+00:00"
+    },
+    "2135191990707102109": {
+      "decision": "not_selected",
+      "source": "https://x.com/Kubai087/status/2135191990707102109",
+      "published_at": "2026-12-22T01:53:35.190+00:00",
+      "reason": "模型發布與試用意向。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-23T01:05:48.234120+00:00"
     }
   },
   "public_profile_snapshot_ids": [
@@ -8041,6 +8138,22 @@
     "2135041686065889370": {
       "original_id": "2134813601856647361",
       "original_author": "Kubai087"
+    },
+    "2135325122320080971": {
+      "original_id": "2134964512931369004",
+      "original_author": "zachkrasner"
+    },
+    "2135284653435351320": {
+      "original_id": "2135008599252582621",
+      "original_author": "ozkanhancioglu"
+    },
+    "2135218636826755539": {
+      "original_id": "2135202455600386249",
+      "original_author": "VigoCreativeAI"
+    },
+    "2135236746468319353": {
+      "original_id": "2135219902357418220",
+      "original_author": "kalasoo"
     }
   },
   "author_prompt_replies": {
@@ -8551,6 +8664,9 @@
     ],
     "kubai-999-035-number-transitions": [
       "X 原帖及發表日期待定位；官網指南與影片已核對，未操作調參面板。"
+    ],
+    "kubai-999-036-sidebar-styles": [
+      "X 原帖與發表日期待定位。"
     ]
   },
   "next_run": [
@@ -8843,7 +8959,7 @@
       "checked_at_utc": "2026-12-22T01:06:38.606772+00:00"
     }
   },
-  "latest_discovery_index_total": 391,
+  "latest_discovery_index_total": 398,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -9036,13 +9152,17 @@
     "ian-noir-film-storyboard-web",
     "kubai-999-034-layered-wave-light",
     "kubai-999-035-number-transitions",
-    "cue-sounds-ui-library"
+    "cue-sounds-ui-library",
+    "kubai-999-036-sidebar-styles",
+    "mistral-design-rewind-motion",
+    "ozkan-language-switch-journey",
+    "elevencreative-movie-trailer-form"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-22T01:06:38.606772+00:00",
+    "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
     "status": "blocked_no_timeline",
-    "discovery_index_total": 391,
-    "details": "官方時間線請求限流；公開索引首頁391條，僅核對前5筆新線索。官網已列035，X原帖待定位。"
+    "discovery_index_total": 398,
+    "details": "官方時間線限流；公開索引首頁前七筆新線索已核對，036 官網確認。"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -9168,19 +9288,19 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-22T01:06:38.606772+00:00",
-    "status": "新增3張、補充0張；034原帖與引用合併，035據官網，X原帖待定位。",
+    "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
+    "status": "新增4張、補充1張；036 X 原帖待定位。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 196,
-    "collected_or_merged": 332,
+    "not_selected": 199,
+    "collected_or_merged": 335,
     "supporting_reference": 35,
     "edit_history_alias": 2,
-    "merged_update": 9,
+    "merged_update": 10,
     "collected_partial": 1,
-    "supporting_existing": 13,
-    "repost_merged": 3,
+    "supporting_existing": 14,
+    "repost_merged": 6,
     "pending_verification": 9
   },
   "discovery_index_audit_2026_12_03": {
@@ -11221,5 +11341,24 @@
       ],
       "result": "RicoUI 僅連結；SnipTick 有文字；Egolite 文字截斷；漢字導航僅短評。保留原有缺漏。"
     }
+  },
+  "discovery_index_audit_2026_12_23": {
+    "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
+    "previous_total": 391,
+    "index_advertised_total": 398,
+    "source_ids": [
+      "2134964512931369004",
+      "2135008599252582621",
+      "2135202455600386249",
+      "2135325122320080971",
+      "2135284653435351320",
+      "2135218636826755539",
+      "2135236746468319353",
+      "2135219902357418220",
+      "2135413052384424278",
+      "2135262118656287038",
+      "2135191990707102109"
+    ],
+    "scope": "首頁新線索與官網036；官方時間線限流，未推進全域邊界。"
   }
 }

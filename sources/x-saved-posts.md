@@ -1,8 +1,8 @@
 # X 點讚與收藏：產品設計收錄
 
-已檢查 141 份歷史彙總、1146 個不同 status ID；Dec13 已補掃跨過 Dec7 成功邊界。台帳識別 400 則設計候選／上下文與核對排除來源。
+已檢查 142 份歷史彙總、1149 個不同 status ID；Dec13 已補掃跨過 Dec7 成功邊界。台帳識別 400 則設計候選／上下文與核對排除來源。
 
-候選處理：250 則收錄或合併，208 張卡片，134 則不收錄，34 則待核對。
+候選處理：251 則收錄或合併，209 張卡片，136 則不收錄，34 則待核對。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
@@ -791,3 +791,7 @@ Kubai `2125599807125561658` 在本檔來源為「点赞、收藏」，已核對�
 ## 2026-12-22
 
 唯讀核對新增 X-2026-12-21.md，既有 140 份雜湊未變。新增 [Lumi 圖表回答](../cases/lumi-interactive-generated-answers/case.md)與 [DuplexVoice 話輪](../cases/duplexvoice-turn-taking/case.md)，補充 [OpenAI Intelligent UI](../cases/chatgpt-intelligent-ui-composed-answers/case.md)來源 1 張。其餘四則為 API、發布與模型觀點，未見具體介面方法。上游兩頁跨舊邊界，新增七則、一則雙來源。Lumi 互動、DuplexVoice 實機與介面素材仍待驗證。
+
+## 2026-12-23
+
+新增 [Nian 串流介面測試](../cases/readex-streaming-ui-test/case.md) 1 張，補充 0 張。課程與記憶方案各一則排除。新增歸檔一份，舊檔雜湊核對；上游三則點讚，收藏無新增。

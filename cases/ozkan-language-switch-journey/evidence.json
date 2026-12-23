@@ -1,0 +1,26 @@
+{
+  "source": "https://x.com/ozkanhancioglu/status/2135008599252582621",
+  "method": "Public source video sampled and cropped; original video not retained.",
+  "frames": [
+    {
+      "file": "01-language-menu.jpg",
+      "time_seconds": 0.5,
+      "sha256": "eca4a975e1ac74af4771a054fe8a32edbe061bd0ec5024b09a3a56fe413de192"
+    },
+    {
+      "file": "02-japanese.jpg",
+      "time_seconds": 2,
+      "sha256": "00d53a7ae62f6a53cbfabfd0a575ad1a75a432b2edb59f58c2f91c51b39db018"
+    },
+    {
+      "file": "03-options.jpg",
+      "time_seconds": 4,
+      "sha256": "ca67ced6da1f7a3adfbcd084223d6a7bd2325a8648c2ee48dd14cc031f657a16"
+    },
+    {
+      "file": "04-turkish.jpg",
+      "time_seconds": 6,
+      "sha256": "fa6c021e4dba6b303a3aee116b55609021987d233d8bd2ed8cc754082379ad69"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "https://x.com/zachkrasner/status/2134964512931369004",
+  "method": "Public source video sampled and cropped; original video not retained.",
+  "frames": [
+    {
+      "file": "01-shapes.jpg",
+      "time_seconds": 8,
+      "sha256": "5c38de34f77b1212189e792608ee597fb2ce998e448705ffc6a5445b9cbf5029"
+    },
+    {
+      "file": "02-signage.jpg",
+      "time_seconds": 16,
+      "sha256": "98d1ba2f8af166d213109c88cee6d4c8da663978bbd1bc9e73b86735ff11d37d"
+    },
+    {
+      "file": "03-digital.jpg",
+      "time_seconds": 24,
+      "sha256": "6ff171a6089e5bd0bca18a70ac522b40c222f0047f8c9ef63d97970b4c017143"
+    },
+    {
+      "file": "04-bands.jpg",
+      "time_seconds": 32,
+      "sha256": "029608faa5f6cc503ab33a3daaeae7f001de207dbc13821eaf21a75a4e97979b"
+    }
+  ]
+}

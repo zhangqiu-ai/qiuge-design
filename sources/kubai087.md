@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **192 張卡片**：999 系列35張，其他設計參考 157 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **196 張卡片**：999 系列36張，其他設計參考 160 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-22（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-23（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -62,6 +62,7 @@
 | 033 | [複雜內容的四個布局技巧](../cases/kubai-999-033-complex-layout/case.md) | [X](https://x.com/Kubai087/status/2133726438163374159) |
 | 034 | [分層波形光](../cases/kubai-999-034-layered-wave-light/case.md) | [X](https://x.com/Kubai087/status/2134813601856647361) |
 | 035 | [數字過渡](../cases/kubai-999-035-number-transitions/case.md) | [官網](https://vibedesign.tips/035-number-transitions/) |
+| 036 | [側邊欄樣式](../cases/kubai-999-036-sidebar-styles/case.md) | [官網](https://vibedesign.tips/036-sidebar-styles/) |
 
 ## 其他設計卡片
 
@@ -723,3 +724,7 @@ rg -n -F '2119359092334743735' cases sources
 ## 2026-12-22
 
 新增 [034 分層波形光](../cases/kubai-999-034-layered-wave-light/case.md)、[035 數字過渡](../cases/kubai-999-035-number-transitions/case.md)及 [Cue Sounds 音效庫](../cases/cue-sounds-ui-library/case.md)，補充 0 張。034 引用與原帖合併；035 官網已確認，X 原帖與發表日期待定位。索引 391 條，僅核對首頁前五筆，官方時間線限流。歷史四筆原文再查仍有全文或素材缺漏；另有夜間 Agent 帖回覆 404，保留待核對。
+
+## 2026-12-23
+
+新增 [036 側欄](../cases/kubai-999-036-sidebar-styles/case.md)、[Mistral 品牌動效](../cases/mistral-design-rewind-motion/case.md)、[語言切換](../cases/ozkan-language-switch-journey/case.md)、[電影預告表單](../cases/elevencreative-movie-trailer-form/case.md)，補充 [AI 介面減法](../cases/kubai-anti-slop-product-directives/case.md)一張。公開索引398條，官方時間線限流；035、036 X 原帖待定位。Arc 告別與模型評論未見具體做法。
