@@ -1,0 +1,32 @@
+{
+  "source": "https://x.com/blueskoo/status/2135244852115951893",
+  "media_url": "https://video.twimg.com/amplify_video/2135242094310797312/vid/avc1/1152x720/ECE0Z-Be_bKsqs8k.mp4?tag=29",
+  "method": "Official X video sampled at selected moments; original video not retained.",
+  "frames": [
+    {
+      "file": "01-streaming-shell.jpg",
+      "time_seconds": 3,
+      "sha256": "d355248688f0dc40947adca7f0f1658769c2dd54138e8f9da4c28433b5f68b58"
+    },
+    {
+      "file": "02-partial-render.jpg",
+      "time_seconds": 9,
+      "sha256": "b8525467e5cbde657cac5eca291558edb3a312a226d7944f4a6b21bbaa3b64f4"
+    },
+    {
+      "file": "03-form-state.jpg",
+      "time_seconds": 15,
+      "sha256": "5331bfa0f46283197c05bc39d6efddab465bf7df9e19c54d77e32a61af0116b0"
+    },
+    {
+      "file": "04-later-section.jpg",
+      "time_seconds": 21,
+      "sha256": "ba042bbf49ac67a85b8cb9710ccc48187fcc7dfc0a76eaa6a2a84003398e5b0e"
+    },
+    {
+      "file": "05-theme-response.jpg",
+      "time_seconds": 27,
+      "sha256": "2f3df042bb5cb9fd060444f04c5e0471df7f77dd4974dbad1f721dc37deec462"
+    }
+  ]
+}

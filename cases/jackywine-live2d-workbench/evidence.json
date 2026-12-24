@@ -1,0 +1,32 @@
+{
+  "source": "https://x.com/Jackywine/status/2135646790229893151",
+  "media_url": "https://video.twimg.com/amplify_video/2135646172526374912/vid/avc1/1108x720/mw3bd9tGzpM3onff.mp4?tag=29",
+  "method": "Original author video sampled at selected moments; original video not retained.",
+  "frames": [
+    {
+      "file": "01-face-preview.jpg",
+      "time_seconds": 0,
+      "sha256": "ec7a485df6fe077ab0e4c4801e95a7a0253518da9a18fac823e295d38f2f6410"
+    },
+    {
+      "file": "02-expression-controls.jpg",
+      "time_seconds": 4,
+      "sha256": "aa9ef3e77fc5335dbc74e8333983fc71cbdea99303985997fedbfd4710fde803"
+    },
+    {
+      "file": "03-character-scale.jpg",
+      "time_seconds": 12,
+      "sha256": "f1b60ceca44f4c03da3d647b988230cc8c9fd7f2bb89683634c9601e23ba2599"
+    },
+    {
+      "file": "04-full-body.jpg",
+      "time_seconds": 20,
+      "sha256": "1f2610c6b88c7022a51aca346fe238c0d81aaafd60a8fbbcef93a29fb9e53c30"
+    },
+    {
+      "file": "05-background-picker.jpg",
+      "time_seconds": 36,
+      "sha256": "9d1d48cd7710934d23655d7bb7dc78667c64a6abd2c92635bbcbd6f0067c7aad"
+    }
+  ]
+}

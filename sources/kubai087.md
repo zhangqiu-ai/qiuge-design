@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **196 張卡片**：999 系列36張，其他設計參考 160 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **198 張卡片**：999 系列36張，其他設計參考 162 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-23（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-24（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -216,10 +216,12 @@
 | [ASCII Dither：依濾鏡切換參數的 Figma 插件面板](../cases/ascii-dither-figma-plugin/case.md) | content-editing, visual |
 | [Quick Hues：把多色色彩編輯放進可旋轉的模型](../cases/quick-hues-color-editing/case.md) | content-editing, forms, visual |
 | [Dots Engine：用同規格預覽卡比較點陣載入效果](../cases/dots-engine-loader-gallery/case.md) | feedback, data-display, visual |
+| [Luma2D：在角色預覽旁保留細部控制](../cases/jackywine-live2d-workbench/case.md) | content-editing, forms, visual |
+| [Slop Sans：在文字中即時標示可疑套話](../cases/slop-sans-live-text-feedback/case.md) | feedback, content-editing, accessibility |
 
 ## 素材與待補
 
-目前保存 909 張圖片／關鍵幀、58 段歷史影片；本次沒有新增原始影片。
+目前保存 919 張圖片／關鍵幀、58 段歷史影片；本次只保存影片取樣影格，沒有新增原始影片。
 
 當前缺漏依卡片frontmatter更新，來源與素材恢復不等於互動已測。
 
@@ -728,3 +730,7 @@ rg -n -F '2119359092334743735' cases sources
 ## 2026-12-23
 
 新增 [036 側欄](../cases/kubai-999-036-sidebar-styles/case.md)、[Mistral 品牌動效](../cases/mistral-design-rewind-motion/case.md)、[語言切換](../cases/ozkan-language-switch-journey/case.md)、[電影預告表單](../cases/elevencreative-movie-trailer-form/case.md)，補充 [AI 介面減法](../cases/kubai-anti-slop-product-directives/case.md)一張。公開索引398條，官方時間線限流；035、036 X 原帖待定位。Arc 告別與模型評論未見具體做法。
+
+## 2026-12-24
+
+新增 [Luma2D 角色工作台](../cases/jackywine-live2d-workbench/case.md)與 [Slop Sans 即時文字標記](../cases/slop-sans-live-text-feedback/case.md)兩張；剪紙插畫 Skill 公告沒有具體介面流程，不收錄。公開索引增至401條；035、036 的 X 原帖及發表時間仍待定位，完整帳戶歷史未完整遍歷。

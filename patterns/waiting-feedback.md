@@ -1,7 +1,7 @@
 ---
 title: 等待與進度回饋：依任務長短與可預期性選擇等待呈現
 tags: [feedback, ai-chat, data-display, visual]
-cards: 22
+cards: 23
 date: 2026-12-14
 ---
 ## 問題
@@ -105,3 +105,5 @@ date: 2026-12-14
 - [grok-bot-watch-voice-session](../cases/grok-bot-watch-voice-session/case.md)：連線文字配角色、逐字稿出現後讓出閱讀區；product，未操作裝置或驗證連線與工具執行。
 
 - [kubai-999-030-streaming-text](../cases/kubai-999-030-streaming-text/case.md)：buffer、粒度與五種入場分開調整；concept，主文與指南及11幀取樣，未驗證真實傳輸或閱讀成效。
+
+- [blues-daisyui-generative-ui](../cases/blues-daisyui-generative-ui/case.md)：渲染結果與原始串流並排，示範中間態和保留表單值；concept，未操作 runtime 或驗證狀態保存。

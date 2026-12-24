@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 196,
+    "case_count": 198,
     "series_cards": 36,
-    "other_cards": 160,
+    "other_cards": 162,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -7719,6 +7719,32 @@
       "reason": "模型發布與試用意向。",
       "verification": "official_oembed_and_public_media",
       "checked_at_utc": "2026-12-23T01:05:48.234120+00:00"
+    },
+    "2135653716078498042": {
+      "decision": "repost_merged",
+      "source": "https://x.com/Kubai087/status/2135653716078498042",
+      "published_at": "2026-12-23T08:28:19.097+00:00",
+      "reason": "引用 Jackywine 的 Luma2D 工作台影片；記錄角色預覽與參數面板。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00",
+      "card": "jackywine-live2d-workbench"
+    },
+    "2135580484562542721": {
+      "decision": "not_selected",
+      "source": "https://x.com/Kubai087/status/2135580484562542721",
+      "published_at": "2026-12-23T03:37:19.343+00:00",
+      "reason": "剪紙風格插畫 Skill 公告，未展示具體產品介面流程。",
+      "verification": "official_oembed",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00"
+    },
+    "2135589713641898078": {
+      "decision": "repost_merged",
+      "source": "https://x.com/Kubai087/status/2135589713641898078",
+      "published_at": "2026-12-23T04:13:59.727+00:00",
+      "reason": "引用 Michael 的 Slop Sans 字體與原帖影片，新增文字內即時標記卡。",
+      "verification": "official_oembed_and_public_media",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00",
+      "card": "slop-sans-live-text-feedback"
     }
   },
   "public_profile_snapshot_ids": [
@@ -8154,6 +8180,14 @@
     "2135236746468319353": {
       "original_id": "2135219902357418220",
       "original_author": "kalasoo"
+    },
+    "2135653716078498042": {
+      "original_id": "2135646790229893151",
+      "original_author": "Jackywine"
+    },
+    "2135589713641898078": {
+      "original_id": "2135554079753711864",
+      "original_author": "michael_chomsky"
     }
   },
   "author_prompt_replies": {
@@ -8667,6 +8701,12 @@
     ],
     "kubai-999-036-sidebar-styles": [
       "X 原帖與發表日期待定位。"
+    ],
+    "jackywine-live2d-workbench": [
+      "未取得可操作版本；攝影機追蹤、語音、離線能力與 API 整合未驗證"
+    ],
+    "slop-sans-live-text-feedback": [
+      "作者展示的檢測比例未附測試方法；未驗證正確率、誤報率與輔助技術讀取方式"
     ]
   },
   "next_run": [
@@ -8959,7 +8999,7 @@
       "checked_at_utc": "2026-12-22T01:06:38.606772+00:00"
     }
   },
-  "latest_discovery_index_total": 398,
+  "latest_discovery_index_total": 401,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -9156,7 +9196,9 @@
     "kubai-999-036-sidebar-styles",
     "mistral-design-rewind-motion",
     "ozkan-language-switch-journey",
-    "elevencreative-movie-trailer-form"
+    "elevencreative-movie-trailer-form",
+    "jackywine-live2d-workbench",
+    "slop-sans-live-text-feedback"
   ],
   "last_profile_check": {
     "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
@@ -9288,19 +9330,19 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
-    "status": "新增4張、補充1張；036 X 原帖待定位。",
+    "checked_at_utc": "2026-12-24T01:12:45.000000+00:00",
+    "status": "新增 Luma2D 與 Slop Sans 2 張；剪紙 Skill 公告不收錄。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 199,
+    "not_selected": 200,
     "collected_or_merged": 335,
     "supporting_reference": 35,
     "edit_history_alias": 2,
     "merged_update": 10,
     "collected_partial": 1,
     "supporting_existing": 14,
-    "repost_merged": 6,
+    "repost_merged": 8,
     "pending_verification": 9
   },
   "discovery_index_audit_2026_12_03": {
@@ -11360,5 +11402,16 @@
       "2135191990707102109"
     ],
     "scope": "首頁新線索與官網036；官方時間線限流，未推進全域邊界。"
+  },
+  "discovery_index_audit_2026_12_24": {
+    "checked_at_utc": "2026-12-24T01:12:45.000000+00:00",
+    "previous_total": 398,
+    "index_advertised_total": 401,
+    "source_ids": [
+      "2135653716078498042",
+      "2135580484562542721",
+      "2135589713641898078"
+    ],
+    "scope": "公開索引列出的三則新帖；原作者與媒體以官方 X oEmbed／公開原帖影片核對。帳戶完整歷史仍未完整遍歷。"
   }
 }

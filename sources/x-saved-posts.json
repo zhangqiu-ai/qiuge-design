@@ -8,15 +8,15 @@
   },
   "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
   "coverage": {
-    "archive_files": 142,
-    "distinct_archive_status_ids": 1149,
-    "design_candidates": 421,
+    "archive_files": 143,
+    "distinct_archive_status_ids": 1159,
+    "design_candidates": 431,
     "decision_counts": {
-      "collected_or_merged": 251,
-      "not_selected": 136,
+      "collected_or_merged": 254,
+      "not_selected": 143,
       "pending_verification": 34
     },
-    "cards_referenced": 209,
+    "cards_referenced": 211,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
@@ -756,6 +756,10 @@
     {
       "filename": "X-2026-12-22.md",
       "sha256": "138b40f14c1314dc44f5fd68dedf559a11bf2dc46abd20a46cde2a2eb41d4467"
+    },
+    {
+      "filename": "X-2026-12-23.md",
+      "sha256": "40ff746b2d46dc06a1fffb26385569efa90e8b515cbf18c7f0fe10483e4bc6d0"
     }
   ],
   "processed_posts": {
@@ -13806,6 +13810,246 @@
       "missing": [],
       "reason": "Agent 記憶儲存方案，無具體介面流程。",
       "checked_at_utc": "2026-12-23T01:05:48.234120+00:00"
+    },
+    "2135697615521988700": {
+      "url": "https://x.com/tychozzz/status/2135697615521988700",
+      "author": "tychozzz",
+      "archive_files": [
+        "X-2026-12-23.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-23.md",
+          "value": "点赞"
+        }
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-23T11:22:45.540+00:00",
+      "verification": "official_oembed",
+      "missing": [],
+      "reason": "職涯時間分配觀點，無具體介面方法。",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00"
+    },
+    "2135702888450052593": {
+      "url": "https://x.com/voidJan/status/2135702888450052593",
+      "author": "voidJan",
+      "archive_files": [
+        "X-2026-12-23.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-23.md",
+          "value": "点赞"
+        }
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-23T11:43:42.704+00:00",
+      "verification": "official_oembed_and_primary_media",
+      "missing": [],
+      "reason": "X 讀取 API 介紹與實測；附圖是 API 回應內容，未呈現產品設計方法。",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00"
+    },
+    "2135657042056818978": {
+      "url": "https://x.com/GenAI_is_real/status/2135657042056818978",
+      "author": "GenAI_is_real",
+      "archive_files": [
+        "X-2026-12-23.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-23.md",
+          "value": "点赞"
+        }
+      ],
+      "decision": "collected_or_merged",
+      "cards": [
+        "local-speech-model-options"
+      ],
+      "published_at": "2026-12-23T08:41:32.072+00:00",
+      "verification": "official_oembed_and_primary_media",
+      "missing": [
+        "截圖未顯示可確認的產品名稱；未操作下載、套用或刪除，也未驗證模型狀態"
+      ],
+      "reason": "附圖呈現本機語音模型版本、容量、安裝狀態與操作項。",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00"
+    },
+    "2135635421430452439": {
+      "url": "https://x.com/fangshimin/status/2135635421430452439",
+      "author": "fangshimin",
+      "archive_files": [
+        "X-2026-12-23.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-23.md",
+          "value": "点赞"
+        }
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-23T07:15:37.313+00:00",
+      "verification": "official_oembed_and_primary_media",
+      "missing": [],
+      "reason": "文章長圖，內容非產品介面或互動設計。",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00"
+    },
+    "2135327338749743572": {
+      "url": "https://x.com/dontbesilent/status/2135327338749743572",
+      "author": "dontbesilent",
+      "archive_files": [
+        "X-2026-12-23.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-23.md",
+          "value": "点赞"
+        }
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-22T10:51:24.678+00:00",
+      "verification": "official_oembed_and_primary_media",
+      "missing": [],
+      "reason": "長影片抽樣為談論個人 Agent 的自拍與動態線條，未見產品介面流程。",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00"
+    },
+    "2135208047983345945": {
+      "url": "https://x.com/bojie_li/status/2135208047983345945",
+      "author": "bojie_li",
+      "archive_files": [
+        "X-2026-12-23.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-23.md",
+          "value": "点赞"
+        }
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-22T02:57:23.543+00:00",
+      "verification": "official_oembed",
+      "missing": [],
+      "reason": "閱讀推薦與個人 Agent 評論，無具體介面方法。",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00"
+    },
+    "2135192851512447453": {
+      "url": "https://x.com/dingyi/status/2135192851512447453",
+      "author": "dingyi",
+      "archive_files": [
+        "X-2026-12-23.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-23.md",
+          "value": "点赞"
+        }
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-22T01:57:00.422+00:00",
+      "verification": "official_oembed",
+      "missing": [],
+      "reason": "遠端控制工具推薦，正文未提供可核對的介面流程。",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00"
+    },
+    "2135239289864966291": {
+      "url": "https://x.com/yihui_indie/status/2135239289864966291",
+      "author": "yihui_indie",
+      "archive_files": [
+        "X-2026-12-23.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-23.md",
+          "value": "点赞"
+        }
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-22T05:01:32.188+00:00",
+      "verification": "official_oembed",
+      "missing": [],
+      "reason": "獨立開發與行銷建議，無產品介面方法。",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00"
+    },
+    "2135564550095142988": {
+      "url": "https://x.com/guanmo_ai/status/2135564550095142988",
+      "author": "guanmo_ai",
+      "archive_files": [
+        "X-2026-12-23.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-23.md",
+          "value": "点赞"
+        }
+      ],
+      "decision": "collected_or_merged",
+      "cards": [
+        "kubai-999-028-layout-shift"
+      ],
+      "published_at": "2026-12-23T02:34:00.270+00:00",
+      "verification": "official_oembed_and_primary_media",
+      "missing": [],
+      "reason": "重複分享 a1x45h 的 parallel run visualization；與既有卡片和影格合併。",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00"
+    },
+    "2135244852115951893": {
+      "url": "https://x.com/blueskoo/status/2135244852115951893",
+      "author": "blueskoo",
+      "archive_files": [
+        "X-2026-12-23.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-23.md",
+          "value": "点赞"
+        }
+      ],
+      "decision": "collected_or_merged",
+      "cards": [
+        "blues-daisyui-generative-ui"
+      ],
+      "published_at": "2026-12-22T05:23:38.332+00:00",
+      "verification": "official_oembed_and_primary_media",
+      "missing": [
+        "未操作示範元件；流式解析、表單狀態保存與跨框架能力未獨立驗證"
+      ],
+      "reason": "影片展示串流生成 UI 與原始資料並排、部分表單可見。",
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00"
     }
   },
   "pending_source_ids": [
@@ -14327,6 +14571,12 @@
     ],
     "weduboard-lasso-question-review": [
       "互動驗證：依官方說明與官網示意圖整理，未操作桌面白板、模型生成或匯出流程"
+    ],
+    "blues-daisyui-generative-ui": [
+      "未操作示範元件；流式解析、表單狀態保存與跨框架能力未獨立驗證"
+    ],
+    "local-speech-model-options": [
+      "截圖未顯示可確認的產品名稱；未操作下載、套用或刪除，也未驗證模型狀態"
     ]
   },
   "next_run": [
@@ -15179,6 +15429,13 @@
         "X-2026-12-22.md"
       ],
       "basis": "Nian 影片建卡；課程與記憶技術評論排除。"
+    },
+    {
+      "checked_at_utc": "2026-12-24T01:12:45.000000+00:00",
+      "files": [
+        "X-2026-12-23.md"
+      ],
+      "basis": "唯讀 SHA 核對 142 份舊檔未變；10 則逐帖核官方嵌入與附圖／影片。兩張新卡（daisyuisdk、語音模型列表）、一則合併到 Kubai 028、七則無具體 UI/UX 方法排除。"
     }
   ]
 }

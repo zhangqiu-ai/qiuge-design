@@ -1,0 +1,32 @@
+{
+  "source": "https://x.com/michael_chomsky/status/2135554079753711864",
+  "media_url": "https://video.twimg.com/amplify_video/2135551558842753024/vid/avc1/640x360/_pIlfCTwqPPme4cq.mp4?tag=29",
+  "method": "Original author video sampled at selected moments; original video not retained.",
+  "frames": [
+    {
+      "file": "01-headline.jpg",
+      "time_seconds": 1,
+      "sha256": "2abab1b670f7443485a4a0fc222acf06fda779e9f649c01057647345fa4e7256"
+    },
+    {
+      "file": "02-underlined-phrase.jpg",
+      "time_seconds": 3,
+      "sha256": "b0a4774122ac0b50f34bc70e816b04f01db6a38fa3ab5639d921382f01584a84"
+    },
+    {
+      "file": "03-font-comparison.jpg",
+      "time_seconds": 6,
+      "sha256": "6f10ab134bd3bcb760a361806b33ca91e2d5bc43dc2e6e2a97cc1122779440bf"
+    },
+    {
+      "file": "04-live-typing.jpg",
+      "time_seconds": 12,
+      "sha256": "4a5d397613fe358eb2ad962bcc9f2283794f0306d81343c8d052cb9ef30f1503"
+    },
+    {
+      "file": "05-claim-card.jpg",
+      "time_seconds": 17,
+      "sha256": "93a64b8092aebf525893c15d6658f818bfe509cbc18b985367a9285d68715a29"
+    }
+  ]
+}

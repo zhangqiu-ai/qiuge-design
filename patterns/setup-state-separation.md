@@ -1,7 +1,7 @@
 ---
 title: 把狀態連回對象：區分偵測、設定與實際生效
 tags: [feedback, permissions, forms]
-cards: 4
+cards: 5
 date: 2026-12-06
 ---
 
@@ -47,3 +47,4 @@ date: 2026-12-06
 - [codexsplit-provider-setup-method-groups](../cases/codexsplit-provider-setup-method-groups/case.md)：接入方式與模型列狀態分開；concept，抽樣未覆蓋完整點擊／重啟過程。
 
 - [loopx-global-attention-goal-task-context](../cases/loopx-global-attention-goal-task-context/case.md)：跨 Goal 注意事項、Goal 任務、Lark／Session 詳情分層；product，三張現行官方指南圖，版本及執行／通知行為未驗證。
+- [local-speech-model-options](../cases/local-speech-model-options/case.md)：本機模型列出預設、安裝／下載容量與加速開關；product，產品名稱不明，未操作下載或驗證目前採用狀態。

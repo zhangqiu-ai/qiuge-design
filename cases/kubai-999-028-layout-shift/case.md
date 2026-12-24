@@ -69,6 +69,8 @@ missing: ["verification: 僅核對原文、作者Prompt與影片取樣；未操�
 
 其引用鏈為 [stefan 的評論](https://x.com/stefanmatar/status/2131847505117958478)（2026-12-12 20:23:47 UTC）→ [Akash 的原始示範](https://x.com/a1x45h/status/2131767029338366428)（2026-12-12 15:04:00 UTC）。Akash 稱它為「parallel run visualization」；stefan 點出要按 Stop 時的困擾。**以下是引發批評的反例，不是 Kubai 已修好的介面，也不是量測過的可用性結論。**
 
+2026-12-23，[觀默（@guanmo_ai）分享帖](https://x.com/guanmo_ai/status/2135564550095142988)再次引用同一段 Akash 影片，未增加新的介面狀態；與本卡共用既有影格，不另建卡。
+
 ![](dec14-01-planning.png)
 *0 秒：Research run 只有 Planning tasks，Stop 與 Time／Sources／Tokens 位在短卡片底部。*
 
