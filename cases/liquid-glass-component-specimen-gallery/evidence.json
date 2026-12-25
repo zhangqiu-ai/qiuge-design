@@ -1,0 +1,23 @@
+{
+  "source": "https://x.com/ricouii/status/2130857062200680552",
+  "media_url": "https://video.twimg.com/amplify_video/2130856912917061632/vid/avc1/334x270/0ImNqJVCftE8KkeJ.mp4?tag=29",
+  "source_media_sha256": "fdb63bf3be0d7254ab35533b77b918726f3cb61e90847efd9339a2bc6a7495c6",
+  "method": "Official video, selected frames visually reviewed; times approximate.",
+  "frames": [
+    {
+      "file": "01-components.jpg",
+      "time_seconds_approx": 12,
+      "sha256": "56376ee571b840914e5024d428f79027d20731444856d1bf5ea52d6d8a6b9b2f"
+    },
+    {
+      "file": "02-button-tabs.jpg",
+      "time_seconds_approx": 4,
+      "sha256": "692be35cbc46a26c37db110eb47378c2c7bf763d1bb02c44f886460cbf921947"
+    },
+    {
+      "file": "03-select-controls.jpg",
+      "time_seconds_approx": 18,
+      "sha256": "e3d4f1e6782a408f02aa7fcb0769059220005fc2465c77d41e96e5e39a30963d"
+    }
+  ]
+}

@@ -57,12 +57,12 @@
 | 028 | [枯白 028：先預留狀態空間，避免操作目標在游標下跳動](../cases/kubai-999-028-layout-shift/case.md) | [X](https://x.com/Kubai087/status/2128290620401697210) |
 | 029 | [029：空間不足時先保留差異，再決定截斷與完整值入口](../cases/kubai-999-029-content-overflow/case.md) | [X](https://x.com/Kubai087/status/2130102559582933352) |
 | 030 | [AI流式文字：節奏、粒度與五種入場](../cases/kubai-999-030-streaming-text/case.md) | [X](https://x.com/Kubai087/status/2132276886772269225) |
-| 031 | [Agent 五態載入](../cases/kubai-999-031-agent-loaders/case.md) | [官網](https://vibedesign.tips/031-agent-loaders/) |
+| 031 | [Agent 五態載入](../cases/kubai-999-031-agent-loaders/case.md) | [X](https://x.com/Kubai087/status/2132639274600222850) |
 | 032 | [捲動條的位置與導航資訊](../cases/kubai-999-032-scrollbars/case.md) | [X](https://x.com/Kubai087/status/2133364050474016893) |
 | 033 | [複雜內容的四個布局技巧](../cases/kubai-999-033-complex-layout/case.md) | [X](https://x.com/Kubai087/status/2133726438163374159) |
 | 034 | [分層波形光](../cases/kubai-999-034-layered-wave-light/case.md) | [X](https://x.com/Kubai087/status/2134813601856647361) |
-| 035 | [數字過渡](../cases/kubai-999-035-number-transitions/case.md) | [官網](https://vibedesign.tips/035-number-transitions/) |
-| 036 | [側邊欄樣式](../cases/kubai-999-036-sidebar-styles/case.md) | [官網](https://vibedesign.tips/036-sidebar-styles/) |
+| 035 | [數字過渡](../cases/kubai-999-035-number-transitions/case.md) | [X](https://x.com/Kubai087/status/2135175989852619043) |
+| 036 | [側邊欄樣式](../cases/kubai-999-036-sidebar-styles/case.md) | [X](https://x.com/Kubai087/status/2135538377545900439) |
 
 ## 其他設計卡片
 
@@ -734,3 +734,9 @@ rg -n -F '2119359092334743735' cases sources
 ## 2026-12-24
 
 新增 [Luma2D 角色工作台](../cases/jackywine-live2d-workbench/case.md)與 [Slop Sans 即時文字標記](../cases/slop-sans-live-text-feedback/case.md)兩張；剪紙插畫 Skill 公告沒有具體介面流程，不收錄。公開索引增至401條；035、036 的 X 原帖及發表時間仍待定位，完整帳戶歷史未完整遍歷。
+
+## 2026-12-25
+
+新增 0 張，補充 5 張：[031](../cases/kubai-999-031-agent-loaders/case.md)、[教程互動](../cases/kubai-magazine-design-notes/case.md)、[首頁贊助空位](../cases/kubai-icons-friend-link-wall/case.md)、[035](../cases/kubai-999-035-number-transitions/case.md)、[036](../cases/kubai-999-036-sidebar-styles/case.md)。035、036 已由官網回鏈確認 X 原帖與時間。教程示範與贊助位保存公開網站裁圖。
+
+公開索引 406 條；[SOOTY](https://x.com/oopserian/status/2136110928823513096)與 [AllenLei](https://x.com/opc_8838/status/2135739940755694034)原文可讀，但影片／文章比較素材未取得，保留待核對。行動工具手感評論沒有具體介面方法，未收錄。完整帳戶時間線仍未遍歷，未推進全域邊界。

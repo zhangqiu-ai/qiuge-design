@@ -1,0 +1,23 @@
+{
+  "source": "https://x.com/yhslgg/status/2131332432007950709",
+  "media_url": "https://video.twimg.com/amplify_video/2131331129416597504/vid/avc1/480x270/SD5sWRfE7LpgQbbp.mp4?tag=29",
+  "source_media_sha256": "d544a49ecab5796d63fd4d6299209bc361d6c31fe0205e00fcef38bfffedfc8a",
+  "method": "Official video, selected frames visually reviewed; times approximate.",
+  "frames": [
+    {
+      "file": "01-dashboard.jpg",
+      "time_seconds_approx": 14,
+      "sha256": "4150dc02575d155b6e202f5db8f81fb45e28d492c3351951bfa8402eb3fc61e8"
+    },
+    {
+      "file": "02-overview.jpg",
+      "time_seconds_approx": 5,
+      "sha256": "39755998d49f9ee60391caa435cd13f303a3e105c09552d2b6bffc91e971e85a"
+    },
+    {
+      "file": "03-article-list.jpg",
+      "time_seconds_approx": 10,
+      "sha256": "b1831bf2c3bd54ee51cb94d4d0b8248d01b928eec0b53dcf602742c07e882631"
+    }
+  ]
+}

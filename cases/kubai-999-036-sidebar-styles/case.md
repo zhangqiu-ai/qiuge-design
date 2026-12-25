@@ -5,11 +5,12 @@ product: null
 author: "枯白 Kubai（@Kubai087）"
 platforms: [web]
 tags: [navigation, visual, accessibility]
-source: https://vibedesign.tips/036-sidebar-styles/
+source: https://x.com/Kubai087/status/2135538377545900439
+published_at: 2026-12-23T00:50:00.248Z
 date: 2026-12-23
 series: kubai-999
 episode: "036"
-missing: ["X 原帖與發表日期待定位", "未操作 Playground 或驗證鍵盤與讀屏"]
+missing: ["未操作 Playground 或驗證鍵盤與讀屏"]
 ---
 
 ## 問題
@@ -48,3 +49,7 @@ missing: ["X 原帖與發表日期待定位", "未操作 Playground 或驗證鍵
 - **移植時注意**：測試窄視窗、文字放大、焦點與減少動態效果。
 
 [素材取樣](evidence.json)來自作者官網影片。
+
+## 2026-12-25：原帖回鏈核對
+
+作者[官網詳情](https://vibedesign.tips/036-sidebar-styles/)的 View the post on X 回鏈指向 [第 036 期原帖](https://x.com/Kubai087/status/2135538377545900439)（2026-12-23T00:50:00.248Z）。官方 X 嵌入可讀到開頭，後段截斷；完整規則仍依官網詳情，既有影片取樣不代表已核實原帖全部文字。

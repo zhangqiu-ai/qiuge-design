@@ -5,11 +5,12 @@ product: null
 author: 枯白啃設計（Kubai）
 platforms: [web]
 tags: [feedback, ai-chat, visual]
-source: https://vibedesign.tips/031-agent-loaders/
+source: https://x.com/Kubai087/status/2132639274600222850
+published_at: 2026-12-15T00:50:00.243Z
 date: 2026-12-21
 series: kubai-999
 episode: '031'
-missing: ["X 原帖 status ID 尚未定位", "未執行作者提供的程式或驗證實際 Agent 事件"]
+missing: ["未執行作者提供的程式或驗證實際 Agent 事件"]
 ---
 
 ## 問題
@@ -44,3 +45,7 @@ Agent 推理、呼叫工具、等待批准與完成時若都顯示同一個轉�
 ## 來源與核實
 
 [作者第 031 期頁面](https://vibedesign.tips/031-agent-loaders/)有完整設計說明與官方示範影片。影格取自影片約 1、11.5、28.5 秒。尚未定位對應 X 原帖。
+
+## 2026-12-25：原帖回鏈
+
+[官網詳情](https://vibedesign.tips/031-agent-loaders/)的 View the post on X 指向 [031 原帖](https://x.com/Kubai087/status/2132639274600222850)，發布於 2026-12-15 00:50:00 UTC。官方嵌入確認標題與開頭，後段截斷；完整做法依官網。

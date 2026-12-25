@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
+  "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -87,7 +87,7 @@
       "verification_url": "https://vibedesign.tips/013-shockwave-glow/",
       "verified_at_utc": "2026-11-18T17:09:34.690693+00:00"
     },
-    "note": "999 是系列名稱。035 由作者官網確認，X 原帖與發表日期待定位。",
+    "note": "999 是系列名稱。035、036 的 X 原帖與發表時間已由作者官網回鏈及官方嵌入核對；X 長文仍可能截斷。",
     "last_check": "2026-12-23T01:05:48.234120+00:00",
     "unconfirmed_numbers_031_032": []
   },
@@ -7745,6 +7745,75 @@
       "verification": "official_oembed_and_public_media",
       "checked_at_utc": "2026-12-24T01:12:45.000000+00:00",
       "card": "slop-sans-live-text-feedback"
+    },
+    "2135175989852619043": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Kubai087/status/2135175989852619043",
+      "published_at": "2026-12-22T00:50:00.289Z",
+      "reason": "官網直接回鏈；X 嵌入僅前段，完整規則依官網。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
+      "card": "kubai-999-035-number-transitions"
+    },
+    "2135538377545900439": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Kubai087/status/2135538377545900439",
+      "published_at": "2026-12-23T00:50:00.248Z",
+      "reason": "官網直接回鏈；X 嵌入僅前段，完整規則依官網。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
+      "card": "kubai-999-036-sidebar-styles"
+    },
+    "2136048561909645365": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Kubai087/status/2136048561909645365",
+      "published_at": "2026-12-24T10:37:17.679Z",
+      "reason": "官網 036 切換 Divided 與 Floating 並保存裁圖；登入下載未驗證。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
+      "card": "kubai-magazine-design-notes"
+    },
+    "2135900765541609648": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Kubai087/status/2135900765541609648",
+      "published_at": "2026-12-24T00:50:00.279Z",
+      "reason": "作者公告首頁三個贊助空位；公開首頁桌面三格已核對。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
+      "card": "kubai-icons-friend-link-wall"
+    },
+    "2135939611990147398": {
+      "decision": "not_selected",
+      "source": "https://x.com/Kubai087/status/2135939611990147398",
+      "published_at": "2026-12-24T03:24:21.994Z",
+      "reason": "對行動工具手感的觀點，未提供具體介面做法。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-25T01:16:19.372576+00:00"
+    },
+    "2136144738042691916": {
+      "decision": "pending_verification",
+      "source": "https://x.com/Kubai087/status/2136144738042691916",
+      "original_id": "2136110928823513096",
+      "reason": "SOOTY 原帖可讀，影片畫面未取得，無法確認介面流程。",
+      "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
+      "verification": "official_oembed_partial"
+    },
+    "2135908705074122766": {
+      "decision": "pending_verification",
+      "source": "https://x.com/Kubai087/status/2135908705074122766",
+      "original_id": "2135739940755694034",
+      "reason": "AllenLei 原帖可讀，連結文章及比較素材未取得，設計方法待核。",
+      "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
+      "verification": "official_oembed_partial"
+    },
+    "2132639274600222850": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Kubai087/status/2132639274600222850",
+      "published_at": "2026-12-15T00:50:00.243Z",
+      "reason": "031 官網回鏈與官方嵌入確認，完整做法依官網。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-25T01:19:10.082691+00:00",
+      "card": "kubai-999-031-agent-loaders"
     }
   },
   "public_profile_snapshot_ids": [
@@ -8188,6 +8257,14 @@
     "2135589713641898078": {
       "original_id": "2135554079753711864",
       "original_author": "michael_chomsky"
+    },
+    "2136144738042691916": {
+      "original_id": "2136110928823513096",
+      "original_author": "oopserian"
+    },
+    "2135908705074122766": {
+      "original_id": "2135739940755694034",
+      "original_author": "opc_8838"
     }
   },
   "author_prompt_replies": {
@@ -8964,11 +9041,6 @@
       "last_outcome": "all_matching_ArticleEntity_versions_preview_only",
       "last_canonical_response_sha256": "5e7bfdad0d1325b6c5d8991d8c92e2d43f565139d08bb0e0ed975ace254fb211"
     },
-    "031": {
-      "source": "https://vibedesign.tips/031-agent-loaders/",
-      "reason": "已據作者官網與影片收錄，X 原帖仍待定位",
-      "checked_at_utc": "2026-12-21T01:23:20.670874+00:00"
-    },
     "2133868518689157123": {
       "source": "https://x.com/Kubai087/status/2133868518689157123",
       "reason": "RicoUI 文章轉發，官方嵌入僅連結；待取得文章正文及圖像。",
@@ -8997,9 +9069,25 @@
       "source": "https://x.com/Kubai087/status/2134839116089225550",
       "reason": "索引描述夜間 Agent 工作流；官方 oEmbed 回覆 404，待定位原文。",
       "checked_at_utc": "2026-12-22T01:06:38.606772+00:00"
+    },
+    "2136110928823513096": {
+      "source": "https://x.com/oopserian/status/2136110928823513096",
+      "discovery_alias": "https://x.com/Kubai087/status/2136144738042691916",
+      "published_at": "2026-12-24T14:45:07.110Z",
+      "reason": "SOOTY 原帖可讀，影片畫面未取得，無法確認介面流程。",
+      "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
+      "verification": "official_oembed_partial"
+    },
+    "2135739940755694034": {
+      "source": "https://x.com/opc_8838/status/2135739940755694034",
+      "discovery_alias": "https://x.com/Kubai087/status/2135908705074122766",
+      "published_at": "2026-12-23T14:10:56.662Z",
+      "reason": "AllenLei 原帖可讀，連結文章及比較素材未取得，設計方法待核。",
+      "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
+      "verification": "official_oembed_partial"
     }
   },
-  "latest_discovery_index_total": 401,
+  "latest_discovery_index_total": 406,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -9330,8 +9418,8 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-24T01:12:45.000000+00:00",
-    "status": "新增 Luma2D 與 Slop Sans 2 張；剪紙 Skill 公告不收錄。",
+    "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
+    "status": "補充 035、036 原帖，教程互動與圖標贊助流程；兩則原作媒體待查。 另由官網回鏈確認 031 原帖。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
@@ -11413,5 +11501,23 @@
       "2135589713641898078"
     ],
     "scope": "公開索引列出的三則新帖；原作者與媒體以官方 X oEmbed／公開原帖影片核對。帳戶完整歷史仍未完整遍歷。"
+  },
+  "discovery_index_audit_2026_12_25": {
+    "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
+    "previous_total": 401,
+    "index_advertised_total": 406,
+    "source_ids": [
+      "2136144738042691916",
+      "2136048561909645365",
+      "2135939611990147398",
+      "2135908705074122766",
+      "2135900765541609648"
+    ],
+    "official_site_backlinks": [
+      "2135175989852619043",
+      "2135538377545900439",
+      "2132639274600222850"
+    ],
+    "scope": "首頁五筆新線索及官網兩期回鏈；完整時間線未遍歷，不推進全域邊界。"
   }
 }
