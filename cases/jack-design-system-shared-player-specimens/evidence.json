@@ -1,0 +1,32 @@
+{
+  "source": "https://x.com/jackluos3lpo/status/2135264321584128336",
+  "discovery": "https://x.com/Jackmudr/status/2136139188940710142",
+  "media_url": "https://video.twimg.com/amplify_video/2135264244446732288/vid/avc1/1280x720/qmN0EldnELW7a5WV.mp4?tag=29",
+  "method": "Selected official X video frames; author wordmark removed.",
+  "frames": [
+    {
+      "file": "01-apple-safe-area.png",
+      "sha256": "ecf50376b2b4ec5744c53d660292b6fb9480e0e05e2c50eb16f38133fcf544b7"
+    },
+    {
+      "file": "02-google-adaptive-layout.png",
+      "sha256": "dc21939e3d7adf81caf13c0307462ba97111f5962f26eea6b9ff21b61e87d960"
+    },
+    {
+      "file": "03-microsoft-spacing.png",
+      "sha256": "27856d185716b52eac39001662aafb1c6f1ce853d18448dd732afcac133f3158"
+    },
+    {
+      "file": "04-ibm-spacing-scale.png",
+      "sha256": "28170f582ecc85017bf204ba776ce0caa06a08639c9bfe1aa466537fad72754d"
+    },
+    {
+      "file": "05-atlassian-space-tokens.png",
+      "sha256": "6dad2c6af6e231e8ac0a82e05aca198a04f144a304516794119b43d7ab30a754"
+    },
+    {
+      "file": "06-ant-design-24-columns.png",
+      "sha256": "86e8492ad67ed0fa05b9eac050db0fa6b58df48b3fbd3622b1d36cc2fd2ad11e"
+    }
+  ]
+}

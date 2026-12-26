@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **198 張卡片**：999 系列36張，其他設計參考 162 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **201 張卡片**：999 系列36張，其他設計參考 165 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-24（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-26（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -740,3 +740,7 @@ rg -n -F '2119359092334743735' cases sources
 新增 0 張，補充 5 張：[031](../cases/kubai-999-031-agent-loaders/case.md)、[教程互動](../cases/kubai-magazine-design-notes/case.md)、[首頁贊助空位](../cases/kubai-icons-friend-link-wall/case.md)、[035](../cases/kubai-999-035-number-transitions/case.md)、[036](../cases/kubai-999-036-sidebar-styles/case.md)。035、036 已由官網回鏈確認 X 原帖與時間。教程示範與贊助位保存公開網站裁圖。
 
 公開索引 406 條；[SOOTY](https://x.com/oopserian/status/2136110928823513096)與 [AllenLei](https://x.com/opc_8838/status/2135739940755694034)原文可讀，但影片／文章比較素材未取得，保留待核對。行動工具手感評論沒有具體介面方法，未收錄。完整帳戶時間線仍未遍歷，未推進全域邊界。
+
+## 2026-12-26
+
+新增 3 張，補充 0 張。收錄 [欄位複製回饋](../cases/kippe-inline-copy-feedback/case.md)、[玻璃導覽折射](../cases/ddynmcs-glass-navigation-bar/case.md)及歷史 [SnipTick 標註工具列](../cases/sniptick-screenshot-annotation/case.md)。前兩者分別核對官方影片與附圖；SnipTick 使用官網指南圖，原帖圖片仍缺。公開索引 408 條，完整帳戶時間線尚未遍歷。

@@ -6,23 +6,23 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-25T01:19:10.082691+00:00",
+  "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
   "coverage": {
-    "archive_files": 144,
-    "distinct_archive_status_ids": 1159,
-    "design_candidates": 431,
+    "archive_files": 145,
+    "distinct_archive_status_ids": 1169,
+    "design_candidates": 441,
     "decision_counts": {
-      "collected_or_merged": 256,
-      "not_selected": 143,
+      "collected_or_merged": 260,
+      "not_selected": 149,
       "pending_verification": 32
     },
-    "cards_referenced": 213,
+    "cards_referenced": 216,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
-    "upstream_complete": false,
-    "upstream_additions_known": false,
-    "upstream_gap": "2026-12-24 上游點讚與收藏讀取逾時，新增量未知；成功邊界維持 2026-12-23。",
+    "upstream_complete": true,
+    "upstream_additions_known": true,
+    "upstream_gap": null,
     "upstream_recovery": {
       "date": "2026-12-13",
       "status": "incremental_scan_crossed_dec7_boundary",
@@ -32,17 +32,18 @@
     "latest_upstream_attempt": {
       "host_id": "local",
       "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
-      "checked_at_utc": "2026-12-25T01:13:20+00:00",
-      "status": "failed_chrome_extension_timeouts",
-      "posts_appended": 0,
-      "additions": "UNKNOWN",
-      "last_successful_boundary": "2026-12-23",
-      "archive_file": "X-2026-12-24.md",
-      "archive_sha256": "6ba8eb70b40f1fcaf6c72f0dc3d707271e05df23a35ab44df2108a0316c86ca1",
-      "evidence": "X-2026-12-24.md 僅記錄 Chrome 插件不可用、讀取 Chrome 窗口連續逾時，兩列表均未掃描；登入／驗證狀態未核實。",
+      "turn_id": "01a2adb9-0e49-78d1-8190-100e4bd10e7f",
+      "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+      "status": "incremental_scan_completed",
+      "posts_appended": 10,
+      "both_sources": 3,
+      "last_successful_boundary": "2026-12-25",
+      "archive_file": "X-2026-12-25.md",
+      "archive_sha256": "a10449e5c94158dde36b0e171a1e6546db228573ccd2fe5a3a6efcbe3054b07a",
+      "evidence": "上游完成回報：兩頁跨 12/23 舊邊界，新增 10 則，其中 3 則雙來源，未達上限。",
       "scan_capped": false,
-      "partial": true,
-      "crossed_previous_boundary": false
+      "partial": false,
+      "crossed_previous_boundary": true
     },
     "upstream_attempt_history": [
       {
@@ -219,6 +220,22 @@
         "scan_capped": false,
         "partial": true,
         "crossed_previous_boundary": false
+      },
+      {
+        "host_id": "local",
+        "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
+        "turn_id": "01a2adb9-0e49-78d1-8190-100e4bd10e7f",
+        "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+        "status": "incremental_scan_completed",
+        "posts_appended": 10,
+        "both_sources": 3,
+        "last_successful_boundary": "2026-12-25",
+        "archive_file": "X-2026-12-25.md",
+        "archive_sha256": "a10449e5c94158dde36b0e171a1e6546db228573ccd2fe5a3a6efcbe3054b07a",
+        "evidence": "上游完成回報：兩頁跨 12/23 舊邊界，新增 10 則，其中 3 則雙來源，未達上限。",
+        "scan_capped": false,
+        "partial": false,
+        "crossed_previous_boundary": true
       }
     ]
   },
@@ -798,6 +815,10 @@
     {
       "filename": "X-2026-12-24.md",
       "sha256": "6ba8eb70b40f1fcaf6c72f0dc3d707271e05df23a35ab44df2108a0316c86ca1"
+    },
+    {
+      "filename": "X-2026-12-25.md",
+      "sha256": "a10449e5c94158dde36b0e171a1e6546db228573ccd2fe5a3a6efcbe3054b07a"
     }
   ],
   "processed_posts": {
@@ -14137,6 +14158,280 @@
       ],
       "reason": "影片展示串流生成 UI 與原始資料並排、部分表單可見。",
       "checked_at_utc": "2026-12-24T01:12:45.000000+00:00"
+    },
+    "1511738100044943360": {
+      "url": "https://x.com/realHerbalMedic/status/1511738100044943360",
+      "author": "realHerbalMedic",
+      "archive_files": [
+        "X-2026-12-25.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-25.md",
+          "value": "点赞"
+        }
+      ],
+      "published_at": "2022-04-06T16:10:24.443000+00:00",
+      "decision": "not_selected",
+      "cards": [],
+      "reason": "個人生活經驗，與產品介面設計無關。",
+      "verification": "official_oembed",
+      "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+      "media_sources": [],
+      "missing": []
+    },
+    "2136320823036387479": {
+      "url": "https://x.com/bylixing/status/2136320823036387479",
+      "author": "bylixing",
+      "archive_files": [
+        "X-2026-12-25.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-25.md",
+          "value": "点赞"
+        }
+      ],
+      "published_at": "2026-12-25T04:39:09.790000+00:00",
+      "decision": "not_selected",
+      "cards": [],
+      "reason": "Artifacts 功能描述；附圖為聊天訊息，未展示版本或分享介面。",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+      "media_sources": [
+        "https://pbs.twimg.com/media/HaW7ycIbsAA50la.jpg?name=orig"
+      ],
+      "missing": []
+    },
+    "2136331890848379328": {
+      "url": "https://x.com/Limichange2/status/2136331890848379328",
+      "author": "Limichange2",
+      "archive_files": [
+        "X-2026-12-25.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-25.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "published_at": "2026-12-25T05:23:08.562000+00:00",
+      "decision": "not_selected",
+      "cards": [],
+      "reason": "產品偏好分享，未見介面設計方法。",
+      "verification": "official_oembed",
+      "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+      "media_sources": [],
+      "missing": []
+    },
+    "2136139188940710142": {
+      "url": "https://x.com/Jackmudr/status/2136139188940710142",
+      "author": "Jackmudr",
+      "archive_files": [
+        "X-2026-12-25.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-25.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "published_at": "2026-12-24T16:37:24.847000+00:00",
+      "decision": "collected_or_merged",
+      "cards": [
+        "jack-design-system-shared-player-specimens"
+      ],
+      "reason": "引用同一播放器對照六種規範的影片；卡片歸於原作者 jackluos。",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+      "media_sources": [
+        "https://video.twimg.com/amplify_video/2135264244446732288/vid/avc1/1280x720/qmN0EldnELW7a5WV.mp4?tag=29"
+      ],
+      "missing": [
+        "實際操作與完整狀態未驗證；以公開影片或官網畫面為準。"
+      ],
+      "canonical_id": "2135264321584128336",
+      "original_author": "jackluos"
+    },
+    "2136034062196510956": {
+      "url": "https://x.com/leaf_sanren/status/2136034062196510956",
+      "author": "leaf_sanren",
+      "archive_files": [
+        "X-2026-12-25.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-25.md",
+          "value": "点赞"
+        }
+      ],
+      "published_at": "2026-12-24T09:39:40.678000+00:00",
+      "decision": "not_selected",
+      "cards": [],
+      "reason": "附圖為分發宣傳海報，未呈現具體表單或操作流程。",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+      "media_sources": [
+        "https://pbs.twimg.com/media/HaS3pOabUAA5iPJ.jpg?name=orig"
+      ],
+      "missing": []
+    },
+    "2135980274379112610": {
+      "url": "https://x.com/lulonoooh/status/2135980274379112610",
+      "author": "lulonoooh",
+      "archive_files": [
+        "X-2026-12-25.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-25.md",
+          "value": "点赞"
+        }
+      ],
+      "published_at": "2026-12-24T06:05:56.663000+00:00",
+      "decision": "collected_or_merged",
+      "cards": [
+        "idea-subscription-calendar-overview"
+      ],
+      "reason": "Muse 訂閱月曆總額、日期與即將扣款清單。",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+      "media_sources": [
+        "https://pbs.twimg.com/media/HaSGtbracAAqgBK.jpg?name=orig"
+      ],
+      "missing": [
+        "實際操作與完整狀態未驗證；以公開影片或官網畫面為準。"
+      ]
+    },
+    "2135996937379959093": {
+      "url": "https://x.com/ianneo_ai/status/2135996937379959093",
+      "author": "ianneo_ai",
+      "archive_files": [
+        "X-2026-12-25.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-25.md",
+          "value": "点赞"
+        }
+      ],
+      "published_at": "2026-12-24T07:12:09.432000+00:00",
+      "decision": "collected_or_merged",
+      "cards": [
+        "idea-subscription-calendar-overview"
+      ],
+      "reason": "同一訂閱日曆的 Gemini Neon 重現，合併至同卡。",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+      "media_sources": [
+        "https://video.twimg.com/amplify_video/2135996280287666176/vid/avc1/1730x1922/KAWSZ5SE5y2gkh5p.mp4?tag=29"
+      ],
+      "missing": [
+        "實際操作與完整狀態未驗證；以公開影片或官網畫面為準。"
+      ],
+      "related_original_author": "marten_maxxx"
+    },
+    "2136011229055549494": {
+      "url": "https://x.com/Yuxing39/status/2136011229055549494",
+      "author": "Yuxing39",
+      "archive_files": [
+        "X-2026-12-25.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-25.md",
+          "value": "点赞"
+        }
+      ],
+      "published_at": "2026-12-24T08:08:56.833000+00:00",
+      "decision": "not_selected",
+      "cards": [],
+      "reason": "語音分離模型介紹，沒有具體 UI 方法。",
+      "verification": "official_oembed",
+      "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+      "media_sources": [],
+      "missing": []
+    },
+    "2135821781680509089": {
+      "url": "https://x.com/bcherny/status/2135821781680509089",
+      "author": "bcherny",
+      "archive_files": [
+        "X-2026-12-25.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-25.md",
+          "value": "点赞、收藏"
+        }
+      ],
+      "published_at": "2026-12-23T19:36:09.059000+00:00",
+      "decision": "not_selected",
+      "cards": [],
+      "reason": "一般 Claude Code 工作流程討論，未展示具體介面設計。",
+      "verification": "official_oembed",
+      "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+      "media_sources": [],
+      "missing": []
+    },
+    "2135738194922705379": {
+      "url": "https://x.com/guochen622/status/2135738194922705379",
+      "author": "guochen622",
+      "archive_files": [
+        "X-2026-12-25.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "saved_via_raw": [
+        {
+          "archive_file": "X-2026-12-25.md",
+          "value": "点赞"
+        }
+      ],
+      "published_at": "2026-12-23T14:04:00.423000+00:00",
+      "decision": "collected_or_merged",
+      "cards": [
+        "animate-ui-motion-primitives"
+      ],
+      "reason": "Animate UI 元件庫，核對官方元件分類與預覽。",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+      "media_sources": [
+        "https://animate-ui.com/"
+      ],
+      "missing": [
+        "實際操作與完整狀態未驗證；以公開影片或官網畫面為準。"
+      ]
     }
   },
   "pending_source_ids": [
@@ -14668,6 +14963,15 @@
     ],
     "liquid-glass-component-specimen-gallery": [
       "僅核對影片取樣；實際操作、完整狀態與可及性未驗證。"
+    ],
+    "jack-design-system-shared-player-specimens": [
+      "公開示範未涵蓋完整操作與實作驗證。"
+    ],
+    "idea-subscription-calendar-overview": [
+      "公開示範未涵蓋完整操作與實作驗證。"
+    ],
+    "animate-ui-motion-primitives": [
+      "公開示範未涵蓋完整操作與實作驗證。"
     ]
   },
   "next_run": [
@@ -15550,6 +15854,35 @@
         "2129818387123749269"
       ],
       "basis": "兩則影片有具體介面配置，建立概念卡並保留未操作缺口；Oil UI 影片比較成品，未證實生成流程變化。"
+    },
+    {
+      "checked_at_utc": "2026-12-26T01:11:28.194666+00:00",
+      "files": [
+        "X-2026-12-25.md"
+      ],
+      "archive_sha256": "a10449e5c94158dde36b0e171a1e6546db228573ccd2fe5a3a6efcbe3054b07a",
+      "posts_screened": 10,
+      "new_status_ids": [
+        "1511738100044943360",
+        "2136320823036387479",
+        "2136331890848379328",
+        "2136139188940710142",
+        "2136034062196510956",
+        "2135980274379112610",
+        "2135996937379959093",
+        "2136011229055549494",
+        "2135821781680509089",
+        "2135738194922705379"
+      ],
+      "new_cards": [
+        "jack-design-system-shared-player-specimens",
+        "idea-subscription-calendar-overview",
+        "animate-ui-motion-primitives"
+      ],
+      "supplemented_cards": [
+        "idea-subscription-calendar-overview"
+      ],
+      "basis": "逐帖核對官方嵌入與可取得素材，3 張新卡、1 筆合併、6 筆排除。"
     }
   ]
 }

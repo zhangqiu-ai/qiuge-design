@@ -1,8 +1,8 @@
 # X 點讚與收藏：產品設計收錄
 
-已檢查 143 份歷史彙總、1159 個不同 status ID；Dec13 已補掃跨過 Dec7 成功邊界。台帳識別 431 則設計候選／上下文與核對排除來源。
+已檢查 145 份歷史彙總、1169 個不同 status ID；Dec13 已補掃跨過 Dec7 成功邊界。台帳識別 441 則設計候選／上下文與核對排除來源。
 
-候選處理：256 則收錄或合併，213 張卡片，143 則不收錄，32 則待核對。
+候選處理：260 則收錄或合併，216 張卡片，149 則不收錄，32 則待核對。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
@@ -813,3 +813,9 @@ Kubai `2125599807125561658` 在本檔來源為「点赞、收藏」，已核對�
 ## 2026-12-25 歷史素材補收
 
 新增 [公眾號對標庫](../cases/wechat-benchmark-dashboard-overview/case.md)與 [Liquid Glass 元件圖鑑](../cases/liquid-glass-component-specimen-gallery/case.md)兩張，補充 0 張。影片取樣支持畫面配置，操作、資料口徑與完整狀態仍待驗證。Oil UI 影片僅呈現成品比較，生成流程差異待核對。新輸入無貼文資料，當日新增量未知。
+
+## 2026-12-26 增量篩查
+
+唯讀核對 145 份歸檔，新增 `X-2026-12-25.md`，舊檔雜湊未變。上游已補掃跨過 12/23 邊界，10 則新增，其中 3 則雙來源，成功邊界推進至 12/25。
+
+新增 [播放器設計規範對照](../cases/jack-design-system-shared-player-specimens/case.md)、[訂閱日曆](../cases/idea-subscription-calendar-overview/case.md)、[Animate UI 元件預覽](../cases/animate-ui-motion-primitives/case.md)三張。Ian 的日曆重現併入同卡，補充一張；六則缺少具體設計方法而排除。影片取樣與官網核對範圍、來源與缺漏見 JSON 和各卡片。

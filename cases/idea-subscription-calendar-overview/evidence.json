@@ -1,0 +1,24 @@
+{
+  "source": "https://x.com/lulonoooh/status/2135980274379112610",
+  "related_source": "https://x.com/ianneo_ai/status/2135996937379959093",
+  "media_urls": [
+    "https://pbs.twimg.com/media/HaSGtbracAAqgBK.jpg?name=orig",
+    "https://video.twimg.com/amplify_video/2135980249087369216/vid/avc1/1080x1080/4KxBBue4OiUEYrYP.mp4?tag=29",
+    "https://video.twimg.com/amplify_video/2135996280287666176/vid/avc1/1730x1922/KAWSZ5SE5y2gkh5p.mp4?tag=29"
+  ],
+  "method": "Official X image and sampled video frames visually reviewed.",
+  "images": [
+    {
+      "file": "01-muse-month-overview.jpg",
+      "sha256": "3894c37b6fcf6564cf2c2c3219e781c1474dc7ed3a5ed119414e13abe2c15786"
+    },
+    {
+      "file": "02-reference-calendar-page-turn.jpg",
+      "sha256": "6df81e10af235e3b5a64819b32671d86ee41c0c57e9f70ab0ffd988edf6e8e96"
+    },
+    {
+      "file": "03-gemini-recreation.jpg",
+      "sha256": "9cb5ebe6b8fde80e8dea58e0c05b9ed8a63a09844d9575f811faaf801ed2dbb4"
+    }
+  ]
+}

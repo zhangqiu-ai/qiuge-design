@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
+  "checked_at_utc": "2026-12-26T01:10:48.024577+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 198,
+    "case_count": 201,
     "series_cards": 36,
-    "other_cards": 162,
+    "other_cards": 165,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -7814,6 +7814,42 @@
       "verification": "official_oembed_and_primary_source",
       "checked_at_utc": "2026-12-25T01:19:10.082691+00:00",
       "card": "kubai-999-031-agent-loaders"
+    },
+    "2136276872275370076": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/Kubai087/status/2136276872275370076",
+      "published_at": "2026-12-25T01:44:31.112000+00:00",
+      "reason": "轉介 kippe 建置明細的欄位複製圖標與勾號回饋，已檢視影片。",
+      "card": "kippe-inline-copy-feedback",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-26T01:10:48.024577+00:00"
+    },
+    "2136278961714028602": {
+      "decision": "repost_merged",
+      "source": "https://x.com/Kubai087/status/2136278961714028602",
+      "published_at": "2026-12-25T01:52:49.273000+00:00",
+      "reason": "引用 ddynmcs 的玻璃導覽折射比較，合併至原作者卡。",
+      "card": "ddynmcs-glass-navigation-bar",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-26T01:10:48.024577+00:00"
+    },
+    "2136149451496362114": {
+      "decision": "collected_or_merged",
+      "source": "https://x.com/ddynmcs/status/2136149451496362114",
+      "published_at": "2026-12-24T17:18:11.631000+00:00",
+      "reason": "原作者兩張玻璃導覽對照圖。",
+      "card": "ddynmcs-glass-navigation-bar",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-26T01:10:48.024577+00:00"
+    },
+    "2133765422281597281": {
+      "decision": "repost_merged",
+      "source": "https://x.com/Kubai087/status/2133765422281597281",
+      "published_at": "2026-12-18T03:24:54.773000+00:00",
+      "reason": "原帖提及圖標更新；以產品官網指南補查截圖標註佈局，原帖媒體仍缺。",
+      "card": "sniptick-screenshot-annotation",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-26T01:10:48.024577+00:00"
     }
   },
   "public_profile_snapshot_ids": [
@@ -8265,6 +8301,14 @@
     "2135908705074122766": {
       "original_id": "2135739940755694034",
       "original_author": "opc_8838"
+    },
+    "2136278961714028602": {
+      "original_id": "2136149451496362114",
+      "original_author": "ddynmcs"
+    },
+    "2133765422281597281": {
+      "original_id": "2133763743922459132",
+      "original_author": "peekbomb"
     }
   },
   "author_prompt_replies": {
@@ -9047,12 +9091,6 @@
       "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
       "verification": "official_oembed_partial"
     },
-    "2133765422281597281": {
-      "source": "https://x.com/Kubai087/status/2133765422281597281",
-      "reason": "原作者 Ethan Liu 2133763743922459132；SnipTick 接入圖標與 Go 上 Layered 展示，待核對圖片及是否有新流程。",
-      "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
-      "verification": "official_oembed_partial"
-    },
     "2133779655702483083": {
       "source": "https://x.com/Kubai087/status/2133779655702483083",
       "reason": "Egolit​​e 設計調研與狀態走查；官方嵌入在第三項截斷，待完整原文和畫面。",
@@ -9087,7 +9125,7 @@
       "verification": "official_oembed_partial"
     }
   },
-  "latest_discovery_index_total": 406,
+  "latest_discovery_index_total": 408,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -9286,7 +9324,10 @@
     "ozkan-language-switch-journey",
     "elevencreative-movie-trailer-form",
     "jackywine-live2d-workbench",
-    "slop-sans-live-text-feedback"
+    "slop-sans-live-text-feedback",
+    "kippe-inline-copy-feedback",
+    "ddynmcs-glass-navigation-bar",
+    "sniptick-screenshot-annotation"
   ],
   "last_profile_check": {
     "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
@@ -9418,20 +9459,20 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-25T01:16:19.372576+00:00",
-    "status": "補充 035、036 原帖，教程互動與圖標贊助流程；兩則原作媒體待查。 另由官網回鏈確認 031 原帖。",
+    "checked_at_utc": "2026-12-26T01:10:48.024577+00:00",
+    "status": "新增欄位複製回饋與玻璃導覽兩張，另補收 SnipTick 官網標註指南。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 200,
-    "collected_or_merged": 335,
+    "not_selected": 204,
+    "collected_or_merged": 347,
     "supporting_reference": 35,
     "edit_history_alias": 2,
     "merged_update": 10,
     "collected_partial": 1,
     "supporting_existing": 14,
-    "repost_merged": 8,
-    "pending_verification": 9
+    "repost_merged": 12,
+    "pending_verification": 11
   },
   "discovery_index_audit_2026_12_03": {
     "checked_at_utc": "2026-12-03T17:13:54.535069+00:00",
@@ -11519,5 +11560,18 @@
       "2132639274600222850"
     ],
     "scope": "首頁五筆新線索及官網兩期回鏈；完整時間線未遍歷，不推進全域邊界。"
+  },
+  "discovery_index_audit_2026_12_26": {
+    "checked_at_utc": "2026-12-26T01:10:48.024577+00:00",
+    "previous_total": 406,
+    "index_advertised_total": 408,
+    "source_ids": [
+      "2136276872275370076",
+      "2136278961714028602"
+    ],
+    "historical_resolved": [
+      "2133765422281597281"
+    ],
+    "scope": "公開索引首頁兩筆新線索；官方時間線未完整遍歷，未推進全域邊界。"
   }
 }

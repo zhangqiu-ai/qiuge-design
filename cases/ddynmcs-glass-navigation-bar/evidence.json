@@ -1,0 +1,15 @@
+{
+  "source": "https://x.com/ddynmcs/status/2136149451496362114",
+  "discovery": "https://x.com/Kubai087/status/2136278961714028602",
+  "method": "Official X image assets cropped to navigation; second crop excludes account information.",
+  "images": [
+    {
+      "file": "01-music-navigation.jpg",
+      "sha256": "9cfb8016d142e3ec809260baa71ffbb7ca2f1bb9f5a390ee5bb28ab5410715d6"
+    },
+    {
+      "file": "02-social-navigation.jpg",
+      "sha256": "d88ae8a9062e7da6ad4b78da18f299eb99083b11bbf3150788d213c939b87c91"
+    }
+  ]
+}

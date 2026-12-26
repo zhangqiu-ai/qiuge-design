@@ -1,0 +1,27 @@
+{
+  "source": "https://x.com/Kubai087/status/2136276872275370076",
+  "media_url": "https://video.twimg.com/amplify_video/2135792743368593408/vid/avc1/720x720/7Q6D5gwaByHd49YN.mp4?tag=29",
+  "method": "Official X media; sampled and cropped to the interface. Build ID redacted.",
+  "frames": [
+    {
+      "file": "01-status.jpg",
+      "time_seconds_approx": 0.75,
+      "sha256": "2c218385bc8f74f99da95f32a61906f66495054234a78a3f89920b928333eb04"
+    },
+    {
+      "file": "02-detail-copy.jpg",
+      "time_seconds_approx": 2.25,
+      "sha256": "1d05f81d1d6420f1742c1f011c43b65cf9eea91b5196fb16d14ed9ac02e282a5"
+    },
+    {
+      "file": "03-detail-confirmed.jpg",
+      "time_seconds_approx": 3.25,
+      "sha256": "7d93cc742caab9a1399ac3c1a5bf65cdd7319b65d7c1ecf6f170eab8ba4e23e3"
+    },
+    {
+      "file": "04-field-confirmed.jpg",
+      "time_seconds_approx": 5.25,
+      "sha256": "663e0aa2d03da637855fff01c69d193e5fe5a83054cd6e26e8377ef995e471fc"
+    }
+  ]
+}
