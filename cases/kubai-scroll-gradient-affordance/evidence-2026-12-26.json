@@ -1,0 +1,13 @@
+{
+  "source": "https://x.com/Kubai087/status/2136773888461930583",
+  "published_at": "2026-12-26T10:39:29+00:00",
+  "official_oembed_id": "2136773888461930583",
+  "media_id": "2129979895950553089",
+  "media_source": "Official video.twimg.com MP4 discovered via fxtwitter API; downloaded with Mozilla User-Agent and X Referer",
+  "sample_seconds": 24,
+  "frame": {
+    "file": "04-horizontal-nav-fade.jpg",
+    "sha256": "9f89aaff2163d626a324f0f7bd6315c3e6d04bcf40cd56b2e78df5f24e36908c"
+  },
+  "note": "The sampled COVE demo includes the annotation \"Scrolls; fades where there is more\". It does not clearly show the two-side button configuration described in the post text."
+}

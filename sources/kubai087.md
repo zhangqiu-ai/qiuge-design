@@ -744,3 +744,7 @@ rg -n -F '2119359092334743735' cases sources
 ## 2026-12-26
 
 新增 3 張，補充 0 張。收錄 [欄位複製回饋](../cases/kippe-inline-copy-feedback/case.md)、[玻璃導覽折射](../cases/ddynmcs-glass-navigation-bar/case.md)及歷史 [SnipTick 標註工具列](../cases/sniptick-screenshot-annotation/case.md)。前兩者分別核對官方影片與附圖；SnipTick 使用官網指南圖，原帖圖片仍缺。公開索引 408 條，完整帳戶時間線尚未遍歷。
+
+## 2026-12-27
+
+新增 [Capwise 圖標方向](../cases/kubai-capwise-icon-directions/case.md)、[Sunbeam 設計系統](../cases/sunbeam-design-system-promo/case.md)兩張；補充 [光學重量](../cases/kubai-optical-alignment-blur/case.md)、[橫向捲動提示](../cases/kubai-scroll-gradient-affordance/case.md)與 [草圖查找](../cases/kubai-icons-generation-workflow/case.md)三張。Capwise 重複展示合併；Aside 使用感想與單純稱讚圖標未收錄。公開索引從 408 增至 416，核對範圍不代表完整帳戶歷史。Sunbeam 動畫、Capwise 上線與橫向按鈕實作仍待驗證。

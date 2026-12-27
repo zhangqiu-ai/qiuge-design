@@ -1,0 +1,35 @@
+{
+  "source": "https://x.com/Stv_Lynn/status/2136721669335269552",
+  "published_at": "2026-12-26T07:11:58+00:00",
+  "official_oembed_id": "2136748801742565652",
+  "oembed_resolution": "official X oEmbed resolved requested retweet wrapper to the canonical original",
+  "media_id": "2136720495643111424",
+  "media_source": "Official X media URL discovered via fxtwitter API; fetched from twimg with Mozilla User-Agent and X Referer",
+  "frames": [
+    {
+      "file": "01-theme-toggle.jpg",
+      "sha256": "c5f294be3b707a51d1299d3a0907068e6a7a738593226d4569b9584cfac821dd",
+      "sample_seconds": 2
+    },
+    {
+      "file": "02-icon-toolbar.jpg",
+      "sha256": "0dc5c13db1dc2a894ba0743aaea23f0e18467fd938684f30bbb886fb3565aabf",
+      "sample_seconds": 20
+    },
+    {
+      "file": "03-analytics-card.jpg",
+      "sha256": "f0e6b995f8540cdb8dffb86cf6ac1a5296a56faeaa4d7aaa32f4470b2e59b64c",
+      "sample_seconds": 40
+    },
+    {
+      "file": "04-calendar-card.jpg",
+      "sha256": "2691f2443b188ec2ee6907187cb560ee91e3b0c969b10cb4212d13c884f192eb",
+      "sample_seconds": 60
+    },
+    {
+      "file": "05-icon-grid.jpg",
+      "sha256": "df1aae8e1edf30cf932590cc61553d3e8e83c10be9797f752006f5e267e9eecf",
+      "sample_seconds": 80
+    }
+  ]
+}

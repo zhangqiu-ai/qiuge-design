@@ -1,0 +1,26 @@
+{
+  "source": "https://x.com/Kubai087/status/2136318494585078079",
+  "published_at": "2026-12-25T04:29:54+00:00",
+  "official_oembed_id": "2136787886859329960",
+  "oembed_resolution": "official X oEmbed resolved requested retweet wrapper to the canonical original",
+  "media_id": "four photos from X oEmbed-resolved original 2136318494585078079",
+  "media_source": "Official X media URL discovered via fxtwitter API; fetched from twimg with Mozilla User-Agent and X Referer",
+  "frames": [
+    {
+      "file": "01-capwise.jpg",
+      "sha256": "7533134a99db5efe5664895dacf4c86adbdc7b28435162a89899ea5021be992e"
+    },
+    {
+      "file": "02-capwise.jpg",
+      "sha256": "bb6fc0715ea77bcb09770bb460ed06715e13f3221eafe7271a5d68640a0fc535"
+    },
+    {
+      "file": "03-capwise.jpg",
+      "sha256": "29e5aa7342c2321296bc6c2141dc1b57e72e74246648e5b682009590e3597083"
+    },
+    {
+      "file": "04-capwise.jpg",
+      "sha256": "2a84ce0d8e8b9ecd049c718844b3702d579ec0d124a7f9eb595454ca8e6435a1"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-26T01:10:48.024577+00:00",
+  "checked_at_utc": "2026-12-27T01:09:47.107090+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 201,
+    "case_count": 203,
     "series_cards": 36,
-    "other_cards": 165,
+    "other_cards": 167,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -7850,6 +7850,76 @@
       "card": "sniptick-screenshot-annotation",
       "verification": "official_oembed_and_primary_media",
       "checked_at_utc": "2026-12-26T01:10:48.024577+00:00"
+    },
+    "2136680632852086877": {
+      "source": "https://x.com/Kubai087/status/2136680632852086877",
+      "published_at": "2026-12-26T04:28:55.135000+00:00",
+      "decision": "not_selected",
+      "reason": "Aside 與 Lumno 使用感想及開發者工具卡頓，沒有具體設計方法。",
+      "checked_at_utc": "2026-12-27T01:02:54.108459+00:00",
+      "verification": "official_oembed_and_primary_media"
+    },
+    "2136708374784078072": {
+      "source": "https://x.com/Kubai087/status/2136708374784078072",
+      "published_at": "2026-12-26T06:19:09.327000+00:00",
+      "decision": "merged_update",
+      "reason": "引用 Lucas 的圖標光學重量對照；作者表示計畫調整分層圖標。",
+      "checked_at_utc": "2026-12-27T01:02:54.108459+00:00",
+      "verification": "official_oembed_and_primary_media",
+      "card": "kubai-optical-alignment-blur"
+    },
+    "2136717032779587970": {
+      "source": "https://x.com/Kubai087/status/2136717032779587970",
+      "published_at": "2026-12-26T06:53:33.554000+00:00",
+      "decision": "not_selected",
+      "reason": "僅讚賞圖標外觀，未說明設計方法。",
+      "checked_at_utc": "2026-12-27T01:02:54.108459+00:00",
+      "verification": "official_oembed_and_primary_media"
+    },
+    "2136787886859329960": {
+      "source": "https://x.com/Kubai087/status/2136787886859329960",
+      "published_at": "2026-12-26T11:35:06.483+00:00",
+      "decision": "repost_merged",
+      "reason": "重複 Capwise 三款圖標展示，合併至同一卡。",
+      "card": "kubai-capwise-icon-directions",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-27T01:09:47.107090+00:00"
+    },
+    "2136318494585078079": {
+      "source": "https://x.com/Kubai087/status/2136318494585078079",
+      "published_at": "2026-12-25T04:29:54.644+00:00",
+      "decision": "collected_or_merged",
+      "reason": "Capwise 指示燈、貓頭鷹與鏡頭圖標方向，已核對四張原圖。",
+      "card": "kubai-capwise-icon-directions",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-27T01:09:47.107090+00:00"
+    },
+    "2136748801742565652": {
+      "source": "https://x.com/Kubai087/status/2136748801742565652",
+      "published_at": "2026-12-26T08:59:47.865+00:00",
+      "decision": "repost_merged",
+      "reason": "Sunbeam 設計系統展示，原作者 Steven Lynn；已抽樣官方影片。",
+      "card": "sunbeam-design-system-promo",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-27T01:09:47.107090+00:00"
+    },
+    "2136773888461930583": {
+      "source": "https://x.com/Kubai087/status/2136773888461930583",
+      "published_at": "2026-12-26T10:39:29.005+00:00",
+      "decision": "merged_update",
+      "reason": "橫向捲動兩側淡出與按鈕建議；影片抽樣未清楚顯示按鈕。",
+      "card": "kubai-scroll-gradient-affordance",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-27T01:09:47.107090+00:00"
+    },
+    "2136366309348974622": {
+      "source": "https://x.com/Kubai087/status/2136366309348974622",
+      "published_at": "2026-12-25T07:39:54.572+00:00",
+      "decision": "merged_update",
+      "reason": "手繪草圖查找併入圖標瀏覽取用流程；已檢視官方影片。",
+      "card": "kubai-icons-generation-workflow",
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-27T01:09:47.107090+00:00"
     }
   },
   "public_profile_snapshot_ids": [
@@ -8309,6 +8379,22 @@
     "2133765422281597281": {
       "original_id": "2133763743922459132",
       "original_author": "peekbomb"
+    },
+    "2136708374784078072": {
+      "original_id": "2136702096602980691",
+      "original_author": "HochuenC924"
+    },
+    "2136717032779587970": {
+      "original_id": "2136463487098650909",
+      "original_author": "kirdercee"
+    },
+    "2136787886859329960": {
+      "original_id": "2136318494585078079",
+      "original_author": "Kubai087"
+    },
+    "2136748801742565652": {
+      "original_id": "2136721669335269552",
+      "original_author": "Stv_Lynn"
     }
   },
   "author_prompt_replies": {
@@ -9125,7 +9211,7 @@
       "verification": "official_oembed_partial"
     }
   },
-  "latest_discovery_index_total": 408,
+  "latest_discovery_index_total": 416,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -9327,7 +9413,9 @@
     "slop-sans-live-text-feedback",
     "kippe-inline-copy-feedback",
     "ddynmcs-glass-navigation-bar",
-    "sniptick-screenshot-annotation"
+    "sniptick-screenshot-annotation",
+    "kubai-capwise-icon-directions",
+    "sunbeam-design-system-promo"
   ],
   "last_profile_check": {
     "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
@@ -9459,19 +9547,19 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-26T01:10:48.024577+00:00",
-    "status": "新增欄位複製回饋與玻璃導覽兩張，另補收 SnipTick 官網標註指南。",
+    "checked_at_utc": "2026-12-27T01:09:47.107090+00:00",
+    "status": "新增 Capwise 與 Sunbeam 兩張；補充圖標光學重量、橫向捲動與草圖查找三張。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 204,
-    "collected_or_merged": 347,
-    "supporting_reference": 35,
+    "not_selected": 206,
+    "collected_or_merged": 355,
+    "supporting_reference": 36,
     "edit_history_alias": 2,
-    "merged_update": 10,
+    "merged_update": 13,
     "collected_partial": 1,
     "supporting_existing": 14,
-    "repost_merged": 12,
+    "repost_merged": 14,
     "pending_verification": 11
   },
   "discovery_index_audit_2026_12_03": {
@@ -11390,6 +11478,20 @@
       "observed_version": "v1.1",
       "verification": "public creator tool loaded; preset selector and changed canvas observed",
       "checked_at_utc": "2026-12-14T01:07:05.868671+00:00"
+    },
+    "2136721669335269552": {
+      "source_id": "2136721669335269552",
+      "source": "https://x.com/Stv_Lynn/status/2136721669335269552",
+      "author": "Steven Lynn",
+      "canonical_id": "2136721669335269552",
+      "published_at": "2026-12-26T07:11:58+00:00",
+      "relationship": "original_author",
+      "decision": "collected_or_merged",
+      "cards": [
+        "sunbeam-design-system-promo"
+      ],
+      "verification": "official_oembed_and_primary_media",
+      "checked_at_utc": "2026-12-27T01:12:33.416715+00:00"
     }
   },
   "discovery_index_audit_2026_12_14": {
@@ -11573,5 +11675,21 @@
       "2133765422281597281"
     ],
     "scope": "公開索引首頁兩筆新線索；官方時間線未完整遍歷，未推進全域邊界。"
+  },
+  "discovery_index_audit_2026_12_27": {
+    "checked_at_utc": "2026-12-27T01:09:47.107090+00:00",
+    "previous_total": 408,
+    "index_advertised_total": 416,
+    "source_ids": [
+      "2136787886859329960",
+      "2136748801742565652",
+      "2136773888461930583",
+      "2136680632852086877",
+      "2136708374784078072",
+      "2136717032779587970",
+      "2136366309348974622",
+      "2136318494585078079"
+    ],
+    "scope": "公開索引新增八筆；官方原帖及可用媒體核對。完整帳戶時間線未遍歷，不推進全域邊界。"
   }
 }
