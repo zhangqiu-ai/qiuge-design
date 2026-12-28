@@ -1,8 +1,8 @@
 # X 點讚與收藏：產品設計收錄
 
-已檢查 146 份歷史彙總、1174 個不同 status ID；Dec13 已補掃跨過 Dec7 成功邊界。台帳識別 446 則設計候選／上下文與核對排除來源。
+已檢查 147 份歷史彙總、1174 個不同 status ID；Dec13 已補掃跨過 Dec7 成功邊界。台帳識別 446 則設計候選／上下文與核對排除來源。
 
-候選處理：262 則收錄或合併，218 張卡片，152 則不收錄，32 則待核對。
+候選處理：262 則收錄或合併，219 張卡片，152 則不收錄，32 則待核對。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
@@ -13,6 +13,10 @@
 - 唯讀核對輸入 `MyKnowledgeBase/X/X-2026-12-26.md`，SHA-256：`e34621afd5edb605ad8f0d7fa215aea335c68bc43eb95aaf1ea49cdea412c49b`。新增 5 個 canonical status ID，3 則同時點讚與收藏。上游完成回報確認兩頁跨過前次成功邊界且未觸及上限，邊界推進至 12/26。
 - 新增 [Gakku 故事寫作](../cases/gakku-visual-story-writing/case.md)與 [Cuvii 排版筆記](../cases/cuvii-typography/case.md)兩張，補充 0 張。前者檢視公開影片並裁去人物，完整語音操作未驗證；後者核對官方文章並保存封面，互動樣張未另存。
 - Bear Liu 工作方法、lencx 模型介紹與響馬測試分層沒有具體產品介面流程，列不收錄。其他歷史待核對項仍保留。
+
+## 2026-12-28：上游連線失敗
+
+- 核對 `MyKnowledgeBase/X/X-2026-12-27.md`（SHA-256：`ffa9a53263526cdd7f0dcbe4dc5239c08adfa4a313d57d5c28dd45995fab3478`）。最新完成執行因 Chrome 插件連線逾時與 X 連線錯誤，收藏頁不可用、點讚頁回報 `ERR_TUNNEL_CONNECTION_FAILED`；兩頁未掃描，實際新增未知，成功邊界仍為 12/26。沒有可核對的原帖或視覺素材，本次建卡 0、合併 0；未修改 Kubai 台帳。
 
 ## 2026-12-14：四則高價值 pending 有界補查
 
@@ -825,3 +829,7 @@ Kubai `2125599807125561658` 在本檔來源為「点赞、收藏」，已核對�
 唯讀核對 145 份歸檔，新增 `X-2026-12-25.md`，舊檔雜湊未變。上游已補掃跨過 12/23 邊界，10 則新增，其中 3 則雙來源，成功邊界推進至 12/25。
 
 新增 [播放器設計規範對照](../cases/jack-design-system-shared-player-specimens/case.md)、[訂閱日曆](../cases/idea-subscription-calendar-overview/case.md)、[Animate UI 元件預覽](../cases/animate-ui-motion-primitives/case.md)三張。Ian 的日曆重現併入同卡，補充一張；六則缺少具體設計方法而排除。影片取樣與官網核對範圍、來源與缺漏見 JSON 和各卡片。
+
+## 2026-12-28 歷史補查
+
+新增 [Peach Canvas](../cases/peach-canvas-simulator-review/case.md) 1 張，補充 0 張。官方 oEmbed、文件與首頁畫布配圖支持佈局描述，原帖影片完整流程仍待核。HTML-in-Canvas 轉述的官方嵌入仍截斷，保留待核。兩則來源的待核狀態均保留。

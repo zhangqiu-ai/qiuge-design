@@ -39,4 +39,4 @@ missing: ["interaction: 官方圖示為靜態指南圖，未驗證工具列操�
 
 - [SnipTick 官網](https://sniptick.soaring-labs.com/)（產品描述與指南圖）
 - [Kubai 引用帖](https://x.com/Kubai087/status/2133765422281597281)（提及接入 Kubai icons 與 Layered 類型圖標展示調整）
-- [原作者 Ethan Liu 的帖](https://x.com/peekbomb/status/2133763743922459132)
+- [原作者 Ethan Liu 的帖](https://x.com/peekbomb/status/2133763743922459132)（官方 X oEmbed 可讀到「給 SnipTick 也加上了 Kubai icons」，並提及再次優化 Go 上 Layered 類型圖標的展示效果與效能；原帖附圖本次仍未取回，因此不把這項圖標更新描述成已觀察到的畫面）

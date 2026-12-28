@@ -6,9 +6,9 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-27T01:09:02Z",
+  "checked_at_utc": "2026-12-28T01:11:57.099438+00:00",
   "coverage": {
-    "archive_files": 146,
+    "archive_files": 147,
     "distinct_archive_status_ids": 1174,
     "design_candidates": 446,
     "decision_counts": {
@@ -16,13 +16,17 @@
       "not_selected": 152,
       "pending_verification": 32
     },
-    "cards_referenced": 218,
+    "cards_referenced": 219,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
-    "upstream_complete": true,
-    "upstream_additions_known": true,
-    "upstream_gap": null,
+    "upstream_complete": false,
+    "upstream_additions_known": false,
+    "upstream_gap": {
+      "since": "2026-12-27",
+      "last_successful_boundary": "2026-12-26",
+      "status": "unknown_due_to_connection_failure"
+    },
     "upstream_recovery": {
       "date": "2026-12-26",
       "status": "scan_completed_after_chrome_extension_timeout",
@@ -31,17 +35,23 @@
     "latest_upstream_attempt": {
       "host_id": "local",
       "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
-      "checked_at_utc": "2026-12-27T01:09:02Z",
-      "status": "scan_completed_after_chrome_extension_timeout",
-      "posts_appended": 5,
-      "both_sources": 3,
+      "turn_id": "01a2b800-235a-7ee2-a22c-d56a5b8d6e00",
+      "trigger_at_utc": "2026-12-27T14:55:46.507Z",
+      "checked_at_utc": "2026-12-27T14:58:04Z",
+      "status": "failed_chrome_extension_and_tunnel_connection",
+      "posts_appended": 0,
+      "additions": "UNKNOWN",
       "last_successful_boundary": "2026-12-26",
-      "archive_file": "X-2026-12-26.md",
-      "archive_sha256": "e34621afd5edb605ad8f0d7fa215aea335c68bc43eb95aaf1ea49cdea412c49b",
-      "evidence": "上游任務完成回報確認登入 Chrome 接續掃描，點讚與收藏兩頁均跨過上次成功邊界，未觸及上限；新增5則、3則雙來源。",
+      "archive_file": "X-2026-12-27.md",
+      "archive_sha256": "ffa9a53263526cdd7f0dcbe4dc5239c08adfa4a313d57d5c28dd45995fab3478",
+      "source_urls": [
+        "https://x.com/i/bookmarks",
+        "https://x.com/future_ai_free/likes"
+      ],
+      "evidence": "read_thread 最新完成 turn 確認 Chrome 插件連線逾時；收藏頁重試後仍不可用，點讚頁為 ERR_TUNNEL_CONNECTION_FAILED。兩頁均未掃描，登入狀態未核實；沒有原帖或視覺素材可供核對。",
       "scan_capped": false,
-      "partial": false,
-      "crossed_previous_boundary": true
+      "partial": true,
+      "crossed_previous_boundary": false
     },
     "upstream_attempt_history": [
       {
@@ -234,6 +244,27 @@
         "scan_capped": false,
         "partial": false,
         "crossed_previous_boundary": true
+      },
+      {
+        "host_id": "local",
+        "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
+        "turn_id": "01a2b800-235a-7ee2-a22c-d56a5b8d6e00",
+        "trigger_at_utc": "2026-12-27T14:55:46.507Z",
+        "checked_at_utc": "2026-12-27T14:58:04Z",
+        "status": "failed_chrome_extension_and_tunnel_connection",
+        "posts_appended": 0,
+        "additions": "UNKNOWN",
+        "last_successful_boundary": "2026-12-26",
+        "archive_file": "X-2026-12-27.md",
+        "archive_sha256": "ffa9a53263526cdd7f0dcbe4dc5239c08adfa4a313d57d5c28dd45995fab3478",
+        "source_urls": [
+          "https://x.com/i/bookmarks",
+          "https://x.com/future_ai_free/likes"
+        ],
+        "evidence": "read_thread 最新完成 turn 確認 Chrome 插件連線逾時；收藏頁重試後仍不可用，點讚頁為 ERR_TUNNEL_CONNECTION_FAILED。兩頁均未掃描，登入狀態未核實；沒有原帖或視覺素材可供核對。",
+        "scan_capped": false,
+        "partial": true,
+        "crossed_previous_boundary": false
       }
     ]
   },
@@ -821,6 +852,10 @@
     {
       "filename": "X-2026-12-26.md",
       "sha256": "e34621afd5edb605ad8f0d7fa215aea335c68bc43eb95aaf1ea49cdea412c49b"
+    },
+    {
+      "filename": "X-2026-12-27.md",
+      "sha256": "ffa9a53263526cdd7f0dcbe4dc5239c08adfa4a313d57d5c28dd45995fab3478"
     }
   ],
   "processed_posts": {
@@ -9892,7 +9927,8 @@
           "outcome": "no_complete_primary_text"
         }
       },
-      "last_retry_at_utc": "2026-12-09T17:25:24.425427+00:00"
+      "last_retry_at_utc": "2026-12-28T01:11:57.099438+00:00",
+      "retry_note": "官方 oEmbed 回覆 200，取得 drawable、paint 與 3D 位置同步說明，但正文仍以省略號截斷；保留待核。"
     },
     "2128597439124746602": {
       "url": "https://x.com/dotey/status/2128597439124746602",
@@ -13431,11 +13467,15 @@
         "點讚"
       ],
       "decision": "pending_verification",
-      "cards": [],
-      "missing": [
-        "已看影片取樣，畫面主要為設計工作區；與 iOS 網頁執行宣稱的對應流程仍待核對"
+      "cards": [
+        "peach-canvas-simulator-review"
       ],
-      "checked_at_utc": "2026-12-17T01:03:26.148533+00:00"
+      "missing": [
+        "原帖短文已由官方 oEmbed 取得；完整影片流程與模擬器相容性仍未驗證。"
+      ],
+      "checked_at_utc": "2026-12-28T01:11:57.099438+00:00",
+      "verification": "official_oembed_and_product_documentation",
+      "note": "依官方文件與首頁畫布配圖建立部分卡片；原帖影片尚未完整核對，維持待核。"
     },
     "2133218681773764916": {
       "url": "https://x.com/Kubai087/status/2133218681773764916",
@@ -15066,6 +15106,9 @@
     ],
     "animate-ui-motion-primitives": [
       "公開示範未涵蓋完整操作與實作驗證。"
+    ],
+    "peach-canvas-simulator-review": [
+      "原帖影片完整流程及跨平台相容性未驗證。"
     ]
   },
   "next_run": [
@@ -16005,6 +16048,35 @@
       "pending_ids": [],
       "official_posts_verified": 5,
       "basis": "五則官方嵌入核對；Gakku 公開影片裁圖與 Cuvii 官網文章已核對，新增兩張。三則工作方法或模型介紹不收錄。上游完成回報確認跨過舊邊界且未達上限。"
+    },
+    {
+      "checked_at_utc": "2026-12-27T14:58:04Z",
+      "files": [
+        "X-2026-12-27.md"
+      ],
+      "archive_sha256": "ffa9a53263526cdd7f0dcbe4dc5239c08adfa4a313d57d5c28dd45995fab3478",
+      "posts_screened": 0,
+      "new_status_ids": [],
+      "scan_status": "upstream_scan_failed_additions_unknown",
+      "cards_created": 0,
+      "cards_merged": 0,
+      "pending_ids": [],
+      "basis": "輸入只記錄 Chrome 插件連線逾時、收藏頁無法訪問及點讚頁 ERR_TUNNEL_CONNECTION_FAILED；兩頁均未掃描。不能推定無新增，成功邊界保留 2026-12-26。無原帖或視覺證據可供設計核對，未建卡或合併。"
     }
-  ]
+  ],
+  "historical_retry_2026_12_28": {
+    "checked_at_utc": "2026-12-28T01:11:57.099438+00:00",
+    "retried_ids": [
+      "2132528719696912567",
+      "2128563226766115002"
+    ],
+    "new_cards": [
+      "peach-canvas-simulator-review"
+    ],
+    "pending_ids": [
+      "2132528719696912567",
+      "2128563226766115002"
+    ],
+    "basis": "Peach 官方短文、文件與首頁畫布配圖支持部分卡片，原帖影片仍待核；HTML-in-Canvas oEmbed 正文截斷，保留待核。"
+  }
 }

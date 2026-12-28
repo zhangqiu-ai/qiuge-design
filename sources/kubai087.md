@@ -748,3 +748,11 @@ rg -n -F '2119359092334743735' cases sources
 ## 2026-12-27
 
 新增 [Capwise 圖標方向](../cases/kubai-capwise-icon-directions/case.md)、[Sunbeam 設計系統](../cases/sunbeam-design-system-promo/case.md)兩張；補充 [光學重量](../cases/kubai-optical-alignment-blur/case.md)、[橫向捲動提示](../cases/kubai-scroll-gradient-affordance/case.md)與 [草圖查找](../cases/kubai-icons-generation-workflow/case.md)三張。Capwise 重複展示合併；Aside 使用感想與單純稱讚圖標未收錄。公開索引從 408 增至 416，核對範圍不代表完整帳戶歷史。Sunbeam 動畫、Capwise 上線與橫向按鈕實作仍待驗證。
+
+## 2026-12-28
+
+新增 [Tahoe UI 人與 Agent 共用控制項](../cases/tahoeui-shared-human-agent-controls/case.md)與 [moji.dance 漢字漫步](../cases/moji-dance-hanzi-radical-walk/case.md) 2 張。補充 [Kubai Icons 贊助彈窗](../cases/kubai-icons-friend-link-wall/case.md)、[AI 圖標分類及 Flutter 取用](../cases/kubai-icons-generation-workflow/case.md)與 [SnipTick](../cases/sniptick-screenshot-annotation/case.md) 3 張。圖標數量為作者公告，Flutter 未執行驗證。Tahoe 展示使用腳本與樣本資料。
+
+公開索引 416 增至 422；六筆新線索中，用量回應與網站邀請未提供新設計方法，未收錄。Tahoe 為 Kubai 引用 z1hanhuang 原帖。官方帳戶完整時間線尚未遍歷，未推進全域邊界。
+
+歷史補查恢復 moji.dance 作者原帖與第三方配圖；SnipTick 原圖仍缺。RicoUI 文章正文與圖片、Egolite 完整文字及影片仍待核對。

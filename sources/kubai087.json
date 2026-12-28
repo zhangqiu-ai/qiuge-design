@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-27T01:09:47.107090+00:00",
+  "checked_at_utc": "2026-12-28T01:06:07.613593+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 203,
+    "case_count": 205,
     "series_cards": 36,
-    "other_cards": 167,
+    "other_cards": 169,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -7846,10 +7846,10 @@
       "decision": "repost_merged",
       "source": "https://x.com/Kubai087/status/2133765422281597281",
       "published_at": "2026-12-18T03:24:54.773000+00:00",
-      "reason": "原帖提及圖標更新；以產品官網指南補查截圖標註佈局，原帖媒體仍缺。",
+      "reason": "SnipTick 原作者文字確認接入 Kubai Icons 與調整 Go 上 Layered 展示；原帖圖片仍缺。",
       "card": "sniptick-screenshot-annotation",
       "verification": "official_oembed_and_primary_media",
-      "checked_at_utc": "2026-12-26T01:10:48.024577+00:00"
+      "checked_at_utc": "2026-12-28T01:07:14.961094+00:00"
     },
     "2136680632852086877": {
       "source": "https://x.com/Kubai087/status/2136680632852086877",
@@ -7920,6 +7920,76 @@
       "card": "kubai-icons-generation-workflow",
       "verification": "official_oembed_and_primary_media",
       "checked_at_utc": "2026-12-27T01:09:47.107090+00:00"
+    },
+    "2137260743229878598": {
+      "source": "https://x.com/Kubai087/status/2137260743229878598",
+      "published_at": "2026-12-27T18:54:04.227+00:00",
+      "decision": "not_selected",
+      "reason": "用量額度已用完的回應，無設計方法。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-28T01:06:07.613593+00:00"
+    },
+    "2137178990125441310": {
+      "source": "https://x.com/Kubai087/status/2137178990125441310",
+      "published_at": "2026-12-27T13:29:12.768+00:00",
+      "decision": "not_selected",
+      "reason": "邀請使用既有 Vibe Design Tips 網站，未提出新設計方法或新篇。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-28T01:06:07.613593+00:00"
+    },
+    "2137188004347441551": {
+      "source": "https://x.com/Kubai087/status/2137188004347441551",
+      "published_at": "2026-12-27T14:05:01.926+00:00",
+      "decision": "merged_update",
+      "reason": "贊助彈窗展示價格、詢問與贊助入口；已檢視影片。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-28T01:06:07.613593+00:00",
+      "card": "kubai-icons-friend-link-wall"
+    },
+    "2137101136415072642": {
+      "source": "https://x.com/Kubai087/status/2137101136415072642",
+      "published_at": "2026-12-27T08:19:50.997+00:00",
+      "decision": "repost_merged",
+      "reason": "166 個 AI 工具圖標的同一段展示，合併圖標取用卡。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-28T01:06:07.613593+00:00",
+      "card": "kubai-icons-generation-workflow"
+    },
+    "2136821478805151959": {
+      "source": "https://x.com/Kubai087/status/2136821478805151959",
+      "published_at": "2026-12-26T13:48:35.427+00:00",
+      "decision": "merged_update",
+      "reason": "AI 圖標線性與分層分類展示，已抽樣官方影片。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-28T01:06:07.613593+00:00",
+      "card": "kubai-icons-generation-workflow"
+    },
+    "2137080911200125140": {
+      "source": "https://x.com/Kubai087/status/2137080911200125140",
+      "published_at": "2026-12-27T06:59:28.930+00:00",
+      "decision": "merged_update",
+      "reason": "Flutter 官方文件列出圖標元件與動效控制，合併既有圖標取用流程。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-28T01:06:07.613593+00:00",
+      "card": "kubai-icons-generation-workflow"
+    },
+    "2137103444758720808": {
+      "source": "https://x.com/Kubai087/status/2137103444758720808",
+      "published_at": "2026-12-27T08:29:01.349+00:00",
+      "decision": "repost_merged",
+      "reason": "Kubai 引用 z1hanhuang 的 Tahoe UI 發布帖；已核對官方 README 與儀表板圖。",
+      "verification": "official_oembed_and_primary_source",
+      "checked_at_utc": "2026-12-28T01:06:07.613593+00:00",
+      "card": "tahoeui-shared-human-agent-controls"
+    },
+    "2133736032713806234": {
+      "source": "https://x.com/Kubai087/status/2133736032713806234",
+      "published_at": "2026-12-18T01:28:07.754+00:00",
+      "decision": "repost_merged",
+      "reason": "引用 Piers Cowburn 的 moji.dance 漢字輪廓漫步；原帖與 Codrops 專題配圖已核對，未直接操作。",
+      "card": "moji-dance-hanzi-radical-walk",
+      "verification": "official_oembed_and_third_party_visuals",
+      "checked_at_utc": "2026-12-28T01:07:14.961094+00:00"
     }
   },
   "public_profile_snapshot_ids": [
@@ -8395,6 +8465,18 @@
     "2136748801742565652": {
       "original_id": "2136721669335269552",
       "original_author": "Stv_Lynn"
+    },
+    "2137101136415072642": {
+      "original_id": "2136821478805151959",
+      "original_author": "Kubai087"
+    },
+    "2137103444758720808": {
+      "original_id": "2136941203300212798",
+      "original_author": "z1hanhuang"
+    },
+    "2133736032713806234": {
+      "original_id": "2133507338032275471",
+      "original_author": "pierscowburn"
     }
   },
   "author_prompt_replies": {
@@ -9183,12 +9265,6 @@
       "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
       "verification": "official_oembed_partial"
     },
-    "2133736032713806234": {
-      "source": "https://x.com/Kubai087/status/2133736032713806234",
-      "reason": "漢字輪廓導航的趣味互動；官方嵌入僅短評與連結，待原作與畫面。",
-      "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
-      "verification": "official_oembed_partial"
-    },
     "2134839116089225550": {
       "source": "https://x.com/Kubai087/status/2134839116089225550",
       "reason": "索引描述夜間 Agent 工作流；官方 oEmbed 回覆 404，待定位原文。",
@@ -9211,7 +9287,7 @@
       "verification": "official_oembed_partial"
     }
   },
-  "latest_discovery_index_total": 416,
+  "latest_discovery_index_total": 422,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -9415,7 +9491,9 @@
     "ddynmcs-glass-navigation-bar",
     "sniptick-screenshot-annotation",
     "kubai-capwise-icon-directions",
-    "sunbeam-design-system-promo"
+    "sunbeam-design-system-promo",
+    "tahoeui-shared-human-agent-controls",
+    "moji-dance-hanzi-radical-walk"
   ],
   "last_profile_check": {
     "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
@@ -9547,19 +9625,19 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-27T01:09:47.107090+00:00",
-    "status": "新增 Capwise 與 Sunbeam 兩張；補充圖標光學重量、橫向捲動與草圖查找三張。",
+    "checked_at_utc": "2026-12-28T01:06:07.613593+00:00",
+    "status": "新增 Tahoe UI 與歷史 moji.dance；補充贊助彈窗、圖標取用與 SnipTick 作者文字。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 206,
+    "not_selected": 208,
     "collected_or_merged": 355,
     "supporting_reference": 36,
     "edit_history_alias": 2,
-    "merged_update": 13,
+    "merged_update": 16,
     "collected_partial": 1,
     "supporting_existing": 14,
-    "repost_merged": 14,
+    "repost_merged": 17,
     "pending_verification": 11
   },
   "discovery_index_audit_2026_12_03": {
@@ -11492,6 +11570,34 @@
       ],
       "verification": "official_oembed_and_primary_media",
       "checked_at_utc": "2026-12-27T01:12:33.416715+00:00"
+    },
+    "2136941203300212798": {
+      "source_id": "2136941203300212798",
+      "source": "https://x.com/z1hanhuang/status/2136941203300212798",
+      "author": "z1hanhuang",
+      "canonical_id": "2136941203300212798",
+      "published_at": "2026-12-26T21:44:19.971+00:00",
+      "relationship": "quoted_original",
+      "decision": "collected_or_merged",
+      "cards": [
+        "tahoeui-shared-human-agent-controls"
+      ],
+      "verification": "public_quote_and_official_readme_images",
+      "checked_at_utc": "2026-12-28T01:06:07.613593+00:00"
+    },
+    "2133507338032275471": {
+      "source_id": "2133507338032275471",
+      "source": "https://x.com/pierscowburn/status/2133507338032275471",
+      "author": "Piers Cowburn",
+      "canonical_id": "2133507338032275471",
+      "published_at": "2026-12-17T10:19:22.693+00:00",
+      "relationship": "quoted_original",
+      "decision": "collected_or_merged",
+      "cards": [
+        "moji-dance-hanzi-radical-walk"
+      ],
+      "verification": "official_oembed_and_third_party_visuals",
+      "checked_at_utc": "2026-12-28T01:07:14.961094+00:00"
     }
   },
   "discovery_index_audit_2026_12_14": {
@@ -11691,5 +11797,30 @@
       "2136318494585078079"
     ],
     "scope": "公開索引新增八筆；官方原帖及可用媒體核對。完整帳戶時間線未遍歷，不推進全域邊界。"
+  },
+  "discovery_index_audit_2026_12_28": {
+    "checked_at_utc": "2026-12-28T01:06:07.613593+00:00",
+    "previous_total": 416,
+    "index_advertised_total": 422,
+    "source_ids": [
+      "2137260743229878598",
+      "2137178990125441310",
+      "2137188004347441551",
+      "2137101136415072642",
+      "2137080911200125140",
+      "2137103444758720808"
+    ],
+    "scope": "公開索引六筆新線索；官方嵌入、引用原帖、文件及可用媒體已核對。完整帳戶時間線未遍歷，未推進全域邊界。"
+  },
+  "historical_retry_2026_12_28": {
+    "checked_at_utc": "2026-12-28T01:07:14.961094+00:00",
+    "resolved_ids": [
+      "2133765422281597281",
+      "2133736032713806234"
+    ],
+    "pending_ids": [
+      "2133868518689157123"
+    ],
+    "scope": "SnipTick 文字恢復但原圖仍缺；moji.dance 以作者原帖與第三方配圖補收。RicoUI 文章與 Egolite 完整文字仍缺。"
   }
 }
