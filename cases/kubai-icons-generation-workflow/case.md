@@ -470,3 +470,39 @@ Kubai 說剛發布、喜歡新的雙色圖標，並稱不滿意可用配套 Skil
 [Flutter 文件公告](https://x.com/Kubai087/status/2137080911200125140)連到[官方文件](https://icons.kubai.design/docs/flutter/)。文件展示 `KubaiIcon`、`KubaiDuotoneIcon`、`KubaiLineIcon` 三種元件，並列出 `active`、`trigger`、`progress` 和 `KubaiMotionArea` 的用法。文件說明開啟減少動態時的處理方式；本次未安裝或執行 Flutter 套件。
 
 **推論**：共用 AI 標記可讓同組功能在圖標庫中並排比較。移植時仍需檢查各圖標的小尺寸辨識，並以鍵盤焦點與減少動態設定驗證互動。影片抽樣未驗證所有圖標的動畫。
+
+## 2026-12-29：社區套件列表
+
+[作者公告](https://x.com/Kubai087/status/2137464649255932290)連到[社區套件文件](https://icons.kubai.design/docs/community/)。頁面將套件、用途與支援風格分欄，並說明由社區維護、版本可能落後官方套件。頁尾提供開啟議題與留言入口。
+
+![社區套件用途與風格欄](51-community-package-styles.jpg)
+*原帖截圖的用途與風格欄列出各套件適用平台及 Layered、Two-tone、Line 等支援範圍；已裁去維護者帳號欄。*
+
+**推論**：並列用途與風格可協助開發者先判斷套件是否適合自己的環境。取用前仍需到各套件確認版本、授權與安裝方式；本次未執行社區套件。
+
+## 2026-12-29：Rust 與 NSH 取用
+
+[作者公告](https://x.com/Kubai087/status/2137491719608512764)展示 Rust 與 NSH 套件入口。影片先呈現 Kubai Icons 圖標，再分出兩個平台與對應安裝指令。
+
+![Rust 套件指令](52-rust-package.jpg)
+*Rust 標記亮起時顯示 cargo add kubai-icons。*
+
+![NSH 套件指令](53-nsh-package.jpg)
+*NSH 標記亮起時顯示 nsh add kubai-icons-nsh。*
+
+平台套件可能由不同維護者發布，請查[社區套件列表](https://icons.kubai.design/docs/community/)的支援範圍與版本。影片中的指令未執行。
+
+## 2026-12-29：VideoScript 替換圖標
+
+[Erwin 的展示](https://x.com/ErwinWu000/status/2137469563151262124)說明將 VideoScript 的 60 個圖標換成 Kubai Icons，選用 Line 風格。影片展示圖標網格與不同風格；數量為作者自述。
+
+![單一圖標展示](54-videoscript-icon.jpg)
+*圓角方格內呈現線性圖標。*
+
+![圖標網格](55-videoscript-grid.jpg)
+*多個圖標依格排列，供比較線條和尺寸。*
+
+![風格比較](56-videoscript-styles.jpg)
+*深色畫面並列 Line、Layered、Two-tone 的圖標示例。*
+
+作者表示懸停與點按時圖標依語意動作。移植時應在實際控制項檢查動作提示、焦點與減少動態設定；本次未操作產品。

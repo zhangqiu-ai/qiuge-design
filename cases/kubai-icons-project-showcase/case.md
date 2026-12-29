@@ -41,3 +41,12 @@ Projects 頁以淡灰圖標方格作背景，把項目標誌與名稱放在橫�
 ## 來源與核實
 
 [官方原帖](https://x.com/Kubai087/status/2134255060339314742)與[Projects 頁](https://icons.kubai.design/showcase/)。素材為原帖影片 2、6、10 秒裁切影格。與[友鏈牆](../kubai-icons-friend-link-wall/case.md)分別對應採用者圖標與網站預覽交換流程。
+
+## 2026-12-29：Tomoru 與 akproxy 展示入口
+
+[Tomoru 作者貼文](https://x.com/ACAne0320/status/2137600486115262968)感謝 Kubai Icons 收錄。其附圖顯示首頁 Used in production 列以圖標與產品名排列，其中包含 Tomoru、akproxy。此圖只證明展示列出現這些項目。
+
+![首頁產品展示列](06-tomoru-showcase.jpg)
+*首頁底部橫列以圖標與名稱標示使用產品，裁圖保留展示列。*
+
+[Kubai 回覆](https://x.com/Kubai087/status/2137569671981482369)表示已將 akproxy 加到首頁。[作者致謝貼文](https://x.com/Kubai087/status/2137614580692267256)可由公開嵌入核對至 Shino 的原帖。未獨立驗證兩個產品的套件整合。

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-28T01:06:07.613593+00:00",
+  "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 205,
+    "case_count": 209,
     "series_cards": 36,
-    "other_cards": 169,
+    "other_cards": 173,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -7990,6 +7990,103 @@
       "card": "moji-dance-hanzi-radical-walk",
       "verification": "official_oembed_and_third_party_visuals",
       "checked_at_utc": "2026-12-28T01:07:14.961094+00:00"
+    },
+    "2137614580692267256": {
+      "source": "https://x.com/Kubai087/status/2137614580692267256",
+      "published_at": "2026-12-28T18:20:05+00:00",
+      "decision": "repost_merged",
+      "reason": "Tomoru 作者致謝並展示首頁產品列。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
+      "card": "kubai-icons-project-showcase"
+    },
+    "2137569671981482369": {
+      "source": "https://x.com/Kubai087/status/2137569671981482369",
+      "published_at": "2026-12-28T15:21:38+00:00",
+      "decision": "collected_or_merged",
+      "reason": "akproxy 本機接入畫面與作者回覆。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
+      "card": "akproxy-local-ai-api-bridge"
+    },
+    "2137544401882947638": {
+      "source": "https://x.com/Kubai087/status/2137544401882947638",
+      "published_at": "2026-12-28T13:41:13+00:00",
+      "decision": "repost_merged",
+      "reason": "Colab-yoga 托盤工作台與用量入口。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
+      "card": "colab-yoga-tray-console"
+    },
+    "2137544351714877908": {
+      "source": "https://x.com/Kubai087/status/2137544351714877908",
+      "published_at": "2026-12-28T13:41:01+00:00",
+      "decision": "not_selected",
+      "reason": "轉述改造經驗，沒有具體方法。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-29T01:11:25.762902+00:00"
+    },
+    "2137460392557428839": {
+      "source": "https://x.com/Kubai087/status/2137460392557428839",
+      "published_at": "2026-12-28T08:07:24+00:00",
+      "decision": "repost_merged",
+      "reason": "3D 圖標庫篩選索引。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
+      "card": "3d-icon-gallery-library"
+    },
+    "2137464649255932290": {
+      "source": "https://x.com/Kubai087/status/2137464649255932290",
+      "published_at": "2026-12-28T08:24:19+00:00",
+      "decision": "merged_update",
+      "reason": "社區套件用途與風格欄。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
+      "card": "kubai-icons-generation-workflow"
+    },
+    "2137491719608512764": {
+      "source": "https://x.com/Kubai087/status/2137491719608512764",
+      "published_at": "2026-12-28T10:11:53+00:00",
+      "decision": "merged_update",
+      "reason": "Rust 與 NSH 套件取用影片。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
+      "card": "kubai-icons-generation-workflow"
+    },
+    "2137470413265592805": {
+      "source": "https://x.com/Kubai087/status/2137470413265592805",
+      "published_at": "2026-12-28T08:47:13+00:00",
+      "decision": "repost_merged",
+      "reason": "VideoScript 圖標風格替換展示。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
+      "card": "kubai-icons-generation-workflow"
+    },
+    "2137414974133944606": {
+      "source": "https://x.com/Kubai087/status/2137414974133944606",
+      "published_at": "2026-12-28T05:06:55+00:00",
+      "decision": "repost_merged",
+      "reason": "PaneTool 圖片格式轉換動畫。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
+      "card": "panetool-image-conversion-animation"
+    },
+    "2137397740292419669": {
+      "source": "https://x.com/Kubai087/status/2137397740292419669",
+      "published_at": "2026-12-28T03:58:26+00:00",
+      "decision": "merged_update",
+      "reason": "行動彈窗改抽屜與 Safari 色條回覆。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
+      "card": "kubai-999-023-mobile-web"
+    },
+    "2137357978949095778": {
+      "source": "https://x.com/Kubai087/status/2137357978949095778",
+      "published_at": "2026-12-28T01:20:27+00:00",
+      "decision": "not_selected",
+      "reason": "詢問希望支援的框架與圖標類別，沒有具體方法。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-29T01:11:25.762902+00:00"
     }
   },
   "public_profile_snapshot_ids": [
@@ -8477,6 +8574,34 @@
     "2133736032713806234": {
       "original_id": "2133507338032275471",
       "original_author": "pierscowburn"
+    },
+    "2137614580692267256": {
+      "original_id": "2137600486115262968",
+      "original_author": "ACAne0320"
+    },
+    "2137569671981482369": {
+      "original_id": "2137502290613514441",
+      "original_author": null
+    },
+    "2137544401882947638": {
+      "original_id": "2137542339950154072",
+      "original_author": "irrrational"
+    },
+    "2137460392557428839": {
+      "original_id": "2137446078610100556",
+      "original_author": null
+    },
+    "2137470413265592805": {
+      "original_id": "2137469563151262124",
+      "original_author": "ErwinWu000"
+    },
+    "2137414974133944606": {
+      "original_id": "2137413372153090061",
+      "original_author": "0xbroli"
+    },
+    "2137397740292419669": {
+      "original_id": "2137363906725327217",
+      "original_author": "__oQuery"
     }
   },
   "author_prompt_replies": {
@@ -9287,7 +9412,7 @@
       "verification": "official_oembed_partial"
     }
   },
-  "latest_discovery_index_total": 422,
+  "latest_discovery_index_total": 433,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -9493,7 +9618,11 @@
     "kubai-capwise-icon-directions",
     "sunbeam-design-system-promo",
     "tahoeui-shared-human-agent-controls",
-    "moji-dance-hanzi-radical-walk"
+    "moji-dance-hanzi-radical-walk",
+    "akproxy-local-ai-api-bridge",
+    "colab-yoga-tray-console",
+    "3d-icon-gallery-library",
+    "panetool-image-conversion-animation"
   ],
   "last_profile_check": {
     "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
@@ -9625,19 +9754,19 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-28T01:06:07.613593+00:00",
-    "status": "新增 Tahoe UI 與歷史 moji.dance；補充贊助彈窗、圖標取用與 SnipTick 作者文字。",
+    "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
+    "status": "新增 4 張，補充 4 張，含 SnipTick 歷史影片。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 208,
-    "collected_or_merged": 355,
+    "not_selected": 210,
+    "collected_or_merged": 356,
     "supporting_reference": 36,
     "edit_history_alias": 2,
-    "merged_update": 16,
+    "merged_update": 19,
     "collected_partial": 1,
     "supporting_existing": 14,
-    "repost_merged": 17,
+    "repost_merged": 22,
     "pending_verification": 11
   },
   "discovery_index_audit_2026_12_03": {
@@ -11822,5 +11951,24 @@
       "2133868518689157123"
     ],
     "scope": "SnipTick 文字恢復但原圖仍缺；moji.dance 以作者原帖與第三方配圖補收。RicoUI 文章與 Egolite 完整文字仍缺。"
+  },
+  "discovery_index_audit_2026_12_29": {
+    "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
+    "previous_total": 422,
+    "index_advertised_total": 433,
+    "source_ids": [
+      "2137614580692267256",
+      "2137569671981482369",
+      "2137544401882947638",
+      "2137544351714877908",
+      "2137460392557428839",
+      "2137464649255932290",
+      "2137491719608512764",
+      "2137470413265592805",
+      "2137414974133944606",
+      "2137397740292419669",
+      "2137357978949095778"
+    ],
+    "scope": "公開索引十一筆；官方嵌入與可用素材核對。完整帳戶時間線仍未遍歷，未推進全域邊界。"
   }
 }

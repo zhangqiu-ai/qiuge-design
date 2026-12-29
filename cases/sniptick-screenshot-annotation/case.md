@@ -8,7 +8,7 @@ tags: [content-editing, feedback, accessibility]
 source: https://x.com/Kubai087/status/2133765422281597281
 date: 2026-12-26
 published_at: 2026-12-18T03:24:54.773Z
-missing: ["interaction: 官方圖示為靜態指南圖，未驗證工具列操作、儲存或取消結果", "source-post-media: Kubai 引用的原帖圖片未取回；本卡使用 SnipTick 官網指南圖"]
+missing: ["interaction: 原帖影片展示最近截圖、偏好設定與複製回饋畫面；未操作產品或驗證操作後結果"]
 ---
 
 ## 問題
@@ -20,9 +20,18 @@ missing: ["interaction: 官方圖示為靜態指南圖，未驗證工具列操�
 ![](01-annotation-toolbar.png)
 *SnipTick 官網指南圖：圖表截圖被框選，箭頭工具在貼近選取區下方的浮動工具列中高亮。*
 
-- 選取框沿截圖內容外圍描出邊界，角落顯示選取尺寸；工具列緊貼選取範圍下緣，讓標註控制和目標保持同一視野。
+![](02-source-recent-screens.png)
+*Ethan Liu 原帖影片約 2 秒：最近截圖以三欄卡片排列，選中項目帶有外框與時間標記。*
+
+![](03-source-settings.png)
+*原帖影片約 12 秒：深色偏好設定以圖標和文字列出截圖快捷鍵、複製色值、成功提示音、貼圖等選項。*
+
+![](04-source-copy-feedback.png)
+*原帖影片約 16 秒：最近截圖頁底部顯示已複製狀態，旁邊提供預覽、複製與保存控制。*
+
+- 官網指南圖展示選取框沿截圖內容外圍描出邊界，角落顯示選取尺寸；工具列緊貼選取範圍下緣。這是靜態指南畫面。
 - 工具列依序展示矩形、圓形、箭頭、自由筆、遮蔽、文字與復原等控制；分隔線後另有文字辨識、翻譯及長截圖相關圖標。
-- 右側以 X 和勾選按鈕呈現取消與完成的選擇。這是官網靜態指南畫面，不能據此確認實際點擊後的行為。
+- 原帖影片另展示最近截圖卡片、偏好設定分類，以及保存列中的「已複製」狀態。影片可支持畫面觀察，不能確認按鈕操作是否成功或狀態如何觸發。
 - SnipTick 官網將產品描述為 macOS 截圖工具，列出標註、遮蔽、OCR、翻譯及並排釘選等功能；此處只記錄畫面中可見的標註狀態。
 
 ## 為什麼有效（推論）
@@ -39,4 +48,4 @@ missing: ["interaction: 官方圖示為靜態指南圖，未驗證工具列操�
 
 - [SnipTick 官網](https://sniptick.soaring-labs.com/)（產品描述與指南圖）
 - [Kubai 引用帖](https://x.com/Kubai087/status/2133765422281597281)（提及接入 Kubai icons 與 Layered 類型圖標展示調整）
-- [原作者 Ethan Liu 的帖](https://x.com/peekbomb/status/2133763743922459132)（官方 X oEmbed 可讀到「給 SnipTick 也加上了 Kubai icons」，並提及再次優化 Go 上 Layered 類型圖標的展示效果與效能；原帖附圖本次仍未取回，因此不把這項圖標更新描述成已觀察到的畫面）
+- [原作者 Ethan Liu 的帖](https://x.com/peekbomb/status/2133763743922459132)（正文可讀到接入 Kubai icons 與優化 Go 上 Layered 圖標展示及效能；18 秒原帖影片已從 X 的 `video.twimg.com` CDN 取得並逐秒抽樣，本卡保留 2、12、16 秒畫面。媒體 CDN URL 由第三方 X 貼文解析服務回傳，內容主機為 X。影片取樣未見 Layered 圖標本身，因此不把該更新描述成已觀察到的畫面。）

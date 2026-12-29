@@ -756,3 +756,9 @@ rg -n -F '2119359092334743735' cases sources
 公開索引 416 增至 422；六筆新線索中，用量回應與網站邀請未提供新設計方法，未收錄。Tahoe 為 Kubai 引用 z1hanhuang 原帖。官方帳戶完整時間線尚未遍歷，未推進全域邊界。
 
 歷史補查恢復 moji.dance 作者原帖與第三方配圖；SnipTick 原圖仍缺。RicoUI 文章正文與圖片、Egolite 完整文字及影片仍待核對。
+
+## 2026-12-29
+
+新增 [akproxy](../cases/akproxy-local-ai-api-bridge/case.md)、[Colab-yoga](../cases/colab-yoga-tray-console/case.md)、[3D 圖標庫](../cases/3d-icon-gallery-library/case.md)、[PaneTool](../cases/panetool-image-conversion-animation/case.md) 4 張。補充 [圖標取用](../cases/kubai-icons-generation-workflow/case.md)、[產品展示列](../cases/kubai-icons-project-showcase/case.md)、[023 行動網頁](../cases/kubai-999-023-mobile-web/case.md)、[SnipTick](../cases/sniptick-screenshot-annotation/case.md) 4 張。
+
+圖標套件與 VideoScript 展示合併既有卡；Tomoru 為字幕產品展示列。兩則一般邀請／提問未收錄。公開索引 422 增至 433；完整時間線未遍歷。3D 圖庫預覽需登入，部分產品影片與實際操作仍待核。
