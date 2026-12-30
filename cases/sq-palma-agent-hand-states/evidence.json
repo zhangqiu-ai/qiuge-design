@@ -1,0 +1,71 @@
+{
+  "canonical_source": "https://x.com/Kubai087/status/2137784746088559043",
+  "sources": [
+    {
+      "id": "2137784746088559043",
+      "url": "https://x.com/Kubai087/status/2137784746088559043",
+      "role": "Kubai quote post",
+      "verification": "X official oEmbed confirmed author 枯白 Kubai and the link to the quoted hand component."
+    },
+    {
+      "id": "2137568584507544028",
+      "url": "https://x.com/LgyLight/status/2137568584507544028",
+      "role": "quoted original",
+      "verification": "X official oEmbed confirmed author 三秋十李 Sergio (@LgyLight) and SQ-Palma description."
+    },
+    {
+      "id": "2137470014550855842",
+      "url": "https://x.com/LgyLight/status/2137470014550855842",
+      "role": "related author demo post",
+      "verification": "X official oEmbed confirmed the same author and “Give AI a hand” description; its video carries the states inspected for this card."
+    }
+  ],
+  "official_project": "https://github.com/sanqiushili/sq-palma",
+  "media": {
+    "id": "2137468498309988352",
+    "source_post_id": "2137470014550855842",
+    "url": "https://video.twimg.com/amplify_video/2137468498309988352/vid/avc1/1920x1080/PL-GzGkDpI7if26K.mp4?tag=29",
+    "duration_seconds": 34,
+    "source_dimensions": [
+      1920,
+      1080
+    ],
+    "retrieval": "Direct X-hosted video.twimg.com file. Media ID and variants discovered through FxTwitter metadata, corroborated against official X post author/text and linked original post.",
+    "downloaded_source_sha256": "901be28b912839d5296a8acf729cff91e576bb738fbb3868052c9b202575bcf7"
+  },
+  "inspection": {
+    "sampling": "ffmpeg fps=1 across complete 34-second source",
+    "frames": [
+      {
+        "file": "01-searching-state.jpg",
+        "timestamp_seconds": 10,
+        "width": 1920,
+        "height": 1080,
+        "sha256": "92c344bc01285e141e39f92712691ec2465da7d57cf2b48074554906d50e8aa5"
+      },
+      {
+        "file": "02-tool-calling-state.jpg",
+        "timestamp_seconds": 11,
+        "width": 1920,
+        "height": 1080,
+        "sha256": "44374112880f3ca149e9d46a91a4196624484376692fac60aedaca7db5e3eec1"
+      },
+      {
+        "file": "03-shader-variants.jpg",
+        "timestamp_seconds": 19,
+        "width": 1920,
+        "height": 1080,
+        "sha256": "8b540e007b377250a8019d52bd0fc22dcd2161947239ad4a5b1f12a2a601d691"
+      }
+    ]
+  },
+  "deduplication": {
+    "searched": "cases/ and patterns/ for SQ-Palma, sq-palma, LgyLight, 3D agent hand, agent hand states, and hand component",
+    "result": "No same product/component card found. Existing icon-state and generic gesture cards document different visual assets and interaction patterns."
+  },
+  "asset_sha256": {
+    "01-searching-state.jpg": "92c344bc01285e141e39f92712691ec2465da7d57cf2b48074554906d50e8aa5",
+    "02-tool-calling-state.jpg": "44374112880f3ca149e9d46a91a4196624484376692fac60aedaca7db5e3eec1",
+    "03-shader-variants.jpg": "8b540e007b377250a8019d52bd0fc22dcd2161947239ad4a5b1f12a2a601d691"
+  }
+}

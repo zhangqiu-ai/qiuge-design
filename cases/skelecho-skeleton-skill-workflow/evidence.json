@@ -1,0 +1,13 @@
+{
+  "source": "https://x.com/yixiang6688/status/2137713705144271079",
+  "media_url": "https://video.twimg.com/amplify_video/2137713605684666368/vid/avc1/3840x2160/LUtrdlDbZNYLC7ff.mp4?tag=29",
+  "downloaded_source_sha256": "57098f97b2192b6ef5a115ff75d14c315c19e8a89140e773d0e6b63cc5dd5964",
+  "verification": "X official oEmbed author and text; media URL resolved through public metadata and downloaded from X CDN. Visual samples inspected.",
+  "assets": {
+    "skelecho-04.jpg": "e534e34e69344d8e470cd2bd7c5f059fa17ab9301083bf05541215ce96e6d867",
+    "skelecho-09.jpg": "f287dfcbf5742624ea37911f3b1c0637048bd69ec9dda8f140c739380b4dfa4c",
+    "skelecho-15.jpg": "6bf7e7406b96f333c85b3613236878ee3465e91511c2131a44df53e643b9cf81",
+    "skelecho-20.jpg": "65404111704b928bc5176f74ec90182d6275fb9800ae25d552944d93c22a9880",
+    "skelecho-25.jpg": "72554b527111865c5190206bc62cb2c51be08e0a54e2077e3a199f6a36f26f4e"
+  }
+}

@@ -506,3 +506,27 @@ Kubai 說剛發布、喜歡新的雙色圖標，並稱不滿意可用配套 Skil
 *深色畫面並列 Line、Layered、Two-tone 的圖標示例。*
 
 作者表示懸停與點按時圖標依語意動作。移植時應在實際控制項檢查動作提示、焦點與減少動態設定；本次未操作產品。
+
+## 2026-12-30 補充：Style Engine 與 React Native
+
+[12 月 23 日的 Style Engine 原帖](https://x.com/Kubai087/status/2135672914049687639)展示線性圖標從圓潤到銳利的滑桿。影片可見網格及獨立調節欄；[官方文件](https://icons.kubai.design/docs/guides/style-engine/)列出圓角、曲線、間距與線端四軸，並說明維持圖標外框、細節間距與線端視覺長度的補償。文件提供預覽命令與產生模組的流程；本次未執行 CLI。
+
+![滑桿示例](style-engine-03.jpg)
+*藍底白色線性圖標網格下方，滑桿標示 Style engine。*
+
+![獨立調節](style-engine-07.jpg)
+*滑桿下方另列 Corners、Curves、Spacing 與 Line ends。*
+
+![不同界面](style-engine-11.jpg)
+*粉、亮綠與深色三種介面並列相同類型的清單與底部圖標。*
+
+![圖標網格](style-engine-15.jpg)
+*淡紫底網格下方標出線性圖標數量與命令。*
+
+**推論**：把風格調節拆成有關聯的幾何參數，可能比只改圓角更容易保留細節辨識。移植時比較同一圖標的外框、細縫及線端，並檢查小尺寸；影片中的數量是作者標示，未逐一核對。
+
+[12 月 29 日 React Native 公告](https://x.com/Kubai087/status/2137896730670792786)引用上述 Style Engine 帖；[React Native 文件](https://icons.kubai.design/docs/react-native/)另列逐圖標匯入、size 與 color，以及 active、trigger 和 KubaiMotionArea 的用法。文件說明開啟減少動態時分層圖標跳至狀態、線性圖標保持靜止；本次未在原生裝置執行。移植時明確設定深色模式圖標色彩並驗證觸控與捲動。
+
+[Native Shell 公告](https://x.com/native_shell/status/2137737673100206334)及 [Kubai 引用](https://x.com/Kubai087/status/2137739650118926728)延續既有 NSH 套件取用流程，未新增安裝驗證。
+
+Style Engine 影格來源與雜湊見 [證據紀錄](evidence-style-engine.json)。

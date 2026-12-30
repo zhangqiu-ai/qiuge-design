@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **201 張卡片**：999 系列36張，其他設計參考 165 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **216 張卡片**：999 系列36張，其他設計參考 180 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-26（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-30（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -762,3 +762,12 @@ rg -n -F '2119359092334743735' cases sources
 新增 [akproxy](../cases/akproxy-local-ai-api-bridge/case.md)、[Colab-yoga](../cases/colab-yoga-tray-console/case.md)、[3D 圖標庫](../cases/3d-icon-gallery-library/case.md)、[PaneTool](../cases/panetool-image-conversion-animation/case.md) 4 張。補充 [圖標取用](../cases/kubai-icons-generation-workflow/case.md)、[產品展示列](../cases/kubai-icons-project-showcase/case.md)、[023 行動網頁](../cases/kubai-999-023-mobile-web/case.md)、[SnipTick](../cases/sniptick-screenshot-annotation/case.md) 4 張。
 
 圖標套件與 VideoScript 展示合併既有卡；Tomoru 為字幕產品展示列。兩則一般邀請／提問未收錄。公開索引 422 增至 433；完整時間線未遍歷。3D 圖庫預覽需登入，部分產品影片與實際操作仍待核。
+
+
+## 2026-12-30
+
+新增 [Cell 標誌](../cases/cell-connected-agent-logo/case.md)、[IterX 行動產品頁](../cases/iterx-mobile-product-landing/case.md)、[Dayrise 降雪](../cases/kubai-dayrise-pull-to-refresh-snow/case.md)、[SQ-Palma](../cases/sq-palma-agent-hand-states/case.md)、[Ian 手機寫作台](../cases/ian-mobile-oil-glass-writing-desk/case.md)、[SkelEcho](../cases/skelecho-skeleton-skill-workflow/case.md) 6 張。補充 [Kubai Icons](../cases/kubai-icons-generation-workflow/case.md) 與 [設計指令](../cases/kubai-anti-slop-product-directives/case.md) 2 張。報銷帳單感想不收錄。
+
+公開索引 433 增至 443；十筆線索逐一核對官方嵌入，部分原作者影片以 X 託管影格核對。完整時間線未遍歷。Dayrise 手勢、IterX 選單、SQ-Palma 原生執行及 Ian 編輯操作未驗證；Wish Coding 嵌入後段截斷。
+
+歷史補收 [Egolite 設計走查](../cases/egolite-design-research-state-review/case.md) 1 張，僅採官方嵌入可讀的前兩項，第三項與操作圖仍待補。RicoUI 文章官方嵌入回覆 404，保留待核。

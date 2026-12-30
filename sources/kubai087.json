@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
+  "checked_at_utc": "2026-12-30T01:10:47+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 209,
+    "case_count": 216,
     "series_cards": 36,
-    "other_cards": 173,
+    "other_cards": 180,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -8087,6 +8087,176 @@
       "reason": "詢問希望支援的框架與圖標類別，沒有具體方法。",
       "verification": "official_oembed_and_available_primary_media",
       "checked_at_utc": "2026-12-29T01:11:25.762902+00:00"
+    },
+    "2137911231667454432": {
+      "source": "https://x.com/Kubai087/status/2137911231667454432",
+      "published_at": "2026-12-29T13:58:52+00:00",
+      "decision": "repost_merged",
+      "reason": "Ian 手機寫作台油畫與毛玻璃展示。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "ian-mobile-oil-glass-writing-desk"
+    },
+    "2137817197095637107": {
+      "source": "https://x.com/ianneo_ai/status/2137817197095637107",
+      "published_at": "2026-12-29T07:45:13+00:00",
+      "decision": "collected_or_merged",
+      "reason": "Ian 手機寫作台油畫與毛玻璃展示。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "ian-mobile-oil-glass-writing-desk"
+    },
+    "2137896730670792786": {
+      "source": "https://x.com/Kubai087/status/2137896730670792786",
+      "published_at": "2026-12-29T13:01:15+00:00",
+      "decision": "merged_update",
+      "reason": "React Native 公告引用 Style Engine；官方文件列出元件與動效設定。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "kubai-icons-generation-workflow"
+    },
+    "2135672914049687639": {
+      "source": "https://x.com/Kubai087/status/2135672914049687639",
+      "published_at": "2026-12-23T09:44:36+00:00",
+      "decision": "collected_or_merged",
+      "reason": "React Native 公告引用 Style Engine；官方文件列出元件與動效設定。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "kubai-icons-generation-workflow"
+    },
+    "2137922453083193420": {
+      "source": "https://x.com/Kubai087/status/2137922453083193420",
+      "published_at": "2026-12-29T14:43:28+00:00",
+      "decision": "repost_merged",
+      "reason": "Cell 標誌以平底 Agent 連接兩側圓球。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "cell-connected-agent-logo"
+    },
+    "2137921684032442653": {
+      "source": "https://x.com/chunxiangai/status/2137921684032442653",
+      "published_at": "2026-12-29T14:40:24+00:00",
+      "decision": "collected_or_merged",
+      "reason": "Cell 標誌以平底 Agent 連接兩側圓球。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "cell-connected-agent-logo"
+    },
+    "2137853502961635447": {
+      "source": "https://x.com/Kubai087/status/2137853502961635447",
+      "published_at": "2026-12-29T10:09:29+00:00",
+      "decision": "not_selected",
+      "reason": "開源專案報銷 AI 帳單的個人感想，無具體介面方法。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00"
+    },
+    "2137882348020740379": {
+      "source": "https://x.com/Kubai087/status/2137882348020740379",
+      "published_at": "2026-12-29T12:04:06+00:00",
+      "decision": "repost_merged",
+      "reason": "IterX A1 發布附行動頁面與設備圖；標誌部署屬作者陳述。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "iterx-mobile-product-landing"
+    },
+    "2137590786195861995": {
+      "source": "https://x.com/IterxAI/status/2137590786195861995",
+      "published_at": "2026-12-28T16:45:32+00:00",
+      "decision": "collected_or_merged",
+      "reason": "IterX A1 發布附行動頁面與設備圖；標誌部署屬作者陳述。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "iterx-mobile-product-landing"
+    },
+    "2137829011351011421": {
+      "source": "https://x.com/Kubai087/status/2137829011351011421",
+      "published_at": "2026-12-29T08:32:09+00:00",
+      "decision": "repost_merged",
+      "reason": "Dayrise 刷新觸發降雪；影片未呈現手勢或刷新結果。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "kubai-dayrise-pull-to-refresh-snow"
+    },
+    "2137606154163298541": {
+      "source": "https://x.com/dimagroshev/status/2137606154163298541",
+      "published_at": "2026-12-28T17:46:36+00:00",
+      "decision": "collected_or_merged",
+      "reason": "Dayrise 刷新觸發降雪；影片未呈現手勢或刷新結果。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "kubai-dayrise-pull-to-refresh-snow"
+    },
+    "2137784746088559043": {
+      "source": "https://x.com/Kubai087/status/2137784746088559043",
+      "published_at": "2026-12-29T05:36:16+00:00",
+      "decision": "repost_merged",
+      "reason": "SQ-Palma 3D 手勢狀態；另核對作者英文展示 2137470014550855842。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "sq-palma-agent-hand-states"
+    },
+    "2137568584507544028": {
+      "source": "https://x.com/LgyLight/status/2137568584507544028",
+      "published_at": "2026-12-28T15:17:19+00:00",
+      "decision": "collected_or_merged",
+      "reason": "SQ-Palma 3D 手勢狀態；另核對作者英文展示 2137470014550855842。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "sq-palma-agent-hand-states"
+    },
+    "2137788302505980329": {
+      "source": "https://x.com/Kubai087/status/2137788302505980329",
+      "published_at": "2026-12-29T05:50:24+00:00",
+      "decision": "merged_update",
+      "reason": "Wish Coding 文案精簡與視口折疊提示；官方嵌入後段截斷。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "kubai-anti-slop-product-directives"
+    },
+    "2137724131936514532": {
+      "source": "https://x.com/Kubai087/status/2137724131936514532",
+      "published_at": "2026-12-29T01:35:24+00:00",
+      "decision": "repost_merged",
+      "reason": "SkelEcho 骨架屏語義合併、估算與預覽；作者原帖及影片核對。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "skelecho-skeleton-skill-workflow"
+    },
+    "2137713705144271079": {
+      "source": "https://x.com/yixiang6688/status/2137713705144271079",
+      "published_at": "2026-12-29T00:53:58+00:00",
+      "decision": "collected_or_merged",
+      "reason": "SkelEcho 骨架屏語義合併、估算與預覽；作者原帖及影片核對。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "skelecho-skeleton-skill-workflow"
+    },
+    "2137739650118926728": {
+      "source": "https://x.com/Kubai087/status/2137739650118926728",
+      "published_at": "2026-12-29T02:37:04+00:00",
+      "decision": "repost_merged",
+      "reason": "Native Shell 支援 NSH 套件；未執行安裝。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "kubai-icons-generation-workflow"
+    },
+    "2137737673100206334": {
+      "source": "https://x.com/native_shell/status/2137737673100206334",
+      "published_at": "2026-12-29T02:29:13+00:00",
+      "decision": "collected_or_merged",
+      "reason": "Native Shell 支援 NSH 套件；未執行安裝。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "kubai-icons-generation-workflow"
+    },
+    "2133779655702483083": {
+      "source": "https://x.com/Kubai087/status/2133779655702483083",
+      "published_at": "2026-12-18T04:21:28+00:00",
+      "decision": "collected_partial",
+      "reason": "Eg​​olite 前兩項設計走查用途由官方嵌入確認；第三項截斷且未取得操作畫面。",
+      "verification": "official_oembed_partial",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "card": "egolite-design-research-state-review"
     }
   },
   "public_profile_snapshot_ids": [
@@ -8602,6 +8772,38 @@
     "2137397740292419669": {
       "original_id": "2137363906725327217",
       "original_author": "__oQuery"
+    },
+    "2137911231667454432": {
+      "original_id": "2137817197095637107",
+      "original_author": "ianneo_ai"
+    },
+    "2137896730670792786": {
+      "original_id": "2135672914049687639",
+      "original_author": "Kubai087"
+    },
+    "2137922453083193420": {
+      "original_id": "2137921684032442653",
+      "original_author": "chunxiangai"
+    },
+    "2137882348020740379": {
+      "original_id": "2137590786195861995",
+      "original_author": "IterxAI"
+    },
+    "2137829011351011421": {
+      "original_id": "2137606154163298541",
+      "original_author": "dimagroshev"
+    },
+    "2137784746088559043": {
+      "original_id": "2137568584507544028",
+      "original_author": "LgyLight"
+    },
+    "2137724131936514532": {
+      "original_id": "2137713705144271079",
+      "original_author": "yixiang6688"
+    },
+    "2137739650118926728": {
+      "original_id": "2137737673100206334",
+      "original_author": "native_shell"
     }
   },
   "author_prompt_replies": {
@@ -9121,6 +9323,27 @@
     ],
     "slop-sans-live-text-feedback": [
       "作者展示的檢測比例未附測試方法；未驗證正確率、誤報率與輔助技術讀取方式"
+    ],
+    "cell-connected-agent-logo": [
+      "僅帳號圖標截圖，未核對品牌原稿及規範"
+    ],
+    "iterx-mobile-product-landing": [
+      "選單與訂購流程未操作"
+    ],
+    "kubai-dayrise-pull-to-refresh-snow": [
+      "下拉手勢與刷新結果未出現在影片"
+    ],
+    "sq-palma-agent-hand-states": [
+      "未執行套件及原生平台驗證"
+    ],
+    "ian-mobile-oil-glass-writing-desk": [
+      "概念展示未驗證輸入與排程操作"
+    ],
+    "skelecho-skeleton-skill-workflow": [
+      "未執行 Skill 或驗證各平台"
+    ],
+    "egolite-design-research-state-review": [
+      "第三項文字與操作畫面待補"
     ]
   },
   "next_run": [
@@ -9386,9 +9609,11 @@
     },
     "2133779655702483083": {
       "source": "https://x.com/Kubai087/status/2133779655702483083",
-      "reason": "Egolit​​e 設計調研與狀態走查；官方嵌入在第三項截斷，待完整原文和畫面。",
-      "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
-      "verification": "official_oembed_partial"
+      "reason": "官方嵌入確認前兩項用途，已部分收錄；第三項與對應操作畫面仍待核。",
+      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "verification": "official_oembed_partial",
+      "card": "egolite-design-research-state-review",
+      "last_outcome": "partial_card_text_only"
     },
     "2134839116089225550": {
       "source": "https://x.com/Kubai087/status/2134839116089225550",
@@ -9412,7 +9637,7 @@
       "verification": "official_oembed_partial"
     }
   },
-  "latest_discovery_index_total": 433,
+  "latest_discovery_index_total": 443,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -9622,13 +9847,20 @@
     "akproxy-local-ai-api-bridge",
     "colab-yoga-tray-console",
     "3d-icon-gallery-library",
-    "panetool-image-conversion-animation"
+    "panetool-image-conversion-animation",
+    "ian-mobile-oil-glass-writing-desk",
+    "cell-connected-agent-logo",
+    "iterx-mobile-product-landing",
+    "kubai-dayrise-pull-to-refresh-snow",
+    "sq-palma-agent-hand-states",
+    "skelecho-skeleton-skill-workflow",
+    "egolite-design-research-state-review"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-23T01:05:48.234120+00:00",
-    "status": "blocked_no_timeline",
-    "discovery_index_total": 398,
-    "details": "官方時間線限流；公開索引首頁前七筆新線索已核對，036 官網確認。"
+    "checked_at_utc": "2026-12-30T01:10:47+00:00",
+    "status": "partial_discovery_index_official_timeline_unavailable",
+    "discovery_index_total": 443,
+    "details": "公開索引首頁十筆新線索已核對；未完整遍歷官方帳戶時間線。"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -9754,19 +9986,19 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-29T01:11:25.762902+00:00",
-    "status": "新增 4 張，補充 4 張，含 SnipTick 歷史影片。",
+    "checked_at_utc": "2026-12-30T01:10:47+00:00",
+    "status": "新增 6 張，補充 2 張；歷史部分收錄 1 張。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 210,
-    "collected_or_merged": 356,
+    "not_selected": 211,
+    "collected_or_merged": 364,
     "supporting_reference": 36,
     "edit_history_alias": 2,
-    "merged_update": 19,
-    "collected_partial": 1,
+    "merged_update": 21,
+    "collected_partial": 2,
     "supporting_existing": 14,
-    "repost_merged": 22,
+    "repost_merged": 29,
     "pending_verification": 11
   },
   "discovery_index_audit_2026_12_03": {
@@ -11970,5 +12202,38 @@
       "2137357978949095778"
     ],
     "scope": "公開索引十一筆；官方嵌入與可用素材核對。完整帳戶時間線仍未遍歷，未推進全域邊界。"
+  },
+  "discovery_index_audit_2026_12_30": {
+    "checked_at_utc": "2026-12-30T01:10:47+00:00",
+    "previous_total": 433,
+    "index_advertised_total": 443,
+    "source_ids": [
+      "2137911231667454432",
+      "2137896730670792786",
+      "2137922453083193420",
+      "2137853502961635447",
+      "2137882348020740379",
+      "2137829011351011421",
+      "2137784746088559043",
+      "2137788302505980329",
+      "2137724131936514532",
+      "2137739650118926728"
+    ],
+    "scope": "十筆官方嵌入核對；完整時間線未遍歷，不推進全域邊界。"
+  },
+  "historical_retry_2026_12_30": {
+    "checked_at_utc": "2026-12-30T01:10:47+00:00",
+    "retried_ids": [
+      "2133868518689157123",
+      "2133779655702483083"
+    ],
+    "new_cards": [
+      "egolite-design-research-state-review"
+    ],
+    "pending_ids": [
+      "2133868518689157123",
+      "2133779655702483083"
+    ],
+    "basis": "RicoUI 文章連結官方嵌入回覆 404；Eg​olite 前兩項由官方嵌入確認，第三項及操作圖仍缺。"
   }
 }

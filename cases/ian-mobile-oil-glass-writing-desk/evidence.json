@@ -1,0 +1,13 @@
+{
+  "source": "https://x.com/ianneo_ai/status/2137817197095637107",
+  "media_url": "https://video.twimg.com/amplify_video/2137816946272071680/vid/avc1/2272x1700/RG83b-jsTKfDxUbL.mp4?tag=29",
+  "downloaded_source_sha256": "fcd33cea1801e388c7c1ea448e1fe3ba6d33fb44aa22543ec549ada98047db78",
+  "verification": "X official oEmbed author and text; media URL resolved through public metadata and downloaded from X CDN. Visual samples inspected.",
+  "assets": {
+    "ian-02.jpg": "f2c2efef6bfc8b1216350c5d2ddf4298a974fdb573b706097a49ab7eedffdb51",
+    "ian-06.jpg": "1facd238c7ccc6eaf8ad13bd020d118f81166b48bc0e677141fb79a6e8ffd46c",
+    "ian-10.jpg": "57ae9a59935de2748883a12a7c366a95c33df568db7c2086aaf8fdfcbd38c839",
+    "ian-18.jpg": "78d44fc524d34378862da29dea9a539435518e8ffd9e0172d9a6d7702b20df7b",
+    "ian-22.jpg": "e0758fa119c50770092d1189945dfdc25812d0e71372263fec9c1fb43c5d4e6a"
+  }
+}

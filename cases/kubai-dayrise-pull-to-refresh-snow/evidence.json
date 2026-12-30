@@ -1,0 +1,64 @@
+{
+  "canonical_source": "https://x.com/Kubai087/status/2137829011351011421",
+  "sources": [
+    {
+      "id": "2137829011351011421",
+      "url": "https://x.com/Kubai087/status/2137829011351011421",
+      "role": "Kubai quote post",
+      "verification": "X official oEmbed confirmed author 枯白 Kubai and the quoted attribution @dimagroshev; it states snow is triggered when refreshing."
+    },
+    {
+      "id": "2137606154163298541",
+      "url": "https://x.com/dimagroshev/status/2137606154163298541",
+      "role": "quoted original",
+      "verification": "X official oEmbed confirmed author Dima Groshev and text “Let it snow in @dayrise_app”."
+    }
+  ],
+  "media": {
+    "id": "2137606009266827264",
+    "source_post_id": "2137606154163298541",
+    "url": "https://video.twimg.com/amplify_video/2137606009266827264/vid/avc1/2160x2160/mAhQXp0ZKsWojVyR.mp4?tag=29",
+    "duration_seconds": 8.175,
+    "source_dimensions": [
+      2160,
+      2160
+    ],
+    "retrieval": "Direct X-hosted video.twimg.com file. Media ID and variants discovered through FxTwitter metadata, corroborated against official X post author/text and t.co media route.",
+    "downloaded_source_sha256": "78fbfd883e7f77aa3b47d282e8166be7604a94165803c9456b148a1a9676f800"
+  },
+  "inspection": {
+    "sampling": "ffmpeg fps=1 across complete 8.18-second source",
+    "frames": [
+      {
+        "file": "01-refresh-snow.jpg",
+        "timestamp_seconds": 1,
+        "width": 2160,
+        "height": 2160,
+        "sha256": "5841e386d395244c49552ad444949a95d55e1ebfb8dab9838c15ff6627c1a558"
+      },
+      {
+        "file": "02-snowfall.jpg",
+        "timestamp_seconds": 5,
+        "width": 2160,
+        "height": 2160,
+        "sha256": "8f8dcae0df207493fb579397951cdf433893b6c4d0710a85c6f393343c837548"
+      },
+      {
+        "file": "03-snow-fades.jpg",
+        "timestamp_seconds": 7,
+        "width": 1080,
+        "height": 1080,
+        "sha256": "8a2b6cf2311dc2aca40173802673d6b772eff059f7a75a29dab99697e0b12a80"
+      }
+    ]
+  },
+  "deduplication": {
+    "searched": "cases/ and patterns/ for Dayrise, dimagroshev, pull-to-refresh, snow effect, and refresh-triggered animation",
+    "result": "No same product and flow card found. Existing generic motion and gesture examples cover different interactions."
+  },
+  "asset_sha256": {
+    "01-refresh-snow.jpg": "5841e386d395244c49552ad444949a95d55e1ebfb8dab9838c15ff6627c1a558",
+    "02-snowfall.jpg": "8f8dcae0df207493fb579397951cdf433893b6c4d0710a85c6f393343c837548",
+    "03-snow-fades.jpg": "8a2b6cf2311dc2aca40173802673d6b772eff059f7a75a29dab99697e0b12a80"
+  }
+}

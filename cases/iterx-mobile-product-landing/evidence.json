@@ -1,0 +1,9 @@
+{
+  "source": "https://x.com/IterxAI/status/2137590786195861995",
+  "media_url": "https://pbs.twimg.com/media/Hao_fJEaMAAcKnB.jpg?name=orig",
+  "downloaded_source_sha256": "2fad687756739d9c55cec1daa823fa44b7dd4a136fa11bf3db3ebbb2672993bc",
+  "verification": "X official oEmbed author and text; media URL resolved through public metadata and downloaded from X CDN. Visual samples inspected.",
+  "assets": {
+    "01-mobile-landing.jpg": "5a083d9afd022b362f4085d2aafe7ea7c58f65d2fef76aa60244d879917dd78e"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "source": "https://x.com/chunxiangai/status/2137921684032442653",
+  "media_url": "https://pbs.twimg.com/media/Hatsa9kbUAAs5Lz.jpg?name=orig",
+  "downloaded_source_sha256": "ca85ed66bc7070f53cebac20743796fe907342d569ba4a79dcfec2ced78bd504",
+  "verification": "X official oEmbed author and text; media URL resolved through public metadata and downloaded from X CDN. Visual samples inspected.",
+  "assets": {
+    "01-symbol.jpg": "1e4ed132b1188c9d4d487e21ff90b956c265083f6815212e7d7ca6fa052972e7"
+  }
+}

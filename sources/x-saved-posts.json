@@ -6,9 +6,9 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-28T17:10:00Z",
+  "checked_at_utc": "2026-12-29T00:00:00Z",
   "coverage": {
-    "archive_files": 148,
+    "archive_files": 149,
     "distinct_archive_status_ids": 1180,
     "design_candidates": 452,
     "decision_counts": {
@@ -21,11 +21,11 @@
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
     "upstream_complete": false,
-    "upstream_additions_known": true,
+    "upstream_additions_known": false,
     "upstream_gap": {
-      "since": null,
+      "since": "2026-12-29",
       "last_successful_boundary": "2026-12-28",
-      "status": "scan_completed_per_archived_input"
+      "status": "scan_failed_additions_unknown"
     },
     "upstream_recovery": {
       "date": "2026-12-28",
@@ -33,18 +33,18 @@
       "evidence": "X-2026-12-28.md記錄Chrome插件不可用，但已透過同一已登入Chrome窗口完成兩頁掃描；本次檔案列出6個新status ID。原檔未分別提供兩列表的掃描數、上限狀態或精確新增計數。"
     },
     "latest_upstream_attempt": {
-      "checked_at_utc": "2026-12-28",
-      "status": "scan_completed_per_archived_input",
-      "archive_file": "X-2026-12-28.md",
-      "archive_sha256": "583c8a3c439d8cfd4d8058364b3a3e3333f92ab96bba19e0196591c0b79ac372",
-      "posts_listed": 6,
+      "checked_at_utc": "2026-12-29",
+      "status": "scan_failed_additions_unknown",
+      "archive_file": "X-2026-12-29.md",
+      "archive_sha256": "393f5a81cb5c0c58a314d198caa41a2fe906341a5eaca95f34a9a43728e0049a",
+      "posts_listed": 0,
       "source_urls": [
         "https://x.com/i/bookmarks",
         "https://x.com/future_ai_free/likes"
       ],
-      "evidence": "來源檔末行記錄兩頁均由同一已登入Chrome窗口掃描完成。沒有分列表計數、cap狀態或原始掃描日誌，因此只確認來源檔列出的6則，不推斷完整帳戶匯出。",
+      "evidence": "輸入記錄 Chrome 插件未能連接且讀取既有 Chrome 窗口兩次逾時；未能訪問點讚與收藏頁，沒有 status ID。實際新增未知，不推定為零。",
       "partial": true,
-      "crossed_previous_boundary": true
+      "crossed_previous_boundary": false
     },
     "upstream_attempt_history": [
       {
@@ -258,6 +258,22 @@
         "scan_capped": false,
         "partial": true,
         "crossed_previous_boundary": false
+      },
+      {
+        "host_id": "local",
+        "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d",
+        "checked_at_utc": "2026-12-29T00:00:00Z",
+        "status": "failed_chrome_extension_timeouts",
+        "posts_appended": 0,
+        "additions": "UNKNOWN",
+        "last_successful_boundary": "2026-12-28",
+        "archive_file": "X-2026-12-29.md",
+        "archive_sha256": "393f5a81cb5c0c58a314d198caa41a2fe906341a5eaca95f34a9a43728e0049a",
+        "source_urls": [
+          "https://x.com/i/bookmarks",
+          "https://x.com/future_ai_free/likes"
+        ],
+        "evidence": "唯讀輸入只記錄 Chrome 插件未能連接及讀取既有 Chrome 窗口兩次逾時；點讚與收藏頁均未訪問，未取得任何 status ID。新增量未知，保留成功邊界。"
       }
     ]
   },
@@ -853,6 +869,10 @@
     {
       "filename": "X-2026-12-28.md",
       "sha256": "583c8a3c439d8cfd4d8058364b3a3e3333f92ab96bba19e0196591c0b79ac372"
+    },
+    {
+      "filename": "X-2026-12-29.md",
+      "sha256": "393f5a81cb5c0c58a314d198caa41a2fe906341a5eaca95f34a9a43728e0049a"
     }
   ],
   "processed_posts": {
@@ -16176,6 +16196,20 @@
       "cards_created": 1,
       "cards_merged": 0,
       "basis": "唯讀輸入；六則均以 X 官方 oEmbed 核對原帖。抽樣檢視 QwenDive 及 Motion Skill 官方託管影片，核對 Skillry Motion 官網。新增一張 Motion Skill 前後比較卡；其餘五則為工程流程、Agent 架構或技術介紹，未見具體 UI/UX 方法。原帖宣傳及效能主張不作獨立驗證。"
+    },
+    {
+      "checked_at_utc": "2026-12-29T00:00:00Z",
+      "files": [
+        "X-2026-12-29.md"
+      ],
+      "archive_sha256": "393f5a81cb5c0c58a314d198caa41a2fe906341a5eaca95f34a9a43728e0049a",
+      "posts_screened": 0,
+      "new_status_ids": [],
+      "scan_status": "upstream_scan_failed_additions_unknown",
+      "cards_created": 0,
+      "cards_merged": 0,
+      "pending_ids": [],
+      "basis": "唯讀輸入只記錄 Chrome 插件與讀取 Chrome 窗口兩次逾時，點讚和收藏頁均未訪問，沒有 status ID。新增未知，不視為零新增，也不推進成功邊界；無原帖或素材可核對。"
     }
   ],
   "historical_retry_2026_12_28": {
@@ -16192,5 +16226,17 @@
       "2128563226766115002"
     ],
     "basis": "Peach 官方短文、文件與首頁畫布配圖支持部分卡片，原帖影片仍待核；HTML-in-Canvas oEmbed 正文截斷，保留待核。"
+  },
+  "last_local_incremental_check": {
+    "checked_at_utc": "2026-12-30T01:11:37+00:00",
+    "archive_files_checked": 149,
+    "changed_files": [],
+    "new_files": [],
+    "missing_files": [],
+    "cards_created": 0,
+    "cards_merged": 0,
+    "upstream_additions": "UNKNOWN",
+    "last_successful_boundary": "2026-12-28",
+    "basis": "12/29 輸入記錄掃描失敗；本輪無新增或變更彙總，維持待上游補掃。"
   }
 }

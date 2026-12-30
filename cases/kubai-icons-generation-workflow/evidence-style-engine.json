@@ -1,0 +1,12 @@
+{
+  "source": "https://x.com/Kubai087/status/2135672914049687639",
+  "media_url": "https://video.twimg.com/amplify_video/2135672871104266241/vid/avc1/1920x1080/KaShPJotgRgYe36b.mp4?tag=29",
+  "downloaded_source_sha256": "acc0c4a539c26d649bfaf9e6d30bad93462d7a64f2b07b99565340008ccd37c4",
+  "verification": "X official oEmbed author and text; media URL resolved through public metadata and downloaded from X CDN. Visual samples inspected.",
+  "assets": {
+    "style-engine-03.jpg": "6c00ca9f348c62098549dc926471fbfdd2c863e6b45274004975f0702c10bf23",
+    "style-engine-07.jpg": "c1765c46f9fa433659f90062b6abb32eebe8b43415c821288eefa08cb671e9b0",
+    "style-engine-11.jpg": "199c363c20d8a358bffb4e8d453c9ef7ba3687951b4d4042446e03ae25b098f3",
+    "style-engine-15.jpg": "bd122659d205a64fa7db9f6923c049dcfe049b1cd05aa29b81d3c43e1c2b4529"
+  }
+}
