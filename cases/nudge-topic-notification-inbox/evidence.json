@@ -1,0 +1,12 @@
+{
+  "source": "https://x.com/Blankwonder/status/2137552293767889229",
+  "media_urls": [
+    "https://pbs.twimg.com/media/HaoaeFra4AANHAd.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaoadfObUAADNba.jpg?name=orig",
+    "https://pbs.twimg.com/media/HaoacpQb0AEgi04.jpg?name=orig"
+  ],
+  "verification": "Official X oEmbed and X CDN images inspected. List cropped to generic test entries; private message detail image not retained.",
+  "assets": {
+    "01-topic-list.jpg": "258037ccc35d9477312161685449a328052aa77d3cb9c7439e2a0e5e3ff8361a"
+  }
+}

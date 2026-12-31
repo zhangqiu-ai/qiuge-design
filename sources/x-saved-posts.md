@@ -1,8 +1,8 @@
 # X 點讚與收藏：產品設計收錄
 
-已檢查 149 份歷史彙總、1180 個不同 status ID。台帳識別 452 則設計候選／上下文與核對排除來源。
+已檢查 150 份歷史彙總、1197 個不同 status ID。台帳識別 469 則設計候選／上下文與核對排除來源。
 
-候選處理：263 則收錄或合併，220 張卡片，157 則不收錄，32 則待核對。
+候選處理：267 則收錄或合併，224 張卡片，169 則不收錄，33 則待核對。
 
 來源為 `MyKnowledgeBase/X/X-*.md`；僅讀取，不修改。摘要用來找帖子，卡片以原帖／官方資料和實際可讀素材為準。初篩不是完整 X 帳戶匯出，也不代表所有候選已取得完整證據。
 
@@ -849,3 +849,10 @@ Kubai `2125599807125561658` 在本檔來源為「点赞、收藏」，已核對�
 ## 2026-12-30 增量檢查
 
 唯讀核對 149 份彙總 SHA-256，無新增、修改或缺失檔案。本輪新增卡片 0、補充 0。12/29 上游掃描失敗，實際新增量未知；32 筆待核維持原狀，成功邊界仍為 12/28。
+
+
+## 2026-12-31 增量檢查
+
+唯讀核對新增 `X-2026-12-30.md`，17 個不同 status ID。新增 [Nyatabi 操作分流](../cases/nyatabi-agent-operation-controls/case.md)、[Multica Projects](../cases/multica-project-lead-agent/case.md)、[Mobile Runner](../cases/mobile-runner-cross-device-agent-testing/case.md)、[Nudge 通知清單](../cases/nudge-topic-notification-inbox/case.md)共 4 張，補充 0 張。12 則未提供具體設計方法。Orange AI 剪輯長文無法取得，保留待核。
+
+上游檔案沒有跨過舊邊界的掃描完成紀錄，成功邊界維持 12/28。Multica 影片回應 403，改核對官方倉庫圖片。Nudge 私人通知明細未保存。各來源與缺漏見 JSON。

@@ -1,0 +1,63 @@
+{
+  "status_id": "2137928909580808271",
+  "canonical_author": "__oQuery",
+  "published": "2026-12-29",
+  "official_oembed_url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2FNyatabi%2Fstatus%2F2137928909580808271&omit_script=true",
+  "official_oembed_observation": "Resolves canonical URL to @__oQuery and includes the post opening. The embed text is truncated after the introductory description.",
+  "media_source": "Public pbs.twimg.com media URLs returned by the public status media response. Eight original 1600x900 JPEGs inspected.",
+  "media_deduplication": [
+    {
+      "kept": "03-risk-levels.jpg",
+      "duplicate_media_id": "2137928879667105792",
+      "duplicate_of_media_id": "2137926995527053312",
+      "note": "Same slide image; duplicate omitted."
+    },
+    {
+      "kept": "04-two-agent-tools.jpg",
+      "duplicate_media_id": "2137928879662882816",
+      "duplicate_of_media_id": "2137926996588212225",
+      "note": "Same slide image; duplicate omitted."
+    }
+  ],
+  "retained_media": [
+    {
+      "file": "01-reversible-actions.jpg",
+      "media_id": "2137926996642742272",
+      "source_url": "https://pbs.twimg.com/media/HatxRrabwAATgjL.jpg?name=orig"
+    },
+    {
+      "file": "02-shared-store-action.jpg",
+      "media_id": "2137926995531182081",
+      "source_url": "https://pbs.twimg.com/media/HatxRnRasAEFjfM.jpg?name=orig"
+    },
+    {
+      "file": "03-risk-levels.jpg",
+      "media_id": "2137926995527053312",
+      "source_url": "https://pbs.twimg.com/media/HatxRnQbsAAC_QB.jpg?name=orig"
+    },
+    {
+      "file": "04-two-agent-tools.jpg",
+      "media_id": "2137926996588212225",
+      "source_url": "https://pbs.twimg.com/media/HatxRrNbsAEV6XM.jpg?name=orig"
+    }
+  ],
+  "files": {
+    "01-reversible-actions.jpg": {
+      "sha256": "d3350142ede0a8707eab944767f86ff0508903124f5661a9e19829e6e797ecce",
+      "bytes": 79131
+    },
+    "02-shared-store-action.jpg": {
+      "sha256": "9196737dec956f9807399b78848722dda2995538432a590b663cb34fe443b25c",
+      "bytes": 78783
+    },
+    "03-risk-levels.jpg": {
+      "sha256": "ae95a0660ef75172aea83e8768af3e9a38369b668e7b4c08871f746e63da3dd5",
+      "bytes": 89223
+    },
+    "04-two-agent-tools.jpg": {
+      "sha256": "e3d10726b304e0f7891ebb3183ae098efe754978e5b5e1a752ab6866016d5d46",
+      "bytes": 87359
+    }
+  },
+  "scope_note": "Focused card uses the four unique opening slides. Later slides on retry/idempotency and prompt Evals were inspected but excluded from this focused interaction/control card."
+}

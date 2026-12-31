@@ -4,6 +4,26 @@
   "downloaded_source_sha256": "ca85ed66bc7070f53cebac20743796fe907342d569ba4a79dcfec2ced78bd504",
   "verification": "X official oEmbed author and text; media URL resolved through public metadata and downloaded from X CDN. Visual samples inspected.",
   "assets": {
-    "01-symbol.jpg": "1e4ed132b1188c9d4d487e21ff90b956c265083f6815212e7d7ca6fa052972e7"
-  }
+    "01-symbol.jpg": "1e4ed132b1188c9d4d487e21ff90b956c265083f6815212e7d7ca6fa052972e7",
+    "02-directions.jpg": "a9f8163d26ee503271de3827a571a6f6369314b1123500861251b39845a5a956",
+    "03-pink-concept.jpg": "9244a7ff71ec30ed94913a993404dea981d6a2cd18bbea846c921ba0a8687808",
+    "04-device-mockup.jpg": "d878d7b233c79fb28500bfebd609b5cd7e0c0a54db8d6a1362970acf4a707a0c",
+    "05-glass-concept.jpg": "00ebd4c387dab02cd4bd120c5a8e4c78fbfc21a575f7e8e658a8e845efe75a3c",
+    "06-gradient-concept.jpg": "d014f4844ec4aab3ab70ccfd3859f836c0573c5bd8c3f420b31986f5681a424b"
+  },
+  "additional_sources": [
+    {
+      "url": "https://x.com/Kubai087/status/2138075092781257047",
+      "tweet_id": "2138075092781257047",
+      "published_at": "2026-12-30T00:50:00Z",
+      "media_urls": [
+        "https://pbs.twimg.com/media/HauLE18aAAA_jt-.jpg",
+        "https://pbs.twimg.com/media/HauLF-cbkAAGhrn.jpg",
+        "https://pbs.twimg.com/media/HauLGsfa8AI5qtC.jpg",
+        "https://pbs.twimg.com/media/HauLIlxasAAedcD.jpg",
+        "https://pbs.twimg.com/media/HauLMUPaYAAZICk.jpg"
+      ],
+      "verification": "Kubai 原帖文字與五張 X CDN 圖片已核對；原帖稱與 @chunxiangai 合作打造 Cell 新 Logo，並說方案素材與靈感來自產品素材及早期設計。方案與定稿的對應未說明。"
+    }
+  ]
 }

@@ -8,7 +8,7 @@ tags: [data-display, visual, accessibility]
 source: https://bklit.com/docs/utility/dither
 date: 2026-12-08
 published_at: 2026-12-08T01:53:38Z
-missing: ["images: 文件 HTML 與範例程式碼已讀；Dec8 瀏覽器連線兩次逾時；Dec9 iab 不可用且瀏覽器清單為空。已補官方靜態分享圖，尚未取得完成渲染的範例截圖"]
+missing: ["未測 tooltip、鍵盤操作與不同裝置的渲染效能"]
 ---
 
 ## 問題
@@ -47,3 +47,14 @@ missing: ["images: 文件 HTML 與範例程式碼已讀；Dec8 瀏覽器連線�
 此圖來自[官方靜態圖片](https://bklit.com/og-images/v9/docs/dither.png)，可作為像素密度填色的視覺參考；分享圖的透視與明暗處理不代表實際文件範例狀態，也不足以驗證 tooltip、長條圖方向、各項參數效果或可讀性。
 
 本次官方文件 HTTP 200；browser 建立頁面回報 `Browser is not available: iab`，診斷瀏覽器清單為空，因此沒有取得完成渲染的範例截圖。不將 SSR 的 SVG 結構或靜態分享圖冒充實際渲染驗收。請見 [Dec9 證據紀錄](evidence-2026-12-09.json)；保留 Dec8 的原始失敗紀錄。
+
+
+## 2026-12-31 補證：官方文件實際渲染
+
+![堆疊面積圖](02-rendered-stacked-area.png)
+*官方範例的藍紫、黃與紫色面積層以不同點陣密度填充，底部保留日期。*
+
+![水平長條圖](03-rendered-horizontal-bars.png)
+*五個區域的水平長條以紫色點陣填充，左端較稀、右端較密，底部保留數值刻度。*
+
+使用獨立 Chrome 工作階段開啟官方文件，等待圖表呈現後擷取圖表範圍。這兩張圖支持當前文件範例的視覺呈現；尚未測量效能、鍵盤或 tooltip 行為。先前的瀏覽器連線失敗紀錄仍保留於舊證據檔。[本次證據](evidence-2026-12-31.json)記錄來源與圖片雜湊。

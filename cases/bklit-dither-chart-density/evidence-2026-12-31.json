@@ -1,0 +1,10 @@
+{
+  "source": "https://bklit.com/docs/utility/dither",
+  "discovery": "https://x.com/Kubai087/status/2130118576447381899",
+  "method": "Independent Chrome headless session, public page rendered, screenshot clipped to role=figure",
+  "checked_at_utc": "2026-12-31T01:09:09+00:00",
+  "assets": {
+    "02-rendered-stacked-area.png": "4a5273fd1ddcebf673a3be875015f26cc9bbd2cf6f206072d6c826cac69b9a7d",
+    "03-rendered-horizontal-bars.png": "8275f3d0bb00b2021f07ef607f29b5ffdfd011ad08b0a0419c3b1718a5de414d"
+  }
+}

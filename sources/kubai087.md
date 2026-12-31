@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **216 張卡片**：999 系列36張，其他設計參考 180 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **220 張卡片**：999 系列36張，其他設計參考 184 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-30（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-31（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -771,3 +771,12 @@ rg -n -F '2119359092334743735' cases sources
 公開索引 433 增至 443；十筆線索逐一核對官方嵌入，部分原作者影片以 X 託管影格核對。完整時間線未遍歷。Dayrise 手勢、IterX 選單、SQ-Palma 原生執行及 Ian 編輯操作未驗證；Wish Coding 嵌入後段截斷。
 
 歷史補收 [Egolite 設計走查](../cases/egolite-design-research-state-review/case.md) 1 張，僅採官方嵌入可讀的前兩項，第三項與操作圖仍待補。RicoUI 文章官方嵌入回覆 404，保留待核。
+
+
+## 2026-12-31
+
+新增 [法線貼圖](../cases/paidax-web-normal-map-interaction/case.md)、[IconKit](../cases/iconkit-settings-icon-conversion/case.md)、[磁力片樂園](../cases/kubai-magnet-tile-playground/case.md)、[InspoWeb](../cases/inspoweb-manual-inspiration-gallery/case.md) 4 張。補充 [Cell 標誌概念](../cases/cell-connected-agent-logo/case.md) 1 張。認證申請抱怨未收錄。
+
+公開索引 443 增至 449，六筆線索核對官方嵌入與可取得素材。重點包括游標光影、SVG 圖標風格轉換，以及語音引導和拼搭錯誤提示。InspoWeb 受網站驗證阻擋，磁力片工具未實際操作，完整帳戶時間線仍未遍歷。
+
+歷史補充 [Bklit Dither](../cases/bklit-dither-chart-density/case.md) 官方文件的兩張 Chrome 渲染截圖，補齊先前畫面缺漏。RicoUI 舊文章與 Egolite 完整操作畫面仍待核對。

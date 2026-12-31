@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-30T01:10:47+00:00",
+  "checked_at_utc": "2026-12-31T01:10:20+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 216,
+    "case_count": 220,
     "series_cards": 36,
-    "other_cards": 180,
+    "other_cards": 184,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -8257,6 +8257,95 @@
       "verification": "official_oembed_partial",
       "checked_at_utc": "2026-12-30T01:10:47+00:00",
       "card": "egolite-design-research-state-review"
+    },
+    "2138251988534259840": {
+      "source": "https://x.com/Kubai087/status/2138251988534259840",
+      "published_at": "2026-12-30T12:32:55+00:00",
+      "decision": "repost_merged",
+      "reason": "法線貼圖與游標反光的網頁示範。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-31T01:10:20+00:00",
+      "card": "paidax-web-normal-map-interaction"
+    },
+    "2138139461343215842": {
+      "source": "https://x.com/xin_pai88825/status/2138139461343215842",
+      "published_at": "2026-12-30T05:05:46+00:00",
+      "decision": "collected_or_merged",
+      "reason": "法線貼圖與游標反光的網頁示範。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-31T01:10:20+00:00",
+      "card": "paidax-web-normal-map-interaction"
+    },
+    "2138208308599365707": {
+      "source": "https://x.com/Kubai087/status/2138208308599365707",
+      "published_at": "2026-12-30T09:39:21+00:00",
+      "decision": "repost_merged",
+      "reason": "IconKit 將 SVG 轉為設定圖標風格。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-31T01:10:20+00:00",
+      "card": "iconkit-settings-icon-conversion"
+    },
+    "2138203969117917504": {
+      "source": "https://x.com/jhao941/status/2138203969117917504",
+      "published_at": "2026-12-30T09:22:06+00:00",
+      "decision": "collected_or_merged",
+      "reason": "IconKit 將 SVG 轉為設定圖標風格。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-31T01:10:20+00:00",
+      "card": "iconkit-settings-icon-conversion"
+    },
+    "2138140531721121928": {
+      "source": "https://x.com/Kubai087/status/2138140531721121928",
+      "published_at": "2026-12-30T05:10:02+00:00",
+      "decision": "repost_merged",
+      "reason": "磁力片語音搭建、懸空提醒與替代零件。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-31T01:10:20+00:00",
+      "card": "kubai-magnet-tile-playground"
+    },
+    "2138139706290507993": {
+      "source": "https://x.com/jryang1997/status/2138139706290507993",
+      "published_at": "2026-12-30T05:06:45+00:00",
+      "decision": "collected_or_merged",
+      "reason": "磁力片語音搭建、懸空提醒與替代零件。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-31T01:10:20+00:00",
+      "card": "kubai-magnet-tile-playground"
+    },
+    "2138172019393143038": {
+      "source": "https://x.com/Kubai087/status/2138172019393143038",
+      "published_at": "2026-12-30T07:15:09+00:00",
+      "decision": "not_selected",
+      "reason": "影片號認證申請遭拒的個人抱怨，未提供可借鑑的介面做法。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-31T01:10:20+00:00"
+    },
+    "2138130046477083003": {
+      "source": "https://x.com/Kubai087/status/2138130046477083003",
+      "published_at": "2026-12-30T04:28:22+00:00",
+      "decision": "repost_merged",
+      "reason": "RicoUI 手動策展靈感庫；網站遭安全驗證。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-31T01:10:20+00:00",
+      "card": "inspoweb-manual-inspiration-gallery"
+    },
+    "2138119027352564026": {
+      "source": "https://x.com/ricouii/status/2138119027352564026",
+      "published_at": "2026-12-30T03:44:35+00:00",
+      "decision": "collected_or_merged",
+      "reason": "RicoUI 手動策展靈感庫；網站遭安全驗證。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-31T01:10:20+00:00",
+      "card": "inspoweb-manual-inspiration-gallery"
+    },
+    "2138075092781257047": {
+      "source": "https://x.com/Kubai087/status/2138075092781257047",
+      "published_at": "2026-12-30T00:50:00+00:00",
+      "decision": "merged_update",
+      "reason": "Cell 標誌概念底色、邊框與裝置場景合併既有卡片。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2026-12-31T01:10:20+00:00",
+      "card": "cell-connected-agent-logo"
     }
   },
   "public_profile_snapshot_ids": [
@@ -8804,6 +8893,22 @@
     "2137739650118926728": {
       "original_id": "2137737673100206334",
       "original_author": "native_shell"
+    },
+    "2138251988534259840": {
+      "original_id": "2138139461343215842",
+      "original_author": "xin_pai88825"
+    },
+    "2138208308599365707": {
+      "original_id": "2138203969117917504",
+      "original_author": "jhao941"
+    },
+    "2138140531721121928": {
+      "original_id": "2138139706290507993",
+      "original_author": "jryang1997"
+    },
+    "2138130046477083003": {
+      "original_id": "2138119027352564026",
+      "original_author": "ricouii"
     }
   },
   "author_prompt_replies": {
@@ -9214,7 +9319,7 @@
       "interaction: 僅觀察作者影片，未操作可執行原型；未驗證鍵盤、減少動態效果及實際參數綁定"
     ],
     "bklit-dither-chart-density": [
-      "images: 文件 HTML 與範例程式碼已讀；Dec8 瀏覽器連線兩次逾時；Dec9 iab 不可用且瀏覽器清單為空。已補官方靜態分享圖，尚未取得完成渲染的範例截圖"
+      "未測 tooltip、鍵盤操作及裝置效能；官方文件渲染截圖已補。"
     ],
     "soundscapes-layered-icon-symbol": [
       "release: 發布者稱取自iOS 27.3 RC，未核對官方發布或實際搭載；本卡僅收錄圖標研究",
@@ -9325,7 +9430,8 @@
       "作者展示的檢測比例未附測試方法；未驗證正確率、誤報率與輔助技術讀取方式"
     ],
     "cell-connected-agent-logo": [
-      "僅帳號圖標截圖，未核對品牌原稿及規範"
+      "僅帳號圖標截圖，未核對品牌原稿及規範",
+      "概念方案與定稿對應未確認"
     ],
     "iterx-mobile-product-landing": [
       "選單與訂購流程未操作"
@@ -9344,6 +9450,18 @@
     ],
     "egolite-design-research-state-review": [
       "第三項文字與操作畫面待補"
+    ],
+    "paidax-web-normal-map-interaction": [
+      "未取得原始網頁與貼圖檔"
+    ],
+    "iconkit-settings-icon-conversion": [
+      "未執行 SVG 轉換"
+    ],
+    "kubai-magnet-tile-playground": [
+      "未在小紅書操作"
+    ],
+    "inspoweb-manual-inspiration-gallery": [
+      "網站安全驗證阻擋，未檢視實際圖庫"
     ]
   },
   "next_run": [
@@ -9372,12 +9490,6 @@
       "source": "https://x.com/ZacharyZhang/status/2127945353873768523",
       "checked_at_utc": "2026-12-09T17:17:12.834341+00:00",
       "last_outcome": "blocked_primary_article_fulltext_still_unavailable"
-    },
-    "2130118576447381899": {
-      "source": "https://bklit.com/docs/utility/dither",
-      "reason": "已依官方文件建卡；待補完成渲染的範例截圖。瀏覽器連線兩次逾時，並非要求親手操作產品。",
-      "checked_at_utc": "2026-12-09T17:17:12.834341+00:00",
-      "last_outcome": "partial_official_static_media_recovered_live_render_gap_remains"
     },
     "2130174514042745184": {
       "source": "https://denotes.dev",
@@ -9637,7 +9749,7 @@
       "verification": "official_oembed_partial"
     }
   },
-  "latest_discovery_index_total": 443,
+  "latest_discovery_index_total": 449,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -9854,13 +9966,17 @@
     "kubai-dayrise-pull-to-refresh-snow",
     "sq-palma-agent-hand-states",
     "skelecho-skeleton-skill-workflow",
-    "egolite-design-research-state-review"
+    "egolite-design-research-state-review",
+    "paidax-web-normal-map-interaction",
+    "iconkit-settings-icon-conversion",
+    "kubai-magnet-tile-playground",
+    "inspoweb-manual-inspiration-gallery"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-30T01:10:47+00:00",
+    "checked_at_utc": "2026-12-31T01:10:20+00:00",
     "status": "partial_discovery_index_official_timeline_unavailable",
-    "discovery_index_total": 443,
-    "details": "公開索引首頁十筆新線索已核對；未完整遍歷官方帳戶時間線。"
+    "discovery_index_total": 449,
+    "details": "六筆公開索引線索已核對；未完整遍歷官方帳戶時間線。"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -9986,19 +10102,19 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-30T01:10:47+00:00",
-    "status": "新增 6 張，補充 2 張；歷史部分收錄 1 張。",
+    "checked_at_utc": "2026-12-31T01:10:20+00:00",
+    "status": "新增 4 張，補充 Cell 1 張；歷史 Bklit 補圖 1 張。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 211,
-    "collected_or_merged": 364,
+    "not_selected": 212,
+    "collected_or_merged": 368,
     "supporting_reference": 36,
     "edit_history_alias": 2,
-    "merged_update": 21,
+    "merged_update": 22,
     "collected_partial": 2,
     "supporting_existing": 14,
-    "repost_merged": 29,
+    "repost_merged": 33,
     "pending_verification": 11
   },
   "discovery_index_audit_2026_12_03": {
@@ -12235,5 +12351,40 @@
       "2133779655702483083"
     ],
     "basis": "RicoUI 文章連結官方嵌入回覆 404；Eg​olite 前兩項由官方嵌入確認，第三項及操作圖仍缺。"
+  },
+  "historical_retry_2026_12_31": {
+    "checked_at_utc": "2026-12-31T01:10:20+00:00",
+    "resolved": [
+      {
+        "id": "2130118576447381899",
+        "previous": {
+          "source": "https://bklit.com/docs/utility/dither",
+          "reason": "已依官方文件建卡；待補完成渲染的範例截圖。瀏覽器連線兩次逾時，並非要求親手操作產品。",
+          "checked_at_utc": "2026-12-09T17:17:12.834341+00:00",
+          "last_outcome": "partial_official_static_media_recovered_live_render_gap_remains"
+        },
+        "card": "bklit-dither-chart-density",
+        "evidence": "cases/bklit-dither-chart-density/evidence-2026-12-31.json",
+        "result": "官方文件堆疊面積與水平長條圖已在 Chrome 呈現並截圖；互動與效能未測。"
+      }
+    ],
+    "pending_ids": [
+      "2133868518689157123",
+      "2133779655702483083"
+    ]
+  },
+  "discovery_index_audit_2026_12_31": {
+    "checked_at_utc": "2026-12-31T01:10:20+00:00",
+    "previous_total": 443,
+    "index_advertised_total": 449,
+    "source_ids": [
+      "2138251988534259840",
+      "2138208308599365707",
+      "2138140531721121928",
+      "2138172019393143038",
+      "2138130046477083003",
+      "2138075092781257047"
+    ],
+    "scope": "六筆官方嵌入與可取得媒體核對；完整時間線未遍歷。"
   }
 }
