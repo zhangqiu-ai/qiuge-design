@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **220 張卡片**：999 系列36張，其他設計參考 184 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **222 張卡片**：999 系列37張，其他設計參考 185 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2026-12-31（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2027-01-01（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -63,6 +63,8 @@
 | 034 | [分層波形光](../cases/kubai-999-034-layered-wave-light/case.md) | [X](https://x.com/Kubai087/status/2134813601856647361) |
 | 035 | [數字過渡](../cases/kubai-999-035-number-transitions/case.md) | [X](https://x.com/Kubai087/status/2135175989852619043) |
 | 036 | [側邊欄樣式](../cases/kubai-999-036-sidebar-styles/case.md) | [X](https://x.com/Kubai087/status/2135538377545900439) |
+
+| 037 | [長清單的展開、分頁與捲動](../cases/kubai-999-037-long-lists/case.md) | [作者文章](https://vibedesign.tips/037-long-lists/) |
 
 ## 其他設計卡片
 
@@ -780,3 +782,11 @@ rg -n -F '2119359092334743735' cases sources
 公開索引 443 增至 449，六筆線索核對官方嵌入與可取得素材。重點包括游標光影、SVG 圖標風格轉換，以及語音引導和拼搭錯誤提示。InspoWeb 受網站驗證阻擋，磁力片工具未實際操作，完整帳戶時間線仍未遍歷。
 
 歷史補充 [Bklit Dither](../cases/bklit-dither-chart-density/case.md) 官方文件的兩張 Chrome 渲染截圖，補齊先前畫面缺漏。RicoUI 舊文章與 Egolite 完整操作畫面仍待核對。
+
+## 2027-01-01
+
+新增 [SF Giant 符號建構](../cases/sf-giant-symbol-construction/case.md)與作者官網 [037 長清單](../cases/kubai-999-037-long-lists/case.md)兩張。前者以中心線與字重主稿維持符號比例，後者依核對、瀏覽與頁尾需求選擇展開、分頁或捲動。037 的 X 原帖及發表時間仍待定位。
+
+補充 [Lumno 官網](../cases/kubai-landing-animation-workflow/case.md)與 [RicoUI](../cases/ricoui-component-preview-install/case.md)兩張，分別記錄明暗展示及 Dither Pop 規則。另補核 [Egolite](../cases/egolite-design-research-state-review/case.md)前兩項，第三項仍截斷。
+
+公開索引 449 增至 452，三則核對官方嵌入；年度回顧未提供具體方法。完整帳戶時間線仍未遍歷。

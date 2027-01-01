@@ -1,0 +1,11 @@
+{
+  "source": "https://ricoui.com/blog/20261217-ricoui-blocks/",
+  "related_kubai_post": "https://x.com/Kubai087/status/2133868518689157123",
+  "canonical_author_post": "https://x.com/ricouii/status/2133862201857585167",
+  "collected_on": "2027-01-01",
+  "verification": "Official Kubai X oEmbed resolved its quote to the RicoUI author post. The post links to the author-hosted article. The article was fetched successfully and its body, image alt text, and linked video sources were inspected. It describes Dither Pop as a 2.5D visual language combining dithering, halftone, saturated color, thick navy outlines, and upper-left lighting. It distinguishes showcase code from distributed component source and describes copy-source use. This article is later supplementary evidence, not evidence of the earlier November video beyond the product connection.",
+  "assets": {
+    "04-dither-progress.webp": "0f7fbcb986e762d89635110c412762ab8bebb25a438362076bc97b3baa3c85d0"
+  },
+  "limitations": "The saved still is a static article image. Interactive controls and component behavior were not tested."
+}

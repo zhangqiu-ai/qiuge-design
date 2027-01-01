@@ -6,17 +6,17 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2026-12-31T01:21:34+00:00",
+  "checked_at_utc": "2027-01-01T01:05:32+00:00",
   "coverage": {
-    "archive_files": 150,
-    "distinct_archive_status_ids": 1197,
-    "design_candidates": 469,
+    "archive_files": 151,
+    "distinct_archive_status_ids": 1205,
+    "design_candidates": 477,
     "decision_counts": {
-      "collected_or_merged": 267,
-      "not_selected": 169,
+      "collected_or_merged": 269,
+      "not_selected": 175,
       "pending_verification": 33
     },
-    "cards_referenced": 224,
+    "cards_referenced": 226,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
@@ -33,14 +33,14 @@
       "evidence": "X-2026-12-28.md記錄Chrome插件不可用，但已透過同一已登入Chrome窗口完成兩頁掃描；本次檔案列出6個新status ID。原檔未分別提供兩列表的掃描數、上限狀態或精確新增計數。"
     },
     "latest_upstream_attempt": {
-      "checked_at_utc": "2026-12-31T01:21:34+00:00",
+      "checked_at_utc": "2027-01-01T01:05:32+00:00",
       "status": "archive_list_present_boundary_unverified",
-      "archive_file": "X-2026-12-30.md",
-      "archive_sha256": "a28afe3d2542b657497f0165eb207d4584e3f313989d0822e5511213cd8496b4",
-      "posts_listed": 17,
+      "archive_file": "X-2026-12-31.md",
+      "archive_sha256": "abe78441c56845d758de17d76062dc25507e1b5e59c29080aca747480aef51b6",
+      "posts_listed": 8,
       "crossed_previous_boundary": false,
       "partial": true,
-      "evidence": "12/30 彙總列出 17 個不同 status ID；未附掃描完成或跨舊邊界紀錄。"
+      "evidence": "本地彙總列出八則，未提供兩列表跨越舊邊界的完成證據。"
     },
     "upstream_attempt_history": [
       {
@@ -873,6 +873,10 @@
     {
       "filename": "X-2026-12-30.md",
       "sha256": "a28afe3d2542b657497f0165eb207d4584e3f313989d0822e5511213cd8496b4"
+    },
+    {
+      "filename": "X-2026-12-31.md",
+      "sha256": "abe78441c56845d758de17d76062dc25507e1b5e59c29080aca747480aef51b6"
     }
   ],
   "processed_posts": {
@@ -14968,6 +14972,137 @@
         "X 長文 2137536967198064640 無法取得全文與畫面"
       ],
       "reason": "許願式剪輯長文連結無法取得全文，是否含具體介面流程待核。"
+    },
+    "2138547013985906743": {
+      "url": "https://x.com/s1dashu/status/2138547013985906743",
+      "archive_files": [
+        "X-2026-12-31.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "decision": "collected_or_merged",
+      "cards": [
+        "quiet-research-notes-board"
+      ],
+      "published_at": "2026-12-31T08:05:15+00:00",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "missing": [
+        "未實測應用及 X 影片操作"
+      ],
+      "reason": "Quiet 的資料夾卡片與畫板共用工作區；已核對官方 README 圖。"
+    },
+    "2138455110510350827": {
+      "url": "https://x.com/GoGoFly23/status/2138455110510350827",
+      "archive_files": [
+        "X-2026-12-31.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-31T02:00:03+00:00",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "missing": [],
+      "reason": "影片抽樣顯示外掛安裝、連接與 CAD 建模，重點是工程整合，未見具體介面設計方法。"
+    },
+    "2137743027729002789": {
+      "url": "https://x.com/shenhaob1zs/status/2137743027729002789",
+      "archive_files": [
+        "X-2026-12-31.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-29T02:50:29+00:00",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "missing": [],
+      "reason": "軟體逆向與模型選擇的個人建議，未提供產品介面方法。"
+    },
+    "2138054505711513703": {
+      "url": "https://x.com/NL8526/status/2138054505711513703",
+      "archive_files": [
+        "X-2026-12-31.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-29T23:28:11+00:00",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "missing": [],
+      "reason": "跨平台建置與發布工具公告，沒有具體介面方法。"
+    },
+    "2138251150604538341": {
+      "url": "https://x.com/ZeroZ_JQ/status/2138251150604538341",
+      "archive_files": [
+        "X-2026-12-31.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "collected_or_merged",
+      "cards": [
+        "video-studio-agent-review-timeline"
+      ],
+      "published_at": "2026-12-30T12:29:35+00:00",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "missing": [
+        "自然語言修改與版本對齊未實測"
+      ],
+      "reason": "Video Studio 的分鏡預覽、時間線軌道及 A/B 版本比較；四張原帖圖片已核對。"
+    },
+    "2138102991890890776": {
+      "url": "https://x.com/geniusvczh/status/2138102991890890776",
+      "archive_files": [
+        "X-2026-12-31.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-30T02:40:51+00:00",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "missing": [],
+      "reason": "討論 E2E 腳本依賴介面結構的維護成本，沒有具體產品設計案例。"
+    },
+    "2138157080582242728": {
+      "url": "https://x.com/TommyLin777/status/2138157080582242728",
+      "archive_files": [
+        "X-2026-12-31.md"
+      ],
+      "saved_via": [
+        "點讚",
+        "收藏"
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-30T06:15:47+00:00",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "missing": [],
+      "reason": "原帖與圖片主要介紹 Rust 工程整合、效能及建築成品，未見具體介面設計方法。"
+    },
+    "2138271604568437231": {
+      "url": "https://x.com/vikingmute/status/2138271604568437231",
+      "archive_files": [
+        "X-2026-12-31.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "not_selected",
+      "cards": [],
+      "published_at": "2026-12-30T13:50:52+00:00",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "missing": [],
+      "reason": "自訂網域客服郵箱設定，未提供介面設計方法。"
     }
   },
   "pending_source_ids": [
@@ -16532,6 +16667,28 @@
         "2137547415318368441"
       ],
       "basis": "官方 X 嵌入核對 17 則；4 張設計卡，12 則無具體設計方法，1 篇長文待重試。上游掃描覆蓋邊界仍未確認。"
+    },
+    {
+      "checked_at_utc": "2027-01-01T01:05:32+00:00",
+      "files": [
+        "X-2026-12-31.md"
+      ],
+      "archive_sha256": "abe78441c56845d758de17d76062dc25507e1b5e59c29080aca747480aef51b6",
+      "posts_screened": 8,
+      "new_status_ids": [
+        "2138547013985906743",
+        "2138455110510350827",
+        "2137743027729002789",
+        "2138054505711513703",
+        "2138251150604538341",
+        "2138102991890890776",
+        "2138157080582242728",
+        "2138271604568437231"
+      ],
+      "cards_created": 2,
+      "cards_merged": 0,
+      "pending_ids": [],
+      "basis": "官方嵌入核對八則；Quiet 官方 README 圖、Video Studio 原帖附圖已檢視。GoGoFly 影片抽樣與 TommyLin 圖片未見具體介面設計方法。上游掃描邊界未確認。"
     }
   ],
   "historical_retry_2026_12_28": {
@@ -16550,15 +16707,17 @@
     "basis": "Peach 官方短文、文件與首頁畫布配圖支持部分卡片，原帖影片仍待核；HTML-in-Canvas oEmbed 正文截斷，保留待核。"
   },
   "last_local_incremental_check": {
-    "checked_at_utc": "2026-12-30T01:11:37+00:00",
-    "archive_files_checked": 149,
+    "checked_at_utc": "2027-01-01T01:05:32+00:00",
+    "archive_files_checked": 151,
     "changed_files": [],
-    "new_files": [],
+    "new_files": [
+      "X-2026-12-31.md"
+    ],
     "missing_files": [],
-    "cards_created": 0,
+    "cards_created": 2,
     "cards_merged": 0,
     "upstream_additions": "UNKNOWN",
     "last_successful_boundary": "2026-12-28",
-    "basis": "12/29 輸入記錄掃描失敗；本輪無新增或變更彙總，維持待上游補掃。"
+    "basis": "八則核對官方嵌入與可取得媒體；兩張新卡，六則無具體設計方法。上游完整覆蓋仍未確認。"
   }
 }

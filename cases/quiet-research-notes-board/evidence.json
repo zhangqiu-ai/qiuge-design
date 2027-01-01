@@ -1,0 +1,9 @@
+{
+  "source": "https://x.com/s1dashu/status/2138547013985906743",
+  "media_source": "https://github.com/s1dashu/quiet-md#readme",
+  "assets": {
+    "01-folder-cards.webp": "e77e689e9b923682355bc5986e80c64343015f908a57e342b56de52584ea3333",
+    "02-research-board.webp": "c8f5eb7ab0d39c5391d0e01d2576746fac92213ce82d0176dadc28d12cb2556c"
+  },
+  "limitations": "Official README images; app interactions and X video sequence untested."
+}

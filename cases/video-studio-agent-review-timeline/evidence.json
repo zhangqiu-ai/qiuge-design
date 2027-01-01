@@ -1,0 +1,16 @@
+{
+  "source": "https://x.com/ZeroZ_JQ/status/2138251150604538341",
+  "verification": "official X oEmbed; original X-hosted images via public media URLs",
+  "media_urls": [
+    "https://pbs.twimg.com/media/HayYChjaMAARoh4.jpg?name=orig",
+    "https://pbs.twimg.com/media/HayYDCQbwAAe0KI.jpg?name=orig",
+    "https://pbs.twimg.com/media/HayYDbza4AA958K.jpg?name=orig",
+    "https://pbs.twimg.com/media/HayYD5VagAAUUiO.jpg?name=orig"
+  ],
+  "assets": {
+    "01-storyboard-preview.jpg": "342ddc3be123dfd879a16d0d07879edf99e16415718a8653c3809b5d70334724",
+    "02-review-checklist.jpg": "d4d790dce2f66fcc82840413dddc694850378426a7415adf5405a15cab1cee9b",
+    "03-timeline-tracks.jpg": "6a050bd8eab04a9090d36808f9a2cd861baf533910ba7bbaea4bf0c4ed6ee6ea",
+    "04-version-comparison.jpg": "21278073e50fc0cbb7fa52160e538eec1a8755edd6b02360770676f63e8b66b6"
+  }
+}

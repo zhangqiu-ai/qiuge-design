@@ -1,0 +1,18 @@
+{
+  "source": "https://x.com/Kubai087/status/2138446118380044467",
+  "published_at": "2026-12-31",
+  "official_embed": "https://publish.twitter.com/oembed?url=https://x.com/Kubai087/status/2138446118380044467",
+  "media_url": "https://video.twimg.com/amplify_video/2138445343436275712/vid/avc1/1280x720/0YwpP0qSRVLQ2cEd.mp4?tag=29",
+  "frame_seconds": [
+    1.2,
+    16.2,
+    28.2,
+    40.2
+  ],
+  "assets": {
+    "2026-12-31-light-command.jpg": "46a84c143805bbbc4572ed01bc752c3aeddf3cb84de74b9785f2786d373e3d9a",
+    "2026-12-31-dark-command.jpg": "1ef5c5dee8110ee3661cfb9232ebc8bb43e39c8dbe030663303dd8d329e47380",
+    "2026-12-31-theme-gallery.jpg": "5b01d93cd3a87f7757061945a71ff4a82eda53ced69bf840ccf60510fbc0e8a0",
+    "2026-12-31-migration.jpg": "385b76befd921a60d26a7303a21db00773c64c85bac36d3d0b5a5f536d95add4"
+  }
+}

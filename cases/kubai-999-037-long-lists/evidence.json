@@ -1,0 +1,17 @@
+{
+  "source": "https://vibedesign.tips/037-long-lists/",
+  "media_url": "https://vibedesign.tips/_app/037-DzH65fdB.mp4",
+  "checked_at_utc": "2027-01-01",
+  "frame_seconds": [
+    2,
+    20,
+    32,
+    46
+  ],
+  "assets": {
+    "01-folding.jpg": "b304c63ba22ca987ea73add10d118b1bfe284751d4b09dd55dd58d42e2d16763",
+    "02-pagination.jpg": "ee532c2c13bcdbc99ccb68f534a71639b14a48f80610df40ddbb962fc62b2240",
+    "03-scroll.jpg": "dcd88876e389a036030ea694252082dc15221deaed1f1f8ee5c51cb3b86f900a",
+    "04-return.jpg": "55d4f992f72c2825d4a72858b3f280e6a3c8aee8a944f77cb1c729e45784e0f8"
+  }
+}

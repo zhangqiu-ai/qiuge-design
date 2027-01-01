@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2026-12-31T01:10:20+00:00",
+  "checked_at_utc": "2027-01-01T01:03:24+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 220,
-    "series_cards": 36,
-    "other_cards": 184,
+    "case_count": 222,
+    "series_cards": 37,
+    "other_cards": 185,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -74,9 +74,10 @@
       "033",
       "034",
       "035",
-      "036"
+      "036",
+      "037"
     ],
-    "latest_confirmed_number": "036",
+    "latest_confirmed_number": "037",
     "unconfirmed_numbers_within_001_015": [],
     "unnumbered_candidate": {
       "post_id": "2119359092334743735",
@@ -87,8 +88,8 @@
       "verification_url": "https://vibedesign.tips/013-shockwave-glow/",
       "verified_at_utc": "2026-11-18T17:09:34.690693+00:00"
     },
-    "note": "999 是系列名稱。035、036 的 X 原帖與發表時間已由作者官網回鏈及官方嵌入核對；X 長文仍可能截斷。",
-    "last_check": "2026-12-23T01:05:48.234120+00:00",
+    "note": "999 是系列名稱。037 由作者官網文章與示範確認，X 原帖與發布時間尚未定位。",
+    "last_check": "2027-01-01T01:03:24+00:00",
     "unconfirmed_numbers_031_032": []
   },
   "media": {
@@ -8346,6 +8347,32 @@
       "verification": "official_oembed_and_available_primary_media",
       "checked_at_utc": "2026-12-31T01:10:20+00:00",
       "card": "cell-connected-agent-logo"
+    },
+    "2138446118380044467": {
+      "source": "https://x.com/Kubai087/status/2138446118380044467",
+      "published_at": "2026-12-31T01:24:19+00:00",
+      "decision": "merged_update",
+      "reason": "Lumno 官網明暗命令欄、主題展示與遷移比較。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-01T01:03:24+00:00",
+      "card": "kubai-landing-animation-workflow"
+    },
+    "2138454320194662721": {
+      "source": "https://x.com/Kubai087/status/2138454320194662721",
+      "published_at": "2026-12-31T01:56:55+00:00",
+      "decision": "collected_or_merged",
+      "reason": "SF Giant 系統符號量測、中心線與字重主稿；官網文件提供方法。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-01T01:03:24+00:00",
+      "card": "sf-giant-symbol-construction"
+    },
+    "2138460865817129026": {
+      "source": "https://x.com/Kubai087/status/2138460865817129026",
+      "published_at": "2026-12-31T02:22:55+00:00",
+      "decision": "not_selected",
+      "reason": "年度回顧列出成果，未描述具體設計方法。",
+      "verification": "official_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-01T01:03:24+00:00"
     }
   },
   "public_profile_snapshot_ids": [
@@ -9715,17 +9742,19 @@
     },
     "2133868518689157123": {
       "source": "https://x.com/Kubai087/status/2133868518689157123",
-      "reason": "RicoUI 文章轉發，官方嵌入僅連結；待取得文章正文及圖像。",
-      "checked_at_utc": "2026-12-19T01:01:47.965723+00:00",
-      "verification": "official_oembed_partial"
+      "reason": "已從 RicoUI 官網恢復 12/17 文章與靜態圖，補充既有卡片；11 月轉發未連到的細節仍以後續文章標示。",
+      "checked_at_utc": "2027-01-01T01:03:24+00:00",
+      "verification": "official_oembed_partial",
+      "last_outcome": "official_followup_article_and_image_recovered",
+      "card": "ricoui-component-preview-install"
     },
     "2133779655702483083": {
       "source": "https://x.com/Kubai087/status/2133779655702483083",
       "reason": "官方嵌入確認前兩項用途，已部分收錄；第三項與對應操作畫面仍待核。",
-      "checked_at_utc": "2026-12-30T01:10:47+00:00",
+      "checked_at_utc": "2027-01-01T01:03:24+00:00",
       "verification": "official_oembed_partial",
       "card": "egolite-design-research-state-review",
-      "last_outcome": "partial_card_text_only"
+      "last_outcome": "official_oembed_two_uses_third_truncated"
     },
     "2134839116089225550": {
       "source": "https://x.com/Kubai087/status/2134839116089225550",
@@ -9749,7 +9778,7 @@
       "verification": "official_oembed_partial"
     }
   },
-  "latest_discovery_index_total": 449,
+  "latest_discovery_index_total": 452,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -9970,13 +9999,15 @@
     "paidax-web-normal-map-interaction",
     "iconkit-settings-icon-conversion",
     "kubai-magnet-tile-playground",
-    "inspoweb-manual-inspiration-gallery"
+    "inspoweb-manual-inspiration-gallery",
+    "sf-giant-symbol-construction",
+    "kubai-999-037-long-lists"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2026-12-31T01:10:20+00:00",
+    "checked_at_utc": "2027-01-01T01:03:24+00:00",
     "status": "partial_discovery_index_official_timeline_unavailable",
-    "discovery_index_total": 449,
-    "details": "六筆公開索引線索已核對；未完整遍歷官方帳戶時間線。"
+    "discovery_index_total": 452,
+    "details": "公開索引三筆新增線索核對官方嵌入；完整帳戶時間線未遍歷。"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -10102,8 +10133,8 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2026-12-31T01:10:20+00:00",
-    "status": "新增 4 張，補充 Cell 1 張；歷史 Bklit 補圖 1 張。",
+    "checked_at_utc": "2027-01-01T01:03:24+00:00",
+    "status": "新增 SF Giant、037 共 2 張；補充 Lumno、RicoUI 2 張，Egolite 補核對紀錄。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
@@ -12075,6 +12106,33 @@
       ],
       "verification": "official_oembed_and_third_party_visuals",
       "checked_at_utc": "2026-12-28T01:07:14.961094+00:00"
+    },
+    "https://vibedesign.tips/037-long-lists/": {
+      "source": "https://vibedesign.tips/037-long-lists/",
+      "author": "枯白 Kubai",
+      "canonical_id": "https://vibedesign.tips/037-long-lists/",
+      "relationship": "primary_series_article",
+      "decision": "collected_or_merged",
+      "cards": [
+        "kubai-999-037-long-lists"
+      ],
+      "verification": "official_article_and_video",
+      "checked_at_utc": "2027-01-01T01:03:24+00:00",
+      "missing": [
+        "X 原帖與發布時間尚未定位"
+      ]
+    },
+    "2137944230199001183": {
+      "source_id": "2137944230199001183",
+      "source": "https://x.com/edwardsanchez/status/2137944230199001183",
+      "author": "Edward Sanchez",
+      "canonical_id": "2137944230199001183",
+      "relationship": "linked_original",
+      "decision": "collected_or_merged",
+      "cards": [
+        "sf-giant-symbol-construction"
+      ],
+      "verification": "Kubai official oEmbed short links resolved to author post and article; official SF Giant docs reviewed."
     }
   },
   "discovery_index_audit_2026_12_14": {
@@ -12386,5 +12444,20 @@
       "2138075092781257047"
     ],
     "scope": "六筆官方嵌入與可取得媒體核對；完整時間線未遍歷。"
+  },
+  "discovery_index_audit_2027_01_01": {
+    "checked_at_utc": "2027-01-01T01:03:24+00:00",
+    "previous_total": 449,
+    "index_advertised_total": 452,
+    "source_ids": [
+      "2138446118380044467",
+      "2138454320194662721",
+      "2138460865817129026"
+    ],
+    "scope": "三筆官方嵌入已核對；作者官網新增 037。完整時間線未遍歷。",
+    "historical_evidence": [
+      "ricoui-component-preview-install",
+      "egolite-design-research-state-review"
+    ]
   }
 }
