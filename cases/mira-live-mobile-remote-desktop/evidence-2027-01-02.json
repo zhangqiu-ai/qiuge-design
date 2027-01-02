@@ -1,0 +1,15 @@
+{
+  "source": "https://x.com/sthnavy/status/2138626913845571597",
+  "media_url": "https://video.twimg.com/amplify_video/2138626875580882944/vid/avc1/1080x1920/6rylk_PS5Cg7VyeL.mp4?tag=29",
+  "frame_seconds": [
+    8,
+    15,
+    30
+  ],
+  "transformation": "Cropped to phone workspace; desktop content pixelated for privacy",
+  "assets": {
+    "02-demo-8s.jpg": "0785ba47328d77b6c3d5879456e608384dfb9005525a69e9e9797c9462b5a4bc",
+    "03-demo-15s.jpg": "4fdb3eabe9c529d99155281991540ff886660bfb8fe0ae668a940d5aff34d1b3",
+    "04-demo-30s.jpg": "158117b622b83e01131e327a2b47e05eb1772febf82b7e778db499fd3cfc7172"
+  }
+}

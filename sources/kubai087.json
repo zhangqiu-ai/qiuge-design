@@ -2,7 +2,7 @@
   "schema_version": 1,
   "account": "Kubai087",
   "profile_url": "https://x.com/Kubai087",
-  "checked_at_utc": "2027-01-01T01:03:24+00:00",
+  "checked_at_utc": "2027-01-02T01:14:22+00:00",
   "automation": {
     "id": "ui-ux",
     "status": "ACTIVE",
@@ -11,9 +11,9 @@
     "frequency": "daily"
   },
   "coverage": {
-    "case_count": 222,
+    "case_count": 226,
     "series_cards": 37,
-    "other_cards": 185,
+    "other_cards": 189,
     "discovery_index": "https://tech.sinsc.com/media/rss-twitter-kubai087",
     "discovery_pages": [
       1,
@@ -8373,6 +8373,101 @@
       "reason": "年度回顧列出成果，未描述具體設計方法。",
       "verification": "official_oembed_and_available_primary_media",
       "checked_at_utc": "2027-01-01T01:03:24+00:00"
+    },
+    "2138976532211408956": {
+      "source": "https://x.com/Kubai087/status/2138976532211408956",
+      "published_at": "2027-01-01T12:32:00+00:00",
+      "decision": "merged_update",
+      "reason": "字級 token、行高、字重與不透明度納入體系，建議五檔以內。",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00",
+      "card": "kubai-alignment-type-hierarchy"
+    },
+    "2138946844025872514": {
+      "source": "https://x.com/Kubai087/status/2138946844025872514",
+      "published_at": "2027-01-01T10:34:01+00:00",
+      "decision": "merged_update",
+      "reason": "Lumno 官網刪減內容，作者稱改善行動與多語閱讀；影片展示桌面版。",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00",
+      "card": "kubai-landing-animation-workflow"
+    },
+    "2138869510539252157": {
+      "source": "https://x.com/Kubai087/status/2138869510539252157",
+      "published_at": "2027-01-01T05:26:44+00:00",
+      "decision": "repost_merged",
+      "reason": "引用 Noé 的 showcase-ui，從真實介面組成展示影片。",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00",
+      "card": "noemuch-showcase-ui"
+    },
+    "2138651977282441409": {
+      "source": "https://x.com/Kubai087/status/2138651977282441409",
+      "published_at": "2026-12-31T15:02:20+00:00",
+      "decision": "not_selected",
+      "reason": "iPad 遠端使用感想，未提供具體產品介面設計方法。",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00"
+    },
+    "2138582376649494555": {
+      "source": "https://x.com/Kubai087/status/2138582376649494555",
+      "published_at": "2026-12-31T10:25:46+00:00",
+      "decision": "repost_merged",
+      "reason": "Paidax 展示選區高亮並說明英文整詞選取。",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00",
+      "card": "gistflow-selection-feedback"
+    },
+    "2138582360581165239": {
+      "source": "https://x.com/Kubai087/status/2138582360581165239",
+      "published_at": "2026-12-31T10:25:42+00:00",
+      "decision": "not_selected",
+      "reason": "Cuvii 列出設計與工程 Skills 名稱及分工，未描述具體設計方法。",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00"
+    },
+    "2138610778794295531": {
+      "source": "https://x.com/Kubai087/status/2138610778794295531",
+      "published_at": "2026-12-31T12:18:37+00:00",
+      "decision": "not_selected",
+      "reason": "設計師推薦名單與致謝，未提供設計方法。",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00"
+    },
+    "2138529727812133337": {
+      "source": "https://x.com/Kubai087/status/2138529727812133337",
+      "published_at": "2026-12-31T06:56:33+00:00",
+      "decision": "merged_update",
+      "reason": "Lumno 官網英文修正及 MIT 程式碼入口。",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00",
+      "card": "kubai-landing-animation-workflow"
+    },
+    "2138540491201544488": {
+      "source": "https://x.com/Kubai087/status/2138540491201544488",
+      "published_at": "2026-12-31T07:39:19+00:00",
+      "decision": "collected_or_merged",
+      "reason": "硬體目錄的圖像、清單、篩選與產品來源入口。",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00",
+      "card": "josephzhou-ai-hardware-directory"
+    },
+    "2138559772366668009": {
+      "source": "https://x.com/Kubai087/status/2138559772366668009",
+      "published_at": "2026-12-31T08:55:56+00:00",
+      "decision": "not_selected",
+      "reason": "設計師帳號推薦名單，未提供具體介面方法。",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00"
+    },
+    "2138503330024554592": {
+      "source": "https://x.com/Kubai087/status/2138503330024554592",
+      "published_at": "2026-12-31T05:11:40+00:00",
+      "decision": "repost_merged",
+      "reason": "Morphglass 影片展示桌面視窗靠攏排列。",
+      "verification": "official_x_oembed_and_available_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00",
+      "card": "morphglass-window-arrangement"
     }
   },
   "public_profile_snapshot_ids": [
@@ -9778,7 +9873,7 @@
       "verification": "official_oembed_partial"
     }
   },
-  "latest_discovery_index_total": 452,
+  "latest_discovery_index_total": 464,
   "collection_card_slugs": [
     "adi-retro-404-recovery",
     "ai-studio-refractive-app-icon",
@@ -10001,13 +10096,17 @@
     "kubai-magnet-tile-playground",
     "inspoweb-manual-inspiration-gallery",
     "sf-giant-symbol-construction",
-    "kubai-999-037-long-lists"
+    "kubai-999-037-long-lists",
+    "noemuch-showcase-ui",
+    "gistflow-selection-feedback",
+    "morphglass-window-arrangement",
+    "josephzhou-ai-hardware-directory"
   ],
   "last_profile_check": {
-    "checked_at_utc": "2027-01-01T01:03:24+00:00",
+    "checked_at_utc": "2027-01-02T01:14:22+00:00",
     "status": "partial_discovery_index_official_timeline_unavailable",
-    "discovery_index_total": 452,
-    "details": "公開索引三筆新增線索核對官方嵌入；完整帳戶時間線未遍歷。"
+    "discovery_index_total": 464,
+    "details": "十一筆取得官方嵌入；另有一筆索引無法取得原帖，保留待查。"
   },
   "historical_text_retry": {
     "checked_at_utc": "2026-12-01T17:04:07.326514+00:00",
@@ -10133,19 +10232,19 @@
     "checked_at_utc": "2026-12-02T17:21:22.693486+00:00"
   },
   "last_source_check": {
-    "checked_at_utc": "2027-01-01T01:03:24+00:00",
-    "status": "新增 SF Giant、037 共 2 張；補充 Lumno、RicoUI 2 張，Egolite 補核對紀錄。",
+    "checked_at_utc": "2027-01-02T01:14:22+00:00",
+    "status": "新增 4 張、補充 2 張；歷史補查未取得新證據。",
     "full_history_complete": false
   },
   "current_source_decision_counts": {
-    "not_selected": 212,
-    "collected_or_merged": 368,
+    "not_selected": 217,
+    "collected_or_merged": 370,
     "supporting_reference": 36,
     "edit_history_alias": 2,
-    "merged_update": 22,
+    "merged_update": 26,
     "collected_partial": 2,
     "supporting_existing": 14,
-    "repost_merged": 33,
+    "repost_merged": 36,
     "pending_verification": 11
   },
   "discovery_index_audit_2026_12_03": {
@@ -12133,6 +12232,45 @@
         "sf-giant-symbol-construction"
       ],
       "verification": "Kubai official oEmbed short links resolved to author post and article; official SF Giant docs reviewed."
+    },
+    "2138673698341097606": {
+      "source_id": "2138673698341097606",
+      "source": "https://x.com/noechague/status/2138673698341097606",
+      "author": "noechague",
+      "canonical_id": "2138673698341097606",
+      "relationship": "quoted_original",
+      "decision": "collected_or_merged",
+      "cards": [
+        "noemuch-showcase-ui"
+      ],
+      "verification": "official_x_oembed_and_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00"
+    },
+    "2138288576467218940": {
+      "source_id": "2138288576467218940",
+      "source": "https://x.com/xin_pai88825/status/2138288576467218940",
+      "author": "xin_pai88825",
+      "canonical_id": "2138288576467218940",
+      "relationship": "quoted_original",
+      "decision": "collected_or_merged",
+      "cards": [
+        "gistflow-selection-feedback"
+      ],
+      "verification": "official_x_oembed_and_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00"
+    },
+    "2138235111103770871": {
+      "source_id": "2138235111103770871",
+      "source": "https://x.com/iamdavidoti/status/2138235111103770871",
+      "author": "iamdavidoti",
+      "canonical_id": "2138235111103770871",
+      "relationship": "quoted_original",
+      "decision": "collected_or_merged",
+      "cards": [
+        "morphglass-window-arrangement"
+      ],
+      "verification": "official_x_oembed_and_primary_media",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00"
     }
   },
   "discovery_index_audit_2026_12_14": {
@@ -12459,5 +12597,44 @@
       "ricoui-component-preview-install",
       "egolite-design-research-state-review"
     ]
+  },
+  "discovery_index_audit_2027_01_02": {
+    "checked_at_utc": "2027-01-02T01:14:22+00:00",
+    "previous_total": 452,
+    "index_advertised_total": 464,
+    "source_ids": [
+      "2138976532211408956",
+      "2138946844025872514",
+      "2138869510539252157",
+      "2138651977282441409",
+      "2138582376649494555",
+      "2138582360581165239",
+      "2138610778794295531",
+      "2138529727812133337",
+      "2138540491201544488",
+      "2138559772366668009",
+      "2138503330024554592"
+    ],
+    "pending_index_ids": [
+      "fzy8thixbxh5df6zpg0hrdmwr"
+    ],
+    "scope": "十一筆官方嵌入已核對；索引項目 fzy8… 連線失敗，尚未定位原帖。完整帳戶時間線未遍歷。"
+  },
+  "pending_discovery_items": {
+    "fzy8thixbxh5df6zpg0hrdmwr": {
+      "url": "https://tech.sinsc.com/items/fzy8thixbxh5df6zpg0hrdmwr",
+      "title": "AI 時代審美能力",
+      "status": "retry_source_lookup",
+      "reason": "索引詳情頁 TLS 連線失敗，尚未核對原帖；不能判定是否有具體設計方法。",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00"
+    }
+  },
+  "historical_retry_2027_01_02": {
+    "checked_at_utc": "2027-01-02T01:14:22+00:00",
+    "results": {
+      "RicoUI": "官方文章內容與既有補充一致，X 仍只有連結。",
+      "Egolite": "官方嵌入及引用仍截斷第三項，缺操作畫面。",
+      "InspoWeb": "網站回覆 HTTP 429，官方分享僅確認手動收集與網站入口。"
+    }
   }
 }

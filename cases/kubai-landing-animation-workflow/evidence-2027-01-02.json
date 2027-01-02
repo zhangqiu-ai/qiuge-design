@@ -1,0 +1,16 @@
+{
+  "source": "https://x.com/Kubai087/status/2138946844025872514",
+  "media_url": "https://video.twimg.com/amplify_video/2138946735515029504/vid/avc1/3028x2160/mgNUZFzBOL6wTxtl.mp4?tag=29",
+  "frame_seconds": [
+    1,
+    4,
+    7,
+    10
+  ],
+  "assets": {
+    "2027-01-02-hero.jpg": "bad54a7a9fb4c33da36421eba1c6dea531cecd958987d3f7f9c6550a504c4684",
+    "2027-01-02-command.jpg": "0a6e62c34e123d25d0785b7faa53e1037035e8389e2d37bf5c27e181810f7cb6",
+    "2027-01-02-features.jpg": "414c82e2bc98bde2d79459b2f3d6d23418b96057a6b3ca393bcd6d80ce6e9a27",
+    "2027-01-02-wallpaper.jpg": "bef8c082752d6d6de381b1227ad158c22a3cee67ebed7281e974c31e90e993e8"
+  }
+}

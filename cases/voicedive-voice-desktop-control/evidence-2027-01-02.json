@@ -1,0 +1,15 @@
+{
+  "source": "https://x.com/KinGao476942/status/2138541102932328810",
+  "media_url": "https://video.twimg.com/amplify_video/2138539769617641472/vid/avc1/1920x1080/iTlWwZEkIeenkRsa.mp4?tag=29",
+  "frame_seconds": [
+    48,
+    55,
+    60
+  ],
+  "transformation": "Cropped voice overlay only",
+  "assets": {
+    "02-demo-48s.jpg": "37ae55f029b6e99ae71a7b0e0ee6b7e3046f21e0ce57223500e92751cb20d20a",
+    "03-demo-55s.jpg": "fb8450f52de02f896d9582a117194463b9f600a4f54c3ea79c836c573e2f3d0c",
+    "04-demo-60s.jpg": "09213b36985db467468609ba3214f4e304427823a967b9b7e61831d358f05439"
+  }
+}

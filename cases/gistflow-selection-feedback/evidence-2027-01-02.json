@@ -1,0 +1,16 @@
+{
+  "source": "https://x.com/xin_pai88825/status/2138288576467218940",
+  "media_url": "https://video.twimg.com/amplify_video/2138288349098225664/vid/avc1/1138x2160/hvfWhqyuju89Go-h.mp4?tag=29",
+  "frame_seconds": [
+    10,
+    14,
+    18,
+    22
+  ],
+  "assets": {
+    "01-keyboard.jpg": "78f94a1c1c33de500a9b1dc5bcc475600068b0af9b6b01244c0cf2f7c55b8c78",
+    "02-selection.jpg": "8d659e2ad778b77de5a4d4ce725112db10fa7bb1dc034990a9ca818fed031a31",
+    "03-word-range.jpg": "c1bb50a40713553b286f4ab8b73364991c0870f96c6ce1adfcaae7086e65cddb",
+    "04-comparison.jpg": "b3f82ade11b241f660428b7bae254a6971afe2ec1456f2b2e848d76784270464"
+  }
+}

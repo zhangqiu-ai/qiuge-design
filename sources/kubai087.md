@@ -2,9 +2,9 @@
 
 來源：[枯白啃設計 @Kubai087](https://x.com/Kubai087)。收錄 UI／UX、前端互動、介面視覺、App 圖標與可操作的設計思路；轉發保留原作者。
 
-目前已收錄 **222 張卡片**：999 系列37張，其他設計參考 185 張。同一作品與流程的轉發或補充合併保存。
+目前已收錄 **226 張卡片**：999 系列37張，其他設計參考 189 張。同一作品與流程的轉發或補充合併保存。
 
-每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2027-01-01（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
+每日檢查已啟用：**每天 09:00（UTC+8／Asia/Shanghai）**。最近一次來源檢查：2027-01-02（UTC）；此處記錄實際執行日期，不表示觸發時間等同設定時間。
 
 ## 已覆蓋的範圍
 
@@ -790,3 +790,9 @@ rg -n -F '2119359092334743735' cases sources
 補充 [Lumno 官網](../cases/kubai-landing-animation-workflow/case.md)與 [RicoUI](../cases/ricoui-component-preview-install/case.md)兩張，分別記錄明暗展示及 Dither Pop 規則。另補核 [Egolite](../cases/egolite-design-research-state-review/case.md)前兩項，第三項仍截斷。
 
 公開索引 449 增至 452，三則核對官方嵌入；年度回顧未提供具體方法。完整帳戶時間線仍未遍歷。
+
+## 2027-01-02
+
+新增 [showcase-ui 展示片](../cases/noemuch-showcase-ui/case.md)、[GistFlow 選區](../cases/gistflow-selection-feedback/case.md)、[Morphglass 視窗排列](../cases/morphglass-window-arrangement/case.md)、[AI Hardware Directory](../cases/josephzhou-ai-hardware-directory/case.md)四張。補充 [字級體系](../cases/kubai-alignment-type-hierarchy/case.md)與 [Lumno 官網](../cases/kubai-landing-animation-workflow/case.md)兩張。
+
+公開索引 452 增至 464，十一筆已核對官方嵌入；一筆索引詳情連線失敗，保留待查。iPad 使用感想、Skills 名單與設計師推薦未收錄。歷史補查 RicoUI、Egolite、InspoWeb 未取得新操作證據，原缺漏保留。完整帳戶時間線仍未遍歷。

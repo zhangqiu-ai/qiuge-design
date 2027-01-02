@@ -1,0 +1,16 @@
+{
+  "source": "https://x.com/iamdavidoti/status/2138235111103770871",
+  "media_url": "https://video.twimg.com/amplify_video/2138234934384836608/vid/avc1/1080x1080/GG6kIULcVqx3s8rt.mp4?tag=29",
+  "frame_seconds": [
+    2,
+    5,
+    10,
+    14
+  ],
+  "assets": {
+    "01-window.jpg": "f64407ebfd343c9457b2d3bf933ef43a6307b0d89c1fdd81bb1e570a403c3079",
+    "02-position.jpg": "c39f8e754995cc41198f22f851a802e6e54939885625b9b39559a764d93414fe",
+    "03-adjacent.jpg": "40bb8d702e82e4e0e38444a4bbdfbc2bf36aeeceada4ab31fb0d48e7f5fb132d",
+    "04-arranged.jpg": "f4cfa5497bc707538fa693024fd8cf1e3e14de1ea1904fced0993dc839648c27"
+  }
+}

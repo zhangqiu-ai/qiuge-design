@@ -6,17 +6,17 @@
     "host_id": "local",
     "thread_id": "01a04fc1-5213-78a1-9826-02b51ba41f9d"
   },
-  "checked_at_utc": "2027-01-01T01:05:32+00:00",
+  "checked_at_utc": "2027-01-02T01:14:22+00:00",
   "coverage": {
-    "archive_files": 151,
-    "distinct_archive_status_ids": 1205,
-    "design_candidates": 477,
+    "archive_files": 152,
+    "distinct_archive_status_ids": 1207,
+    "design_candidates": 479,
     "decision_counts": {
-      "collected_or_merged": 269,
+      "collected_or_merged": 271,
       "not_selected": 175,
       "pending_verification": 33
     },
-    "cards_referenced": 226,
+    "cards_referenced": 228,
     "full_archive_screening_complete": true,
     "primary_verification_complete": false,
     "limitation": "彙總摘要僅作發現線索；初篩無具體產品介面設計內容的帖子不逐條公開其收藏紀錄。原文或素材未取得者保留缺漏，不代表沒有價值。歷史彙總不等同完整 X 點讚或收藏匯出。",
@@ -33,14 +33,14 @@
       "evidence": "X-2026-12-28.md記錄Chrome插件不可用，但已透過同一已登入Chrome窗口完成兩頁掃描；本次檔案列出6個新status ID。原檔未分別提供兩列表的掃描數、上限狀態或精確新增計數。"
     },
     "latest_upstream_attempt": {
-      "checked_at_utc": "2027-01-01T01:05:32+00:00",
+      "checked_at_utc": "2027-01-02T01:14:22+00:00",
       "status": "archive_list_present_boundary_unverified",
-      "archive_file": "X-2026-12-31.md",
-      "archive_sha256": "abe78441c56845d758de17d76062dc25507e1b5e59c29080aca747480aef51b6",
-      "posts_listed": 8,
+      "archive_file": "X-2027-01-01.md",
+      "archive_sha256": "feac2b77cead413d9bc6bbb29235c3729861e54c255cf2be13400f04aa4149c3",
+      "posts_listed": 2,
       "crossed_previous_boundary": false,
       "partial": true,
-      "evidence": "本地彙總列出八則，未提供兩列表跨越舊邊界的完成證據。"
+      "evidence": "本地彙總僅列兩則點讚，沒有兩列表跨越舊邊界的完成證據。"
     },
     "upstream_attempt_history": [
       {
@@ -877,6 +877,10 @@
     {
       "filename": "X-2026-12-31.md",
       "sha256": "abe78441c56845d758de17d76062dc25507e1b5e59c29080aca747480aef51b6"
+    },
+    {
+      "filename": "X-2027-01-01.md",
+      "sha256": "feac2b77cead413d9bc6bbb29235c3729861e54c255cf2be13400f04aa4149c3"
     }
   ],
   "processed_posts": {
@@ -15103,6 +15107,44 @@
       "verification": "official_x_oembed_and_available_primary_media",
       "missing": [],
       "reason": "自訂網域客服郵箱設定，未提供介面設計方法。"
+    },
+    "2138541102932328810": {
+      "url": "https://x.com/KinGao476942/status/2138541102932328810",
+      "archive_files": [
+        "X-2027-01-01.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "collected_or_merged",
+      "cards": [
+        "voicedive-voice-desktop-control"
+      ],
+      "published_at": "2026-12-31T07:41:45+00:00",
+      "verification": "official_x_oembed_and_video_samples",
+      "missing": [
+        "未實測應用；影片只抽樣核對"
+      ],
+      "reason": "語音指令浮層與受控視窗提示。"
+    },
+    "2138626913845571597": {
+      "url": "https://x.com/sthnavy/status/2138626913845571597",
+      "archive_files": [
+        "X-2027-01-01.md"
+      ],
+      "saved_via": [
+        "點讚"
+      ],
+      "decision": "collected_or_merged",
+      "cards": [
+        "mira-live-mobile-remote-desktop"
+      ],
+      "published_at": "2026-12-31T13:22:44+00:00",
+      "verification": "official_x_oembed_and_video_samples",
+      "missing": [
+        "未實測應用；影片只抽樣核對"
+      ],
+      "reason": "手機桌面畫面與聆聽、操作狀態。"
     }
   },
   "pending_source_ids": [
@@ -16689,6 +16731,22 @@
       "cards_merged": 0,
       "pending_ids": [],
       "basis": "官方嵌入核對八則；Quiet 官方 README 圖、Video Studio 原帖附圖已檢視。GoGoFly 影片抽樣與 TommyLin 圖片未見具體介面設計方法。上游掃描邊界未確認。"
+    },
+    {
+      "checked_at_utc": "2027-01-02T01:14:22+00:00",
+      "files": [
+        "X-2027-01-01.md"
+      ],
+      "archive_sha256": "feac2b77cead413d9bc6bbb29235c3729861e54c255cf2be13400f04aa4149c3",
+      "posts_screened": 2,
+      "new_status_ids": [
+        "2138541102932328810",
+        "2138626913845571597"
+      ],
+      "cards_created": 2,
+      "cards_merged": 0,
+      "pending_ids": [],
+      "basis": "官方嵌入及影片抽樣支持 VoiceDive 浮層與 Mira 手機狀態。未實測操作，上游邊界未知。"
     }
   ],
   "historical_retry_2026_12_28": {
@@ -16707,17 +16765,17 @@
     "basis": "Peach 官方短文、文件與首頁畫布配圖支持部分卡片，原帖影片仍待核；HTML-in-Canvas oEmbed 正文截斷，保留待核。"
   },
   "last_local_incremental_check": {
-    "checked_at_utc": "2027-01-01T01:05:32+00:00",
-    "archive_files_checked": 151,
+    "checked_at_utc": "2027-01-02T01:14:22+00:00",
+    "archive_files_checked": 152,
     "changed_files": [],
     "new_files": [
-      "X-2026-12-31.md"
+      "X-2027-01-01.md"
     ],
     "missing_files": [],
     "cards_created": 2,
     "cards_merged": 0,
     "upstream_additions": "UNKNOWN",
     "last_successful_boundary": "2026-12-28",
-    "basis": "八則核對官方嵌入與可取得媒體；兩張新卡，六則無具體設計方法。上游完整覆蓋仍未確認。"
+    "basis": "兩則官方嵌入及影片抽樣已核對；桌面素材已裁切或像素化。"
   }
 }

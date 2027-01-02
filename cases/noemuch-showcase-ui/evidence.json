@@ -1,0 +1,24 @@
+{
+  "index_item_id": "p3rufejyofxv4fwna3so6msac",
+  "index_title": "showcase-ui skill 一键生成带倾斜和景深的 UI 演示视频",
+  "official_sources": [
+    "https://github.com/noemuch/skills/tree/main/skills/showcase-ui",
+    "https://noechague.com/writing/film-the-interface-you-ship"
+  ],
+  "official_x_post": "https://x.com/noechague/status/2138673698341097606",
+  "media": [
+    {
+      "file": "01-focus-depth.jpg",
+      "url": "https://noechague.com/writing/film-the-interface-you-ship/command-menu-highlighted-row-in-focus.jpg",
+      "sha256": "64374d31443f03b1d0fe0182c4731d2c7746633dec64b273a93a49a271cbf4e9",
+      "bytes": 47142
+    },
+    {
+      "file": "02-keyboard-feedback.jpg",
+      "url": "https://noechague.com/writing/film-the-interface-you-ship/command-menu-down-arrow-key-pressed.jpg",
+      "sha256": "4e33ac1b1ab19bee5c2c2002ac4444bd04b8dfeb7875f160180ffd4be8f22831",
+      "bytes": 24618
+    }
+  ],
+  "kubai_share": "https://x.com/Kubai087/status/2138869510539252157"
+}

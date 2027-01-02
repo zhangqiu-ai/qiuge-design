@@ -1,0 +1,14 @@
+{
+  "source": "https://x.com/openmys/status/2138528696340451328",
+  "media_url": "https://video.twimg.com/amplify_video/2138528696340451328/vid/avc1/1920x1080/4YNt0kMxxFSFI29O.mp4?tag=29",
+  "frame_seconds": [
+    2,
+    6,
+    10
+  ],
+  "assets": {
+    "01-directory.jpg": "9ae9df18db7cd0a0ae480f9b64413bbeafd640b9a65b63a1183cac816b8766f0",
+    "02-list.jpg": "e60423931f44cbd54146b56d5a2cd4752d1c6f1999f158767d105236dd90857d",
+    "03-products.jpg": "63cb5f465778394e574ccfc426ad7564509f0be1f67bfb50d8bbb9711fe90f47"
+  }
+}
